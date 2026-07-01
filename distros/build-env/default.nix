@@ -17,11 +17,15 @@
 # take precedence over Nix-built packages. This can be achieved by setting
 # underlay to true.
 { lib, stdenv, buildPackages, writeText, buildEnv, makeWrapper, python3, ros-environment }:
-{ paths ? [], wrapPrograms ? true, underlay ? false, postBuild ? "", passthru ? { }, ... }@args:
-
+lib.extendMkDerivation {
+  constructDrv = buildEnv;
+  excludeDrvArgNames = [
+    "underlay"
+    "wrapPrograms"
+  ];
+  extendDrvArgs =
+    finalAttrs: { paths ? [], wrapPrograms ? true, underlay ? false, postBuild ? "", passthru ? { }, ... }@args:
 with lib;
-assert assertMsg (underlay -> wrapPrograms)
-  "Setting underlay without wrapPrograms has no effect.";
 let
   propagatePackages = packages: let
     validPackages = filter (d: d != null) packages;
@@ -40,9 +44,10 @@ let
 
   propagatedPaths = propagatePackages paths;
 
-  xfix = if underlay then "suffix" else "prefix";
+  xfix = if finalAttrs.underlay then "suffix" else "prefix";
 
-  env = (buildEnv ((removeAttrs args [ "underlay" "wrapPrograms" ]) // {
+in
+  {
     name = "ros-env";
     # Only add ROS packages to environment. The rest are propagated like normal.
     # ROS packages propagate a huge number of dependencies, which are all
@@ -53,7 +58,10 @@ let
     paths = propagatedPaths.rosPackages;
 
     derivationArgs = {
-      nativeBuildInputs = optional wrapPrograms makeWrapper;
+      # Read back via finalAttrs, so that overrideAttrs can change them.
+      inherit underlay wrapPrograms;
+
+      nativeBuildInputs = optional finalAttrs.wrapPrograms makeWrapper;
       propagatedBuildInputs = propagatedPaths.otherPackages;
 
       # Disable redundant fixup operations.
@@ -71,9 +79,12 @@ let
       allowSubstitutes = true;
     };
 
-    postBuild = postBuild + ''
+    postBuild =
+      assert assertMsg (finalAttrs.underlay -> finalAttrs.wrapPrograms)
+        "Setting underlay without wrapPrograms has no effect.";
+      postBuild + ''
       "${buildPackages.perl}/bin/perl" "${./setup-hook-builder.pl}"
-    '' + optionalString wrapPrograms ''
+    '' + optionalString finalAttrs.wrapPrograms ''
       if [ -d "$out/bin" ]; then
         find -L "$out/bin" -executable -type f -xtype l -print0 | \
         while IFS= read -r -d "" link; do
@@ -102,7 +113,7 @@ let
       env = stdenv.mkDerivation {
         name = "interactive-ros-env";
 
-        buildInputs = [ env ];
+        buildInputs = [ finalAttrs.finalPackage ];
 
         buildCommand = ''
           echo >&2 ""
@@ -112,7 +123,8 @@ let
         '';
       };
     };
-  })).overrideAttrs ({ buildCommand, ...}: {
+  };
+  transformDrv = drv: drv.overrideAttrs ({ buildCommand, ...}: {
     # Hack to execute buildPhase and fixupPhase instead of just
     # buildCommand provided by nixpkgs buildEnv. We need fixupPhase
     # for shell hooks to set ROS env. variables and for input
@@ -127,4 +139,4 @@ let
     '';
     phases = [ "buildPhase" "fixupPhase" ];
   });
-in env
+}
