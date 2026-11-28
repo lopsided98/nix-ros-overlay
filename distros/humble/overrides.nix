@@ -533,17 +533,6 @@ in with lib; {
     '';
   });
 
-  ld08-driver = rosSuper.ld08-driver.overrideAttrs ({
-    postPatch ? "", ...
-  }: {
-    # https://github.com/ROBOTIS-GIT/ld08_driver/pull/36
-    postPatch = postPatch + ''
-      substituteInPlace CMakeLists.txt \
-        --replace-fail "Boost::system" "Boost::boost" \
-        --replace-fail "REQUIRED system" "REQUIRED"
-    '';
-  });
-
   lely-core-libraries = let
     fix-pkg-resources = self.fetchpatch2 {
       url = "https://gitlab.com/lely_industries/lely-core/-/merge_requests/150.patch";
