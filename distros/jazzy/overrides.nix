@@ -1190,6 +1190,23 @@ in {
     };
   });
 
+  small-gicp-vendor = lib.patchAmentVendorGit (rosSuper.small-gicp-vendor.overrideAttrs ({
+    patches ? [], propagatedBuildInputs ? [], ...
+  }: {
+    # Eigen is not declared in package.xml. Without it, small_gicp
+    # tries to download it during the build.
+    propagatedBuildInputs = propagatedBuildInputs ++ [ self.eigen ];
+    patches = patches ++ [
+      # small_gicp_vendor: Make the build reproducible (pin master to a commit)
+      # https://github.com/FraunhoferIOSB/multisensor_calibration/pull/23
+      (self.fetchpatch2 {
+        url = "https://github.com/FraunhoferIOSB/multisensor_calibration/commit/6c70d73ceab40704306303ced30661f2ca4d736b.patch?full_index=1";
+        hash = "sha256-J/HY8aOR+zPU5TBvQsqjv6TbgmTwKlcitKI8rTt86gY=";
+        stripLen = 1;
+      })
+    ];
+  })) { };
+
   spatio-temporal-voxel-layer = rosSuper.spatio-temporal-voxel-layer.overrideAttrs ({
     postPatch ? "", ...
   }: {
