@@ -4,23 +4,32 @@
 # with custom derivations. The resulting set includes this repo's
 # build functions (e.g. buildRosPackage) and fixups.
 {
-  # The distro's name. It is the attribute under rosPackages the scope must be
-  # published at, since cross-compilation splicing looks for the build
-  # platform's copy there, and, unless `base` is given, ROS_DISTRO.
+  # The distro's name, e.g. "jazzy". It must be the distro's attribute name
+  # in rosPackages (rosPackages.jazzy), because cross-compilation finds the
+  # build platform's copy of the distro by this name. Without `base`, it is
+  # also the value of the ROS_DISTRO environment variable; with `base`,
+  # ROS_DISTRO comes from base.
   distro,
   # Another distro scope to layer on, for example rosPackages.jazzy. The result
-  # holds base's packages followed by `packages`, and keeps base's ROS_DISTRO
-  # and fixups, so a layered distro can itself be a base.
+  # holds base's packages overlaid with `packages`, and keeps base's ROS_DISTRO
+  # and fixups, so a layered distro can itself be a base. When null, the
+  # distro is built from `packages` alone, and ROS_DISTRO and the fixups
+  # follow `distro`.
   base ? null,
-  # The distro's packages: an overlay function, a file holding one (such as
-  # a superflore generated.nix), a directory of <pkg>/default.nix, or a list
-  # of those, applied in order.
+  # The distro's packages. Either one of the following, or a list of them
+  # applied in order:
+  #  - an overlay function (rosSelf: rosSuper: { ... }),
+  #  - a file containing such an overlay, e.g. a superflore generated.nix,
+  #  - a directory containing generated.nix,
+  #  - a directory with one <pkg>/default.nix per package.
   packages ? if base == null then ./. + "/${distro}/generated.nix" else [ ],
-  # The bundled distro whose fixups apply: the common ones, ros2-overlay.nix,
-  # the Qt overlay and <overridesFrom>/overrides.nix. A distro of a new name
-  # snapshotted from a bundled one sets it to that distro; null applies none.
-  # Fixups for packages missing from the set are dropped rather than left
-  # dangling.
+  # The name of a distro bundled in this repo (e.g. "jazzy") whose fixups are
+  # applied on top of the packages. The fixups are the common overrides,
+  # ros2-overlay.nix, the Qt 5 or Qt 6 overlay (depending on that distro) and
+  # <overridesFrom>/overrides.nix. Set it when your distro has a different
+  # name but its packages come from a bundled one, e.g. a snapshot of jazzy;
+  # set it to null to apply no fixups. Fixups for packages your set doesn't
+  # have are skipped.
   overridesFrom ? if base == null then distro else base.rosDistroArgs.overridesFrom,
 }:
 self: super:
@@ -309,9 +318,13 @@ let
     inherit (rosSelf) lib buildRosPackage rosDistroArgs;
   };
 
-  # A package set as a rosSelf: rosSuper: overlay. A directory with no
-  # generated.nix in it is read as one package per <pkg>/default.nix, which is
-  # what ros2nix, or superflore regenerating a few packages (--only), writes.
+  # Turns one entry of `packages` into a rosSelf: rosSuper: overlay:
+  #  - an overlay function is returned unchanged,
+  #  - a directory containing generated.nix imports that file,
+  #  - any other directory becomes overlay with one package per
+  #    <pkg>/default.nix in it (the layout ros2nix and `superflore
+  #    --only` produce),
+  #  - any other file is imported as an overlay.
   packageSetOverlay = p:
     if builtins.isFunction p then p
     else if builtins.pathExists (p + "/generated.nix") then import (p + "/generated.nix")
