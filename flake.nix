@@ -27,6 +27,11 @@
         inherit rosdistro;
       };
 
+      # Tests of the repo's Nix functions; see tests/.
+      checks = optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
+        tests = import ./tests { inherit pkgs; };
+      };
+
       devShells = {
         example-ros2-basic = import ./examples/ros2-basic.nix { inherit pkgs; };
         example-ros2-desktop = import ./examples/ros2-desktop.nix { inherit pkgs; };
