@@ -327,6 +327,7 @@ in with lib; {
       ./fastrtps/0005-Fix-asio-strand-post-compatibility-in-TCPChannelReso.patch
       ./fastrtps/0006-Fix-resolver.resolve-brace-init-compat-in-TCPChannel.patch
       ./fastrtps/0007-Fix-IPLocator-resolveNameDNS-for-newer-asio-resolver.patch
+      ./fastrtps/0008-Fix-remaining-io_service-usage-in-TLS-transport.patch
     ];
   });
 
