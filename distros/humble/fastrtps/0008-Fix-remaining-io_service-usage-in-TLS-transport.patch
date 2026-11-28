@@ -1,0 +1,36 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Michal Sojka <michal.sojka@cvut.cz>
+Date: Sat, 28 Nov 2026 09:01:07 +0100
+Subject: [PATCH] Fix remaining io_service usage in TLS transport
+
+---
+ src/cpp/rtps/transport/TCPAcceptorSecure.cpp        | 2 +-
+ src/cpp/rtps/transport/TCPChannelResourceSecure.cpp | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/src/cpp/rtps/transport/TCPAcceptorSecure.cpp b/src/cpp/rtps/transport/TCPAcceptorSecure.cpp
+index 5d44134..c90bd96 100644
+--- a/src/cpp/rtps/transport/TCPAcceptorSecure.cpp
++++ b/src/cpp/rtps/transport/TCPAcceptorSecure.cpp
+@@ -57,7 +57,7 @@ void TCPAcceptorSecure::accept(
+     using asio::ip::tcp;
+     using TLSHSRole = TCPTransportDescriptor::TLSConfig::TLSHandShakeRole;
+     const Locator_t locator = locator_;
+-    io_service* context = io_service_;
++    asio::io_context* context = io_context_;
+ 
+     try
+     {
+diff --git a/src/cpp/rtps/transport/TCPChannelResourceSecure.cpp b/src/cpp/rtps/transport/TCPChannelResourceSecure.cpp
+index d17d742..4a1284c 100644
+--- a/src/cpp/rtps/transport/TCPChannelResourceSecure.cpp
++++ b/src/cpp/rtps/transport/TCPChannelResourceSecure.cpp
+@@ -88,7 +88,7 @@ void TCPChannelResourceSecure::connect(
+             secure_socket_ = std::make_shared<asio::ssl::stream<asio::ip::tcp::socket>>(service_, ssl_context_);
+             std::weak_ptr<TCPChannelResource> channel_weak_ptr = myself;
+             const auto secure_socket = secure_socket_;
+-            io_service* context = &service_;
++            asio::io_context* context = &service_;
+ 
+             asio::async_connect(secure_socket_->lowest_layer(), endpoints,
+                     [secure_socket, channel_weak_ptr, parent, context](const std::error_code& error
