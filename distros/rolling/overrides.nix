@@ -391,6 +391,20 @@ in {
     cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_FLAGS=-DGL_GLEXT_PROTOTYPES=1" ];
   });
 
+  moveit-visual-tools = rosSuper.moveit-visual-tools.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Fix undefined boost::filesystem references at link time
+      # (moveit_core no longer exports Boost filesystem since moveit2#3644)
+      # https://github.com/moveit/moveit_visual_tools/pull/159
+      (self.fetchpatch2 {
+        url = "https://github.com/moveit/moveit_visual_tools/commit/3679719ef0adbf10ef01c31e2ead23a8c8b1f390.patch?full_index=1";
+        hash = "sha256-XJahmNhe9dC3wuEIySSD31mEhe7egPevLqYjjndVjVg=";
+      })
+    ];
+  });
+
   mp-units-vendor = lib.patchAmentVendorGit rosSuper.mp-units-vendor {};
 
   mp2p-icp-viz = rosSuper.mp2p-icp-viz.overrideAttrs ({
