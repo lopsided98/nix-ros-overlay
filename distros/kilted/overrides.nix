@@ -648,6 +648,17 @@ in {
     ];
   });
 
+  multisensor-calibration = rosSuper.multisensor-calibration.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # pcl::ConvexHull is instantiated in the package (PCL_NO_PRECOMPILE)
+    # so it calls qhull directly, but qhull is not linked.
+    postPatch = postPatch + ''
+      substituteInPlace CMakeLists.txt \
+        --replace-fail "    pcl_visualization" "    pcl_visualization QHULL::QHULL"
+    '';
+  });
+
   nav2-behavior-tree = rosSuper.nav2-behavior-tree.overrideAttrs({
     ...
   }: {
