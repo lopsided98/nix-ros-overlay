@@ -32,21 +32,6 @@ in {
     '';
   });
 
-  camera-aravis2 = rosSuper.camera-aravis2.overrideAttrs ({
-    patches ? [], nativeBuildInputs ? [], ...
-  }: {
-    nativeBuildInputs = nativeBuildInputs ++ [ self.pkg-config ];
-    patches = patches ++ [
-      # cmake: Find aravis library with pkg-config if available
-      # https://github.com/FraunhoferIOSB/camera_aravis2/pull/63
-      (self.fetchpatch2 {
-        url = "https://github.com/FraunhoferIOSB/camera_aravis2/commit/fb2460536f51841452ff31458da428fa5c8e5804.patch?full_index=1";
-        hash = "sha256-6Jd6ul8Kr1QyllLrrU2p6DIon5ri/JqPrr1A6ZlwUA0=";
-        stripLen = 1;
-      })
-    ];
-  });
-
   cartographer = rosSuper.cartographer.overrideAttrs ({
     postPatch ? "", ...
   }: {
