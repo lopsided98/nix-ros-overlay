@@ -343,9 +343,6 @@ in {
       # Get rid of nlohmann_json vendoring
       substituteInPlace third-party/CMakeLists.txt \
         --replace-fail 'include(CMake/external_json.cmake)' ""
-      # Don't try to install to $HOME
-      substituteInPlace tools/realsense-viewer/CMakeLists.txt \
-        --replace-fail '$ENV{HOME}/Documents/librealsense2/presets' ''\'''${CMAKE_INSTALL_PREFIX}/share/librealsense2/presets'
       substituteInPlace CMake/external_fastcdr.cmake \
         --replace-fail ''\'''${CMAKE_BINARY_DIR}/third-party/fastcdr' '${fetchTarball {
           url = "https://github.com/eProsima/Fast-CDR/archive/refs/tags/v1.0.25.tar.gz";
