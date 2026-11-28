@@ -1200,6 +1200,20 @@ in {
     '';
   });
 
+  tobas-control-system = rosSuper.tobas-control-system.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Debian names the library libqwt-qt5 and installs headers to
+    # include/qwt/, nixpkgs uses libqwt and include/ directly.
+    postPatch = postPatch + ''
+      substituteInPlace CMakeLists.txt \
+        --replace-fail "NAMES qwt-qt5" "NAMES qwt"
+      substituteInPlace include/tobas_control_system/rotors_viewer/speedmeter.hpp \
+          src/rotors_viewer/speedmeter.cpp \
+        --replace-fail "#include <qwt/" "#include <"
+    '';
+  });
+
   turtlebot3-panorama = rosSuper.turtlebot3-panorama.overrideAttrs ({
     postPatch ? "", ...
   }: {
