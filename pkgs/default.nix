@@ -159,6 +159,19 @@ self: super: with self.lib; {
         };
       });
 
+      # TODO: Remove once nixpkgs lttng-tools includes this fix
+      lttng = pyPrev.lttng.overrideAttrs ({
+        patches ? [], ...
+      }: {
+        patches = patches ++ [
+          # Replace removed Python 2 C API macros for SWIG 4.5.0 compatibility
+          (self.fetchpatch2 {
+            url = "https://github.com/lttng/lttng-tools/commit/ad0db2cb3e7b1b0e5106de5c2ba1947f2264f908.patch?full_index=1";
+            hash = "sha256-CBo7q5J7rjYmDK5OhxxhzrACoTMVSAXY7cqh7ADQWzk=";
+          })
+        ];
+      });
+
       pyqt5 = pyPrev.pyqt5.overrideAttrs ({
         patches ? [], ...
       }: {
