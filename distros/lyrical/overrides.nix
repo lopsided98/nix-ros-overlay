@@ -889,6 +889,17 @@ in {
     ];
   })) { };
 
+  spatio-temporal-voxel-layer = rosSuper.spatio-temporal-voxel-layer.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # nav2_costmap_2d headers use std::atomic<std::shared_ptr>, which
+    # requires C++20 ("std::atomic requires a trivially copyable type").
+    # Upstream still forces C++17.
+    postPatch = postPatch + ''
+      substituteInPlace CMakeLists.txt --replace-fail '-std=c++17' '-std=c++20'
+    '';
+  });
+
   turtlesim = rosSuper.turtlesim.overrideAttrs ({
     nativeBuildInputs ? [], ...
   }: {
