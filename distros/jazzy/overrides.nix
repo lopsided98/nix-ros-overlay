@@ -587,6 +587,10 @@ in {
   }).overrideAttrs ({
     patches ? [], ...
   }: {
+    # Upstream builds with -Werror (hardcoded in configure.ac), which
+    # fails with gcc16: "variable 'n' set but not used" in
+    # src/io2/can_net.c. Not fixed upstream.
+    NIX_CFLAGS_COMPILE = toString [ "-Wno-error=unused-but-set-variable" ];
     patches = patches ++ [
       # fix for python 3.14
       # ref. https://github.com/ros-industrial/ros2_canopen/pull/441/changes
