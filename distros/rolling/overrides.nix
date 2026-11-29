@@ -58,6 +58,19 @@ in {
     ];
   });
 
+  fkie-message-filters = rosSuper.fkie-message-filters.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'setprecision' is not a member of 'std'" caused by missing
+    # #include <iomanip>. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      for f in include/fkie_message_filters/combiner_policies/{approximate,exact}_time_impl.hpp; do
+        substituteInPlace "$f" \
+          --replace-fail '#include "../logging.hpp"' $'#include "../logging.hpp"\n#include <iomanip>'
+      done
+    '';
+  });
+
   foxglove-bridge = rosSuper.foxglove-bridge.overrideAttrs({
     postPatch ? "", ...
   }: {
