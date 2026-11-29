@@ -626,6 +626,17 @@ in {
     ];
   });
 
+  persist-parameter-server = rosSuper.persist-parameter-server.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'setprecision' is not a member of 'std'" caused by missing
+    # #include <iomanip>. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace server/src/parameter_server.cpp \
+        --replace-fail '#include <fstream>' $'#include <fstream>\n#include <iomanip>'
+    '';
+  });
+
   pick-ik = rosSuper.pick-ik.overrideAttrs ({
     postPatch ? "", ...
   }: {
