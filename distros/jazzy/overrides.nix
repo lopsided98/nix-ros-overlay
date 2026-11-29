@@ -378,7 +378,18 @@ in {
     nativeBuildInputs = nativeBuildInputs ++ [ self.pkg-config ];
   });
 
-  gz-dartsim-vendor = lib.patchAmentVendorGit rosSuper.gz-dartsim-vendor { };
+  gz-dartsim-vendor = lib.patchAmentVendorGit rosSuper.gz-dartsim-vendor {
+    patchesFor.gz_dartsim_vendor = [
+      # Fix "implicit capture of 'this' via '[=]' is deprecated in C++20"
+      (self.fetchpatch2 {
+        url = "https://github.com/dartsim/dart/commit/26506c6d530bb62cc5712056f714b57df0739b4a.patch?full_index=1";
+        hash = "sha256-5Bcn3tmv/ugvdIYa6vG+LoYjDGXKRpcPVhKpp578y0Y=";
+        # Does not apply to 6.13.2, see the local patch below
+        excludes = [ "dart/optimizer/Function.cpp" ];
+      })
+      ./gz-dartsim-vendor/dart-function-capture-this.patch
+    ];
+  };
 
   gz-fuel-tools-vendor = lib.patchGzAmentVendorGit rosSuper.gz-fuel-tools-vendor { };
 
