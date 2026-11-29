@@ -111,6 +111,11 @@ with rosSelf.lib; {
     postPatch = ''
       sed -i -Ee 's/\<(LOCKS_EXCLUDED|EXCLUSIVE_LOCKS_REQUIRED|GUARDED_BY)\>/ABSL_\1/g' \
           $(find -name \*.h -o -name \*.cc )
+
+      # Fix false-positive "error: 'SR.16021' is used uninitialized"
+      # in mapping/id.h with gcc16
+      substituteInPlace cmake/functions.cmake --replace-fail \
+        'google_add_flag(GOOG_CXX_FLAGS "-Werror=uninitialized")' ""
     '';
   });
 
