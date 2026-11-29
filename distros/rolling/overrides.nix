@@ -526,6 +526,17 @@ in {
     '';
   });
 
+  nobleo-socketcan-bridge = rosSuper.nobleo-socketcan-bridge.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'write' was not declared in this scope" caused by missing
+    # #include <unistd.h>. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace src/socketcan_bridge.cpp \
+        --replace-fail '#include <sys/socket.h>' $'#include <sys/socket.h>\n#include <unistd.h>'
+    '';
+  });
+
   osqp-vendor = pipe rosSuper.osqp-vendor [
     (pkg: pkg.overrideAttrs ({
       preInstall ? "", postPatch ? "", ...
