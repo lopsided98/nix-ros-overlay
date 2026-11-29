@@ -609,6 +609,17 @@ in {
     ];
   });
 
+  pcl-ros = rosSuper.pcl-ros.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'setw' is not a member of 'std'" caused by missing
+    # #include <iomanip>. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace tools/pointcloud_to_pcd.cpp \
+        --replace-fail '#include <pcl/common/io.h>' $'#include <iomanip>\n\n#include <pcl/common/io.h>'
+    '';
+  });
+
   pick-ik = rosSuper.pick-ik.overrideAttrs ({
     postPatch ? "", ...
   }: {
