@@ -807,6 +807,16 @@ in {
     '';
   });
 
+  trac-ik-kinematics-plugin = rosSuper.trac-ik-kinematics-plugin.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # class_loader headers use C++20 concepts ("'requires' does not
+    # name a type"), but the package forces C++17. Not fixed upstream.
+    postPatch = postPatch + ''
+      substituteInPlace CMakeLists.txt --replace-fail '-std=c++17' '-std=c++20'
+    '';
+  });
+
   turtlesim = rosSuper.turtlesim.overrideAttrs ({
     nativeBuildInputs ? [], ...
   }: {
