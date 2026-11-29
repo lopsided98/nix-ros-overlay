@@ -457,6 +457,17 @@ in {
     '';
   });
 
+  moveit-task-constructor-core = rosSuper.moveit-task-constructor-core.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'setw' is not a member of 'std'" caused by missing
+    # #include <iomanip>. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace src/container.cpp \
+        --replace-fail '#include <iostream>' $'#include <iomanip>\n#include <iostream>'
+    '';
+  });
+
   moveit-visual-tools = rosSuper.moveit-visual-tools.overrideAttrs ({
     patches ? [], ...
   }: {
