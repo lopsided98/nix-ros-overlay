@@ -241,7 +241,8 @@ let
       url = "https://github.com/lvandeve/lodepng.git";
       originalRev = "\${MUJOCO_DEP_VERSION_lodepng}";
       rev = self.mujoco.pin.lodepng.rev;
-      fetchgitArgs.hash = "sha256-vnw52G0lY68471dzH7NXc++bTbLRsITSxGYXOTicA5w=";
+      # Same source as mujoco's pin, so reuse its hash to stay in sync
+      fetchgitArgs.hash = self.mujoco.pin.lodepng.outputHash;
     }).overrideAttrs ({
       postPatch ? "", ...
     }: {
