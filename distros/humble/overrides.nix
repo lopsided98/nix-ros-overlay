@@ -1063,6 +1063,24 @@ in with lib; {
     NIX_CFLAGS_COMPILE = toString [ "-Wno-error=maybe-uninitialized" ];
   });
 
+  nebula-continental = rosSuper.nebula-continental.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: {
+    # abseil (included via nebula_core_ros) is built with C++20
+    # std::*_ordering and its headers fail with autoware_package()'s
+    # default C++17 ("'partial_ordering' has not been declared in 'std'").
+    cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=20" ];
+  });
+
+  nebula-hesai = rosSuper.nebula-hesai.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: {
+    # abseil (included via nebula_core_ros) is built with C++20
+    # std::*_ordering and its headers fail with autoware_package()'s
+    # default C++17 ("'partial_ordering' has not been declared in 'std'").
+    cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=20" ];
+  });
+
   novatel-oem7-driver = (patchExternalProjectGit rosSuper.novatel-oem7-driver {
     url = "https://github.com/novatel/novatel_edie";
     rev = "d02ccc2dfe531d642c1e2ca8a8c0f8205c856f23";
