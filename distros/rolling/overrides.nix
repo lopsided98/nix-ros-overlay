@@ -106,7 +106,15 @@ in {
     buildInputs = buildInputs ++ [ self.zlib ];
   });
 
-  gz-dartsim-vendor = lib.patchAmentVendorGit rosSuper.gz-dartsim-vendor { };
+  gz-dartsim-vendor = lib.patchAmentVendorGit rosSuper.gz-dartsim-vendor {
+    patchesFor.gz_dartsim_vendor = [
+      # Fix "implicit capture of 'this' via '[=]' is deprecated in C++20"
+      (self.fetchpatch2 {
+        url = "https://github.com/dartsim/dart/commit/26506c6d530bb62cc5712056f714b57df0739b4a.patch?full_index=1";
+        hash = "sha256-DspzG9HOauqVGRromCEoAmYCpFTAJiRx7m1kf0rH6HU=";
+      })
+    ];
+  };
 
   gz-fuel-tools-vendor = lib.patchAmentVendorGit rosSuper.gz-fuel-tools-vendor { };
 
