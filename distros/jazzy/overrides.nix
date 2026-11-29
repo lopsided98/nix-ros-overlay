@@ -204,6 +204,21 @@ in {
 
   clips-vendor = lib.patchAmentVendorFile rosSuper.clips-vendor { };
 
+  cras-cpp-common = rosSuper.cras-cpp-common.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Fix "'SCHAR_MIN' was not declared in this scope" caused by missing
+      # #include <climits>.
+      # https://github.com/ctu-vras/ros-utils/pull/18
+      (self.fetchpatch2 {
+        url = "https://github.com/ctu-vras/ros-utils/commit/21057532555a5735e5287f46d0704c523f3e91ee.patch?full_index=1";
+        hash = "sha256-kUMzJhtgVkebRI+nOHalVHb8Cdae3vbOCdutQ9sJhEM=";
+        relative = "cras_cpp_common";
+      })
+    ];
+  });
+
   cyclonedds = rosSuper.cyclonedds.overrideAttrs ({
     patches ? [], ...
   }: {
