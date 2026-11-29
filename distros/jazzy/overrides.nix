@@ -1290,6 +1290,19 @@ in {
     '';
   });
 
+  tobas-trajectory-generation = rosSuper.tobas-trajectory-generation.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "variable 'iter' set but not used" (-Werror) with gcc16 in
+    # release builds (it is only used under #ifndef NDEBUG). Not fixed
+    # upstream.
+    postPatch = postPatch + ''
+      substituteInPlace src/offline/jerk_limited.cpp --replace-fail \
+        "  size_t iter = 0;" \
+        "  [[maybe_unused]] size_t iter = 0;"
+    '';
+  });
+
   turtlebot3-panorama = rosSuper.turtlebot3-panorama.overrideAttrs ({
     postPatch ? "", ...
   }: {
