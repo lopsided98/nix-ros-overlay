@@ -445,6 +445,18 @@ in {
     ];
   });
 
+  moveit-ros-visualization = rosSuper.moveit-ros-visualization.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'setw' is not a member of 'std'" caused by missing
+    # #include <iomanip>. Not fixed upstream yet, partially addressed in
+    # https://github.com/moveit/moveit2/pull/3929.
+    postPatch = postPatch + ''
+      substituteInPlace motion_planning_rviz_plugin/src/motion_planning_frame_states.cpp \
+        --replace-fail '#include <QMessageBox>' $'#include <iomanip>\n#include <QMessageBox>'
+    '';
+  });
+
   moveit-visual-tools = rosSuper.moveit-visual-tools.overrideAttrs ({
     patches ? [], ...
   }: {
