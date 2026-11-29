@@ -552,6 +552,17 @@ in {
     '';
   });
 
+  ntrip-client-node = rosSuper.ntrip-client-node.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'setfill' is not a member of 'std'" caused by missing
+    # #include <iomanip>. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace src/ntrip_client_node.cpp \
+        --replace-fail '#include <atomic>' $'#include <atomic>\n#include <iomanip>'
+    '';
+  });
+
   osqp-vendor = pipe rosSuper.osqp-vendor [
     (pkg: pkg.overrideAttrs ({
       preInstall ? "", postPatch ? "", ...
