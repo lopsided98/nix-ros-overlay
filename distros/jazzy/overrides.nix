@@ -736,6 +736,17 @@ in {
     fetchgitArgs.hash = "sha256-rd7Qb85xyrqm3GWwIUns56jIo62kBTRmXf2UfuUXNR0=";
   });
 
+  mola-state-estimation-smoother = rosSuper.mola-state-estimation-smoother.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: {
+    # mola_kernel's DiagnosticsOutput has a user-declared default
+    # constructor, so it is not an aggregate in C++20 (the gcc16
+    # default) and brace-initialization fails with "cannot convert
+    # '<brace-enclosed initializer list>' to 'const
+    # mola::ExecutableBase::DiagnosticsOutput&'". Not fixed upstream.
+    cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=17" ];
+  });
+
   mola-viz-imgui = rosSuper.mola-viz-imgui.overrideAttrs ({
     cmakeFlags ? [], ...
   }: {
