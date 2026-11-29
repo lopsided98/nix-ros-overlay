@@ -265,14 +265,27 @@ with rosSelf.lib; {
     '';
   });
 
-  plotjuggler = rosSuper.plotjuggler.override {
+  plotjuggler = (rosSuper.plotjuggler.override {
     lz4 = self.lz4.overrideAttrs ({
       cmakeFlags ? [], ...
     }: {
       cmakeFlags = cmakeFlags ++ [ "-DBUILD_STATIC_LIBS=ON" ];
     });
     zstd = self.zstd.override { enableStatic = true; };
-  };
+  }).overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # abseil (used via protobuf) is built with C++20 std::*_ordering
+    # and its headers fail with C++17 ("'partial_ordering' has not
+    # been declared in 'std'"). Build only the protobuf plugin with
+    # C++20 (whole project with C++20 breaks DataLoadCSV). Not fixed
+    # upstream in 3.x.
+    postPatch = postPatch + ''
+      substituteInPlace plotjuggler_plugins/ParserProtobuf/CMakeLists.txt \
+        --replace-fail 'install(TARGETS ProtobufParser' \
+                       $'set_target_properties(ProtobufParser PROPERTIES CXX_STANDARD 20)\n  install(TARGETS ProtobufParser'
+    '';
+  });
 
   popf = rosSuper.popf.overrideAttrs ({
     nativeBuildInputs ? [], patches ? [], postPatch ? "", ...
