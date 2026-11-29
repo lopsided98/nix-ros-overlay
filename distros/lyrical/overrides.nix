@@ -896,7 +896,7 @@ in {
   });
 
   usb-cam = rosSuper.usb-cam.overrideAttrs ({
-    patches ? [], ...
+    patches ? [], postPatch ? "", ...
   }: {
     patches = patches ++ [
       # Remove undocumented pix_fmt (AV_PIX_FMT_XVMC) breaking the build
@@ -909,7 +909,19 @@ in {
         url = "https://github.com/ros-drivers/usb_cam/commit/41805f7eb50f31e16839bb302df1bb5c6f30cb50.patch?full_index=1";
         hash = "sha256-JVoZgReNfYsh30qMFbIM25AALyq1KTdEGh63u1/B2e4=";
       })
+      # Fix "anonymous non-C-compatible type given name for linkage purposes" with gcc16
+      (self.fetchpatch2 {
+        url = "https://github.com/ros-drivers/usb_cam/commit/c68f69ee30f325f8f5cca797dd02278f6f86a52f.patch?full_index=1";
+        hash = "sha256-WTMfJe2Do4+a6xgTsTf2RRLWTm4pmp5Gd5Rt23sQblU=";
+        # Other files conflict with 0.8.1, image_t is named in postPatch
+        includes = [ "include/usb_cam/formats/*" ];
+      })
     ];
+    # Rest of the above upstream commit (same change as for other structs there)
+    postPatch = postPatch + ''
+      substituteInPlace include/usb_cam/usb_cam.hpp \
+        --replace-fail $'typedef struct\n{\n  char * data;' $'typedef struct image_t\n{\n  char * data;'
+    '';
   });
 
   velodyne-pointcloud = rosSuper.velodyne-pointcloud.overrideAttrs ({
