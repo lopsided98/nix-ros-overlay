@@ -548,6 +548,10 @@ in with lib; {
   }).overrideAttrs ({
     postPatch ? "", ...
   }: {
+    # Upstream builds with -Werror (hardcoded in configure.ac), which
+    # fails with gcc16: "variable 'n' set but not used" in
+    # src/io2/can_net.c. Not fixed upstream.
+    NIX_CFLAGS_COMPILE = toString [ "-Wno-error=unused-but-set-variable" ];
     # ref. https://gitlab.com/lely_industries/lely-core/-/merge_requests/143
     # ref. https://gitlab.com/lely_industries/lely-core/-/merge_requests/150
     postPatch = postPatch + ''
