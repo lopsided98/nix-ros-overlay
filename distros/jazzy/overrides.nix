@@ -1274,6 +1274,18 @@ in {
     '';
   });
 
+  tobas-linux = rosSuper.tobas-linux.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'_SC_PAGESIZE' was not declared in this scope" caused by
+    # missing #include <unistd.h>. Not fixed upstream.
+    postPatch = postPatch + ''
+      substituteInPlace src/memory_lock.cpp --replace-fail \
+        "#include <malloc.h>" \
+        $'#include <malloc.h>\n#include <unistd.h>'
+    '';
+  });
+
   turtlebot3-panorama = rosSuper.turtlebot3-panorama.overrideAttrs ({
     postPatch ? "", ...
   }: {
