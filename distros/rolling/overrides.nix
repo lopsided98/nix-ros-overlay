@@ -715,6 +715,22 @@ in {
     buildInputs = buildInputs ++ [ rosSelf.toppra ];
   });
 
+  robot-localization = rosSuper.robot-localization.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    postPatch = postPatch + ''
+      # message_filters headers use C++20 concepts (requires clauses), but
+      # robot_localization forces -std=c++17.
+      substituteInPlace CMakeLists.txt \
+        --replace-fail '-std=c++17' '-std=c++20'
+
+      # Fix "'setprecision' is not a member of 'std'" caused by missing
+      # #include <iomanip>. Not fixed upstream yet.
+      substituteInPlace src/filter_base.cpp \
+        --replace-fail '#include <algorithm>' $'#include <algorithm>\n#include <iomanip>'
+    '';
+  });
+
   rosidlcpp-generator-core = rosSuper.rosidlcpp-generator-core.override { fmt = self.fmt_9; };
   rosidlcpp-generator-cpp = rosSuper.rosidlcpp-generator-cpp.override { fmt = self.fmt_9; };
   rosidlcpp-generator-py = rosSuper.rosidlcpp-generator-py.override { fmt = self.fmt_9; };
