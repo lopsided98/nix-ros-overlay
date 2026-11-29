@@ -1,0 +1,20 @@
+Backport of upstream commit bfdda20f5b23 ("Fix bug: attr.value() of an array
+attribute returns an iterator of basic_json objects not an iterator of
+std::string", pboettch/json-schema-validator#276) to 5ef4f903af05.
+
+--- a/src/json-validator.cpp
++++ b/src/json-validator.cpp
+@@ -522,10 +522,12 @@
+ 			} break;
+
+ 			case json::value_t::array: // "type": ["type1", "type2"]
+-				for (auto &schema_type : attr.value())
++				for (auto &array_value : attr.value()) {
++					auto schema_type = array_value.get<std::string>();
+ 					for (auto &t : schema_types)
+ 						if (t.first == schema_type)
+ 							type_[(uint8_t) t.second] = type_schema::make(sch, t.second, root, uris, known_keywords);
++				}
+ 				break;
+
+ 			default:

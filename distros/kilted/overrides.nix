@@ -710,7 +710,8 @@ in {
       substituteInPlace CMakeLists.txt --replace-fail \
         'PATCH_COMMAND patch -p1 < ''${CMAKE_CURRENT_LIST_DIR}/patch_cmakelist' \
         'PATCH_COMMAND patch -p1 < ''${CMAKE_CURRENT_LIST_DIR}/patch_cmakelist
-        && sed -i -e "s|cmake_minimum_required(VERSION 3.2)|cmake_minimum_required(VERSION 3.5)|" CMakeLists.txt'
+        && sed -i -e "s|cmake_minimum_required(VERSION 3.2)|cmake_minimum_required(VERSION 3.5)|" CMakeLists.txt
+        && patch -p1 < ${./nlohmann-json-schema-validator-vendor/json-validator-array-type.patch}'
     '';
   });
 
