@@ -1,0 +1,16 @@
+Function.cpp part of upstream commit 26506c6d530b ("Capture this explicitly
+in lambdas that use it", dartsim/dart#3804) rebased to DART 6.13.2.
+
+diff --git a/dart/optimizer/Function.cpp b/dart/optimizer/Function.cpp
+index a6935a4..9c6d4c6 100644
+--- a/dart/optimizer/Function.cpp
++++ b/dart/optimizer/Function.cpp
+@@ -129,7 +129,7 @@ void ModularFunction::setCostFunction(CostFunction _cost)
+ //==============================================================================
+ void ModularFunction::clearCostFunction(bool _printWarning)
+ {
+-  mCostFunction = [=](const Eigen::VectorXd&) {
++  mCostFunction = [this, _printWarning](const Eigen::VectorXd&) {
+     if (_printWarning)
+     {
+       dterr
