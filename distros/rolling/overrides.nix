@@ -399,6 +399,22 @@ in {
     cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_FLAGS=-DGL_GLEXT_PROTOTYPES=1" ];
   });
 
+  moveit-core = rosSuper.moveit-core.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'setprecision' is not a member of 'std'" caused by missing
+    # #include <iomanip>. Not fixed upstream yet, partially addressed in
+    # https://github.com/moveit/moveit2/pull/3929.
+    postPatch = postPatch + ''
+      substituteInPlace robot_state/src/robot_state.cpp \
+        --replace-fail '#include <cassert>' $'#include <cassert>\n#include <iomanip>'
+      substituteInPlace robot_trajectory/src/robot_trajectory.cpp \
+        --replace-fail '#include <numeric>' $'#include <iomanip>\n#include <numeric>'
+      substituteInPlace utils/include/moveit/utils/eigen_test_utils.hpp \
+        --replace-fail '#include <sstream>' $'#include <iomanip>\n#include <sstream>'
+    '';
+  });
+
   moveit-visual-tools = rosSuper.moveit-visual-tools.overrideAttrs ({
     patches ? [], ...
   }: {
