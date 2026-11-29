@@ -122,6 +122,27 @@ in {
     fetchgitArgs.hash = "sha256-gztnxui9Fe/FTieMjdvfJjWHjkImtlsHn6fM1FruyME=";
   };
 
+  gtsam = rosSuper.gtsam.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Fix "Rt... may be used uninitialized" in Gal3.cpp with gcc16
+      (self.fetchpatch2 {
+        name = "gcc16-buggy-too.patch";
+        url = "https://github.com/borglab/gtsam/commit/c2dce6cb8525a67edc6ce0c0d68600b35d020695.patch?full_index=1";
+        hash = "sha256-Nw5y6qofy9bTZxec2XLMsBtXwzMcii+Pf9obfFBqW50=";
+      })
+      # Fix "'<unknown>' may be used uninitialized" in ShonanAveraging with gcc16
+      (self.fetchpatch2 {
+        name = "more-gcc16-pragmas.patch";
+        url = "https://github.com/borglab/gtsam/commit/b95dd8b3465349075df832ea41fe8b511bd485b5.patch?full_index=1";
+        hash = "sha256-3VdCv2b9iWgBs3r1FzRPujjY9b1CGtM2Z///etTxWjU=";
+        # Does not apply to 4.3.0
+        excludes = [ "gtsam/geometry/SO4.cpp" ];
+      })
+    ];
+  });
+
   gz-cmake-vendor = lib.patchAmentVendorGit rosSuper.gz-cmake-vendor { };
 
   gz-common-vendor = (lib.patchAmentVendorGit rosSuper.gz-common-vendor { }).overrideAttrs({
