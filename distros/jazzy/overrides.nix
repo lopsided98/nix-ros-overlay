@@ -965,6 +965,23 @@ in {
     ];
   });
 
+  octomap = rosSuper.octomap.overrideAttrs ({
+    patches ? [], postPatch ? "", ...
+  }: {
+    patches = patches ++ [
+      # fix build with gcc16, remove ciso646 header
+      (self.fetchpatch2 {
+        url = "https://github.com/OctoMap/octomap/commit/21a8871d7bbd0aa13c73bbdb4e128821d8279af4.patch?full_index=1";
+        hash = "sha256-pXUtKxtEm6e7i9hi3i1ZgZyjP5ynH3pDUY3k3SmUXPg=";
+        stripLen = 1;
+      })
+    ];
+    postPatch = postPatch + ''
+      # Upstream removed this include in d7e54ca, but that patch does not apply
+      substituteInPlace src/Pointcloud.cpp --replace-fail '#include <ciso646>' ""
+    '';
+  });
+
   # Fix other off-highway-* packages which need ros-environment
   # https://github.com/bosch-engineering/off_highway_sensor_drivers/pull/24
   off-highway-can = rosSuper.off-highway-can.overrideAttrs ({

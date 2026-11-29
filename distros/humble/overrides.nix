@@ -1060,8 +1060,22 @@ in with lib; {
         includes = [ "include/octomap/OcTreeBase.h*" ];
         stripLen = 1;
       })
+      # Fix ScanGraph.h c++20 compilation error
+      (self.fetchpatch2 {
+        url = "https://github.com/OctoMap/octomap/commit/5a54ff4ab82534da9ca0eb9a16afdb53eb7cfcc5.patch?full_index=1";
+        hash = "sha256-LtI47iqQSgyZTEqxUfxVGwUjWM6BylMFwWKGTmq22Ag=";
+        stripLen = 1;
+      })
+      # fix build with gcc16, remove ciso646 header
+      (self.fetchpatch2 {
+        url = "https://github.com/OctoMap/octomap/commit/21a8871d7bbd0aa13c73bbdb4e128821d8279af4.patch?full_index=1";
+        hash = "sha256-pXUtKxtEm6e7i9hi3i1ZgZyjP5ynH3pDUY3k3SmUXPg=";
+        stripLen = 1;
+      })
     ];
     postPatch = postPatch + ''
+      # Upstream removed this include in d7e54ca, but that patch does not apply
+      substituteInPlace src/Pointcloud.cpp --replace-fail '#include <ciso646>' ""
       substituteInPlace CMakeLists.txt \
         --replace-fail 'CMAKE_MINIMUM_REQUIRED(VERSION 3.0.2)' \
                        'CMAKE_MINIMUM_REQUIRED(VERSION 3.5)'
