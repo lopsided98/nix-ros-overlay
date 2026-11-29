@@ -823,7 +823,12 @@ in {
     postPatch = postPatch + ''
       substituteInPlace CMakeLists.txt --replace-fail \
         "cmake_minimum_required (VERSION 3.1)" \
-        "cmake_minimum_required (VERSION 3.10)"\
+        "cmake_minimum_required (VERSION 3.10)"
+      # Fix "variable 'i' set but not used" (-Werror) with gcc16. Not
+      # fixed upstream.
+      substituteInPlace rcdiscover/socket_linux.cc --replace-fail \
+        "  int i = 0;" \
+        "  [[maybe_unused]] int i = 0;"
     '';
   });
 
