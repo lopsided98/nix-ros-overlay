@@ -399,6 +399,20 @@ in {
     cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_FLAGS=-DGL_GLEXT_PROTOTYPES=1" ];
   });
 
+  moveit-core = rosSuper.moveit-core.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Fix "'setprecision' is not a member of 'std'" with GCC 16
+      # https://github.com/moveit/moveit2/pull/4060
+      (self.fetchpatch2 {
+        url = "https://github.com/moveit/moveit2/commit/6d7e25814290a949e1046c3ae65ac6d9f85e7801.patch?full_index=1";
+        hash = "sha256-cjibCv+/wTdz6TrJJD20uz/KzHbpzhrJZdEuALl8C+o=";
+        relative = "moveit_core";
+      })
+    ];
+  });
+
   moveit-visual-tools = rosSuper.moveit-visual-tools.overrideAttrs ({
     patches ? [], ...
   }: {
