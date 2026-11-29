@@ -1018,6 +1018,24 @@ in {
     ];
   });
 
+  nebula-continental = rosSuper.nebula-continental.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: {
+    # abseil (included via nebula_core_ros) is built with C++20
+    # std::*_ordering and its headers fail with autoware_package()'s
+    # default C++17 ("'partial_ordering' has not been declared in 'std'").
+    cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=20" ];
+  });
+
+  nebula-hesai = rosSuper.nebula-hesai.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: {
+    # abseil (included via nebula_core_ros) is built with C++20
+    # std::*_ordering and its headers fail with autoware_package()'s
+    # default C++17 ("'partial_ordering' has not been declared in 'std'").
+    cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=20" ];
+  });
+
   nobleo-socketcan-bridge = rosSuper.nobleo-socketcan-bridge.overrideAttrs ({
     postPatch ? "", ...
   }: {
