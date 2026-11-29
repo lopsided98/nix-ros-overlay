@@ -555,6 +555,21 @@ in {
     CXXFLAGS = "${CXXFLAGS} -Wno-error=null-dereference";
   });
 
+  nav2-navfn-planner = rosSuper.nav2-navfn-planner.overrideAttrs({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Fix "variable 'k' set but not used [-Werror=unused-but-set-variable]"
+      # with gcc16.
+      # https://github.com/ros-navigation/navigation2/pull/6917
+      (self.fetchpatch2 {
+        url = "https://github.com/ros-navigation/navigation2/commit/ef4fd75c135ce4b8fcdb74a6a19ea9160b244e90.patch?full_index=1";
+        hash = "sha256-4j3ZPY990J2IwIj0RwIRkAP/B5ipdQFvQMlul25my4A=";
+        relative = "nav2_navfn_planner";
+      })
+    ];
+  });
+
   nav2-smoother = rosSuper.nav2-smoother.overrideAttrs({
     CXXFLAGS ? "", ...
   }: {
