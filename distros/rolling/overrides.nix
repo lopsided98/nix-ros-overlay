@@ -611,6 +611,21 @@ in {
     ];
   });
 
+  pcl-ros = rosSuper.pcl-ros.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Fix "'setw' is not a member of 'std'" caused by missing
+      # #include <iomanip>.
+      # https://github.com/ros-perception/perception_pcl/pull/557
+      (self.fetchpatch2 {
+        url = "https://github.com/ros-perception/perception_pcl/commit/0573069df084564675f6f71a1d33140a8c72ac2b.patch?full_index=1";
+        hash = "sha256-RJqj8tWr+55mXHKExTw29gZXQ5qt6ahRLMeDNZMWOh0=";
+        relative = "pcl_ros";
+      })
+    ];
+  });
+
   pick-ik = rosSuper.pick-ik.overrideAttrs ({
     postPatch ? "", ...
   }: {
