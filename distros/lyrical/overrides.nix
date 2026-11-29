@@ -4,6 +4,14 @@ self:
 rosSelf: rosSuper: let
   inherit (rosSelf) lib;
 in {
+  autoware-lanelet2-extension = rosSuper.autoware-lanelet2-extension.overrideAttrs ({
+    ...
+  }: {
+    # Fix false-positive "error: array subscript ... is partly outside
+    # array bounds" in lanelet2_io/io_handlers/Serialize.h with gcc16
+    env.NIX_CFLAGS_COMPILE = toString [ "-Wno-error=array-bounds" ];
+  });
+
   azure-iot-sdk-c = rosSuper.azure-iot-sdk-c.overrideAttrs ({
     postPatch ? "", ...
   }: {
