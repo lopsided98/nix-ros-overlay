@@ -15,6 +15,15 @@
   # and fixups, so a layered distro can itself be a base. When null, the
   # distro is built from `packages` alone, and ROS_DISTRO and the fixups
   # follow `distro`.
+  #
+  # Why not base.overrideScope? The overridden scope still finds its
+  # build platform's copy under base's name, which lacks the added
+  # packages. Under a new name, cross-compiling then silently falls
+  # back to the host platform's package for their build-time uses,
+  # building them for the wrong platform. With `base`, the copy is
+  # correctly found under `distro`. Also, overrideScope applies after
+  # base's fixups, so a package it replaces loses them; with `base`,
+  # the fixups apply to the replacement too.
   base ? null,
   # The distro's packages. Either one of the following, or a list of them
   # applied in order:
