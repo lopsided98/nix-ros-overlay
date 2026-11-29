@@ -964,6 +964,17 @@ in {
     CXXFLAGS = "${CXXFLAGS} -Wno-error=maybe-uninitialized";
   });
 
+  nav2-navfn-planner = rosSuper.nav2-navfn-planner.overrideAttrs({
+    postPatch ? "", ...
+  }: {
+    # Fix "variable 'k' set but not used [-Werror=unused-but-set-variable]"
+    # with gcc16. Not fixed upstream.
+    postPatch = postPatch + ''
+      substituteInPlace src/navfn.cpp \
+        --replace-fail '      int k = i * nx;' '      [[maybe_unused]] int k = i * nx;'
+    '';
+  });
+
   nav2-rviz-plugins = rosSuper.nav2-rviz-plugins.overrideAttrs({
     patches ? [], ...
   }: {

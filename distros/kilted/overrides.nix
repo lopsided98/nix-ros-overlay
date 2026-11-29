@@ -698,6 +698,17 @@ in {
     CXXFLAGS = "${CXXFLAGS} -Wno-error=null-dereference";
   });
 
+  nav2-navfn-planner = rosSuper.nav2-navfn-planner.overrideAttrs({
+    postPatch ? "", ...
+  }: {
+    # Fix "variable 'k' set but not used [-Werror=unused-but-set-variable]"
+    # with gcc16. Not fixed upstream.
+    postPatch = postPatch + ''
+      substituteInPlace src/navfn.cpp \
+        --replace-fail '      int k = i * nx;' '      [[maybe_unused]] int k = i * nx;'
+    '';
+  });
+
   nlohmann-json-schema-validator-vendor = (lib.patchExternalProjectGit rosSuper.nlohmann-json-schema-validator-vendor {
     url = "https://github.com/pboettch/json-schema-validator.git";
     rev = "5ef4f903af055550e06955973a193e17efded896";
