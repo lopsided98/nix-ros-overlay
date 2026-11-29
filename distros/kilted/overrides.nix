@@ -47,6 +47,17 @@ in {
 
   clips-vendor = lib.patchAmentVendorFile rosSuper.clips-vendor { };
 
+  cras-cpp-common = rosSuper.cras-cpp-common.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'SCHAR_MIN' was not declared in this scope" caused by missing
+    # #include <climits>. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace include/cras_cpp_common/param_utils/param_convert.hpp \
+        --replace-fail '#include <cfloat>' $'#include <cfloat>\n#include <climits>'
+    '';
+  });
+
   cyclonedds = rosSuper.cyclonedds.overrideAttrs ({
     patches ? [], ...
   }: {
