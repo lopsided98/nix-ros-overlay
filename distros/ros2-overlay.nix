@@ -270,8 +270,16 @@ with rosSelf.lib; {
   };
 
   popf = rosSuper.popf.overrideAttrs ({
-    nativeBuildInputs ? [], postPatch ? "", ...
+    nativeBuildInputs ? [], patches ? [], postPatch ? "", ...
   }: {
+    patches = patches ++ [
+      # Build with C++14 to fix "expected unqualified-id before 'requires'"
+      # with gcc16, which defaults to C++20
+      (self.fetchpatch2 {
+        url = "https://github.com/fmrico/popf/commit/9c47dc9cf1273c9d4746f6b96e07b532baa8585c.patch?full_index=1";
+        hash = "sha256-157mp2nLMVFy4Mlh+Lj0asKErNGJT3gZCTzlJljci8U=";
+      })
+    ];
     nativeBuildInputs = nativeBuildInputs ++ [ self.perl ];
     postPatch = postPatch + ''
       patchShebangs --build src/VALfiles/parsing/fixyywrap
