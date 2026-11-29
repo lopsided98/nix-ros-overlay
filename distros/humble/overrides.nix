@@ -120,6 +120,14 @@ in with lib; {
     env.NIX_CFLAGS_COMPILE = toString [ "-Wno-error=array-bounds" ];
   });
 
+  autoware-lanelet2-utils = rosSuper.autoware-lanelet2-utils.overrideAttrs ({
+    ...
+  }: {
+    # Fix false-positive "error: array subscript ... is partly outside
+    # array bounds" in lanelet2_io/io_handlers/Serialize.h with gcc16
+    env.NIX_CFLAGS_COMPILE = toString [ "-Wno-error=array-bounds" ];
+  });
+
   autoware-map-height-fitter = rosSuper.autoware-map-height-fitter.overrideAttrs ({
     postPatch ? "", ...
   }: {
