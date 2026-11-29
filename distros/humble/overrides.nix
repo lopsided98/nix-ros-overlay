@@ -202,6 +202,9 @@ in with lib; {
         "find_package(tinyxml2 REQUIRED)
       autoware_package()"
     '';
+    # Fix false-positive "error: array subscript ... is partly outside
+    # array bounds" in lanelet2_io/io_handlers/Serialize.h with gcc16
+    env.NIX_CFLAGS_COMPILE = toString [ "-Wno-error=array-bounds" ];
   });
 
   autoware-pose-initializer = rosSuper.autoware-pose-initializer.overrideAttrs ({
