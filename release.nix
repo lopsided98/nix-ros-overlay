@@ -8,7 +8,7 @@ in
 {
   nixpkgs ? lockedNixpkgs,
   nix-ros-overlay ? ./.,
-  distro ? null, # what to build: null = everything, .* = top or examples, anything else = specific ROS distro
+  distro ? null, # what to build: null = everything, .* = top, examples or tests, anything else = specific ROS distro
   system ? builtins.currentSystem,
 }:
 let
@@ -24,6 +24,7 @@ let
     "python2Packages"
     "python3Packages"
     "boost"
+    "rosDistroArgs"
   ]);
   releaseRosPackages = mapAttrs cleanupDistro pkgs.rosPackages;
   overlayAttrNames = attrNames ((import ./overlay.nix) null pkgs);
@@ -42,9 +43,11 @@ let
       (file: _: import (./examples + "/${file}") { inherit pkgs; })
       (filterAttrs (n: v: v == "regular")
         (readDir ./examples));
+    tests = import ./tests { inherit pkgs; };
   };
 in
 if distro == ".top" then toplevelPackages
 else if distro == ".examples" then releasePackages.examples
+else if distro == ".tests" then { inherit (releasePackages) tests; }
 else if distro == null then releasePackages
 else releasePackages.rosPackages.${distro}

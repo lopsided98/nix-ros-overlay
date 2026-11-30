@@ -1,7 +1,49 @@
-{ version, distro }:
+# Builds one ROS distro package set as a scope. It is used for the
+# official ROS distros in this overlay, but external code can also use
+# it to create custom ROS distros: call rosPackages.lib.mkRosDistro
+# with custom derivations. The resulting set includes this repo's
+# build functions (e.g. buildRosPackage) and fixups.
+{
+  # The distro's name, e.g. "jazzy". It must be the distro's attribute name
+  # in rosPackages (rosPackages.jazzy), because cross-compilation finds the
+  # build platform's copy of the distro by this name. Without `base`, it is
+  # also the value of the ROS_DISTRO environment variable; with `base`,
+  # ROS_DISTRO comes from base.
+  distro,
+  # Another distro scope to layer on, for example rosPackages.jazzy. The result
+  # holds base's packages overlaid with `packages`, and keeps base's ROS_DISTRO
+  # and fixups, so a layered distro can itself be a base. When null, the
+  # distro is built from `packages` alone, and ROS_DISTRO and the fixups
+  # follow `distro`.
+  #
+  # Why not base.overrideScope? The overridden scope still finds its
+  # build platform's copy under base's name, which lacks the added
+  # packages. Under a new name, cross-compiling then silently falls
+  # back to the host platform's package for their build-time uses,
+  # building them for the wrong platform. With `base`, the copy is
+  # correctly found under `distro`. Also, overrideScope applies after
+  # base's fixups, so a package it replaces loses them; with `base`,
+  # the fixups apply to the replacement too.
+  base ? null,
+  # The distro's packages. Either one of the following, or a list of them
+  # applied in order:
+  #  - an overlay function (rosSelf: rosSuper: { ... }),
+  #  - a file containing such an overlay, e.g. a superflore generated.nix,
+  #  - a directory containing generated.nix,
+  #  - a directory with one <pkg>/default.nix per package.
+  packages ? if base == null then ./. + "/${distro}/generated.nix" else [ ],
+  # The name of a distro bundled in this repo (e.g. "jazzy") whose fixups are
+  # applied on top of the packages. The fixups are the common overrides,
+  # ros2-overlay.nix, the Qt 5 or Qt 6 overlay (depending on that distro) and
+  # <overridesFrom>/overrides.nix. Set it when your distro has a different
+  # name but its packages come from a bundled one, e.g. a snapshot of jazzy;
+  # set it to null to apply no fixups. Fixups for packages your set doesn't
+  # have are skipped.
+  overridesFrom ? if base == null then distro else base.rosDistroArgs.overridesFrom,
+}:
 self: super:
 let
-  qtVersion = if (builtins.elem distro ["humble" "jazzy" "kilted"]) then "5" else "6";
+  qtVersion = if builtins.elem overridesFrom [ "humble" "jazzy" "kilted" ] then "5" else "6";
 
   pythonOverridesFor = with self.lib; prevPython: prevPython // {
     pkgs = prevPython.pkgs.overrideScope (pyFinal: pyPrev: {
@@ -12,15 +54,25 @@ let
     });
   };
 
-  base = rosSelf: rosSuper: {
+  # What a distro layered on this one starts from.
+  rosDistroArgs = {
+    inherit overridesFrom;
+    rosDistro = if base == null then distro else base.rosDistroArgs.rosDistro;
+    packages = (if base == null then [ ] else base.rosDistroArgs.packages)
+      ++ self.lib.toList packages;
+  };
+
+  core = rosSelf: rosSuper: {
     recurseForDerivations = true;
+    inherit rosDistroArgs;
     lib = super.lib // import ../lib { inherit self rosSelf; };
 
     callPackage = self.newScope rosSelf;
 
     buildRosPackage = rosSelf.callPackage ./build-ros-package {
-      rosVersion = version;
-      rosDistro = distro;
+      # ROS_VERSION. Only ROS 2 distros are maintained here now.
+      rosVersion = 2;
+      inherit (rosDistroArgs) rosDistro;
     };
 
     buildEnv = rosSelf.callPackage ./build-env {
@@ -86,7 +138,7 @@ let
       "mrpt-libtclap"
     ] (name: patchMrptExternalProjectGit rosSuper.${name});
 
-  overrides = rosSelf: rosSuper: with rosSelf.lib; {
+  commonOverrides = rosSelf: rosSuper: with rosSelf.lib; {
     # ROS package overrides/fixups
 
     # Some third-party packages are available in rodistro,
@@ -276,22 +328,58 @@ let
   };
 
   keep = rosSelf: {
-    inherit (rosSelf) lib buildRosPackage;
+    inherit (rosSelf) lib buildRosPackage rosDistroArgs;
   };
+
+  # Turns one entry of `packages` into a rosSelf: rosSuper: overlay:
+  #  - an overlay function is returned unchanged,
+  #  - a directory containing generated.nix imports that file,
+  #  - any other directory becomes overlay with one package per
+  #    <pkg>/default.nix in it (the layout ros2nix and `superflore
+  #    --only` produce),
+  #  - any other file is imported as an overlay.
+  packageSetOverlay = p:
+    if builtins.isFunction p then p
+    else if builtins.pathExists (p + "/generated.nix") then import (p + "/generated.nix")
+    else if builtins.readFileType p == "directory" then
+      (rosSelf: _: self.lib.mapAttrs (n: _: rosSelf.callPackage (p + "/${n}") { })
+        (self.lib.filterAttrs (n: t: t == "directory" && builtins.pathExists (p + "/${n}/default.nix"))
+          (builtins.readDir p)))
+    else import p;
+
+  packageOverlays = map packageSetOverlay rosDistroArgs.packages;
+
+  # Whether the set includes the bundled packages the fixups were written for.
+  usesBundledSet = builtins.elem (./. + "/${overridesFrom}/generated.nix") rosDistroArgs.packages;
+
+  # The bundled overrides name every package in the bundled distros. Against a
+  # set from elsewhere, keep only those that override a package that
+  # exists or that add something no bundled distro defines (aliases, packages
+  # taken from nixpkgs). Names come from every bundled distro, so a set
+  # generated from a rosdistro of its own, under a name this repo doesn't
+  # know, is pruned as well as one derived from a bundled distro.
+  bundledNames = self.lib.foldl' (acc: d: acc // import (./. + "/${d}/generated.nix") { } { }) { }
+    (builtins.filter (d: builtins.pathExists (./. + "/${d}/generated.nix"))
+      (builtins.attrNames (builtins.readDir ./.)));
+  pruneMissing = overlay:
+    if usesBundledSet then overlay
+    else rosSelf: rosSuper: self.lib.filterAttrs
+      (n: _: rosSuper ? ${n} || !(bundledNames ? ${n}))
+      (overlay rosSelf rosSuper);
+
+  bundledOverrides = map pruneMissing ([ commonOverrides ]
+    ++ [ (import ./ros2-overlay.nix self) ]
+    ++ self.lib.optional (qtVersion == "5") (import ./qt5-overlay.nix self)
+    ++ self.lib.optional (qtVersion == "6") (import ./qt6-overlay.nix self)
+    ++ self.lib.optional (builtins.pathExists (./. + "/${overridesFrom}/overrides.nix"))
+      (import (./. + "/${overridesFrom}/overrides.nix") self));
 in self.lib.makeScopeWithSplicing
   self.splicePackages
   self.newScope
   otherSplices
   keep
   (_: {})
-  (rosSelf: self.lib.composeManyExtensions ([
-    base
-    (import (./. + "/${distro}/generated.nix"))
-    overrides
-  ]
-  ++ self.lib.optional (version == 2) (import ./ros2-overlay.nix self)
-  ++ self.lib.optional (qtVersion == "5") (import ./qt5-overlay.nix self)
-  ++ self.lib.optional (qtVersion == "6") (import ./qt6-overlay.nix self)
-  ++ [
-    (import (./. + "/${distro}/overrides.nix") self)
-  ]) rosSelf {})
+  (rosSelf: self.lib.composeManyExtensions ([ core ]
+    ++ packageOverlays
+    ++ self.lib.optionals (overridesFrom != null) bundledOverrides
+  ) rosSelf {})
