@@ -74,6 +74,18 @@ in {
     '';
   });
 
+  fastdds = rosSuper.fastdds.overrideAttrs ({
+    env ? {}, ...
+  }: lib.optionalAttrs (self.stdenv.hostPlatform.system == "aarch64-linux") {
+    # Upstream sets CMAKE_COMPILE_WARNING_AS_ERROR and GCC 16 reports
+    # a (false positive) stringop-overflow in the bundled sqlite3.c
+    # on aarch64.
+    # https://github.com/eProsima/Fast-DDS/issues/6570
+    env = env // {
+      NIX_CFLAGS_COMPILE = toString (env.NIX_CFLAGS_COMPILE or "") + " -Wno-error=stringop-overflow";
+    };
+  });
+
   ffw-robot-manager = rosSuper.ffw-robot-manager.overrideAttrs ({
     patches ? [], ...
   }: {
