@@ -1,7 +1,0 @@
-{
-  "gz_common_vendor": {
-    "url": "https://github.com/gazebosim/gz-common.git",
-    "rev": "gz-common6_6.4.1",
-    "hash": "sha256-ck4Bxtu3v+gl9x0SWKyn1hZ4ZrwU6scc2sLQ5Nrs2T8="
-  }
-}

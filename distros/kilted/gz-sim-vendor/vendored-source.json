@@ -1,7 +1,0 @@
-{
-  "gz_sim_vendor": {
-    "url": "https://github.com/gazebosim/gz-sim.git",
-    "rev": "gz-sim9_9.7.0",
-    "hash": "sha256-WsR6NKmSL1lKdrGZpS16oxFj8mOUGFJ4PQUOkfMmORU="
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "gz_plugin_vendor": {
-    "url": "https://github.com/gazebosim/gz-plugin.git",
-    "rev": "gz-plugin3_3.1.0",
-    "hash": "sha256-3La9TqxljV1Lko6ju+b8CCspDbhXGPLOGMivqYElTXM="
-  }
-}
