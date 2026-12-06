@@ -10,7 +10,6 @@ jobs:
         distro:
           - humble
           - jazzy
-          - kilted
           - lyrical
           - rolling
         system:

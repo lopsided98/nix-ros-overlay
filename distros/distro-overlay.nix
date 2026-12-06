@@ -43,7 +43,7 @@
 }:
 self: super:
 let
-  qtVersion = if builtins.elem overridesFrom [ "humble" "jazzy" "kilted" ] then "5" else "6";
+  qtVersion = if builtins.elem overridesFrom [ "humble" "jazzy" ] then "5" else "6";
 
   pythonOverridesFor = with self.lib; prevPython: prevPython // {
     pkgs = prevPython.pkgs.overrideScope (pyFinal: pyPrev: {

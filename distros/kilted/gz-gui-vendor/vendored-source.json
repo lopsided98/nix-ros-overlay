@@ -1,7 +1,0 @@
-{
-  "gz_gui_vendor": {
-    "url": "https://github.com/gazebosim/gz-gui.git",
-    "rev": "gz-gui9_9.1.0",
-    "hash": "sha256-DipcUhpI+x+hxmLnWqdfSFxKlTVhfTSjH1oOX4Jq+Bo="
-  }
-}
