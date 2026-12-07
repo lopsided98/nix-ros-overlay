@@ -11,13 +11,13 @@ Want to use ROS, but don't want to run Ubuntu? This project uses the power of [N
 
 ## Current status
 
-| Distro  | master                                           | develop                                            | develop + nixos-unstable                             |
-|:--------|:-------------------------------------------------|:---------------------------------------------------|:-----------------------------------------------------|
-| Humble  | [![humble-master-badge][]][humble-master-link]   | [![humble-develop-badge][]][humble-develop-link]   | [![humble-unstable-badge][]][humble-unstable-link]   |
-| Jazzy   | [![jazzy-master-badge][]][jazzy-master-link]     | [![jazzy-develop-badge][]][jazzy-develop-link]     | [![jazzy-unstable-badge][]][jazzy-unstable-link]     |
-| Lyrical | [![lyrical-master-badge][]][lyrical-master-link] | [![lyrical-develop-badge][]][lyrical-develop-link] | [![lyrical-unstable-badge][]][lyrical-unstable-link] |
-| Rolling | [![rolling-master-badge][]][rolling-master-link] | [![rolling-develop-badge][]][rolling-develop-link] | [![rolling-unstable-badge][]][rolling-unstable-link] |
-|         | ![nixpkgs-master-badge][]                        | ![nixpkgs-develop-badge][]                         |                                                      |
+| Distro  | master                                                   | develop                                                    | develop + nixos-unstable                             |
+|:--------|:---------------------------------------------------------|:-----------------------------------------------------------|:-----------------------------------------------------|
+| Humble  | [![humble-master-badge][]][humble-master-link]           | [![humble-develop-badge][]][humble-develop-link]           | [![humble-unstable-badge][]][humble-unstable-link]   |
+| Jazzy   | [![jazzy-master-badge][]][jazzy-master-link]             | [![jazzy-develop-badge][]][jazzy-develop-link]             | [![jazzy-unstable-badge][]][jazzy-unstable-link]     |
+| Lyrical | [![lyrical-master-badge][]][lyrical-master-link]         | [![lyrical-develop-badge][]][lyrical-develop-link]         | [![lyrical-unstable-badge][]][lyrical-unstable-link] |
+| Rolling | [![rolling-master-badge][]][rolling-master-link]         | [![rolling-develop-badge][]][rolling-develop-link]         | [![rolling-unstable-badge][]][rolling-unstable-link] |
+|         | ![nixpkgs-master-badge][]<br>![rosdistro-master-badge][] | ![nixpkgs-develop-badge][]<br>![rosdistro-develop-badge][] |                                                      |
 
 [humble-master-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fhydra.iid.ciirc.cvut.cz%2Fjobset%2Fnix-ros-overlay%2Fmaster-humble-x86_64%2Fshield
 [humble-master-link]: https://hydra.iid.ciirc.cvut.cz/jobset/nix-ros-overlay/master-humble-x86_64
@@ -48,6 +48,8 @@ Want to use ROS, but don't want to run Ubuntu? This project uses the power of [N
 
 [nixpkgs-master-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fnix-ros-overlay.iid.ciirc.cvut.cz%2Fbadge%2Fnixpkgs-date-master.json
 [nixpkgs-develop-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fnix-ros-overlay.iid.ciirc.cvut.cz%2Fbadge%2Fnixpkgs-date-develop.json
+[rosdistro-master-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fnix-ros-overlay.iid.ciirc.cvut.cz%2Fbadge%2Frosdistro-date-master.json
+[rosdistro-develop-badge]: https://img.shields.io/endpoint?url=https%3A%2F%2Fnix-ros-overlay.iid.ciirc.cvut.cz%2Fbadge%2Frosdistro-date-develop.json
 
 What works:
 1. Most of the packages build successfully (see the table above)
