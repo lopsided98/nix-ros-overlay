@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosapi, rosbridge-library, rosbridge-server }:
 buildRosPackage {
   pname = "ros-jazzy-rosbridge-suite";
-  version = "2.7.1-r1";
+  version = "2.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/jazzy/rosbridge_suite/2.7.1-1.tar.gz";
-    name = "2.7.1-1.tar.gz";
-    sha256 = "8e2f01aa768844c0e382da7dea9f0160ccd742d35b45041099ab39d8735ba477";
+    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/jazzy/rosbridge_suite/2.8.0-1.tar.gz";
+    name = "2.8.0-1.tar.gz";
+    sha256 = "b7bdbc450c4d9f799f7a5e45734c7b7249e9c896956e7982c6138319282b8491";
   };
 
   buildType = "ament_cmake";

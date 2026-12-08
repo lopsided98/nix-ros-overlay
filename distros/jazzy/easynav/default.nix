@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, easynav-common, easynav-controller, easynav-core, easynav-interfaces, easynav-localizer, easynav-maps-manager, easynav-planner, easynav-recovery, easynav-sensors, easynav-support-py, easynav-system, easynav-tools }:
 buildRosPackage {
   pname = "ros-jazzy-easynav";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/jazzy/easynav/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "ab5c17476777a3bef4fd00e2b6bca2364e12eb2bc9ec50b7c03f339cb049887e";
+    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/jazzy/easynav/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "16f6abd68b8e00bcbc0d8972c8b32178d935404b3ae6b61b6cf60edde2daaa46";
   };
 
   buildType = "ament_cmake";

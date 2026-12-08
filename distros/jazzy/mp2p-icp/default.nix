@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mp2p-icp-core, mp2p-icp-viz }:
 buildRosPackage {
   pname = "ros-jazzy-mp2p-icp";
-  version = "3.2.1-r1";
+  version = "3.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/jazzy/mp2p_icp/3.2.1-1.tar.gz";
-    name = "3.2.1-1.tar.gz";
-    sha256 = "cd2ffe927de4fde9aa5a2bb3fd90249e6fa6f1af032e32852f1c0e6e7a77cdb7";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/jazzy/mp2p_icp/3.3.0-1.tar.gz";
+    name = "3.3.0-1.tar.gz";
+    sha256 = "20915356d096b96ee28350627adea2adf4f1d16390cd1f0541523dc7f15d5ce3";
   };
 
   buildType = "cmake";

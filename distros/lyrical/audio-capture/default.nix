@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, diagnostic-updater, gst_all_1, launch-xml, pkg-config, rclcpp, rclcpp-components }:
 buildRosPackage {
   pname = "ros-lyrical-audio-capture";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/lyrical/audio_capture/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "72f1ab7d6bed6c316dde4956aea935d56c9f7fd640b38d97de1f7e1f1b07c1b8";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/lyrical/audio_capture/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "93fd6c40ef27bd123eeca943af771a1a1581c0a1c78ff02263501ca70ad3773d";
   };
 
   buildType = "ament_cmake";

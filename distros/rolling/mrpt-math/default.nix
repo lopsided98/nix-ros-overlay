@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-io, mrpt-random, mrpt-serialization, mrpt-system, nanoflann-vendor, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-math";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_math/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "2f02fbae2658635679e4e23b975fed680b2a3c400506efe9a558ab42d749868d";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_math/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "f2a84bfec7e0a2f1a40831a977dff256dfcd6c18c15c754755ecf9feebd211bc";
   };
 
   buildType = "cmake";

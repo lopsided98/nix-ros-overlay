@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-eventdispatch-python";
-  version = "0.3.0-r1";
+  version = "0.3.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_eventdispatch-release/archive/release/jazzy/eventdispatch_python/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "12896f8d3c1c5d7d813eec8f44d26ad6edcc78556d53926c8324ac28fe69ea34";
+    url = "https://github.com/ros2-gbp/ros2_eventdispatch-release/archive/release/jazzy/eventdispatch_python/0.3.2-1.tar.gz";
+    name = "0.3.2-1.tar.gz";
+    sha256 = "fbbd922fcfad595ce1c47adc8a842349162b6cd8d828abc31b1574a43c9149b2";
   };
 
   buildType = "ament_python";

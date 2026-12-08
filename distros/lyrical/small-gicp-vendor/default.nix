@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-vendor-package }:
 buildRosPackage {
   pname = "ros-lyrical-small-gicp-vendor";
-  version = "2.2.1-r1";
+  version = "2.2.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/multisensor_calibration-release/archive/release/lyrical/small_gicp_vendor/2.2.1-1.tar.gz";
-    name = "2.2.1-1.tar.gz";
-    sha256 = "be0845b75cec3361eff2bb74263967a4301f0ee3c4e8d44e84bf9f82e1652ca1";
+    url = "https://github.com/ros2-gbp/multisensor_calibration-release/archive/release/lyrical/small_gicp_vendor/2.2.2-1.tar.gz";
+    name = "2.2.2-1.tar.gz";
+    sha256 = "efc1889b2667a8aeeecd542abfcfd8f82ae7856da89e98a085b584801c492911";
   };
 
   buildType = "ament_cmake";

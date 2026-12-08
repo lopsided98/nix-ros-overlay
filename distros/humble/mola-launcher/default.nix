@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pep257, ament-cmake-xmllint, ament-lint-auto, cli11, cmake, mola-kernel, mrpt-core, onetbb, ros-environment }:
 buildRosPackage {
   pname = "ros-humble-mola-launcher";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_launcher/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "5121893aeb9b21eeb95c92d6149c2710516709ae242ad3798687a3c3bc1d373c";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_launcher/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "8d6c0e40f3bf74662b89235c5fc6517517a5b9ae71f80e9e7f95902be0b41a52";
   };
 
   buildType = "ament_cmake";

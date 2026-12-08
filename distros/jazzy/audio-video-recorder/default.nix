@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, gst_all_1, jsk-ros1-ros2-compat, message-filters, rclcpp, ros-environment, sensor-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-audio-video-recorder";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/audio_video_recorder/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "d85cb71a63f099d237124f44514d8dfdab88926e6b03a1a12fa214240245ab06";
+    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/audio_video_recorder/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "c59073352e240f905e832f6e673e0943a8851f03773c358bea3d9388dcf761db";
   };
 
   buildType = "ament_cmake";

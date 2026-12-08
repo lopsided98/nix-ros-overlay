@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-common, cli11, cmake, eigen, mola-common, mola-test-datasets, mp2p-icp, mrpt-maps, mrpt-viz, nanoflann-vendor, onetbb, python3, python3Packages, ros-environment }:
 buildRosPackage {
   pname = "ros-humble-mola-metric-maps";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_metric_maps/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "9afaf7dec7e74c54bbbf4cf909de6e3ccce54fb6ced27d5188a0abaf37e69c5a";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_metric_maps/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "8cc4fae4cd919c54c326060beecca40710c183ac3d823b830f6e1bb16a686f54";
   };
 
   buildType = "ament_cmake";

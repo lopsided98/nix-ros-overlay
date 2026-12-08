@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, mrpt-msgs, nav-msgs, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-humble-mola-msgs";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_msgs/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "633239d3d2392bc9aaae96bc4ab3dfb60dfaf3e8895b3a51046879028eb21562";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_msgs/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "8e5464bd62945c8b38ef9f3639cf3c6dd2804c3b2dba3d15ff79b8732ecf9e42";
   };
 
   buildType = "ament_cmake";

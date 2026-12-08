@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-ros, ament-lint-auto, ament-lint-common, launch, launch-testing, launch-testing-ament-cmake, libyaml, libyaml-vendor, mimick-vendor, osrf-testing-tools-cpp, rcl-interfaces, rcl-logging-implementation, rcl-logging-interface, rcl-logging-spdlog, rcl-yaml-param-parser, rcutils, rmw, rmw-implementation, rmw-implementation-cmake, rosidl-runtime-c, rosidl-runtime-cpp, service-msgs, test-msgs, tracetools, type-description-interfaces }:
 buildRosPackage {
   pname = "ros-lyrical-rcl";
-  version = "10.4.5-r1";
+  version = "10.4.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcl-release/archive/release/lyrical/rcl/10.4.5-1.tar.gz";
-    name = "10.4.5-1.tar.gz";
-    sha256 = "5051051cf7a6510b16d8e242a09d211ea037dcf8a2a5dd6a1a2b610b38a8a196";
+    url = "https://github.com/ros2-gbp/rcl-release/archive/release/lyrical/rcl/10.4.6-1.tar.gz";
+    name = "10.4.6-1.tar.gz";
+    sha256 = "2f0e03ec99a9c33f019d3fd26a7c24cff3da1fe44d94d30a9946d1b9dfb6c69a";
   };
 
   buildType = "ament_cmake";

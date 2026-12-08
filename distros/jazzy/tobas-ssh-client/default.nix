@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-ros2-tools, tobas-ssh-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-ssh-client";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ssh_client/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "29d8027c0e90d9b2b022768d71ba8a498117306daab8077279010b52252a5fdc";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ssh_client/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "5d195c5439e3274621586130d5d3794431b661e43d5535d310ec0c2847ea7726";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, geometry-msgs, image-transport, mapviz-interfaces, opencv, pkg-config, pluginlib, qt-gui-cpp, qt5or6, rclcpp, rqt-gui, rqt-gui-cpp, std-msgs, std-srvs, swri-math-util, swri-transform-util, tf2, tf2-geometry-msgs, tf2-ros, yaml-cpp }:
 buildRosPackage {
   pname = "ros-lyrical-mapviz";
-  version = "4.3.0-r1";
+  version = "4.3.0-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mapviz-release/archive/release/lyrical/mapviz/4.3.0-1.tar.gz";
-    name = "4.3.0-1.tar.gz";
-    sha256 = "ef0095fac6edff2d6df4f4c1463c39be78d649920f12aa04bd9dd252aadf6b56";
+    url = "https://github.com/ros2-gbp/mapviz-release/archive/release/lyrical/mapviz/4.3.0-2.tar.gz";
+    name = "4.3.0-2.tar.gz";
+    sha256 = "778ce9c29c021d8b5c3a78ea0e451e99366231759f269355dff65a607f377703";
   };
 
   buildType = "ament_cmake";

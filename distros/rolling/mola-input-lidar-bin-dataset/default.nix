@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mola-kernel, mola-yaml, mrpt-core, mrpt-maps, mrpt-obs, mrpt-system }:
 buildRosPackage {
   pname = "ros-rolling-mola-input-lidar-bin-dataset";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_input_lidar_bin_dataset/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "5233b333d09885931b7e63f04944bd23463388e1acf5a1d31a2831d8b715922f";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_input_lidar_bin_dataset/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "3b4458175493446652ffe280fca1b1ab727ab52b26b3312c2b7f4c2748a77338";
   };
 
   buildType = "cmake";

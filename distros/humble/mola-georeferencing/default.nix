@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cli11, cmake, gtsam, mola-common, mola-gtsam-factors, mola-yaml, mp2p-icp, mrpt-maps, mrpt-poses }:
 buildRosPackage {
   pname = "ros-humble-mola-georeferencing";
-  version = "3.4.0-r1";
+  version = "3.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_georeferencing/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "03da5d40897b480c6f71a00a42941df971b76cd8dbdb724ee76b33497a14818d";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_georeferencing/3.5.0-1.tar.gz";
+    name = "3.5.0-1.tar.gz";
+    sha256 = "93258c5a77c453f414f38396b2cc99186086f054b5a0d94c10fe990dfaa12984";
   };
 
   buildType = "cmake";

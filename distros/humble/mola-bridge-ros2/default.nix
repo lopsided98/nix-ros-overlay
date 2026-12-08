@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, cmake, diagnostic-msgs, geographic-msgs, geometry-msgs, gps-msgs, mola-common, mola-kernel, mola-msgs, mrpt-libros-bridge, mrpt-maps, mrpt-nav-interfaces, nav-msgs, rcl-interfaces, rclcpp, ros-environment, sensor-msgs, tf2, tf2-geometry-msgs }:
 buildRosPackage {
   pname = "ros-humble-mola-bridge-ros2";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_bridge_ros2/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "abf328547067c1dc5f169f05b908bdcea19ce7fb8707b55a9a881712999599c3";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_bridge_ros2/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "3bfc4f3d36e0cd618e02d88774a1f236b19c52f29625bfe6b761bb36dcb65775";
   };
 
   buildType = "ament_cmake";

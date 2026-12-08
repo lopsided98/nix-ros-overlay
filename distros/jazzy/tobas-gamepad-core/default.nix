@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, libevdev, magic-enum, pkg-config, tobas-constants, tobas-math }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-gamepad-core";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gamepad_core/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "6d5893a010a7250ca61bb0a1994a26f562055687183a8d4c67089d87578a3c86";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gamepad_core/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "890a81d0cb5d801afcce17f00704a05ee5d1890d9be8f658cc9b5f18f384b252";
   };
 
   buildType = "ament_cmake";

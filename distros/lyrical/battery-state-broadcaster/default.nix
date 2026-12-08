@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, control-msgs, controller-interface, controller-manager, generate-parameter-library, hardware-interface, hardware-interface-testing, pluginlib, rclcpp, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, ros2-control-test-assets, sensor-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-battery-state-broadcaster";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/battery_state_broadcaster/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "572634c619a76350751c17d7ca09425fcb1b67e7dd275b6d93fa58a902a09617";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/battery_state_broadcaster/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "26c0884edc97a7906be52d7f26ee3c765773750298907229e121d1127b5f0cd8";
   };
 
   buildType = "ament_cmake";

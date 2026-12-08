@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, builtin-interfaces, geometry-msgs, ros-environment, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-jsk-footstep-msgs";
-  version = "5.0.2-r1";
+  version = "5.0.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/jsk_footstep_msgs/5.0.2-1.tar.gz";
-    name = "5.0.2-1.tar.gz";
-    sha256 = "2b519b04760f08e0ba52ddac8b068cbad8aedafccadb77ee2cd807600198f243";
+    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/jsk_footstep_msgs/5.0.3-1.tar.gz";
+    name = "5.0.3-1.tar.gz";
+    sha256 = "ba03ab258558fb173c84b6b99a78c5924e9520960b1867ea1103694f05e4f489";
   };
 
   buildType = "ament_cmake";

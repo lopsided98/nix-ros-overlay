@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cli11, cmake, mrpt-hwdrivers, mrpt-slam, mrpt-topography }:
 buildRosPackage {
   pname = "ros-humble-mrpt-libapps-cli";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_libapps_cli/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "a0b68ee668edd5db7fc66041f5373c73178d8b5d986af2f1557adb41eb818b24";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_libapps_cli/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "fecc5a5c33faff798938b5026b3e639bce4f3fd3695fcbf1235fea5264fea02f";
   };
 
   buildType = "cmake";

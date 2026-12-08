@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common }:
 buildRosPackage {
   pname = "ros-jazzy-rosidl-typesupport-interface";
-  version = "4.6.10-r1";
+  version = "4.6.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_typesupport_interface/4.6.10-1.tar.gz";
-    name = "4.6.10-1.tar.gz";
-    sha256 = "31546e742911a2529de98a2023a5d1ab8017b1fad10cb38f5adddcb2c17cfacf";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_typesupport_interface/4.6.11-1.tar.gz";
+    name = "4.6.11-1.tar.gz";
+    sha256 = "0bb77d83994881ffba7b83123430e0fe0b8d232748e0b1dcb5d9a53c52ad1cf2";
   };
 
   buildType = "ament_cmake";

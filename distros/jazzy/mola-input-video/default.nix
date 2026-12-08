@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-hwdrivers, mrpt-obs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-input-video";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_input_video/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "3497f0aa725e8dc04896eb1a5cae6a4299f1dcd4914f1227fb59ff5bdd99280e";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_input_video/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "8cb6bfed48f5065168d9c2851cdfb28ffa58bfaff7b59e772c75617676b7bf99";
   };
 
   buildType = "cmake";

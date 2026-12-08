@@ -2,7 +2,7 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, _unresolved_python3-pymap3d, action-msgs, ament-copyright, ament-flake8, ament-pep257, as2-motion-reference-handlers, as2-msgs, geographic-msgs, geometry-msgs, nav-msgs, python3Packages, rclpy, sensor-msgs, std-srvs }:
+{ lib, buildRosPackage, fetchurl, action-msgs, ament-copyright, ament-flake8, ament-pep257, as2-motion-reference-handlers, as2-msgs, geographic-msgs, geometry-msgs, nav-msgs, python3Packages, rclpy, sensor-msgs, std-srvs }:
 buildRosPackage {
   pname = "ros-humble-as2-python-api";
   version = "1.1.3-r1";
@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ _unresolved_python3-pymap3d action-msgs as2-motion-reference-handlers as2-msgs geographic-msgs geometry-msgs nav-msgs python3Packages.pydantic rclpy sensor-msgs std-srvs ];
+  propagatedBuildInputs = [ action-msgs as2-motion-reference-handlers as2-msgs geographic-msgs geometry-msgs nav-msgs python3Packages.pydantic python3Packages.pymap3d rclpy sensor-msgs std-srvs ];
 
   meta = {
     description = "AeroStack2 drone interface tool in python";

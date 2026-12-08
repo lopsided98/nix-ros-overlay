@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-python, ament-cmake-ros, ament-index-python, ament-lint-auto, ament-lint-common, python3, rcutils, rosidl-cli, rosidl-cmake, rosidl-generator-type-description, rosidl-parser, rosidl-pycommon, rosidl-typesupport-interface }:
 buildRosPackage {
   pname = "ros-jazzy-rosidl-generator-c";
-  version = "4.6.10-r1";
+  version = "4.6.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_generator_c/4.6.10-1.tar.gz";
-    name = "4.6.10-1.tar.gz";
-    sha256 = "fa34c53efa6fad8f9c32802e7e45e40e9f7deaf4cbe4ec6cd2a45510491c6905";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_generator_c/4.6.11-1.tar.gz";
+    name = "4.6.11-1.tar.gz";
+    sha256 = "cd9a95022a47f3fa656d3f72b16c6e25658d8909e6620977cd13af928af81297";
   };
 
   buildType = "ament_cmake";

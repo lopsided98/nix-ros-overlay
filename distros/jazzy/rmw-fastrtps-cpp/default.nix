@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, fastcdr, fastrtps, fastrtps-cmake-module, osrf-testing-tools-cpp, rcpputils, rcutils, rmw, rmw-dds-common, rmw-fastrtps-shared-cpp, rosidl-dynamic-typesupport, rosidl-dynamic-typesupport-fastrtps, rosidl-runtime-c, rosidl-runtime-cpp, rosidl-typesupport-fastrtps-c, rosidl-typesupport-fastrtps-cpp, test-msgs, tracetools }:
 buildRosPackage {
   pname = "ros-jazzy-rmw-fastrtps-cpp";
-  version = "8.4.5-r1";
+  version = "8.4.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_fastrtps-release/archive/release/jazzy/rmw_fastrtps_cpp/8.4.5-1.tar.gz";
-    name = "8.4.5-1.tar.gz";
-    sha256 = "4fa4876d84f337883a5088205616bb5297734278e43c9a8222913de4cc8744b6";
+    url = "https://github.com/ros2-gbp/rmw_fastrtps-release/archive/release/jazzy/rmw_fastrtps_cpp/8.4.6-1.tar.gz";
+    name = "8.4.6-1.tar.gz";
+    sha256 = "ef52080318c3cf8a24ac7e0bd571ea24b394f5e27e32644e474f9683e53bd611";
   };
 
   buildType = "ament_cmake";

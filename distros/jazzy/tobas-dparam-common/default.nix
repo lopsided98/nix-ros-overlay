@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-dparam-common";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_dparam_common/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "82344993586a6c75943c4c555215802e5dbf6c00863e2a3efb07663bc0e6b8cc";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_dparam_common/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "b14201e6fd62cbb650d54f04d43210a276796229d45e8592340202f70bc9a91d";
   };
 
   buildType = "ament_cmake";

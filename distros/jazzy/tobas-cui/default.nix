@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-keyboard, tobas-keyboard-teleop }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-cui";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_cui/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "e9cd6aa9e4b70c5d10ebfdd4ba5da979f8b19adc2c1a68e5437bacbb63e2c5e3";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_cui/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "cc864978f961c31ae449d7f07a72040930e72272b06b6db6b22ab352c60f8e6f";
   };
 
   buildType = "ament_cmake";

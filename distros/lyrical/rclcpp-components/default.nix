@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-google-benchmark, ament-cmake-gtest, ament-cmake-ros, ament-index-cpp, ament-lint-auto, ament-lint-common, class-loader, composition-interfaces, rcl-interfaces, rclcpp, rcpputils, rmw }:
 buildRosPackage {
   pname = "ros-lyrical-rclcpp-components";
-  version = "32.0.4-r1";
+  version = "32.0.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp_components/32.0.4-1.tar.gz";
-    name = "32.0.4-1.tar.gz";
-    sha256 = "eb9ceb0699775f7828364167e0e18da79d666dddc0b4e827ffb27ee78087f188";
+    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp_components/32.0.5-1.tar.gz";
+    name = "32.0.5-1.tar.gz";
+    sha256 = "ba7ba8dddec67206b4999c2acd4b72b23efd80c5f70cbf738db9244b83e38385";
   };
 
   buildType = "ament_cmake";

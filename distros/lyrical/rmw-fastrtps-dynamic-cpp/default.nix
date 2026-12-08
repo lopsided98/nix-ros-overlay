@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, fastcdr, fastdds, osrf-testing-tools-cpp, rcpputils, rcutils, rmw, rmw-dds-common, rmw-fastrtps-shared-cpp, rosidl-buffer, rosidl-runtime-c, rosidl-typesupport-introspection-c, rosidl-typesupport-introspection-cpp, test-msgs, tracetools }:
 buildRosPackage {
   pname = "ros-lyrical-rmw-fastrtps-dynamic-cpp";
-  version = "9.4.11-r1";
+  version = "9.4.12-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_fastrtps-release/archive/release/lyrical/rmw_fastrtps_dynamic_cpp/9.4.11-1.tar.gz";
-    name = "9.4.11-1.tar.gz";
-    sha256 = "e8337744dbf39508e0aa8e64ef72e0566cbfe9595c4fa10cc7d147208c5a9a62";
+    url = "https://github.com/ros2-gbp/rmw_fastrtps-release/archive/release/lyrical/rmw_fastrtps_dynamic_cpp/9.4.12-1.tar.gz";
+    name = "9.4.12-1.tar.gz";
+    sha256 = "918b9e016dddb866a40f6da7d14f57bd36de507e0385f5d2a332a348995aa8c2";
   };
 
   buildType = "ament_cmake";

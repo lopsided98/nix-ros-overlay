@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosapi, rosbridge-library, rosbridge-server }:
 buildRosPackage {
   pname = "ros-rolling-rosbridge-suite";
-  version = "4.2.1-r1";
+  version = "4.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/rolling/rosbridge_suite/4.2.1-1.tar.gz";
-    name = "4.2.1-1.tar.gz";
-    sha256 = "35b19f44a755bc555c5ad57c70a9bf6b013d1a10958578e4175c181b87237498";
+    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/rolling/rosbridge_suite/4.3.0-1.tar.gz";
+    name = "4.3.0-1.tar.gz";
+    sha256 = "d10fba746267a7d36b57a92bdd225d6d26faf08d93bf5c114985a82cc98cf3e3";
   };
 
   buildType = "ament_cmake";

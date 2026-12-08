@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, ament-lint-auto, ament-lint-common, geometry-msgs, message-filters, pluginlib, qt5or6, rclcpp, resource-retriever, rviz-ogre-vendor, rviz-rendering, sensor-msgs, std-msgs, std-srvs, tf2, tf2-ros, tinyxml-2, urdf, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-rviz-common";
-  version = "15.3.0-r1";
+  version = "15.3.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rviz-release/archive/release/lyrical/rviz_common/15.3.0-1.tar.gz";
-    name = "15.3.0-1.tar.gz";
-    sha256 = "6fc4cfec53c6afa974649c1daf648a3131cf8dafa21e8fe317eaae05ac8b90b5";
+    url = "https://github.com/ros2-gbp/rviz-release/archive/release/lyrical/rviz_common/15.3.1-1.tar.gz";
+    name = "15.3.1-1.tar.gz";
+    sha256 = "827be40182df834a6e44a490a21656d94907a7c5c822041e12b18d319138e62c";
   };
 
   buildType = "ament_cmake";

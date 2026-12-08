@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, diagnostic-msgs, jsk-ros1-ros2-compat, launch-ros, launch-testing, launch-testing-ament-cmake, python3Packages, rclpy, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-jsk-tools";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/jsk_tools/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "f72e1fc8f8b37d2a034949427a8450de866ea2649405e3482f36169b292157d6";
+    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/jsk_tools/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "a2dd84c2e62bc7b3b17872523c89b84b58adc41e47b525d7851c6bb47797c980";
   };
 
   buildType = "ament_cmake";

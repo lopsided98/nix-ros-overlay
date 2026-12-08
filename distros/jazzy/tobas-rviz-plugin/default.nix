@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rsl, rviz-common, rviz-default-plugins, tf2-eigen, tobas-visualization-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-rviz-plugin";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rviz_plugin/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "97f8343aeae13ad517df92f7946dfbb3b5f7befb7538a1aa444f3c52e2f54b87";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rviz_plugin/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "92779104d5fcf344e18316a0e3a630b87052f24d8ba217a9d22c4a1813652856";
   };
 
   buildType = "ament_cmake";

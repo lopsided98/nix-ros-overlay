@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, python3Packages, ros2cli, tracetools-trace }:
 buildRosPackage {
   pname = "ros-lyrical-ros2trace";
-  version = "8.10.2-r1";
+  version = "8.10.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/ros2trace/8.10.2-1.tar.gz";
-    name = "8.10.2-1.tar.gz";
-    sha256 = "82fec59a5230ae46d92a2c9126e1bc11d853abfb469faf920eae896ed86ee818";
+    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/ros2trace/8.10.3-1.tar.gz";
+    name = "8.10.3-1.tar.gz";
+    sha256 = "f98149c1709045607c99bec5c57770e970029665718b5b2d277b5cef2cddc458";
   };
 
   buildType = "ament_python";

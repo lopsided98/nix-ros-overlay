@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, qt5, rviz-common, rviz-default-plugins, rviz-rendering, tobas-constants, tobas-property-client, tobas-qt-tools, tobas-ros2-tools, tobas-std-tools, tobas-urdf }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-urdf-builder-plugin";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_urdf_builder_plugin/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "b87bf13f644eb8b7f4d81b241b961f0a531d770687790f14efa192c91aa11448";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_urdf_builder_plugin/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "6f7406a8e01e00342d2d9120a74c9ee9ed3d9f06021b0a17ae0b86561ce88ee2";
   };
 
   buildType = "ament_cmake";

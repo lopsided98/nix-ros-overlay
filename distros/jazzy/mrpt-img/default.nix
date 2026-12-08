@@ -2,20 +2,20 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, mrpt-common, mrpt-config, mrpt-io, mrpt-math, python3, python3Packages }:
+{ lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, libjpeg_turbo, mrpt-common, mrpt-config, mrpt-io, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-img";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_img/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "2c5d7ec1956e8c87a8fe82f44772a662aa4d3923337319c7a1535d8e8674eb8f";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_img/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "a09fbc1f04ba790cb9dacb9133a026c3758c6503bfca74a6a9d72e5226127291";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake eigen python3 python3Packages.pybind11 ];
-  propagatedBuildInputs = [ glfw3 mrpt-common mrpt-config mrpt-io mrpt-math ];
+  propagatedBuildInputs = [ glfw3 libjpeg_turbo mrpt-common mrpt-config mrpt-io mrpt-math ];
   nativeBuildInputs = [ cmake ];
 
   meta = {

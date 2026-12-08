@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, geometry-msgs, message-filters, rclcpp, sensor-msgs, std-msgs, tf2, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-imu-complementary-filter";
-  version = "2.2.5-r1";
+  version = "2.2.5-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/lyrical/imu_complementary_filter/2.2.5-1.tar.gz";
-    name = "2.2.5-1.tar.gz";
-    sha256 = "9a7950cc837a4a4fcf36b02fb4638d2569a0440e86fe93a71ff6676fd7c71d06";
+    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/lyrical/imu_complementary_filter/2.2.5-2.tar.gz";
+    name = "2.2.5-2.tar.gz";
+    sha256 = "ceaf8775ee7905ed3228814ed7b1313553a9a6edbed059785cfeadd9ca1d26d7";
   };
 
   buildType = "ament_cmake";

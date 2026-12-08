@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, control-msgs, controller-interface, controller-manager, generate-parameter-library, hardware-interface, pluginlib, rclcpp, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, ros2-control-test-assets }:
 buildRosPackage {
   pname = "ros-lyrical-state-interfaces-broadcaster";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/state_interfaces_broadcaster/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "546ab57b899d37dcf10576fdb0f95fd930fd9413d171cd85d8d6e1c462dd4fc4";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/state_interfaces_broadcaster/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "af075474540d8e6e0833abcfa294b29fe5d65dec9b5d97dcd337a6f301e57d80";
   };
 
   buildType = "ament_cmake";

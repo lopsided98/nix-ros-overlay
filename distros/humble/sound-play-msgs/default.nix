@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-humble-sound-play-msgs";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/humble/sound_play_msgs/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "e6fc1ad46c5e6cdba21dba044c83a523c71e730f7daf2d9d250ff93a18fd9ecc";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/humble/sound_play_msgs/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "4a6dcbfb9180b2baf328a7f026be22c9b0153192bca2048ef761718fd77ed21c";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-math";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_math/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "8fe25847f142932cb84db7fc7f32c68f2efb9fb54ad622d510edee7f78f4fca5";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_math/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "932f45e5c01617a5e7af73dee77c4c7800f2513bd9f53a27f1409808b499bf22";
   };
 
   buildType = "ament_cmake";

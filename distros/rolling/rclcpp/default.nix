@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-google-benchmark, ament-cmake-gtest, ament-cmake-ros, ament-cmake-ros-core, ament-index-cpp, ament-lint-auto, ament-lint-common, builtin-interfaces, mimick-vendor, performance-test-fixture, python3, python3Packages, rcl, rcl-interfaces, rcl-logging-interface, rcl-yaml-param-parser, rcpputils, rcutils, rmw, rmw-implementation-cmake, rosgraph-msgs, rosidl-default-generators, rosidl-dynamic-typesupport, rosidl-runtime-c, rosidl-runtime-cpp, rosidl-typesupport-cpp, std-msgs, test-msgs, tracetools }:
 buildRosPackage {
   pname = "ros-rolling-rclcpp";
-  version = "33.2.0-r2";
+  version = "33.2.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/rolling/rclcpp/33.2.0-2.tar.gz";
-    name = "33.2.0-2.tar.gz";
-    sha256 = "eea22a7e2abc71b5a681ce06e30550f06f04886eebd6b76133772e3a5403eea1";
+    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/rolling/rclcpp/33.2.1-1.tar.gz";
+    name = "33.2.1-1.tar.gz";
+    sha256 = "9e8259fc07cf66e7d5c91316b71bf0d5ffd75caf4abf799f82632cd05d613e64";
   };
 
   buildType = "ament_cmake";

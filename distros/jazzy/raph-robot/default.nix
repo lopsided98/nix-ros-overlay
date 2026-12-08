@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, raph, raph-bringup, raph-fw, raph-oak }:
 buildRosPackage {
   pname = "ros-jazzy-raph-robot";
-  version = "1.1.2-r1";
+  version = "1.2.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/raph_robot-release/archive/release/jazzy/raph_robot/1.1.2-1.tar.gz";
-    name = "1.1.2-1.tar.gz";
-    sha256 = "89562f478f5fdfa212336b218d663c8e640414f03c7dfb796b309b0a94292a4d";
+    url = "https://github.com/ros2-gbp/raph_robot-release/archive/release/jazzy/raph_robot/1.2.2-1.tar.gz";
+    name = "1.2.2-1.tar.gz";
+    sha256 = "bd797f05e2d714e15d73e3bb208eeafe9b4e927935d3cc4c5eae4ae8224c9bc1";
   };
 
   buildType = "ament_cmake";

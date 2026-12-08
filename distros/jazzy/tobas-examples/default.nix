@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-code-style, tobas-examples-cpp, tobas-examples-py }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-examples";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_examples/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "0f41ef9c7b697a8d7b5419ba2f5b459df13ffef98d77f09aafc7b824a25e2291";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_examples/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "f19a91f98d4632f13cf42c5a3b48ca606a2e24948fd63568c8f3e9230fa4b0e6";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-gui, mrpt-maps, mrpt-opengl, mrpt-viz }:
 buildRosPackage {
   pname = "ros-humble-mola-viz";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_viz/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "fc727c7fa16149b63bdada43b61e97028f2c7bddf1366e820b8ee7d0cfac1ab4";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_viz/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "f9a2ae0fb288fe550663ef4dbf03352f888e6dbb06f573a6f51c7aa5644241ac";
   };
 
   buildType = "cmake";

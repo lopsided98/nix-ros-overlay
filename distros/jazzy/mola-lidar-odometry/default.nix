@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, cli11, cmake, eigen, launch-testing-ament-cmake, launch-testing-ros, mola-bridge-ros2, mola-common, mola-imu-preintegration, mola-input-kitti-dataset, mola-input-kitti360-dataset, mola-input-mulran-dataset, mola-input-paris-luco-dataset, mola-input-rawlog, mola-input-rosbag1, mola-input-rosbag2, mola-kernel, mola-launcher, mola-metric-maps, mola-pose-list, mola-relocalization, mola-state-estimation-simple, mola-state-estimation-smoother, mola-test-datasets, mola-viz, mola-viz-imgui, mola-yaml, mp2p-icp, mrpt-maps, mrpt-obs, nav-msgs, onetbb, rclpy, ros-environment, ros2bag, rosbag2-interfaces, rosbag2-storage-mcap, sensor-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-lidar-odometry";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_lidar_odometry-release/archive/release/jazzy/mola_lidar_odometry/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "fae32a3db7143696fec3ddb2649540e844eee91c8199a80cbbbab4bbe9ea8ea7";
+    url = "https://github.com/ros2-gbp/mola_lidar_odometry-release/archive/release/jazzy/mola_lidar_odometry/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "57d49f362686cd6a50b6d8062301e48317e7d59fb58a61ee3f4f50fb913aea9a";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, pcl-conversions, pcl-msgs, pcl-ros }:
 buildRosPackage {
   pname = "ros-rolling-perception-pcl";
-  version = "2.10.0-r1";
+  version = "2.11.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/perception_pcl-release/archive/release/rolling/perception_pcl/2.10.0-1.tar.gz";
-    name = "2.10.0-1.tar.gz";
-    sha256 = "19e401d3c0e5c4026201246bb779934f2532d07c2b6cbb74f57305133e89b8e7";
+    url = "https://github.com/ros2-gbp/perception_pcl-release/archive/release/rolling/perception_pcl/2.11.0-1.tar.gz";
+    name = "2.11.0-1.tar.gz";
+    sha256 = "69308676be1cc1541743410a4fb4b18d278c5d65f778d54a1036a06246606580";
   };
 
   buildType = "ament_cmake";

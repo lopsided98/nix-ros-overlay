@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, builtin-interfaces, controller-interface, controller-manager, generate-parameter-library, hardware-interface, hardware-interface-testing, pluginlib, rclcpp, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, ros2-control-test-assets, sensor-msgs, urdf }:
 buildRosPackage {
   pname = "ros-rolling-joint-state-broadcaster";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/joint_state_broadcaster/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "ef51b728f8cfdf960fc6ee9dc2fba70f4e7d77ae589da3a03b45548b2be789e9";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/joint_state_broadcaster/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "724b4b7cb6d662d0452b0ee56dbe89396ddbee8ca2c57065af16b258358b0b85";
   };
 
   buildType = "ament_cmake";

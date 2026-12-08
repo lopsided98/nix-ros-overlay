@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-capture, audio-common-msgs, audio-play, sound-play, sound-play-msgs }:
 buildRosPackage {
   pname = "ros-humble-audio-common";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/humble/audio_common/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "131122412f4222120d40e48060243a7b72f164e9993cec86dba27eb29be5f79e";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/humble/audio_common/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "4aa2e35706d48845223f6486d00f6a908684f762c75f4efb90623650d0895044";
   };
 
   buildType = "ament_cmake";

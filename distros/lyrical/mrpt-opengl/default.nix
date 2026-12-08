@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, libGL, libGLU, libglvnd, mrpt-img, mrpt-poses, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-opengl";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_opengl/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "4059fe95e787e5ea2f08e10eba166c15c462d637503e269d6a7563fe181ce648";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_opengl/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "d8a295a169d013fb3008cfca42e712518e0df2c995522dbd6d625a1d8a249a17";
   };
 
   buildType = "cmake";

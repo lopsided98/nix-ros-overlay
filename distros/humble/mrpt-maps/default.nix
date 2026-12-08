@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, lz4, mrpt-graphs, mrpt-obs, octomap, python3, python3Packages, zstd }:
 buildRosPackage {
   pname = "ros-humble-mrpt-maps";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_maps/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "4793903cb62f95ff041fdf22dfd421c89ebb76a916f3166cb72ff9470346c911";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_maps/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "c4f5bb36a293c489735a1984cc5d0d25e14b6fbbe12cf2ec3ff33eb8fcb76ed9";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-maps, mrpt-poses }:
 buildRosPackage {
   pname = "ros-humble-mola-pose-list";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_pose_list/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "ca2e8ad02c1609967b5cab9d8dffcc19e1f49a12d09275b1bc65293e6ad64f5f";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_pose_list/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "850ef682e4a79256176d7a7ace0ae1fde17d6bd62857bd2c92f4f0d3d7ed4b42";
   };
 
   buildType = "cmake";

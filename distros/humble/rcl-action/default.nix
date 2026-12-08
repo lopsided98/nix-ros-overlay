@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, osrf-testing-tools-cpp, rcl, rcutils, rmw, rmw-implementation-cmake, rosidl-runtime-c, test-msgs }:
 buildRosPackage {
   pname = "ros-humble-rcl-action";
-  version = "5.3.13-r1";
+  version = "5.3.14-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcl-release/archive/release/humble/rcl_action/5.3.13-1.tar.gz";
-    name = "5.3.13-1.tar.gz";
-    sha256 = "ff97a6fa9176b0a81965bc140401aa8d2e79c66c3db115125121cd01e9eb2c3f";
+    url = "https://github.com/ros2-gbp/rcl-release/archive/release/humble/rcl_action/5.3.14-1.tar.gz";
+    name = "5.3.14-1.tar.gz";
+    sha256 = "e622ee345f80e9ec8435217fcb307b53dcc363e6a90f3216ea15c390446e0acc";
   };
 
   buildType = "ament_cmake";

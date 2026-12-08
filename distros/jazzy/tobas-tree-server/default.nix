@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-kdl-msgs-adapter, tobas-kdl-parser, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-tree-server";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_tree_server/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "d2233bfe87c5c3795f6393b02d64ed4ee10ca2434c56e7da241ecc1cd69bae67";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_tree_server/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "bea8b1516f167d4f2b0b05d9ff8af9aae8abacc6a61aba5324bc9c5c702b9b8a";
   };
 
   buildType = "ament_cmake";

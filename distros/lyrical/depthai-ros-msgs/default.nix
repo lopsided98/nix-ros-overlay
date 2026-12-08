@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, geometry-msgs, rclcpp, rosidl-default-generators, sensor-msgs, std-msgs, vision-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-depthai-ros-msgs";
-  version = "3.4.0-r1";
+  version = "3.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/luxonis/depthai-ros-release/archive/release/lyrical/depthai_ros_msgs/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "3164dd673b17e2463c854de0696d7de5957c2f137486cf39f0e2b4a3ec3ca670";
+    url = "https://github.com/luxonis/depthai-ros-release/archive/release/lyrical/depthai_ros_msgs/3.5.0-1.tar.gz";
+    name = "3.5.0-1.tar.gz";
+    sha256 = "7029bea672db925b8f7030869233ce21e94612bf87ee876f1b8cbc19e6e20700";
   };
 
   buildType = "ament_cmake";

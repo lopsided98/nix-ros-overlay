@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, controller-interface, controller-manager, generate-parameter-library, hardware-interface, pluginlib, rclcpp, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, ros2-control-test-assets, sensor-msgs }:
 buildRosPackage {
   pname = "ros-rolling-gps-sensor-broadcaster";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/gps_sensor_broadcaster/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "eea8541b3bc3fa179dc05c9d1d46fcbbb3ddb1c23f1c4539f4e87a30be040784";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/gps_sensor_broadcaster/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "e9178535bc941a13bf835963d1681ff86797fdc168634f0ba8ceb4f87815dd20";
   };
 
   buildType = "ament_cmake";

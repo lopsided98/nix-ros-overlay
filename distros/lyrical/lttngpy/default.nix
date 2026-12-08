@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-lint-auto, ament-lint-common, lttng-tools, pkg-config, python3, python3Packages, rpyutils }:
 buildRosPackage {
   pname = "ros-lyrical-lttngpy";
-  version = "8.10.2-r1";
+  version = "8.10.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/lttngpy/8.10.2-1.tar.gz";
-    name = "8.10.2-1.tar.gz";
-    sha256 = "4f7a225876511b53c7130e0310649ef6851011f440266b1ad0f7f57986197d06";
+    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/lttngpy/8.10.3-1.tar.gz";
+    name = "8.10.3-1.tar.gz";
+    sha256 = "296556570771d1c30bd2c8ffa48e5356dc82ab314bb272b35cd2f1f72e105bb9";
   };
 
   buildType = "ament_cmake";

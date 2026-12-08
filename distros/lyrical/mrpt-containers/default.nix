@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-core, mrpt-typemeta, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-containers";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_containers/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "35b0195bf9092446ce19f0a861c73e178af2ed785b48f8441171054f1090629e";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_containers/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "cd72bfac29a54cd74546bcec9445e0e6190808338759945335f1fe0f48d9ffd8";
   };
 
   buildType = "cmake";

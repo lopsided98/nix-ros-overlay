@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, eigen, orocos-kdl, tf2 }:
 buildRosPackage {
   pname = "ros-lyrical-tf2-eigen-kdl";
-  version = "0.45.10-r1";
+  version = "0.45.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_eigen_kdl/0.45.10-1.tar.gz";
-    name = "0.45.10-1.tar.gz";
-    sha256 = "9810e9ac499b510785380b91c099991dd9283af657b6c1eac42a8b8f7c8e1abd";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_eigen_kdl/0.45.11-1.tar.gz";
+    name = "0.45.11-1.tar.gz";
+    sha256 = "ea9619f5e79263f80e62c2d2e6b3e9ca7067c3579d86d3f3087b94be477c17d8";
   };
 
   buildType = "ament_cmake";

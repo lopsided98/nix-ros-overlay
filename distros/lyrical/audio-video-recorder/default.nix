@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, gst_all_1, jsk-ros1-ros2-compat, message-filters, rclcpp, ros-environment, sensor-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-audio-video-recorder";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/tork-a/jsk_common-release/archive/release/lyrical/audio_video_recorder/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "4b5d9e41fab82097c465294a76ede3b8331f77096fcebe4c0ad8f7cdd8c1344f";
+    url = "https://github.com/tork-a/jsk_common-release/archive/release/lyrical/audio_video_recorder/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "e103017a56d29b598b7167b74380e4e18d6a595e91718b763137af8401acdc1e";
   };
 
   buildType = "ament_cmake";

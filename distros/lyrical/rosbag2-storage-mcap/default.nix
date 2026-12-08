@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gmock, ament-cmake-python, ament-index-cpp, ament-lint-auto, ament-lint-common, mcap-vendor, pluginlib, rcutils, rosbag2-storage, rosbag2-test-common, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rosbag2-storage-mcap";
-  version = "0.33.4-r1";
+  version = "0.33.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_storage_mcap/0.33.4-1.tar.gz";
-    name = "0.33.4-1.tar.gz";
-    sha256 = "d27a07649165de88e403c0c2e42ac2757c126cb5eafbeabcf0af0150799b585b";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_storage_mcap/0.33.5-1.tar.gz";
+    name = "0.33.5-1.tar.gz";
+    sha256 = "da1878a003baf3ca6f00a188ebf1a7f423fa846849c8f989f26703ecfce4404c";
   };
 
   buildType = "ament_cmake";

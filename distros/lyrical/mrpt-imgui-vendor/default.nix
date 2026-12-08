@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, glfw3, libGL, libGLU, mrpt-common }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-imgui-vendor";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_imgui_vendor/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "54bde9b9b66c97011d2e5c4e224a796dec7d88ea7cccd9e52205703da676826f";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_imgui_vendor/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "89369d702f93a882c839989d738bc6818a37e479fc9a0e0f784b18acc2f88b77";
   };
 
   buildType = "cmake";
