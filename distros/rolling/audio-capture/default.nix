@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, diagnostic-updater, gst_all_1, launch-xml, pkg-config, rclcpp, rclcpp-components }:
 buildRosPackage {
   pname = "ros-rolling-audio-capture";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/audio_capture/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "fc9050c8b4b6283e164fb3cda911b6f9ac2706f20834058a3b346c5289b3da10";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/audio_capture/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "0143d234bedabbe0d832c5cbbef4a8a6bbe81c7ff6aa6e3316dcca23e3595283";
   };
 
   buildType = "ament_cmake";

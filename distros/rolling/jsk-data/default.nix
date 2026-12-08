@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, _unresolved_python3-gdown-pip, ament-cmake, ament-cmake-python, ament-index-python, cv-bridge, geometry-msgs, image-transport, jsk-ros1-ros2-compat, launch-ros, launch-testing, launch-testing-ament-cmake, message-filters, python3Packages, rclpy, ros-environment, ros2bag, std-srvs, tf2-ros, wget }:
 buildRosPackage {
   pname = "ros-rolling-jsk-data";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jsk_common-release/archive/release/rolling/jsk_data/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "421ee207c01faecc9a109287936afb83d79238d3256feb68350d7a4a564e36e7";
+    url = "https://github.com/ros2-gbp/jsk_common-release/archive/release/rolling/jsk_data/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "2df4102c9984608ca1e2ba434b28ed4726b8ad2b8b20a8fdf62e71f95e9c8dc2";
   };
 
   buildType = "ament_cmake";

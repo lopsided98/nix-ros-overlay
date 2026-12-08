@@ -5,17 +5,17 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, lttngpy, procps, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-tracetools-trace";
-  version = "8.10.2-r1";
+  version = "8.10.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/tracetools_trace/8.10.2-1.tar.gz";
-    name = "8.10.2-1.tar.gz";
-    sha256 = "b475636d844d10e275bdda738e8c68d70271d8d86aeb8c78618e075df36df4f0";
+    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/tracetools_trace/8.10.3-1.tar.gz";
+    name = "8.10.3-1.tar.gz";
+    sha256 = "cb3a6c9d99422039ba133afadbf628013790e5a017bc807f3ccf05e971f9f899";
   };
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-mypy ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ lttngpy procps ];
+  propagatedBuildInputs = [ lttngpy procps python3Packages.packaging ];
 
   meta = {
     description = "Tools for setting up tracing sessions.";

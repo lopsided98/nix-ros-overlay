@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-imgui-vendor, mrpt-opengl }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-imgui";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_imgui/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "f690094615368f9dd82f7ebcda5fa2e3f6191c0d17fc44eda22149d251fc9ba7";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_imgui/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "52b392957f0f1669d7590db6292af52316a99a8c572d98208d27ea8468a8df20";
   };
 
   buildType = "cmake";

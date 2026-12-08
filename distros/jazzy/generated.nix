@@ -618,6 +618,8 @@ self: super: {
 
  chained-filter-controller = self.callPackage ./chained-filter-controller {};
 
+ chaplus-ros = self.callPackage ./chaplus-ros {};
+
  cheese = self.callPackage ./cheese {};
 
  cheese-interfaces = self.callPackage ./cheese-interfaces {};
@@ -1184,6 +1186,8 @@ self: super: {
 
  elite-robots-msgs = self.callPackage ./elite-robots-msgs {};
 
+ emotion-analyzer = self.callPackage ./emotion-analyzer {};
+
  ess-imu-driver2 = self.callPackage ./ess-imu-driver2 {};
 
  etsi-its-cam-coding = self.callPackage ./etsi-its-cam-coding {};
@@ -1484,6 +1488,8 @@ self: super: {
 
  gc-spl-interfaces = self.callPackage ./gc-spl-interfaces {};
 
+ gdrive-ros = self.callPackage ./gdrive-ros {};
+
  generate-parameter-library = self.callPackage ./generate-parameter-library {};
 
  generate-parameter-library-py = self.callPackage ./generate-parameter-library-py {};
@@ -1505,6 +1511,8 @@ self: super: {
  gmock-vendor = self.callPackage ./gmock-vendor {};
 
  google-benchmark-vendor = self.callPackage ./google-benchmark-vendor {};
+
+ google-chat-ros = self.callPackage ./google-chat-ros {};
 
  gpio-controllers = self.callPackage ./gpio-controllers {};
 
@@ -1700,6 +1708,8 @@ self: super: {
 
  imu-transformer = self.callPackage ./imu-transformer {};
 
+ influxdb-store = self.callPackage ./influxdb-store {};
+
  insight-gui = self.callPackage ./insight-gui {};
 
  int2dds-ffi-vendor = self.callPackage ./int2dds-ffi-vendor {};
@@ -1780,13 +1790,27 @@ self: super: {
 
  jsk-hark-msgs = self.callPackage ./jsk-hark-msgs {};
 
+ jsk-interactive-marker = self.callPackage ./jsk-interactive-marker {};
+
+ jsk-power-switching-tools = self.callPackage ./jsk-power-switching-tools {};
+
+ jsk-recognition-msgs = self.callPackage ./jsk-recognition-msgs {};
+
+ jsk-recognition-utils = self.callPackage ./jsk-recognition-utils {};
+
  jsk-ros1-ros2-compat = self.callPackage ./jsk-ros1-ros2-compat {};
 
  jsk-rosbag-tools = self.callPackage ./jsk-rosbag-tools {};
 
+ jsk-rqt-plugins = self.callPackage ./jsk-rqt-plugins {};
+
+ jsk-rviz-plugins = self.callPackage ./jsk-rviz-plugins {};
+
  jsk-tools = self.callPackage ./jsk-tools {};
 
  jsk-topic-tools = self.callPackage ./jsk-topic-tools {};
+
+ jsk-visualization = self.callPackage ./jsk-visualization {};
 
  kairos = self.callPackage ./kairos {};
 
@@ -2237,6 +2261,8 @@ self: super: {
  mola-launcher = self.callPackage ./mola-launcher {};
 
  mola-lidar-odometry = self.callPackage ./mola-lidar-odometry {};
+
+ mola-mapper = self.callPackage ./mola-mapper {};
 
  mola-metric-maps = self.callPackage ./mola-metric-maps {};
 
@@ -2732,6 +2758,8 @@ self: super: {
 
  network-bridge = self.callPackage ./network-bridge {};
 
+ nfc-ros = self.callPackage ./nfc-ros {};
+
  nicla-vision-ros2 = self.callPackage ./nicla-vision-ros2 {};
 
  nlohmann-json-schema-validator-vendor = self.callPackage ./nlohmann-json-schema-validator-vendor {};
@@ -3214,6 +3242,22 @@ self: super: {
 
  rcdiscover = self.callPackage ./rcdiscover {};
 
+ rcf = self.callPackage ./rcf {};
+
+ rcf-common = self.callPackage ./rcf-common {};
+
+ rcf-fake-driver = self.callPackage ./rcf-fake-driver {};
+
+ rcf-hardware-interface = self.callPackage ./rcf-hardware-interface {};
+
+ rcf-joint-limits-interface = self.callPackage ./rcf-joint-limits-interface {};
+
+ rcf-standard-driver-interface = self.callPackage ./rcf-standard-driver-interface {};
+
+ rcf-standard-hardware = self.callPackage ./rcf-standard-hardware {};
+
+ rcf-transmission-interface = self.callPackage ./rcf-transmission-interface {};
+
  rcgcd-spl-14 = self.callPackage ./rcgcd-spl-14 {};
 
  rcgcd-spl-14-conversion = self.callPackage ./rcgcd-spl-14-conversion {};
@@ -3305,6 +3349,8 @@ self: super: {
  replay-testing = self.callPackage ./replay-testing {};
 
  resource-retriever = self.callPackage ./resource-retriever {};
+
+ respeaker-ros = self.callPackage ./respeaker-ros {};
 
  rig-reconfigure = self.callPackage ./rig-reconfigure {};
 
@@ -3646,6 +3692,8 @@ self: super: {
 
  ros-snapd-interfaces = self.callPackage ./ros-snapd-interfaces {};
 
+ ros-speech-recognition = self.callPackage ./ros-speech-recognition {};
+
  ros-testing = self.callPackage ./ros-testing {};
 
  ros-workspace = self.callPackage ./ros-workspace {};
@@ -3816,6 +3864,10 @@ self: super: {
 
  rosidlcpp-typesupport-introspection-cpp = self.callPackage ./rosidlcpp-typesupport-introspection-cpp {};
 
+ rospatlite = self.callPackage ./rospatlite {};
+
+ rosping = self.callPackage ./rosping {};
+
  rosx-introspection = self.callPackage ./rosx-introspection {};
 
  rot-conv = self.callPackage ./rot-conv {};
@@ -3851,6 +3903,8 @@ self: super: {
  rqt-dotgraph = self.callPackage ./rqt-dotgraph {};
 
  rqt-gauges = self.callPackage ./rqt-gauges {};
+
+ rqt-gnss-skyview = self.callPackage ./rqt-gnss-skyview {};
 
  rqt-graph = self.callPackage ./rqt-graph {};
 
@@ -4042,6 +4096,8 @@ self: super: {
 
  service-msgs = self.callPackage ./service-msgs {};
 
+ sesame-ros = self.callPackage ./sesame-ros {};
+
  shape-msgs = self.callPackage ./shape-msgs {};
 
  shared-queues-vendor = self.callPackage ./shared-queues-vendor {};
@@ -4163,6 +4219,8 @@ self: super: {
  stereo-msgs = self.callPackage ./stereo-msgs {};
 
  stomp = self.callPackage ./stomp {};
+
+ switchbot-ros = self.callPackage ./switchbot-ros {};
 
  swri-cli-tools = self.callPackage ./swri-cli-tools {};
 
@@ -5017,6 +5075,10 @@ self: super: {
  zbar-ros = self.callPackage ./zbar-ros {};
 
  zbar-ros-interfaces = self.callPackage ./zbar-ros-interfaces {};
+
+ zdepth = self.callPackage ./zdepth {};
+
+ zdepth-image-transport = self.callPackage ./zdepth-image-transport {};
 
  zed-description = self.callPackage ./zed-description {};
 

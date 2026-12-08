@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, jsk-footstep-msgs, jsk-gui-msgs, jsk-hark-msgs, posedetection-msgs, ros-environment, speech-recognition-msgs }:
 buildRosPackage {
   pname = "ros-rolling-jsk-common-msgs";
-  version = "5.0.2-r1";
+  version = "5.0.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/jsk_common_msgs/5.0.2-1.tar.gz";
-    name = "5.0.2-1.tar.gz";
-    sha256 = "4fa80147d0fff6d385924563cf3e55161350e2727cce1179dca78b3168a2b3f9";
+    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/jsk_common_msgs/5.0.3-1.tar.gz";
+    name = "5.0.3-1.tar.gz";
+    sha256 = "4ccb5677c48e233f62fa1bef969f71b22db1a2feff697d2e90f91e224342c9c0";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-command-msgs, tobas-constants, tobas-mission-items, tobas-mission-msgs, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-examples-cpp";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_examples_cpp/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "d2be1ce0b850f0b4dd0c651e163a4aac60f41adca16213e5373b36ff7ab4334b";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_examples_cpp/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "c034291c7b1340e38e6078dc851d952d796919119d434d8cb2585fdc1cc7c7db";
   };
 
   buildType = "ament_cmake";

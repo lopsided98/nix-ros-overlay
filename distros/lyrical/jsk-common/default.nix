@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-video-recorder, dynamic-tf-publisher, image-view2, jsk-rosbag-tools, jsk-tools, jsk-topic-tools, ros-environment }:
 buildRosPackage {
   pname = "ros-lyrical-jsk-common";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/tork-a/jsk_common-release/archive/release/lyrical/jsk_common/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "a54bb739f7d98af469bd6077d4024065d79f67e7bc663500446a1a8b0800330e";
+    url = "https://github.com/tork-a/jsk_common-release/archive/release/lyrical/jsk_common/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "03a24c481f2c1ee278f3da978e90176d2e51d785bc216605f418ee615f3ee75d";
   };
 
   buildType = "ament_cmake";

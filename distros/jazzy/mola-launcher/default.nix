@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pep257, ament-cmake-xmllint, ament-lint-auto, cli11, cmake, mola-kernel, mrpt-core, onetbb, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-mola-launcher";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_launcher/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "fe50781d83fb1fce58832197bf3c3868523f31846d5ff2964c975e3b9eb5fceb";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_launcher/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "0c26b9d23544818349ee71165e81e826476b9934166fff724bf85e44e7b6a9f5";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, glfw3, libGL, libGLU, mrpt-common }:
 buildRosPackage {
   pname = "ros-humble-mrpt-imgui-vendor";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_imgui_vendor/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "69a3cce0233fdec0dc208348fbf9f6513a4b07b961c70fb2a655ded55047c91a";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_imgui_vendor/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "83b88155db537150c0ce2738589af7ee95c50c6b4f9794b6f0d808dbdbedf30c";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, mimick-vendor, performance-test-fixture, rcl, rcl-action, rclcpp, rcpputils, rosidl-runtime-c, test-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rclcpp-action";
-  version = "32.0.4-r1";
+  version = "32.0.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp_action/32.0.4-1.tar.gz";
-    name = "32.0.4-1.tar.gz";
-    sha256 = "00d37866e01031afce2da688c95f430512c57ba1d613d7971e9f8a14c575e8db";
+    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp_action/32.0.5-1.tar.gz";
+    name = "32.0.5-1.tar.gz";
+    sha256 = "20707736eff721033314685d44632d808afd6895148640c5e01c5754979b9dbd";
   };
 
   buildType = "ament_cmake";

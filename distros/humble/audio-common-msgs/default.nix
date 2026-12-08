@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-audio-common-msgs";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/humble/audio_common_msgs/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "a63470d6da26120706f8d2a1f97f4e138c4fe3b94f2c4f24c08cabee36f1139f";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/humble/audio_common_msgs/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "2a6f0ee7750d350f03dcb0102ab98e41cb5c250952e720c8a18e15498183e85e";
   };
 
   buildType = "ament_cmake";

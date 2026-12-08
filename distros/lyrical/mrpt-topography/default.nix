@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-topography";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_topography/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "54095f1faee452722f57ff836f079808b613709df310df3f3896eeb7b8ea813d";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_topography/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "9ae51d3e96caeeffb98dd816f863d9f32a01f131e4a09dbed58523a3e02d8519";
   };
 
   buildType = "cmake";

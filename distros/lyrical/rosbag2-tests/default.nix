@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-ros, ament-index-cpp, ament-lint-auto, ament-lint-common, rclcpp, rcpputils, ros2bag, rosbag2-compression, rosbag2-compression-zstd, rosbag2-cpp, rosbag2-interfaces, rosbag2-storage, rosbag2-storage-default-plugins, rosbag2-test-common, rosbag2-transport, std-msgs, test-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rosbag2-tests";
-  version = "0.33.4-r1";
+  version = "0.33.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_tests/0.33.4-1.tar.gz";
-    name = "0.33.4-1.tar.gz";
-    sha256 = "e8cb8869e47a1733ad36b75eafbc94ee3ffa532714ef0c54c702233dcd7b3274";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_tests/0.33.5-1.tar.gz";
+    name = "0.33.5-1.tar.gz";
+    sha256 = "a2590b3f75052433b4fe69a33ab8943dfe2163be7c48ad73993b8564eb99f833";
   };
 
   buildType = "ament_cmake";

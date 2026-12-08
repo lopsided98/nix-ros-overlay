@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-kinematics, mrpt-maps, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-nav";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_nav/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "da12bd9e8957130904ad1a53dbe34168690b1233a4cf422181aff9c74e8f809b";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_nav/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "23e10a6f2905d03a2b95da23a13f31cf5f7b5f7b25df14734d7827f769783c15";
   };
 
   buildType = "cmake";

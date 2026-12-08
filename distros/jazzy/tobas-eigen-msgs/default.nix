@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-eigen-msgs";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eigen_msgs/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "2876cdb4ee96c106acd7dfb190a66fbab5cb4877259b462de3fe56bef5a800ad";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eigen_msgs/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "df2ad8022d6c61532c9143775274825a96b2e441aec781258274c9e96c366aa0";
   };
 
   buildType = "ament_cmake";

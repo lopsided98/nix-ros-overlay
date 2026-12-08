@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, _unresolved_python3-gdown-pip, ament-cmake, ament-cmake-python, ament-index-python, cv-bridge, geometry-msgs, image-transport, jsk-ros1-ros2-compat, launch-ros, launch-testing, launch-testing-ament-cmake, message-filters, python3Packages, rclpy, ros-environment, ros2bag, std-srvs, tf2-ros, wget }:
 buildRosPackage {
   pname = "ros-jazzy-jsk-data";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/jsk_data/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "c6893454a7126c3402d133fc899ea9329c7af076c5e305f69378ac7a1cf3338d";
+    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/jsk_data/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "40e1b33ac25e7cf0cadee20981870a3939b0919d3dfef13916cc3bf41f8c7530";
   };
 
   buildType = "ament_cmake";

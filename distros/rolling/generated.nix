@@ -374,6 +374,8 @@ self: super: {
 
  canopen-utils = self.callPackage ./canopen-utils {};
 
+ cartesian-trajectory-controller = self.callPackage ./cartesian-trajectory-controller {};
+
  cartographer = self.callPackage ./cartographer {};
 
  cartographer-ros = self.callPackage ./cartographer-ros {};
@@ -775,6 +777,10 @@ self: super: {
  generate-parameter-library = self.callPackage ./generate-parameter-library {};
 
  generate-parameter-library-py = self.callPackage ./generate-parameter-library-py {};
+
+ generate-parameter-library-runtime-cpp = self.callPackage ./generate-parameter-library-runtime-cpp {};
+
+ generate-parameter-library-runtime-py = self.callPackage ./generate-parameter-library-runtime-py {};
 
  geodesy = self.callPackage ./geodesy {};
 
@@ -1295,6 +1301,8 @@ self: super: {
  mola-launcher = self.callPackage ./mola-launcher {};
 
  mola-lidar-odometry = self.callPackage ./mola-lidar-odometry {};
+
+ mola-mapper = self.callPackage ./mola-mapper {};
 
  mola-metric-maps = self.callPackage ./mola-metric-maps {};
 
@@ -2276,6 +2284,8 @@ self: super: {
 
  ros2-fmt-logger = self.callPackage ./ros2-fmt-logger {};
 
+ ros2-pulse = self.callPackage ./ros2-pulse {};
+
  ros2-snapshot = self.callPackage ./ros2-snapshot {};
 
  ros2-socketcan = self.callPackage ./ros2-socketcan {};
@@ -2555,6 +2565,8 @@ self: super: {
  rqt-dotgraph = self.callPackage ./rqt-dotgraph {};
 
  rqt-gauges = self.callPackage ./rqt-gauges {};
+
+ rqt-gnss-skyview = self.callPackage ./rqt-gnss-skyview {};
 
  rqt-graph = self.callPackage ./rqt-graph {};
 

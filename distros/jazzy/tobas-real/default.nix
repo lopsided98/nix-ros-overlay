@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-dynamixel, tobas-real-common, tobas-real-msgs, tobas-real-ros, tobas-sbus-driver }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-real";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_real/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "96d9f811b695ae2b25327d027e52cc8e3b34bf16042a21a71791950cc2416313";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_real/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "5cedb4fccf99c298d5819c89c69679eaa674bcd3ed81e48e4907e7557dc50a0f";
   };
 
   buildType = "ament_cmake";

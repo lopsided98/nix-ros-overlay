@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, example-interfaces, geometry-msgs, rclcpp, rclcpp-action, rcpputils, ros-babel-fish-test-msgs, rosidl-runtime-cpp, rosidl-typesupport-cpp, rosidl-typesupport-introspection-cpp, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-ros-babel-fish";
-  version = "2.26.40-r1";
+  version = "2.26.110-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros_babel_fish-release/archive/release/jazzy/ros_babel_fish/2.26.40-1.tar.gz";
-    name = "2.26.40-1.tar.gz";
-    sha256 = "23b34652144e68c445b34c9b35379be57a49674aecf7f0167aa1ada8f0d90810";
+    url = "https://github.com/ros2-gbp/ros_babel_fish-release/archive/release/jazzy/ros_babel_fish/2.26.110-1.tar.gz";
+    name = "2.26.110-1.tar.gz";
+    sha256 = "eeb0d08ca6654b03f451f2c217c93d4ae2e489a78a353be1c1bc45e57343c041";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, performance-test-fixture, rcutils, rosidl-typesupport-interface }:
 buildRosPackage {
   pname = "ros-jazzy-rosidl-runtime-c";
-  version = "4.6.10-r1";
+  version = "4.6.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_runtime_c/4.6.10-1.tar.gz";
-    name = "4.6.10-1.tar.gz";
-    sha256 = "32a0f34a5dc18045ccf033fe71b057b9de201de8c9010389c4665b3d55c32f90";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_runtime_c/4.6.11-1.tar.gz";
+    name = "4.6.11-1.tar.gz";
+    sha256 = "8f2ee4ca2a0607bc1e950830345fa3c61eb9ba1022b1539006e4b83e31c5f76d";
   };
 
   buildType = "ament_cmake";

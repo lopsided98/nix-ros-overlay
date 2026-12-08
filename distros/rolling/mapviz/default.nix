@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, geometry-msgs, image-transport, mapviz-interfaces, opencv, pkg-config, pluginlib, qt-gui-cpp, qt5or6, rclcpp, rqt-gui, rqt-gui-cpp, std-msgs, std-srvs, swri-math-util, swri-transform-util, tf2, tf2-geometry-msgs, tf2-ros, yaml-cpp }:
 buildRosPackage {
   pname = "ros-rolling-mapviz";
-  version = "4.3.0-r1";
+  version = "4.3.0-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mapviz-release/archive/release/rolling/mapviz/4.3.0-1.tar.gz";
-    name = "4.3.0-1.tar.gz";
-    sha256 = "59828d6ae329ce305a354a7f9dba1834701c19de46c9cffcedf9b4a7d1392109";
+    url = "https://github.com/ros2-gbp/mapviz-release/archive/release/rolling/mapviz/4.3.0-2.tar.gz";
+    name = "4.3.0-2.tar.gz";
+    sha256 = "f47b39a2de6da7d8836a554389718d8a379919380a88beca2c2eb6e341fc06cc";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, launch-ros, launch-testing-ros, python3Packages, rclpy, sensor-msgs, std-msgs, trajectory-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-ros2-controllers-test-nodes";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/ros2_controllers_test_nodes/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "74dddbd02f032ad713cfe58f6c8ea9d70d271baff03cec51c550b6ad3a48ce77";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/ros2_controllers_test_nodes/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "dab520184acafa0a0c550607273e58b005c1616ebc5bfb2a39bff6606a56b6bc";
   };
 
   buildType = "ament_python";

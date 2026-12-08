@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, control-msgs, controller-interface, controller-manager, generate-parameter-library, hardware-interface, hardware-interface-testing, pluginlib, rclcpp, rclcpp-lifecycle, ros2-control-cmake, ros2-control-test-assets, std-srvs, steering-controllers-library }:
 buildRosPackage {
   pname = "ros-lyrical-bicycle-steering-controller";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/bicycle_steering_controller/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "a94a319715bcd8b3ef05c108948a5c8b6281d8b66d5d702746681af91772120a";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/bicycle_steering_controller/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "2d0b1b127b0942f98f2c50869f924b430826f540d61617b831ea300f87c4bac3";
   };
 
   buildType = "ament_cmake";

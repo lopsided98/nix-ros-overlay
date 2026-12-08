@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, cmake, diagnostic-msgs, geographic-msgs, geometry-msgs, gps-msgs, mola-common, mola-kernel, mola-msgs, mrpt-libros-bridge, mrpt-maps, mrpt-nav-interfaces, nav-msgs, rcl-interfaces, rclcpp, ros-environment, sensor-msgs, tf2, tf2-geometry-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-bridge-ros2";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_bridge_ros2/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "712aa6b9a99e03b9b74dd112480fa53c02594f6f334a0675ecdc6fe4b56a6ace";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_bridge_ros2/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "488b323d7b2ad7d71541bd17c3c17526c465ab0ff1aee8ce651d2fdba14fd356";
   };
 
   buildType = "ament_cmake";

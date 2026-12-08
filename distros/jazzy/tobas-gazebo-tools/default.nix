@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, gz-sim-vendor }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-gazebo-tools";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gazebo_tools/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "7b1cbc9389ae7c3154517be23d56955e4e956efe086c80b3a0b35723541860e1";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gazebo_tools/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "b6c332db0c397ed2b508ecf26e87af74f8b4c14dbf3fb02f54c409df19aa95cc";
   };
 
   buildType = "ament_cmake";

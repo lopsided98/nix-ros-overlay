@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-cpplint, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-ros-core, ament-cmake-uncrustify, ament-cmake-xmllint, rcutils }:
 buildRosPackage {
   pname = "ros-rolling-rcpputils";
-  version = "2.15.4-r1";
+  version = "2.15.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcpputils-release/archive/release/rolling/rcpputils/2.15.4-1.tar.gz";
-    name = "2.15.4-1.tar.gz";
-    sha256 = "3c70d464e52342d2c70965b67def4773971bec10e1da9264673d3be45102aaf5";
+    url = "https://github.com/ros2-gbp/rcpputils-release/archive/release/rolling/rcpputils/2.15.5-1.tar.gz";
+    name = "2.15.5-1.tar.gz";
+    sha256 = "027a0fd3e6b9cbc604b061e5133b5e1e00e3f1bb8a49a419b77c41107dd57841";
   };
 
   buildType = "ament_cmake";

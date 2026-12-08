@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-eigen-msgs-adapter, tobas-eigen-tools, tobas-kdl, tobas-kdl-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-kdl-msgs-adapter";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_kdl_msgs_adapter/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "2a9df22bbf061d7f5fc5b1c8cc1ab991ae0187781ba2f4113f563420ce870771";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_kdl_msgs_adapter/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "d5cb8e73a08f5e8fb42efab5ecdd741a741da4a7403337e8fc285ff2ffb5633f";
   };
 
   buildType = "ament_cmake";

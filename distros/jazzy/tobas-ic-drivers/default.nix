@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-linux, tobas-time-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-ic-drivers";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ic_drivers/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "3bd8816a530a2b013f34119105eee10bd00cbf761dc3007cdc8d00bf20e8905b";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ic_drivers/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "ee81cc5860f3fe433fa5c400c1be12aef420b6f47d03fcd2921a6abf9efd16e7";
   };
 
   buildType = "ament_cmake";

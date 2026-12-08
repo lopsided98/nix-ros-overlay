@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, gst_all_1, launch-xml, pkg-config, rclcpp, rclcpp-components }:
 buildRosPackage {
   pname = "ros-lyrical-audio-play";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/lyrical/audio_play/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "3394d73af8c25fd29db6a1bb16e2583f52dbffe9f4783f477004cca6232a8f24";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/lyrical/audio_play/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "0b8decd26d7494066011cc0a7b45f24be102c145feb344115c05fc952b6f23e4";
   };
 
   buildType = "ament_cmake";

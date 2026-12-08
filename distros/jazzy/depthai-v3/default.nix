@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, curl, fmt, gfortran, libusb1, nlohmann_json, opencv, ros-environment, spdlog, udev, unzip, zip }:
 buildRosPackage {
   pname = "ros-jazzy-depthai-v3";
-  version = "3.12.0-r1";
+  version = "3.13.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/luxonis/depthai-core-v3-release/archive/release/jazzy/depthai_v3/3.12.0-1.tar.gz";
-    name = "3.12.0-1.tar.gz";
-    sha256 = "47bd51d194098b0ae1829fc79ef7e475b15d718f76688cbf080bb585c8a6e4ee";
+    url = "https://github.com/luxonis/depthai-core-v3-release/archive/release/jazzy/depthai_v3/3.13.0-1.tar.gz";
+    name = "3.13.0-1.tar.gz";
+    sha256 = "6fa7a685efdc2048b32242a4c74fa6f15029aa2474c0e3a61c16f369d2d5e46f";
   };
 
   buildType = "ament_cmake";

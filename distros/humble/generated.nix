@@ -2296,6 +2296,8 @@ self: super: {
 
  mola-lidar-odometry = self.callPackage ./mola-lidar-odometry {};
 
+ mola-mapper = self.callPackage ./mola-mapper {};
+
  mola-metric-maps = self.callPackage ./mola-metric-maps {};
 
  mola-msgs = self.callPackage ./mola-msgs {};
@@ -3875,6 +3877,8 @@ self: super: {
  rqt-dotgraph = self.callPackage ./rqt-dotgraph {};
 
  rqt-gauges = self.callPackage ./rqt-gauges {};
+
+ rqt-gnss-skyview = self.callPackage ./rqt-gnss-skyview {};
 
  rqt-graph = self.callPackage ./rqt-graph {};
 

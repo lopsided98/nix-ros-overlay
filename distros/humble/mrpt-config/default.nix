@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, icu, mrpt-common, mrpt-expr, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-config";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_config/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "b4841a118ccda99e6f0c0b81b59373779be471f34d764392186647e9035efc0d";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_config/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "aa5c094fe91e178b1d8550f9f646fe94f80d56ff79f4b68e3dda17f639ae0103";
   };
 
   buildType = "cmake";

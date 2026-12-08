@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, diagnostic-msgs, easynav-common, easynav-core, geometry-msgs, lifecycle-msgs, pluginlib, rclcpp, rclcpp-lifecycle }:
 buildRosPackage {
   pname = "ros-lyrical-easynav-controller";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/lyrical/easynav_controller/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "1cd062edb6291c69276219f9a7babc64a1b77ef8d63e786c6122d750642b7035";
+    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/lyrical/easynav_controller/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "35cb1fabdc043f4c9a68cdc6594eec74d5a47063bb21e4b573eaacd06bc49445";
   };
 
   buildType = "ament_cmake";

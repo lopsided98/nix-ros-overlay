@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-index-python, ament-lint-auto, ament-lint-common, builtin-interfaces, lifecycle-msgs, python3, python3Packages, rcl, rcl-action, rcl-interfaces, rcl-lifecycle, rcl-logging-interface, rcl-yaml-param-parser, rcpputils, rcutils, rmw, rmw-implementation, rmw-implementation-cmake, rosgraph-msgs, rosidl-generator-py, rosidl-pycommon, rosidl-runtime-c, rpyutils, service-msgs, test-msgs, type-description-interfaces, unique-identifier-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rclpy";
-  version = "10.0.11-r1";
+  version = "10.0.12-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rclpy-release/archive/release/lyrical/rclpy/10.0.11-1.tar.gz";
-    name = "10.0.11-1.tar.gz";
-    sha256 = "6ec421fc14e167a56cc50903a12a00cd39dafbf3084513503447c9bc494da135";
+    url = "https://github.com/ros2-gbp/rclpy-release/archive/release/lyrical/rclpy/10.0.12-1.tar.gz";
+    name = "10.0.12-1.tar.gz";
+    sha256 = "176d912853fc0f7b6d96da2c493c25dc9b84136617d1f874af6ec8831f86a97e";
   };
 
   buildType = "ament_cmake";

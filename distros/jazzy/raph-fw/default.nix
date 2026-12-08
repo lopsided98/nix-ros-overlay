@@ -2,21 +2,21 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-lint-cmake, ament-index-python, ament-lint-auto, python3Packages }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-lint-cmake, ament-cmake-mypy, ament-index-python, ament-lint-auto, python3Packages, raph-interfaces, rcl-interfaces, rclpy, sensor-msgs, std-msgs, std-srvs }:
 buildRosPackage {
   pname = "ros-jazzy-raph-fw";
-  version = "1.1.2-r1";
+  version = "1.2.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/raph_robot-release/archive/release/jazzy/raph_fw/1.1.2-1.tar.gz";
-    name = "1.1.2-1.tar.gz";
-    sha256 = "c141b3df531fb154f1ffad34dccba9fb3578684513236c4b1edb2074e1e68553";
+    url = "https://github.com/ros2-gbp/raph_robot-release/archive/release/jazzy/raph_fw/1.2.2-1.tar.gz";
+    name = "1.2.2-1.tar.gz";
+    sha256 = "258a26005fbe7158bddb96f43f716dc2f1b6f5269bb2ee45f282a8139853d4f2";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  checkInputs = [ ament-cmake-copyright ament-cmake-lint-cmake ament-lint-auto ];
-  propagatedBuildInputs = [ ament-index-python python3Packages.rich python3Packages.zeroconf ];
+  checkInputs = [ ament-cmake-copyright ament-cmake-lint-cmake ament-cmake-mypy ament-lint-auto python3Packages.types-pyyaml ];
+  propagatedBuildInputs = [ ament-index-python python3Packages.pyyaml python3Packages.rich python3Packages.zeroconf raph-interfaces rcl-interfaces rclpy sensor-msgs std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {
