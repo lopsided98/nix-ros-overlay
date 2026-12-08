@@ -1,7 +1,7 @@
 {
   "gz_transport_vendor": {
     "url": "https://github.com/gazebosim/gz-transport.git",
-    "rev": "gz-transport15_15.2.0",
-    "hash": "sha256-BbimhE2+dCRKWZNk8FWAogLA5tKAuTIXfZya6IaXlF0="
+    "rev": "gz-transport15_15.2.1",
+    "hash": "sha256-BiwgDEf61tOKg54ZPDwOSLgDHYCGswx0CSoH4+/FJDs="
   }
 }
