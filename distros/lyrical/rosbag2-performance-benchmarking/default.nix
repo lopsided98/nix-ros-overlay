@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-python, ament-lint-auto, ament-lint-common, launch, launch-ros, python3Packages, rclcpp, rmw, ros-testing, ros2bag, ros2launch, rosbag2-compression, rosbag2-cpp, rosbag2-performance-benchmarking-msgs, rosbag2-py, rosbag2-storage, rosbag2-storage-default-plugins, rosbag2-test-common, sensor-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rosbag2-performance-benchmarking";
-  version = "0.33.4-r1";
+  version = "0.33.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_performance_benchmarking/0.33.4-1.tar.gz";
-    name = "0.33.4-1.tar.gz";
-    sha256 = "d530807d455ae8a0c8b6676a5f38097b5c5df64409164aeed8b540adcfa251be";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_performance_benchmarking/0.33.5-1.tar.gz";
+    name = "0.33.5-1.tar.gz";
+    sha256 = "f29bf5231a8149744ede7ec5701e1c8c1c327730f46a3d8f4c0579f2783c30dd";
   };
 
   buildType = "ament_cmake";

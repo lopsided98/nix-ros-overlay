@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-string-tools, tobas-xml-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-cyclonedds-config";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_cyclonedds_config/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "cfa98860040f6546d5f91f0eae08be4d6a4a468fbdc28374e8c3a68585fd5039";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_cyclonedds_config/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "6a2e6406992b262fe267f4979c397c4fb984b51e372f0ab3615601e110f1434a";
   };
 
   buildType = "ament_cmake";

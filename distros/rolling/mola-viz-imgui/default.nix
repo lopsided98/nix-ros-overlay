@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, glfw3, mola-kernel, mrpt-gui, mrpt-imgui, mrpt-maps, mrpt-obs, mrpt-opengl, mrpt-viz }:
 buildRosPackage {
   pname = "ros-rolling-mola-viz-imgui";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_viz_imgui/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "43ac154bc2ee2c44b2b991e977c73a6f76a01cbb6acbcd054007d3c2400328de";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_viz_imgui/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "5a0a12ae8366e2f1369f4877458b0aa463461c02fa151825e0d762b09d4a1ac0";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, libGL, libGLU, libglvnd, mrpt-img, mrpt-poses, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-opengl";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_opengl/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "ffd5f8290fc963a760ba2431c6ca469d79720f09b14a7a2370e77b1fb8716b9b";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_opengl/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "baf405105c7e9f296f42a7e054007a9eac843709f0dc50e44570411383fb3962";
   };
 
   buildType = "cmake";

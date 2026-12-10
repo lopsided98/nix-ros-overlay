@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-rosbridge-test-msgs";
-  version = "2.0.8-r1";
+  version = "2.0.9-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/humble/rosbridge_test_msgs/2.0.8-1.tar.gz";
-    name = "2.0.8-1.tar.gz";
-    sha256 = "005ec8a8eff6231d454dd42f9214b9597c04e9217783b646fd525fead7bd1ae5";
+    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/humble/rosbridge_test_msgs/2.0.9-1.tar.gz";
+    name = "2.0.9-1.tar.gz";
+    sha256 = "5e69564363533383d8ad7957d55aacb6e3b747cc0381ed508d4862aafccaaf9f";
   };
 
   buildType = "ament_cmake";

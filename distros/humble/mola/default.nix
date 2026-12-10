@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-bridge-ros2, mola-demos, mola-input-rawlog, mola-input-rosbag2, mola-input-video, mola-kernel, mola-launcher, mola-metric-maps, mola-pose-list, mola-relocalization, mola-traj-tools, mola-viz, mola-yaml }:
 buildRosPackage {
   pname = "ros-humble-mola";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "765cec738fe53d429f585f501086a0aa6ddaf717dd74732417b84b3b342e9837";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "c930617658a3bc3529bcfbde0927a0c8b2164a2352540dc5e41b985cbded0e43";
   };
 
   buildType = "cmake";

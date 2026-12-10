@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-rapidcsv-vendor";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rapidcsv_vendor/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "5885ae429c32b90900103f6aa27dde4a980ace5e32666441e34755dd8807a950";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rapidcsv_vendor/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "5ec92465dd7f8c1265f725cbeab26b9a5cbde500fcab14a6f894a0f2d021d4c0";
   };
 
   buildType = "ament_cmake";

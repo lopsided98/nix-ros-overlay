@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-python, builtin-interfaces, eigen, eigen3-cmake-module, geometry-msgs, orocos-kdl, python3Packages, rclcpp, tf2, tf2-ros, tf2-ros-py }:
 buildRosPackage {
   pname = "ros-lyrical-tf2-kdl";
-  version = "0.45.10-r1";
+  version = "0.45.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_kdl/0.45.10-1.tar.gz";
-    name = "0.45.10-1.tar.gz";
-    sha256 = "d9dd39e3e2173cc88bd13f3b8795ce9e8719c268c9ee84288d33c4a9ea3e7b3c";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_kdl/0.45.11-1.tar.gz";
+    name = "0.45.11-1.tar.gz";
+    sha256 = "d4686d49e19638d6d88dba603c3696aa022ad3ae83765dae1dba5d03c0867b2a";
   };
 
   buildType = "ament_cmake";

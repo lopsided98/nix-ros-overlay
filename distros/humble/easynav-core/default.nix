@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, diagnostic-msgs, easynav-common, easynav-sensors, geometry-msgs, nav-msgs, pluginlib, rclcpp, rclcpp-lifecycle, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-humble-easynav-core";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/humble/easynav_core/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "50f7d54dcecd3c22268e0a2de8ccf9038b5b5a49e209b2242b402e71bd916ca9";
+    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/humble/easynav_core/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "7015019e4e43d3a289a707aa1bc542bd36e71758ed1a571b860858d763142c1b";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-sound-play-msgs";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/sound_play_msgs/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "0a541d7044012d7ae17fe77c6a720ee0c6c46f1555f5ebb172a7ccacf78ad248";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/sound_play_msgs/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "a3124338e49df545ee380a0baccac2c6efb9fe98d97307e671d969a959fccd6e";
   };
 
   buildType = "ament_cmake";

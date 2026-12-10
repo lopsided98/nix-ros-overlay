@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, libsForQt5, magic-enum, qt5, tobas-constants, tobas-drone-core, tobas-geographic, tobas-gui-common, tobas-mission-msgs-adapter, tobas-msgs-adapter, tobas-path-tools, tobas-property-client, tobas-qt-tools, tobas-ros2-tools, tobas-rqt-bridge, tobas-trajectory-generation }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-control-system";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_control_system/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "519b29b9b2c8564cf47f93aaf9333078145f14767054300908b7d239e241d4cf";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_control_system/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "59a36b0aebd641f701cab889db59be3558ba5f00964056c8f160352193012f15";
   };
 
   buildType = "ament_cmake";

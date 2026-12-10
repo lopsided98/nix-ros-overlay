@@ -390,6 +390,8 @@ self: super: {
 
  canopen-utils = self.callPackage ./canopen-utils {};
 
+ cartesian-trajectory-controller = self.callPackage ./cartesian-trajectory-controller {};
+
  cartographer = self.callPackage ./cartographer {};
 
  cartographer-ros = self.callPackage ./cartographer-ros {};
@@ -402,7 +404,11 @@ self: super: {
 
  catch-ros2 = self.callPackage ./catch-ros2 {};
 
+ cbgl-global-localisation = self.callPackage ./cbgl-global-localisation {};
+
  chained-filter-controller = self.callPackage ./chained-filter-controller {};
+
+ chaplus-ros = self.callPackage ./chaplus-ros {};
 
  chomp-motion-planner = self.callPackage ./chomp-motion-planner {};
 
@@ -764,6 +770,8 @@ self: super: {
 
  eiquadprog = self.callPackage ./eiquadprog {};
 
+ emotion-analyzer = self.callPackage ./emotion-analyzer {};
+
  event-camera-codecs = self.callPackage ./event-camera-codecs {};
 
  event-camera-msgs = self.callPackage ./event-camera-msgs {};
@@ -932,9 +940,15 @@ self: super: {
 
  game-controller-spl-interfaces = self.callPackage ./game-controller-spl-interfaces {};
 
+ gdrive-ros = self.callPackage ./gdrive-ros {};
+
  generate-parameter-library = self.callPackage ./generate-parameter-library {};
 
  generate-parameter-library-py = self.callPackage ./generate-parameter-library-py {};
+
+ generate-parameter-library-runtime-cpp = self.callPackage ./generate-parameter-library-runtime-cpp {};
+
+ generate-parameter-library-runtime-py = self.callPackage ./generate-parameter-library-runtime-py {};
 
  geodesy = self.callPackage ./geodesy {};
 
@@ -953,6 +967,8 @@ self: super: {
  gmock-vendor = self.callPackage ./gmock-vendor {};
 
  google-benchmark-vendor = self.callPackage ./google-benchmark-vendor {};
+
+ google-chat-ros = self.callPackage ./google-chat-ros {};
 
  gpio-controllers = self.callPackage ./gpio-controllers {};
 
@@ -1104,6 +1120,8 @@ self: super: {
 
  imu-transformer = self.callPackage ./imu-transformer {};
 
+ influxdb-store = self.callPackage ./influxdb-store {};
+
  int2dds-ffi-vendor = self.callPackage ./int2dds-ffi-vendor {};
 
  interactive-marker-twist-server = self.callPackage ./interactive-marker-twist-server {};
@@ -1156,13 +1174,27 @@ self: super: {
 
  jsk-hark-msgs = self.callPackage ./jsk-hark-msgs {};
 
+ jsk-interactive-marker = self.callPackage ./jsk-interactive-marker {};
+
+ jsk-power-switching-tools = self.callPackage ./jsk-power-switching-tools {};
+
+ jsk-recognition-msgs = self.callPackage ./jsk-recognition-msgs {};
+
+ jsk-recognition-utils = self.callPackage ./jsk-recognition-utils {};
+
  jsk-ros1-ros2-compat = self.callPackage ./jsk-ros1-ros2-compat {};
 
  jsk-rosbag-tools = self.callPackage ./jsk-rosbag-tools {};
 
+ jsk-rqt-plugins = self.callPackage ./jsk-rqt-plugins {};
+
+ jsk-rviz-plugins = self.callPackage ./jsk-rviz-plugins {};
+
  jsk-tools = self.callPackage ./jsk-tools {};
 
  jsk-topic-tools = self.callPackage ./jsk-topic-tools {};
+
+ jsk-visualization = self.callPackage ./jsk-visualization {};
 
  kairos = self.callPackage ./kairos {};
 
@@ -1517,6 +1549,8 @@ self: super: {
  mola-launcher = self.callPackage ./mola-launcher {};
 
  mola-lidar-odometry = self.callPackage ./mola-lidar-odometry {};
+
+ mola-mapper = self.callPackage ./mola-mapper {};
 
  mola-metric-maps = self.callPackage ./mola-metric-maps {};
 
@@ -1951,6 +1985,8 @@ self: super: {
  neobotix-usboard-msgs = self.callPackage ./neobotix-usboard-msgs {};
 
  network-bridge = self.callPackage ./network-bridge {};
+
+ nfc-ros = self.callPackage ./nfc-ros {};
 
  nlohmann-json-schema-validator-vendor = self.callPackage ./nlohmann-json-schema-validator-vendor {};
 
@@ -2438,6 +2474,8 @@ self: super: {
 
  resource-retriever-service-plugin = self.callPackage ./resource-retriever-service-plugin {};
 
+ respeaker-ros = self.callPackage ./respeaker-ros {};
+
  rig-reconfigure = self.callPackage ./rig-reconfigure {};
 
  rko-lio = self.callPackage ./rko-lio {};
@@ -2784,6 +2822,8 @@ self: super: {
 
  ros-snapd-interfaces = self.callPackage ./ros-snapd-interfaces {};
 
+ ros-speech-recognition = self.callPackage ./ros-speech-recognition {};
+
  ros-testing = self.callPackage ./ros-testing {};
 
  ros-workspace = self.callPackage ./ros-workspace {};
@@ -2940,6 +2980,10 @@ self: super: {
 
  rosidlcpp-typesupport-introspection-cpp = self.callPackage ./rosidlcpp-typesupport-introspection-cpp {};
 
+ rospatlite = self.callPackage ./rospatlite {};
+
+ rosping = self.callPackage ./rosping {};
+
  rosx-introspection = self.callPackage ./rosx-introspection {};
 
  rot-conv = self.callPackage ./rot-conv {};
@@ -2975,6 +3019,8 @@ self: super: {
  rqt-dotgraph = self.callPackage ./rqt-dotgraph {};
 
  rqt-gauges = self.callPackage ./rqt-gauges {};
+
+ rqt-gnss-skyview = self.callPackage ./rqt-gnss-skyview {};
 
  rqt-graph = self.callPackage ./rqt-graph {};
 
@@ -3158,6 +3204,8 @@ self: super: {
 
  service-msgs = self.callPackage ./service-msgs {};
 
+ sesame-ros = self.callPackage ./sesame-ros {};
+
  shape-msgs = self.callPackage ./shape-msgs {};
 
  shmem-buffer = self.callPackage ./shmem-buffer {};
@@ -3277,6 +3325,8 @@ self: super: {
  stereo-msgs = self.callPackage ./stereo-msgs {};
 
  stomp = self.callPackage ./stomp {};
+
+ switchbot-ros = self.callPackage ./switchbot-ros {};
 
  swri-cli-tools = self.callPackage ./swri-cli-tools {};
 
@@ -3687,6 +3737,10 @@ self: super: {
  zbar-ros = self.callPackage ./zbar-ros {};
 
  zbar-ros-interfaces = self.callPackage ./zbar-ros-interfaces {};
+
+ zdepth = self.callPackage ./zdepth {};
+
+ zdepth-image-transport = self.callPackage ./zdepth-image-transport {};
 
  zed-description = self.callPackage ./zed-description {};
 

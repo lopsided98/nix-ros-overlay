@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-string-tools";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_string_tools/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "724fe83619c6802454c171430f8e660ed598a68953696015cf4c4017472abdfb";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_string_tools/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "411896473d4e6aaf3b6a17b62817d5a4e73fabcc6f189629b06554b3065effbe";
   };
 
   buildType = "ament_cmake";

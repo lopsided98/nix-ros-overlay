@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mp2p-icp-core, mp2p-icp-viz }:
 buildRosPackage {
   pname = "ros-rolling-mp2p-icp";
-  version = "3.2.1-r1";
+  version = "3.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/rolling/mp2p_icp/3.2.1-1.tar.gz";
-    name = "3.2.1-1.tar.gz";
-    sha256 = "790be04604e1f4526bace829c57e58826a26535e42f734000cf16df1ca9caa14";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/rolling/mp2p_icp/3.3.0-1.tar.gz";
+    name = "3.3.0-1.tar.gz";
+    sha256 = "fb8766b4f6133b06bcde1d4b50c26638153e069f8a38c0406a9d7d4e72a5decb";
   };
 
   buildType = "cmake";

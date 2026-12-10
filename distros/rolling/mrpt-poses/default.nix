@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-bayes, mrpt-common, mrpt-io, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-poses";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_poses/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "6a50ea23c4db94d68dc81a9b4eaff2aa855d8fa1f981fef112660e43177012eb";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_poses/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "db6afbfff460f94419c421a350be8ecbb9da33f931dc3b8bbca9cf55742299b1";
   };
 
   buildType = "cmake";

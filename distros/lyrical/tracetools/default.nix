@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, lttng-tools, lttng-ust, pkg-config }:
 buildRosPackage {
   pname = "ros-lyrical-tracetools";
-  version = "8.10.2-r1";
+  version = "8.10.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/tracetools/8.10.2-1.tar.gz";
-    name = "8.10.2-1.tar.gz";
-    sha256 = "4c79b9a28d279f7932c6d0bbab1cb483b610e130f5b6b2cc3884d1be33cbbe95";
+    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/lyrical/tracetools/8.10.3-1.tar.gz";
+    name = "8.10.3-1.tar.gz";
+    sha256 = "e649c5241146682bd6055cdce9525108849d963fcf86669fa1650be6c1097b14";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, cv-bridge, diagnostic-msgs, easynav-common, geometry-msgs, lifecycle-msgs, nav-msgs, pcl, pcl-conversions, pluginlib, rclcpp, rclcpp-lifecycle, sensor-msgs, std-msgs, tf2, tf2-geometry-msgs, tf2-ros, vision-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-easynav-sensors";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/jazzy/easynav_sensors/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "e8f8c6b729e29edaeaf659f290de53a3a1c1d8ead6c2bf6a3c3e138d8151624b";
+    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/jazzy/easynav_sensors/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "ef7783d2efdb3807b0478f0b32652b47583e0f2836eda1d0a519d9017e673b52";
   };
 
   buildType = "ament_cmake";

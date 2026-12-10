@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, libGL, libGLU, libxrandr, libxxf86vm, mrpt-opengl, python3, python3Packages, qt5, wxwidgets_3_2, xorg }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-gui";
-  version = "3.6.4-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_gui/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "b155135ec20848f916abff88a3c261e3e5bfb63fd2e707d720f17af32a0810cd";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_gui/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "05b34a2d8e5a9188e11292feab1252c8be1779ed3aba14a00410ca219e569194";
   };
 
   buildType = "cmake";

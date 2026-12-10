@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, libsForQt5, qt5 }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-qwt-wrapper";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_qwt_wrapper/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "d9e293901e48a929af76b5282d1f97908b33af8c502331f462fb904a08e6fe62";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_qwt_wrapper/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "8baaa5eed169d6fcab923436d4b556e751099723475b65198607a75a2f3ce2aa";
   };
 
   buildType = "ament_cmake";

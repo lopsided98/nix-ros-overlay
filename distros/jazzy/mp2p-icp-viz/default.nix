@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cli11, cmake, glfw3, mola-common, mp2p-icp-core, mrpt-gui, mrpt-imgui, mrpt-imgui-vendor, mrpt-opengl, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-mp2p-icp-viz";
-  version = "3.2.1-r1";
+  version = "3.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/jazzy/mp2p_icp_viz/3.2.1-1.tar.gz";
-    name = "3.2.1-1.tar.gz";
-    sha256 = "dbcff699373362bc160d0312b735763d36f5f60ecab342012a349306e4f5a47c";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/jazzy/mp2p_icp_viz/3.3.0-1.tar.gz";
+    name = "3.3.0-1.tar.gz";
+    sha256 = "22c0c5c0648c9283518171dfaf6c4d516deb9eeef2d8bc845d4fded5dbed547b";
   };
 
   buildType = "cmake";

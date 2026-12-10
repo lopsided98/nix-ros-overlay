@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-capture, audio-common-msgs, audio-play, sound-play, sound-play-msgs }:
 buildRosPackage {
   pname = "ros-rolling-audio-common";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/audio_common/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "01a74f15f34c5e52053a254766ce71eb5dd68cebed3699bcee6daa1e9211c8f9";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/audio_common/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "e7955e58bb909d2471d7a8a75dde16fd316b96b7bc82c50f83af895e69ca5fcf";
   };
 
   buildType = "ament_cmake";

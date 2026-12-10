@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-poses }:
 buildRosPackage {
   pname = "ros-lyrical-mola-traj-tools";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_traj_tools/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "86e3f275df61b71324f77f2e4bc69f424a4b3282a71bc7c38d1f93af705abf0b";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_traj_tools/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "9f95308b8b20c86c104eb02508f707b86a39468e0bd46a3adbbc33ab573dd97d";
   };
 
   buildType = "cmake";

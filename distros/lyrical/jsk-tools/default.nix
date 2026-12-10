@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, diagnostic-msgs, jsk-ros1-ros2-compat, launch-ros, launch-testing, launch-testing-ament-cmake, python3Packages, rclpy, ros-environment }:
 buildRosPackage {
   pname = "ros-lyrical-jsk-tools";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/tork-a/jsk_common-release/archive/release/lyrical/jsk_tools/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "724cc9837b39a1fe41e4d53c6c6ec0edb5ffbf4b3f59110f019dd91bada9c669";
+    url = "https://github.com/tork-a/jsk_common-release/archive/release/lyrical/jsk_tools/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "c85eec130feb8c4c4259ce39d208a9c02cbe86c17d6fa8754120e354f02c86e8";
   };
 
   buildType = "ament_cmake";

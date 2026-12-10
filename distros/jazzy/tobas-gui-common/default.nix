@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, qt5, tobas-colcon-cpp, tobas-constants, tobas-linux, tobas-qt-tools, tobas-ssh-client, tobas-std-tools, tobas-version, tobas-yaml-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-gui-common";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gui_common/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "5d499339e99732d2b80633494d2e5ae04b051ba5fd727458ee2e90a3489b2993";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gui_common/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "78d20bfe22fbe637a79399689322f5bfd2889b6562bec2dea2ca4b82c14650f6";
   };
 
   buildType = "ament_cmake";

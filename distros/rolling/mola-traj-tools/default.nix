@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-poses }:
 buildRosPackage {
   pname = "ros-rolling-mola-traj-tools";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_traj_tools/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "667a477302ba7c5658f46f2ff1c8e7c71409d9bc013a622d0e571ae586d80f0e";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_traj_tools/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "bb5ab3cd91660400ba3fa2a38e693262fbc13f443a3fb4363c0c42d9171c07a4";
   };
 
   buildType = "cmake";

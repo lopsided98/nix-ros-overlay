@@ -2,7 +2,7 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-export-dependencies, ament-cmake-test, git, vcstool }:
+{ lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-export-dependencies, ament-cmake-test, git, vcs2l }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-vendor-package";
   version = "1.3.15-r1";
@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   checkInputs = [ ament-cmake-test ];
-  propagatedBuildInputs = [ ament-cmake-core ament-cmake-export-dependencies git vcstool ];
-  nativeBuildInputs = [ ament-cmake-core ament-cmake-export-dependencies git vcstool ];
+  propagatedBuildInputs = [ ament-cmake-core ament-cmake-export-dependencies git vcs2l ];
+  nativeBuildInputs = [ ament-cmake-core ament-cmake-export-dependencies git vcs2l ];
 
   meta = {
     description = "Macros for maintaining a 'vendor' package.";

@@ -95,7 +95,7 @@ in {
       # https://github.com/foxglove/foxglove-sdk/blob/main/ros/src/foxglove_bridge/CMakeLists.txt.
       # If the version doesn't match, cmake fails with "Hash mismatch"
       # and we can fix it here.
-      FOXGLOVE_SDK_VERSION = "0.30.2";
+      FOXGLOVE_SDK_VERSION = "0.32.0";
       systemToPlatform = {
         "x86_64-linux" = "x86_64-unknown-linux-gnu";
         "aarch64-linux" = "aarch64-unknown-linux-gnu";
@@ -103,10 +103,10 @@ in {
         "aarch64-darwin" = "aarch64-apple-darwin";
       };
       systemToHash = {
-        "x86_64-linux" = "sha256-cb+N7WkH8qu1KLeETZ1EHYK5PgZ5yIck/BFE5lZ74tk=";
-        "aarch64-linux" = "sha256-njiLA3TvLDqhUrz9HX9KgQUoOr05y16krnRhm8/rf9c=";
-        "x86_64-darwin" = "sha256-s6UhvcLSlZ3Bl1tvFrIUchYFRKu0gqkqdZcVPIbioUQ=";
-        "aarch64-darwin" = "sha256-dEVNztrAD6uPHdUwj4ixAfh9Fb9n6Z5T3vjV3RHQWoE=";
+        "x86_64-linux" = "sha256-oquK2CaLsIwjazXhc1L8L+8sFtcaOKg4AWtTwzWQjTc=";
+        "aarch64-linux" = "sha256-Awzpp8E2vy35nS9mwNu/i8mvAJimxMqzcLHMaeN2Xlo=";
+        "x86_64-darwin" = "sha256-04MkYzwafBa52FGXroXuDXtHi55bQrRkvLLtY50pEYI=";
+        "aarch64-darwin" = "sha256-U7Ml8eSaCR5v3/OtB2S9MQ2CzUr7lt26uCl8B93aR1I=";
       };
       FOXGLOVE_SDK_PLATFORM = systemToPlatform.${self.stdenv.hostPlatform.system};
       sdk = self.fetchurl {
@@ -568,24 +568,7 @@ in {
     ];
   });
 
-  multisensor-calibration = (rosSuper.multisensor-calibration.override { qt5 = self.qt6; }).overrideAttrs ({
-    patches ? [], postPatch ? "", ...
-  }: {
-    patches = patches ++ [
-      # fix: detect Qt6 build of rviz_common
-      (self.fetchpatch2 {
-        url = "https://github.com/FraunhoferIOSB/multisensor_calibration/commit/af24ebc1ebd558aa991f5e771c286362591879e5.patch?full_index=1";
-        hash = "sha256-0fHOBVe2bwmNzUe4Ix8XC/7aS+NqspvH9Ju3u4GfXXs=";
-        stripLen = 1;
-      })
-    ];
-    # pcl::ConvexHull is instantiated in the package (PCL_NO_PRECOMPILE)
-    # so it calls qhull directly, but qhull is not linked.
-    postPatch = postPatch + ''
-      substituteInPlace CMakeLists.txt \
-        --replace-fail "    pcl_visualization" "    pcl_visualization QHULL::QHULL"
-    '';
-  });
+  multisensor-calibration = rosSuper.multisensor-calibration.override { qt5 = self.qt6; };
 
   nav2-mppi-controller = rosSuper.nav2-mppi-controller.overrideAttrs({
     CXXFLAGS ? "", ...
@@ -926,20 +909,11 @@ in {
   });
 
   small-gicp-vendor = lib.patchAmentVendorGit (rosSuper.small-gicp-vendor.overrideAttrs ({
-    patches ? [], propagatedBuildInputs ? [], ...
+    propagatedBuildInputs ? [], ...
   }: {
     # Eigen is not declared in package.xml. Without it, small_gicp
     # tries to download it during the build.
     propagatedBuildInputs = propagatedBuildInputs ++ [ self.eigen ];
-    patches = patches ++ [
-      # small_gicp_vendor: Make the build reproducible (pin master to a commit)
-      # https://github.com/FraunhoferIOSB/multisensor_calibration/pull/23
-      (self.fetchpatch2 {
-        url = "https://github.com/FraunhoferIOSB/multisensor_calibration/commit/6c70d73ceab40704306303ced30661f2ca4d736b.patch?full_index=1";
-        hash = "sha256-J/HY8aOR+zPU5TBvQsqjv6TbgmTwKlcitKI8rTt86gY=";
-        stripLen = 1;
-      })
-    ];
   })) { };
 
   spatio-temporal-voxel-layer = rosSuper.spatio-temporal-voxel-layer.overrideAttrs ({

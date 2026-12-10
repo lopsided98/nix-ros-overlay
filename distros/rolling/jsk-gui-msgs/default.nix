@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, geometry-msgs, ros-environment, rosidl-default-generators, rosidl-default-runtime, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-jsk-gui-msgs";
-  version = "5.0.2-r1";
+  version = "5.0.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/jsk_gui_msgs/5.0.2-1.tar.gz";
-    name = "5.0.2-1.tar.gz";
-    sha256 = "f49cc3c9afca3c69621024ac7b774612586cc3413b7c7a259b6487ca9fece1d5";
+    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/jsk_gui_msgs/5.0.3-1.tar.gz";
+    name = "5.0.3-1.tar.gz";
+    sha256 = "798c4b9a9c1943b7e968bfe180808f74b6bd18d2e842249adafd0694000638bd";
   };
 
   buildType = "ament_cmake";

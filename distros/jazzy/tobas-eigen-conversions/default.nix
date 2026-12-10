@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, eigen, geometry-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-eigen-conversions";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eigen_conversions/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "3f5eceba2d04aa732bdf84d020afae83e26cf86c8630c7966adab7a95b5642d0";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eigen_conversions/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "3d0e38df592acbe16ee64de9824273a2a4a83b97541df119a5a304ae49fc9283";
   };
 
   buildType = "ament_cmake";
