@@ -35,6 +35,16 @@ in {
     ];
   });
 
+  cv-bridge = rosSuper.cv-bridge.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: {
+    # nanobind installs its CMake config into Python site-packages, which
+    # CMake does not search.
+    cmakeFlags = cmakeFlags ++ [
+      "-Dnanobind_DIR=${rosSelf.python3Packages.nanobind}/${rosSelf.python3.sitePackages}/nanobind/cmake"
+    ];
+  });
+
   ecl-build = rosSuper.ecl-build.overrideAttrs ({
     postPatch ? "", ...
   }: {
