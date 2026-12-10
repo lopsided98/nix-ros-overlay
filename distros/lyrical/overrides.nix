@@ -568,24 +568,7 @@ in {
     ];
   });
 
-  multisensor-calibration = (rosSuper.multisensor-calibration.override { qt5 = self.qt6; }).overrideAttrs ({
-    patches ? [], postPatch ? "", ...
-  }: {
-    patches = patches ++ [
-      # fix: detect Qt6 build of rviz_common
-      (self.fetchpatch2 {
-        url = "https://github.com/FraunhoferIOSB/multisensor_calibration/commit/af24ebc1ebd558aa991f5e771c286362591879e5.patch?full_index=1";
-        hash = "sha256-0fHOBVe2bwmNzUe4Ix8XC/7aS+NqspvH9Ju3u4GfXXs=";
-        stripLen = 1;
-      })
-    ];
-    # pcl::ConvexHull is instantiated in the package (PCL_NO_PRECOMPILE)
-    # so it calls qhull directly, but qhull is not linked.
-    postPatch = postPatch + ''
-      substituteInPlace CMakeLists.txt \
-        --replace-fail "    pcl_visualization" "    pcl_visualization QHULL::QHULL"
-    '';
-  });
+  multisensor-calibration = rosSuper.multisensor-calibration.override { qt5 = self.qt6; };
 
   nav2-mppi-controller = rosSuper.nav2-mppi-controller.overrideAttrs({
     CXXFLAGS ? "", ...
