@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-pytest, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, easynav-interfaces, geometry-msgs, nav-msgs, python3Packages, rclpy }:
 buildRosPackage {
   pname = "ros-lyrical-easynav-support-py";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/lyrical/easynav_support_py/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "425ceaca4366f6070f5a07f492c603293ae1342a8814f85ea3cc0ef7333c5c02";
+    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/lyrical/easynav_support_py/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "5f4d9805d472f42a1b153178e2b011d5a008f7a5deec51b254eb8d4f2691141f";
   };
 
   buildType = "ament_python";

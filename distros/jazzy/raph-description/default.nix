@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, robot-state-publisher, xacro }:
 buildRosPackage {
   pname = "ros-jazzy-raph-description";
-  version = "1.1.0-r1";
+  version = "1.2.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/raph_common-release/archive/release/jazzy/raph_description/1.1.0-1.tar.gz";
-    name = "1.1.0-1.tar.gz";
-    sha256 = "6c03fba8fc706be73c8d02187081ffc50f6238a14efcccaf7de8133129cbd212";
+    url = "https://github.com/ros2-gbp/raph_common-release/archive/release/jazzy/raph_description/1.2.0-1.tar.gz";
+    name = "1.2.0-1.tar.gz";
+    sha256 = "2bb7e7db72c4d2002b0c0e825b4d5d480932681d467471186514356da4894a29";
   };
 
   buildType = "ament_cmake";

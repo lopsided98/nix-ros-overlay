@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, imu-complementary-filter, imu-filter-madgwick, rviz-imu-plugin }:
 buildRosPackage {
   pname = "ros-rolling-imu-tools";
-  version = "2.2.5-r1";
+  version = "2.2.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/rolling/imu_tools/2.2.5-1.tar.gz";
-    name = "2.2.5-1.tar.gz";
-    sha256 = "36385e21aa502dbe289096c3ec13797f5f805ca26a3bb401cd8e82ad82f99566";
+    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/rolling/imu_tools/2.2.6-1.tar.gz";
+    name = "2.2.6-1.tar.gz";
+    sha256 = "300a53c7951efc9fb5c0ab471f66b3bac5440fb99fe64739fdcda1fc1624670f";
   };
 
   buildType = "ament_cmake";

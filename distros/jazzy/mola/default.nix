@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-bridge-ros2, mola-demos, mola-input-rawlog, mola-input-rosbag2, mola-input-video, mola-kernel, mola-launcher, mola-metric-maps, mola-pose-list, mola-relocalization, mola-traj-tools, mola-viz, mola-yaml }:
 buildRosPackage {
   pname = "ros-jazzy-mola";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "98048f7b5e68328b5b08cfeecb3d45688eb890a8cbfa25a96cf5dc86f141b133";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "1707dde41464d28f6f0b6f5726542229d424926d3561c28d97ec5626664743bc";
   };
 
   buildType = "cmake";

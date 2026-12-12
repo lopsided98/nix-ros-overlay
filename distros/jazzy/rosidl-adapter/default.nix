@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-core, ament-cmake-pytest, ament-lint-auto, ament-lint-common, python3, python3Packages, rosidl-cli }:
 buildRosPackage {
   pname = "ros-jazzy-rosidl-adapter";
-  version = "4.6.10-r1";
+  version = "4.6.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_adapter/4.6.10-1.tar.gz";
-    name = "4.6.10-1.tar.gz";
-    sha256 = "c616e66f2a90e442e6421192835d27b793cd4fe9e5fff29f29e8b3c5846aa8d6";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_adapter/4.6.11-1.tar.gz";
+    name = "4.6.11-1.tar.gz";
+    sha256 = "8512929e4254cf7e94eaa9340664f9700b74068490fe19346d90732d160a880b";
   };
 
   buildType = "ament_cmake";

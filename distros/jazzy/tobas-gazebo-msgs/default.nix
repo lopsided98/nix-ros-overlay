@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, geometry-msgs, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-gazebo-msgs";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gazebo_msgs/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "3a2293ece9c6e1ab565e7941bf5edb4b8578018f4a69ed0b5c8d2cd1572a0b42";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gazebo_msgs/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "bd9020a18c6d20a9af3324cff634686b5d7d07bbcb762f5ca509f63cee0cb34b";
   };
 
   buildType = "ament_cmake";

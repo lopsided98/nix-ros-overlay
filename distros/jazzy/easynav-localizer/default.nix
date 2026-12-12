@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, easynav-common, easynav-core, lifecycle-msgs, nav-msgs, pluginlib, rclcpp, rclcpp-lifecycle, tf2, tf2-ros }:
 buildRosPackage {
   pname = "ros-jazzy-easynav-localizer";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/jazzy/easynav_localizer/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "dd085b801fc2d4f32d167f97ae842497b8b10181a4d906a3ab305097594f3878";
+    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/jazzy/easynav_localizer/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "1c046767267269e225f808c099d572d1649148d7232989006e4a9891399990c2";
   };
 
   buildType = "ament_cmake";

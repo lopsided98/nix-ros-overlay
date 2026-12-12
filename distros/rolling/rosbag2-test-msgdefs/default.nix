@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, rosidl-default-generators }:
 buildRosPackage {
   pname = "ros-rolling-rosbag2-test-msgdefs";
-  version = "0.35.0-r1";
+  version = "0.36.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/rolling/rosbag2_test_msgdefs/0.35.0-1.tar.gz";
-    name = "0.35.0-1.tar.gz";
-    sha256 = "ee56c68d8566e6b8e1f39c74b04777afcc8b04f1939db279d0fe17aba1cd7aaf";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/rolling/rosbag2_test_msgdefs/0.36.0-1.tar.gz";
+    name = "0.36.0-1.tar.gz";
+    sha256 = "b8ffa9c528d2e832fb05c8f39e890c730155f2aba474e166b33ce63db3697eb2";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, git, lz4-cmake-module, zstd-cmake-module }:
 buildRosPackage {
   pname = "ros-lyrical-mcap-vendor";
-  version = "0.33.4-r1";
+  version = "0.33.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/mcap_vendor/0.33.4-1.tar.gz";
-    name = "0.33.4-1.tar.gz";
-    sha256 = "6f33c048d580a1bdc7d782fd25ede5e2678181fa2fae47970a5cc85556a882ab";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/mcap_vendor/0.33.5-1.tar.gz";
+    name = "0.33.5-1.tar.gz";
+    sha256 = "3cbb4a6c3e4e9014e0cf2ca1f9b9df35e1519606558e9f98419e589a3cbc0b3d";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, python3Packages, rosidl-buffer-py, rosidl-parser, std-msgs, std-srvs, test-msgs }:
 buildRosPackage {
   pname = "ros-rolling-rosidl-runtime-py";
-  version = "0.16.1-r1";
+  version = "0.17.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl_runtime_py-release/archive/release/rolling/rosidl_runtime_py/0.16.1-1.tar.gz";
-    name = "0.16.1-1.tar.gz";
-    sha256 = "57bc94c1de91287bd893db30568a64e582f643dd01cf06f71b1237454ace198c";
+    url = "https://github.com/ros2-gbp/rosidl_runtime_py-release/archive/release/rolling/rosidl_runtime_py/0.17.0-1.tar.gz";
+    name = "0.17.0-1.tar.gz";
+    sha256 = "64bdaf59909ddaca51f71ff92de7bd6fd597a4c7b00b8ab984515699b1cbf3c7";
   };
 
   buildType = "ament_python";

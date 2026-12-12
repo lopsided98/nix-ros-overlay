@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-etsi-its-ivim-ts-coding";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/jazzy/etsi_its_ivim_ts_coding/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "435cfd33a6c99e41002ee00e97b44a8e81911457c042db290d2ce4df288d4e4a";
+    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/jazzy/etsi_its_ivim_ts_coding/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "057b41b54436cc334b32fb1c59a378a68e038043a555d2b37226c3da94d19729";
   };
 
   buildType = "ament_cmake";

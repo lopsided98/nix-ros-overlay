@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, udev }:
 buildRosPackage {
   pname = "ros-lyrical-wuji-sdk-vendor";
-  version = "2026.10.26-r1";
+  version = "2026.12.7-r1";
 
   src = fetchurl {
-    url = "https://github.com/wuji-technology/wuji-ros2-release/archive/release/lyrical/wuji_sdk_vendor/2026.10.26-1.tar.gz";
-    name = "2026.10.26-1.tar.gz";
-    sha256 = "1335b6dfcff4b295c46735d84490fa00c0c53aca21cf34373e2cf2db8b7c0ddb";
+    url = "https://github.com/wuji-technology/wuji-ros2-release/archive/release/lyrical/wuji_sdk_vendor/2026.12.7-1.tar.gz";
+    name = "2026.12.7-1.tar.gz";
+    sha256 = "930000b04441c8538ee93284b678252d14bf653a773bfb25cab0b5951fbe6dc3";
   };
 
   buildType = "ament_cmake";

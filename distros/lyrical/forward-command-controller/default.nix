@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, controller-interface, controller-manager, generate-parameter-library, hardware-interface, hardware-interface-testing, pluginlib, rclcpp, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, ros2-control-test-assets, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-forward-command-controller";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/forward_command_controller/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "4c7872b67d942a8cf1052d02b815de8bda3e7b85f084009c9f28206147b64987";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/forward_command_controller/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "c841ec145e3fcf5cf19af5769c72a9dfc065d13c705b2e5d4d49fc12255a1cd3";
   };
 
   buildType = "ament_cmake";

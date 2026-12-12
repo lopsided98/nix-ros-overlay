@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-ros, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, message-filters, pluginlib, rclcpp, rclcpp-components, rclcpp-lifecycle, sensor-msgs, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-rolling-image-transport";
-  version = "7.0.5-r1";
+  version = "7.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/image_common-release/archive/release/rolling/image_transport/7.0.5-1.tar.gz";
-    name = "7.0.5-1.tar.gz";
-    sha256 = "0dbeaf21a56d39c046d1e47fa1bc7d321257ff391390db9a937ee8014bbea373";
+    url = "https://github.com/ros2-gbp/image_common-release/archive/release/rolling/image_transport/7.1.0-1.tar.gz";
+    name = "7.1.0-1.tar.gz";
+    sha256 = "d1f9851f08b50aacad9776b0e50ad69b5b36fe3d39f4947d6dc30eed9c55bc4a";
   };
 
   buildType = "ament_cmake";

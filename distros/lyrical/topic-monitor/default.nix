@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, example-interfaces, launch, launch-ros, python3Packages, rclpy, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-topic-monitor";
-  version = "0.37.10-r1";
+  version = "0.37.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/topic_monitor/0.37.10-1.tar.gz";
-    name = "0.37.10-1.tar.gz";
-    sha256 = "b94dd0a819639586a372a017b54e4eea2b4f34a05f8ddab6908c6af7ae30ea3e";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/topic_monitor/0.37.11-1.tar.gz";
+    name = "0.37.11-1.tar.gz";
+    sha256 = "389d73e4018f45fae893d9d8313519c4731eee0fec115784f6d28cad9c615c5d";
   };
 
   buildType = "ament_python";

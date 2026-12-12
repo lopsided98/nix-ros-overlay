@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, bluez, boost, cmake, dbus, gtest, libusb1, openssl, python3, python3Packages, swig, zlib }:
 buildRosPackage {
   pname = "ros-humble-robotraconteur";
-  version = "1.3.0-r1";
+  version = "1.3.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robotraconteur-release/archive/release/humble/robotraconteur/1.3.0-1.tar.gz";
-    name = "1.3.0-1.tar.gz";
-    sha256 = "ad62e99efc9035b760010118673d5aa55361032320f99c71204de8b20290979c";
+    url = "https://github.com/ros2-gbp/robotraconteur-release/archive/release/humble/robotraconteur/1.3.2-1.tar.gz";
+    name = "1.3.2-1.tar.gz";
+    sha256 = "4528aa1c1b415433a25ad7b807aef57c4fff8c16b3b8a405dd464b7208639c6b";
   };
 
   buildType = "cmake";

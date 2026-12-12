@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, ament-cmake-ros-core, ament-index-python, ament-lint-auto, ament-lint-common, fastcdr, osrf-testing-tools-cpp, performance-test-fixture, python3, rcutils, rmw, rosidl-cli, rosidl-generator-c, rosidl-pycommon, rosidl-runtime-c, rosidl-runtime-cpp, rosidl-typesupport-fastrtps-cpp, rosidl-typesupport-interface }:
 buildRosPackage {
   pname = "ros-lyrical-rosidl-typesupport-fastrtps-c";
-  version = "3.9.7-r1";
+  version = "3.9.8-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl_typesupport_fastrtps-release/archive/release/lyrical/rosidl_typesupport_fastrtps_c/3.9.7-1.tar.gz";
-    name = "3.9.7-1.tar.gz";
-    sha256 = "649e7c8d920f36d8736eca38d82456bf3fe30686209c0cff99a43dfa49a23cc8";
+    url = "https://github.com/ros2-gbp/rosidl_typesupport_fastrtps-release/archive/release/lyrical/rosidl_typesupport_fastrtps_c/3.9.8-1.tar.gz";
+    name = "3.9.8-1.tar.gz";
+    sha256 = "3433f285aa7c301943be3364cc64b57a29e9520ddf1ddb488d2957a417c54cce";
   };
 
   buildType = "ament_cmake";

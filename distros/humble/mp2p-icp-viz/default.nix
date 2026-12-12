@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cli11, cmake, glfw3, mola-common, mp2p-icp-core, mrpt-gui, mrpt-imgui, mrpt-imgui-vendor, mrpt-opengl, ros-environment }:
 buildRosPackage {
   pname = "ros-humble-mp2p-icp-viz";
-  version = "3.2.1-r1";
+  version = "3.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp_viz/3.2.1-1.tar.gz";
-    name = "3.2.1-1.tar.gz";
-    sha256 = "25649be5d5b64d7162891bd15f0be2ea40bc5884ab2018e4d42fcd466f456f50";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp_viz/3.4.0-1.tar.gz";
+    name = "3.4.0-1.tar.gz";
+    sha256 = "b4d7e8610044eb949b8bb040b2248739c670be74f2a5b22fdc298a1fd6a450c5";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-xml-tools";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_xml_tools/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "caf5fc0688ded3a435e5f6bee43bc343c98405acbdd3ac702805c696b2cf951e";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_xml_tools/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "a612c424bdb1631f273686ba0ac9e16561ca04cfb949f44db658a0738c8663f4";
   };
 
   buildType = "ament_cmake";

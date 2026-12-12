@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, pkg-config, tobas-linux }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-crypt";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_crypt/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "e8a7bbd617df4802ea55293cc0f3914ed4f2a8ae91169c478f80349e39757582";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_crypt/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "ef24bf4ba7ba159d9b74c64209b8d2a794a358f7e4a4d4ad708aad248186a47a";
   };
 
   buildType = "ament_cmake";

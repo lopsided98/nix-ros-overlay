@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-python, ament-cmake-ros-core, builtin-interfaces, eigen, eigen3-cmake-module, geometry-msgs, orocos-kdl, python3Packages, rclcpp, tf2, tf2-ros, tf2-ros-py }:
 buildRosPackage {
   pname = "ros-rolling-tf2-kdl";
-  version = "0.46.5-r1";
+  version = "0.47.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2_kdl/0.46.5-1.tar.gz";
-    name = "0.46.5-1.tar.gz";
-    sha256 = "47cbf54cf7cc248cbbcf66501eb2a8bf720abee0391f38fdcd4c8a3402a861de";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2_kdl/0.47.0-1.tar.gz";
+    name = "0.47.0-1.tar.gz";
+    sha256 = "c3c22bdfbb79436bbae56d899e001c1ff65096e672a2dceb30db321d6485d1bb";
   };
 
   buildType = "ament_cmake";

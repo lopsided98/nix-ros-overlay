@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, etsi-its-cam-ts-coding, etsi-its-cam-ts-msgs, etsi-its-primitives-conversion }:
 buildRosPackage {
   pname = "ros-humble-etsi-its-cam-ts-conversion";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_cam_ts_conversion/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "049230930c1c9545fbaf8993f270265027a95b86b5c6ce3976d7fb35ea842fee";
+    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_cam_ts_conversion/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "efb114ad753c64669ed9f323e9ad1e80fb82e05641045b47caafa96967751f7f";
   };
 
   buildType = "ament_cmake";

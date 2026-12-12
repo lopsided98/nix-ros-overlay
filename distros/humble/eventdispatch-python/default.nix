@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-eventdispatch-python";
-  version = "0.3.0-r1";
+  version = "0.3.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_eventdispatch-release/archive/release/humble/eventdispatch_python/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "abef7451fb4c3dfef3aef5bd04883a6e3000f6623b8669e08fa8648e40ffff1d";
+    url = "https://github.com/ros2-gbp/ros2_eventdispatch-release/archive/release/humble/eventdispatch_python/0.3.2-1.tar.gz";
+    name = "0.3.2-1.tar.gz";
+    sha256 = "2cfd900869cc89760f41501a523a3a3cff07ae1abab46b28376badb0626c82b1";
   };
 
   buildType = "ament_python";

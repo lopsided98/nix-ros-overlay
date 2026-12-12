@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, ffmpeg, libdc1394, libpcap, libusb1, mrpt-comms, mrpt-maps, mrpt-viz, openni2, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-hwdrivers";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_hwdrivers/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "e8c1d4c06ec38e5791614543c3d401bab7be4cef5bdabe82e151e323812f873a";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_hwdrivers/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "0359b147d9090f2be5832e4caa6ccc63f3a9224c20c61804c3afc9499c823e5f";
   };
 
   buildType = "cmake";

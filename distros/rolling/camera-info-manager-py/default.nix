@@ -5,16 +5,16 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-mypy, ament-copyright, ament-flake8, ament-index-python, ament-pep257, ament-xmllint, python3Packages, rclpy, sensor-msgs }:
 buildRosPackage {
   pname = "ros-rolling-camera-info-manager-py";
-  version = "7.0.5-r1";
+  version = "7.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/image_common-release/archive/release/rolling/camera_info_manager_py/7.0.5-1.tar.gz";
-    name = "7.0.5-1.tar.gz";
-    sha256 = "d68cda4914db82403eadb2bd1168e4f969c6bd08fe103493c620d6b2db0dc58d";
+    url = "https://github.com/ros2-gbp/image_common-release/archive/release/rolling/camera_info_manager_py/7.1.0-1.tar.gz";
+    name = "7.1.0-1.tar.gz";
+    sha256 = "feef3af7fabf34d1ea56f6d3b0c9cf26564ab99d0b2eacd40592516d19f004ab";
   };
 
   buildType = "ament_python";
-  checkInputs = [ ament-cmake-mypy ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
+  checkInputs = [ ament-cmake-mypy ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest python3Packages.types-pyyaml ];
   propagatedBuildInputs = [ ament-index-python python3Packages.pyyaml rclpy sensor-msgs ];
 
   meta = {

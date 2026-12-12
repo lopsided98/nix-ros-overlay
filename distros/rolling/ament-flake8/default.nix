@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-lint, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-ament-flake8";
-  version = "0.21.4-r1";
+  version = "0.22.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_flake8/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "1f38350b5b01fdf7462d071e1fa7aa97eb02e424290ef86935a779ca89e7e63b";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_flake8/0.22.0-1.tar.gz";
+    name = "0.22.0-1.tar.gz";
+    sha256 = "a7b6d1e7f2b0b3ed23a311b769930e38c4ca78751e522c7614ab69f35f8e0e58";
   };
 
   buildType = "ament_python";

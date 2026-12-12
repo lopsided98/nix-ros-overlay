@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-hwdrivers, mrpt-obs }:
 buildRosPackage {
   pname = "ros-lyrical-mola-input-video";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_input_video/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "3f4adbed0cc81b607a324dee96f1259a0373abf60c0ae6a7b9b44de9340fb233";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_input_video/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "57fd917e8a2df256b2c9b5e62c6dfacc7cac87eb042c50b28e47acb18ee0ea87";
   };
 
   buildType = "cmake";

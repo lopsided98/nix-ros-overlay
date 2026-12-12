@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-rosbridge-test-msgs";
-  version = "4.2.1-r1";
+  version = "4.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/rolling/rosbridge_test_msgs/4.2.1-1.tar.gz";
-    name = "4.2.1-1.tar.gz";
-    sha256 = "6edd646037761dc973f137313ad61eafe87b670791a223b726f3c92cce65e881";
+    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/rolling/rosbridge_test_msgs/4.3.0-1.tar.gz";
+    name = "4.3.0-1.tar.gz";
+    sha256 = "0b6f0b637b21dcbe7397e4d796945ad3949e9318f2956e3110aa3469dd3ed055";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-camera-ros-interface";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_camera_ros_interface/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "c32b2ff8b46fef1d6c2f32dd8782cfd3e8aba753f420b3e462486608963ba57b";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_camera_ros_interface/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "cdd2f41ae298a83131377ae4d45960c479caf052e9e8ec6c9a3c7ca07a0fd5d5";
   };
 
   buildType = "ament_cmake";

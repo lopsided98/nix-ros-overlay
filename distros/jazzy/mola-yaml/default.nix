@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-containers, mrpt-system }:
 buildRosPackage {
   pname = "ros-jazzy-mola-yaml";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_yaml/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "80ccca588613c761516ace9a274809591e75b0c3b528af0bb59252bd5fbe2a83";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_yaml/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "13d44c58c275c080b8af8dfc01ecbeab3790d6207d2abee6a3e6094cce18ac19";
   };
 
   buildType = "cmake";

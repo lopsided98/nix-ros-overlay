@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-lint-auto, ament-lint-common, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, rosidl-runtime-py, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-wuji-msgs";
-  version = "2026.10.26-r1";
+  version = "2026.12.7-r1";
 
   src = fetchurl {
-    url = "https://github.com/wuji-technology/wuji-ros2-release/archive/release/lyrical/wuji_msgs/2026.10.26-1.tar.gz";
-    name = "2026.10.26-1.tar.gz";
-    sha256 = "e2912ba5813fdebba65546b3970344f9b156d7de09f0d64577e07a97636922ea";
+    url = "https://github.com/wuji-technology/wuji-ros2-release/archive/release/lyrical/wuji_msgs/2026.12.7-1.tar.gz";
+    name = "2026.12.7-1.tar.gz";
+    sha256 = "85f0c70acc06547b32665cebcd9e6c0a1827552dd4e25e4fb71c48f8ba6b376b";
   };
 
   buildType = "ament_cmake";

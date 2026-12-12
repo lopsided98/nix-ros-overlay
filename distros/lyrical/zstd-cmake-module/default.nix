@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, zstd }:
 buildRosPackage {
   pname = "ros-lyrical-zstd-cmake-module";
-  version = "0.33.4-r1";
+  version = "0.33.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/zstd_cmake_module/0.33.4-1.tar.gz";
-    name = "0.33.4-1.tar.gz";
-    sha256 = "5972d67c2c2091db79e18f77a87331d6fe3311e344121d0bcb16923e298ddd07";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/zstd_cmake_module/0.33.5-1.tar.gz";
+    name = "0.33.5-1.tar.gz";
+    sha256 = "45b8b94391fe6927d71e0a5fadb55fbb6553f4485d7c09eeb25f04c9a5b15134";
   };
 
   buildType = "ament_cmake";

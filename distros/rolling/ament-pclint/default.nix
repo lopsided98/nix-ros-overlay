@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-ament-pclint";
-  version = "0.21.4-r1";
+  version = "0.22.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_pclint/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "aba67b6a9a6caade95e11e26bd85d81efba8ef2a3b0740d7987b35ab4220becc";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_pclint/0.22.0-1.tar.gz";
+    name = "0.22.0-1.tar.gz";
+    sha256 = "9ffc8ec3926529470fc59e77e7b65c9c3c1a23ba294c6cadf807619b6b463a95";
   };
 
   buildType = "ament_python";

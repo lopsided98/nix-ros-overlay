@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, std-srvs, tobas-drone-msgs-adapter, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-rotor-controller";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rotor_controller/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "bada1f5452ee592bff3b48e0b0562995f1fee662eb5a582355f6b7e98acaa87d";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rotor_controller/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "026869466c1314bca3994ed8974a329bdc3c41ca583d3c52d409543e51bda2b6";
   };
 
   buildType = "ament_cmake";

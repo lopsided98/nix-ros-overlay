@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, builtin-interfaces, geometry-msgs, nav-msgs, rclcpp, rclcpp-action, rclcpp-lifecycle, sensor-msgs, tf2-geometry-msgs, tf2-ros, visualization-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-imu-filter-madgwick";
-  version = "2.2.5-r1";
+  version = "2.2.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/lyrical/imu_filter_madgwick/2.2.5-1.tar.gz";
-    name = "2.2.5-1.tar.gz";
-    sha256 = "76084e4ffe399135f31d44911b315b5895c33d206d3a236dd126e2dd5ec5f502";
+    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/lyrical/imu_filter_madgwick/2.2.6-1.tar.gz";
+    name = "2.2.6-1.tar.gz";
+    sha256 = "4d05bf5ee68f5bdd7f322db6adfda065588f2f36496518e62b359e6e3e8e415c";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, geometry-msgs, mrpt-kinematics, mrpt-libros-bridge, mrpt-nav, mrpt-nav-interfaces, nav-msgs, rclcpp, rclcpp-components, sensor-msgs, std-msgs, stereo-msgs, tf2, tf2-geometry-msgs, tf2-ros, visualization-msgs }:
 buildRosPackage {
   pname = "ros-humble-mrpt-reactivenav2d";
-  version = "2.9.0-r1";
+  version = "2.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/humble/mrpt_reactivenav2d/2.9.0-1.tar.gz";
-    name = "2.9.0-1.tar.gz";
-    sha256 = "5663c6816a07248c65fe24bbfe339eb6ca982567290185ffcfa3fecdff4829a5";
+    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/humble/mrpt_reactivenav2d/2.10.0-1.tar.gz";
+    name = "2.10.0-1.tar.gz";
+    sha256 = "15656fca7ea434bfbd37cc7426298b9e851674bc833b5ea239fe6bdca39d3c6a";
   };
 
   buildType = "ament_cmake";

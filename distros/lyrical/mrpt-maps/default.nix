@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, lz4, mrpt-graphs, mrpt-obs, octomap, python3, python3Packages, zstd }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-maps";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_maps/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "333d6eb9cc69b82acfc7e1a0b2a27cb67c7ecefa72573b4fbca97eaea28c2d5a";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_maps/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "a8a22c09b82bb7eb97ffbc980649707fbea10201165b408581f8d2948e63e1e6";
   };
 
   buildType = "cmake";

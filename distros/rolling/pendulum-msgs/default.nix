@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-pendulum-msgs";
-  version = "0.38.1-r1";
+  version = "0.38.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/pendulum_msgs/0.38.1-1.tar.gz";
-    name = "0.38.1-1.tar.gz";
-    sha256 = "7765ee981bc06005f0c24fc5b02204b42a95516be7fa900f4b02dfc6510fe972";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/pendulum_msgs/0.38.2-1.tar.gz";
+    name = "0.38.2-1.tar.gz";
+    sha256 = "9215cd7632b52bb08229b225ff28bc80784c74a2c1970ae901dbde385c688f9f";
   };
 
   buildType = "ament_cmake";

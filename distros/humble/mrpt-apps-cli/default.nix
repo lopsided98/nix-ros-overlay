@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-libapps-cli }:
 buildRosPackage {
   pname = "ros-humble-mrpt-apps-cli";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_apps_cli/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "46204ef800fa2ae308172d438f4a60b40b04d52f36607144184b301864212533";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_apps_cli/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "05de966f3dfd4be66a7ba64255b1833bc859ae93cea618d2e2f2dbeef9fbfe6d";
   };
 
   buildType = "cmake";

@@ -2,20 +2,21 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, gps-msgs, nav-msgs, rclcpp, rclcpp-components, rclpy, sensor-msgs, std-msgs }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, ament-lint-auto, ament-lint-common, class-loader, geographiclib, gps-msgs, launch, launch-ros, launch-testing, launch-testing-ament-cmake, nav-msgs, rclcpp, rclcpp-components, rclpy, rosbag2-py, rosbag2-storage-default-plugins, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-gps-tools";
-  version = "3.1.1-r1";
+  version = "4.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/gps_umd-release/archive/release/humble/gps_tools/3.1.1-1.tar.gz";
-    name = "3.1.1-1.tar.gz";
-    sha256 = "3f77d8fbacb45b95778ab7bfbc5b458bf05d3ce29cc4403c615625924c26755f";
+    url = "https://github.com/ros2-gbp/gps_umd-release/archive/release/humble/gps_tools/4.1.0-1.tar.gz";
+    name = "4.1.0-1.tar.gz";
+    sha256 = "f22a846cbb3a028476f8dbe36e6282a4b38949753956fe5f874bb8c703d18334";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
-  propagatedBuildInputs = [ gps-msgs nav-msgs rclcpp rclcpp-components rclpy sensor-msgs std-msgs ];
+  checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common class-loader launch-testing launch-testing-ament-cmake std-msgs ];
+  propagatedBuildInputs = [ geographiclib gps-msgs launch launch-ros nav-msgs rclcpp rclcpp-components rclpy rosbag2-py rosbag2-storage-default-plugins sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
 
   meta = {

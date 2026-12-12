@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, graphviz, python3Packages, rclpy, tf2-msgs, tf2-py, tf2-ros-py }:
 buildRosPackage {
   pname = "ros-rolling-tf2-tools";
-  version = "0.46.5-r1";
+  version = "0.47.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2_tools/0.46.5-1.tar.gz";
-    name = "0.46.5-1.tar.gz";
-    sha256 = "c0b4062e2e1f5f14b10be3f891832b42342220642ccc9e48d08d3cd29b9ea361";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2_tools/0.47.0-1.tar.gz";
+    name = "0.47.0-1.tar.gz";
+    sha256 = "89838163f368f9253e51e56a67bc107a1f101595d3c9ddb9392235e4f3f7f529";
   };
 
   buildType = "ament_python";

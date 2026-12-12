@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-catch2, ament-cmake-uncrustify, backward-ros, eigen, nlohmann_json, proj, rclcpp, rmf-building-map-msgs, rmf-fleet-msgs, rmf-reservation-msgs, rmf-site-map-msgs, rmf-traffic, rmf-traffic-msgs, rmf-utils, util-linux, yaml-cpp, zlib }:
 buildRosPackage {
   pname = "ros-rolling-rmf-traffic-ros2";
-  version = "2.15.0-r1";
+  version = "2.15.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmf_ros2-release/archive/release/rolling/rmf_traffic_ros2/2.15.0-1.tar.gz";
-    name = "2.15.0-1.tar.gz";
-    sha256 = "cfc697f14ce89b6e36794f67021f2e1241a0f509ee6a3a1071c5b298359098dd";
+    url = "https://github.com/ros2-gbp/rmf_ros2-release/archive/release/rolling/rmf_traffic_ros2/2.15.1-1.tar.gz";
+    name = "2.15.1-1.tar.gz";
+    sha256 = "b6c8336156db6a928672679ccbc4f778d7d45754261f44f4056b5f80503d1400";
   };
 
   buildType = "ament_cmake";

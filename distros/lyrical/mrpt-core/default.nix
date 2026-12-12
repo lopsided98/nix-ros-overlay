@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-core";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_core/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "96fb43284b0918857666c03606e0f2e7af42a3aa5d84965bbf5bfdf8c82f556d";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_core/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "f8c840d1b81b24e0a4b4b192f08ac1aafb0d3d04bee2446ac8892ca4050ffa94";
   };
 
   buildType = "cmake";

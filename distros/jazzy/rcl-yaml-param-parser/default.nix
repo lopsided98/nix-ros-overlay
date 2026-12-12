@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, libyaml, libyaml-vendor, mimick-vendor, osrf-testing-tools-cpp, performance-test-fixture, rcutils, rmw }:
 buildRosPackage {
   pname = "ros-jazzy-rcl-yaml-param-parser";
-  version = "9.2.11-r1";
+  version = "9.2.12-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcl-release/archive/release/jazzy/rcl_yaml_param_parser/9.2.11-1.tar.gz";
-    name = "9.2.11-1.tar.gz";
-    sha256 = "c3e58ca1a56d512419240eabf23a9dadbd8d54a9b051a289c1551603e03b8d58";
+    url = "https://github.com/ros2-gbp/rcl-release/archive/release/jazzy/rcl_yaml_param_parser/9.2.12-1.tar.gz";
+    name = "9.2.12-1.tar.gz";
+    sha256 = "80ab2d1c71441ed24b01abb2b9e07b5f2474b3be525e5a976be3de93083e56e0";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-command-msgs-adapter, tobas-drone-core, tobas-eigen-conversions, tobas-gazebo-common, tobas-gazebo-msgs, tobas-gazebo-tools, tobas-gui-common, tobas-kdl-parser, tobas-msgs-adapter, tobas-property-client, tobas-qt-tools, tobas-ros2-tools, tobas-rqt-bridge, tobas-uadf }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-simulation-gui";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_simulation_gui/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "4656a2e8dac7b6c8b616aceece111a9fcb96313779007ba65a95071937be22d7";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_simulation_gui/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "ae0d4f8c36b15de9b9f758d93de43f525e21a2f7ebcfd9b2f1add5c24aad5b11";
   };
 
   buildType = "ament_cmake";

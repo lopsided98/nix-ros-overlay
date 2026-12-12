@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-ros, ament-index-cpp, ament-index-python, ament-lint-auto, ament-lint-common, curl, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-resource-retriever";
-  version = "3.9.3-r3";
+  version = "3.9.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/resource_retriever-release/archive/release/lyrical/resource_retriever/3.9.3-3.tar.gz";
-    name = "3.9.3-3.tar.gz";
-    sha256 = "f2466e9ce4e45e39e3b2c63ae0e392e9d15d06ca7cf766be095f053eb8f1426c";
+    url = "https://github.com/ros2-gbp/resource_retriever-release/archive/release/lyrical/resource_retriever/3.9.4-1.tar.gz";
+    name = "3.9.4-1.tar.gz";
+    sha256 = "4c654b1a9b85f76c050284f2c471b88ebe892901402f64c52c385bdd9096280f";
   };
 
   buildType = "ament_cmake";

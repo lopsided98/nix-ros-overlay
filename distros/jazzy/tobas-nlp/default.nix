@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-quadprog }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-nlp";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_nlp/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "f1594829b3215e63fb1e80a6ce80004de844880cc88b2c65e7e04d0d38e49bf8";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_nlp/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "45a43a0b6d866d6cd97a18fcd8a992b5baede88daf843ed60e55ea96ad41d759";
   };
 
   buildType = "ament_cmake";

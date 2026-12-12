@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-io, mrpt-poses, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-graphs";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_graphs/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "6b9b79e9cd24489cf12c328abc992da2ef14029154ddbf9807bb7fdbd172876e";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_graphs/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "386507c2da94d743b867e98c09f4ca156dc8ff20f8548b781ffc6b8173d74f78";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-containers, mrpt-system }:
 buildRosPackage {
   pname = "ros-humble-mola-yaml";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_yaml/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "4f7a9cf3ad0e6e922c28f20137521b74b8fe49bafa36693e7e25a0c8f12d3b89";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_yaml/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "12265ea3566a611606940f2639ac914e69d27a2425cac35b7470a40694c75a53";
   };
 
   buildType = "cmake";

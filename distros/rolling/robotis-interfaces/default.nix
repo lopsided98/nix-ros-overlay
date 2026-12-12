@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs, visualization-msgs }:
 buildRosPackage {
   pname = "ros-rolling-robotis-interfaces";
-  version = "1.3.0-r1";
+  version = "1.3.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robotis_interfaces-release/archive/release/rolling/robotis_interfaces/1.3.0-1.tar.gz";
-    name = "1.3.0-1.tar.gz";
-    sha256 = "9bc03594f5355490a07b0c24c11371dcd1c19aee0dcdd6b09225934e7ce3f421";
+    url = "https://github.com/ros2-gbp/robotis_interfaces-release/archive/release/rolling/robotis_interfaces/1.3.2-1.tar.gz";
+    name = "1.3.2-1.tar.gz";
+    sha256 = "c4c2abb494deae3da6fec6c91b84548ea11f974ed8e4931027132190bee4c0de";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-lint-auto, ament-lint-common }:
 buildRosPackage {
   pname = "ros-lyrical-keyboard-handler";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/keyboard_handler-release/archive/release/lyrical/keyboard_handler/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "24286e0ff21420d2e3f14245fbc821a773ae30986360ab9e6b7b80345f335085";
+    url = "https://github.com/ros2-gbp/keyboard_handler-release/archive/release/lyrical/keyboard_handler/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "6878705d41a52d8e6e273971e3d8b17d2e8b3d02dead39415b400d3e5124e599";
   };
 
   buildType = "ament_cmake";

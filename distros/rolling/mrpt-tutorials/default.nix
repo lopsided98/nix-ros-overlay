@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, cmake, mvsim, teleop-twist-keyboard }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-tutorials";
-  version = "2.9.0-r1";
+  version = "2.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/rolling/mrpt_tutorials/2.9.0-1.tar.gz";
-    name = "2.9.0-1.tar.gz";
-    sha256 = "d91dee5901a874fb2d7659812cbc65276abd92bfeb9b87a5a29571a890836a2a";
+    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/rolling/mrpt_tutorials/2.10.0-1.tar.gz";
+    name = "2.10.0-1.tar.gz";
+    sha256 = "d7205e934a5f86cf709b0ff0e3e1329c799f5a269db80e43a472bd450c5d382b";
   };
 
   buildType = "ament_cmake";
