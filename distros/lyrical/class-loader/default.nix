@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, console-bridge, console-bridge-vendor, rcpputils }:
 buildRosPackage {
   pname = "ros-lyrical-class-loader";
-  version = "2.9.4-r3";
+  version = "2.9.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/class_loader-release/archive/release/lyrical/class_loader/2.9.4-3.tar.gz";
-    name = "2.9.4-3.tar.gz";
-    sha256 = "d4a374e45f31ef520fd308385e103e6a499ceeafc058ae865fc57099f444333b";
+    url = "https://github.com/ros2-gbp/class_loader-release/archive/release/lyrical/class_loader/2.9.5-1.tar.gz";
+    name = "2.9.5-1.tar.gz";
+    sha256 = "1d73081fb75056663bb8f2c5938e4aa6c2098aca438258715f8f927fc1ee7f9d";
   };
 
   buildType = "ament_cmake";

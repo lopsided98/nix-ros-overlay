@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-dsp, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-debug-tools";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_debug_tools/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "013defa57b7af379e75f3bf9cc78f5ffdaf3311fbf82fd7fa0c0f2faf3e75268";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_debug_tools/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "195522c1b8eff4120382fd9cace271764cbf1fed317991bf8bad0897a896ae72";
   };
 
   buildType = "ament_cmake";

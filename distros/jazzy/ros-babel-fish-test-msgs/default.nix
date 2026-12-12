@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-ros-babel-fish-test-msgs";
-  version = "2.26.40-r1";
+  version = "2.26.110-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros_babel_fish-release/archive/release/jazzy/ros_babel_fish_test_msgs/2.26.40-1.tar.gz";
-    name = "2.26.40-1.tar.gz";
-    sha256 = "a34505cc407cfadabb99609c1005ebaed011d3f26ddaab150dd24b4390163ca2";
+    url = "https://github.com/ros2-gbp/ros_babel_fish-release/archive/release/jazzy/ros_babel_fish_test_msgs/2.26.110-1.tar.gz";
+    name = "2.26.110-1.tar.gz";
+    sha256 = "e3302f2c1e0c3e488298a7dfa92f5388a6a0354710fae107cef230dc0934b3bd";
   };
 
   buildType = "ament_cmake";

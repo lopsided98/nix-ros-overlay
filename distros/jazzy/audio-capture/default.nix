@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, diagnostic-updater, gst_all_1, launch-xml, pkg-config, rclcpp, rclcpp-components }:
 buildRosPackage {
   pname = "ros-jazzy-audio-capture";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/jazzy/audio_capture/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "839553a243070f35c24dee48a7481eb88bb6fa1264e4956e7e8c65f24d0ac796";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/jazzy/audio_capture/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "b4ef3c5eca7d1c6c43e7c6fbdf8839b796fb7b7fb104688703c061b0568d4096";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, rmf-dispenser-msgs, rmf-fleet-msgs, rmf-lift-msgs, rmf-task-msgs }:
 buildRosPackage {
   pname = "ros-rolling-rmf-demos-tasks";
-  version = "2.11.0-r1";
+  version = "2.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_tasks/2.11.0-1.tar.gz";
-    name = "2.11.0-1.tar.gz";
-    sha256 = "19b23b102742c14242ac9a0fe2758d0b4dbd8a64911abba02f7b633be313818c";
+    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_tasks/2.11.1-1.tar.gz";
+    name = "2.11.1-1.tar.gz";
+    sha256 = "4eacb67067dd06928126c5fd2c72874a322e6bbd763136939fea4627d73b5c7f";
   };
 
   buildType = "ament_python";

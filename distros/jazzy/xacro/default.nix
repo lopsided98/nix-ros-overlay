@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-python, ament-index-python, ament-lint-auto, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-xacro";
-  version = "2.1.1-r1";
+  version = "2.2.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/xacro-release/archive/release/jazzy/xacro/2.1.1-1.tar.gz";
-    name = "2.1.1-1.tar.gz";
-    sha256 = "0e58c450bf4d629c2ca95cfe46c5528a5f4d96af95de26f21124f82cd4307fd8";
+    url = "https://github.com/ros2-gbp/xacro-release/archive/release/jazzy/xacro/2.2.0-1.tar.gz";
+    name = "2.2.0-1.tar.gz";
+    sha256 = "8dc41bd936d8b11698aa7436c6ee2c2939ec380f73798111154d8238f2dc6570";
   };
 
   buildType = "ament_cmake";

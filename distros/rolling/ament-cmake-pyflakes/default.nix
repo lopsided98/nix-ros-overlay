@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-pyflakes }:
 buildRosPackage {
   pname = "ros-rolling-ament-cmake-pyflakes";
-  version = "0.21.4-r1";
+  version = "0.22.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_pyflakes/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "cf052c2e5c638e31ec9c678feaf089332d42dd935d2b9ed47867710d6bd45d61";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_pyflakes/0.22.0-1.tar.gz";
+    name = "0.22.0-1.tar.gz";
+    sha256 = "64ec7e2d2270442310b34377338346dc9b92831450986ba384cc2b9a5de5968a";
   };
 
   buildType = "ament_cmake";

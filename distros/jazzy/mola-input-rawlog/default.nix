@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-obs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-input-rawlog";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_input_rawlog/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "f50655d0627be8168cb24f7d7a62469fff02d378725b2804a39f91e65cb24453";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_input_rawlog/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "0c2b6dc0c82543b5364f476ed9457637dffb5dc17a091838cafe87986f68206c";
   };
 
   buildType = "cmake";

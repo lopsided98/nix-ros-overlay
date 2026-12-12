@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-data";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_data/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "678b862f3bd93c8c644381a94f1c02e25c88d032b025dd16f9cf8821367dbd36";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_data/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "ad9851845a0f080c37a4f537f79067a3163c1ac9578b539325b29415b19fed5f";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, nav-msgs, rclcpp }:
 buildRosPackage {
   pname = "ros-rolling-dummy-map-server";
-  version = "0.38.1-r1";
+  version = "0.38.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/dummy_map_server/0.38.1-1.tar.gz";
-    name = "0.38.1-1.tar.gz";
-    sha256 = "2508da8541aa713aaa0eacf80e85623bf4f5498d943dd27ee6d1d54182bc3d32";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/dummy_map_server/0.38.2-1.tar.gz";
+    name = "0.38.2-1.tar.gz";
+    sha256 = "fe2eb8207c986fdebc8e77d758484b5cbe093f797ee280e0d285439e6d487d3c";
   };
 
   buildType = "ament_cmake";

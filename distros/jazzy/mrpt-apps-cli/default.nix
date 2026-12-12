@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-libapps-cli }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-apps-cli";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_apps_cli/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "40bcf390b818ee46c8b8aa98b70c226891f9078cdf1eaf87b7c05ee3d0c1e607";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_apps_cli/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "af905db2435fd9d46c7c82d611340511a069927a98adb5d6dbc00db2a1d3603d";
   };
 
   buildType = "cmake";

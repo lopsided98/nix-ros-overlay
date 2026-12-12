@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-humble-etsi-its-cam-ts-coding";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_cam_ts_coding/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "c0fa3efab33b736665f7f8a32e9438134aa44103f6b3e6554392b68536955273";
+    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_cam_ts_coding/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "b527c1781957b58fa3c73bcae77cb054ff3e4fece2020dfe88331e27a1a3068a";
   };
 
   buildType = "ament_cmake";

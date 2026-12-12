@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, angles, backward-ros, control-msgs, control-toolbox, controller-interface, controller-manager, generate-parameter-library, hardware-interface, hardware-interface-testing, pluginlib, rclcpp, rclcpp-action, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, ros2-control-test-assets, rsl, tl-expected-nixpkgs, trajectory-msgs, urdf }:
 buildRosPackage {
   pname = "ros-rolling-joint-trajectory-controller";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/joint_trajectory_controller/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "802869f97f20c17c119b9834a8d93b03b189110b4a508ad23e4a7a491762742f";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/joint_trajectory_controller/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "0a57795ddc6619bff06576fbd19981871cc1c0790aa8371e51537f82d0156f5d";
   };
 
   buildType = "ament_cmake";

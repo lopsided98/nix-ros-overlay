@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, example-interfaces, python3Packages, rclpy }:
 buildRosPackage {
   pname = "ros-rolling-action-tutorials-py";
-  version = "0.38.1-r1";
+  version = "0.38.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/action_tutorials_py/0.38.1-1.tar.gz";
-    name = "0.38.1-1.tar.gz";
-    sha256 = "17de26ccc930c5b7083760a43491e4144af359d09a5504acc0b0d7d3c96e65e7";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/action_tutorials_py/0.38.2-1.tar.gz";
+    name = "0.38.2-1.tar.gz";
+    sha256 = "13fa77f5ca9d74cfa87e70fa4abe7d88200ab91ab4f297995d13053a74a95f01";
   };
 
   buildType = "ament_python";

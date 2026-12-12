@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-python, audio-common-msgs, cv-bridge, ffmpeg, jsk-ros1-ros2-compat, jsk-topic-tools, libjpeg, libwebp, python3Packages, ros-environment, sensor-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-jsk-rosbag-tools";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/jsk_rosbag_tools/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "5ae35c5fed5d7d89fb659a9e515336e1bc0f2aef0cef861b3963369e88a4ab9a";
+    url = "https://github.com/tork-a/jsk_common-release/archive/release/jazzy/jsk_rosbag_tools/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "df50be11014734364fccb0d3655e5774bfa40e707c4cba4b6559d2eac191568c";
   };
 
   buildType = "ament_cmake";

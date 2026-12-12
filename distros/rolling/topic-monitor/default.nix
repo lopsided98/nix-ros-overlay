@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, example-interfaces, launch, launch-ros, python3Packages, rclpy, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-topic-monitor";
-  version = "0.38.1-r1";
+  version = "0.38.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/topic_monitor/0.38.1-1.tar.gz";
-    name = "0.38.1-1.tar.gz";
-    sha256 = "5142ce74f295b9505e1122ba68a2329862b5fa597e430b56e53d19748cd92f1b";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/topic_monitor/0.38.2-1.tar.gz";
+    name = "0.38.2-1.tar.gz";
+    sha256 = "4735f58fdcef9d51c1eec337db07d4edca9b39c2f1a7b337dab6274e7cc0c05e";
   };
 
   buildType = "ament_python";

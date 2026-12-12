@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-imu-preintegration, mola-kernel, mola-yaml, mrpt-obs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-state-estimation-simple";
-  version = "3.4.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/jazzy/mola_state_estimation_simple/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "d8bb9686845eab40f473055de16ab09e1597bf4477bbacaea8141eac2271419b";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/jazzy/mola_state_estimation_simple/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "b00804725489fc88d58a4c463fc04a5d49b9eb5c90f6d42888340fd75f0483a7";
   };
 
   buildType = "cmake";

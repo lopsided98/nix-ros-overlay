@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-rbq-msgs";
-  version = "1.20.0-r1";
+  version = "1.2612.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rbq_ros2-release/archive/release/humble/rbq_msgs/1.20.0-1.tar.gz";
-    name = "1.20.0-1.tar.gz";
-    sha256 = "f97136fcfc1828a3ced3118f269be9a9c334a62b9fb3723b5e0ae310168fa6b8";
+    url = "https://github.com/ros2-gbp/rbq_ros2-release/archive/release/humble/rbq_msgs/1.2612.0-1.tar.gz";
+    name = "1.2612.0-1.tar.gz";
+    sha256 = "bfb0ae5dcded67224f63873e3a9d0de099081d0bee49747fdcc2077d2cf60b54";
   };
 
   buildType = "ament_cmake";

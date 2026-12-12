@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-poses, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-tfest";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_tfest/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "519ace873c0ca615447c4054e43370ecbc74c70cf40cb68c834cb97e9b98d800";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_tfest/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "e0057736f5008e265e3785e766672d44a2f4188332e7c65ad593c447ac53385d";
   };
 
   buildType = "cmake";

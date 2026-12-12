@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mola-pose-list, mola-test-datasets, mp2p-icp, mrpt-maps, mrpt-obs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-relocalization";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_relocalization/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "e01d5c474c19f96d42d5b5b5416298e3dd30383a782b7f6829b9ccd14526c411";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_relocalization/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "10bfdff4afba18e2f3de316b346227c66c52a12452209d5566cd32013562d08e";
   };
 
   buildType = "cmake";

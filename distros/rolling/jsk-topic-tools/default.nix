@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-clang-format, ament-cmake-pytest, ament-cmake-python, boost, geometry-msgs, jsk-ros1-ros2-compat, launch-ros, launch-testing, launch-testing-ament-cmake, lifecycle-msgs, python3Packages, rclcpp, rclcpp-components, rclcpp-lifecycle, rclpy, ros-environment, sensor-msgs, std-msgs, tf2-eigen, tf2-msgs }:
 buildRosPackage {
   pname = "ros-rolling-jsk-topic-tools";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jsk_common-release/archive/release/rolling/jsk_topic_tools/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "2b8f09566a0224004416535bf55d06250eb46ca5932f339c0abcb028c20cc2f1";
+    url = "https://github.com/ros2-gbp/jsk_common-release/archive/release/rolling/jsk_topic_tools/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "e613388b5f151e43dd6ebf9c6cd815750778daae63ae619b13cfadd2856a9821";
   };
 
   buildType = "ament_cmake";

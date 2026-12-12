@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-poses }:
 buildRosPackage {
   pname = "ros-humble-mola-traj-tools";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_traj_tools/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "5f59fd048a8f430da12786c4a98a36d26a0bd0b9cbe8d75bceafb1408c9281f5";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_traj_tools/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "4515ff206f86db9dc76a3382c5ae774b6de624bf783c1f2febbd73582d62ca6c";
   };
 
   buildType = "cmake";

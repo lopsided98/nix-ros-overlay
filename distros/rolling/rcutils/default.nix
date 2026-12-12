@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, launch, launch-testing, launch-testing-ament-cmake, mimick-vendor, osrf-testing-tools-cpp, performance-test-fixture }:
 buildRosPackage {
   pname = "ros-rolling-rcutils";
-  version = "7.2.3-r1";
+  version = "7.2.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcutils-release/archive/release/rolling/rcutils/7.2.3-1.tar.gz";
-    name = "7.2.3-1.tar.gz";
-    sha256 = "5b3647f48fb7acd4a5b4a4d621cfe2f3c6282722cbe355aac322f16407c50e56";
+    url = "https://github.com/ros2-gbp/rcutils-release/archive/release/rolling/rcutils/7.2.4-1.tar.gz";
+    name = "7.2.4-1.tar.gz";
+    sha256 = "c49428751fde9b89c8882683d21c5d0280a7a47f80fa1ca1615bb82bc2e3f78a";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, example-interfaces, launch, launch-testing, launch-testing-ament-cmake, launch-testing-ros, opencv, rclcpp, rmw-implementation-cmake, sensor-msgs }:
 buildRosPackage {
   pname = "ros-rolling-intra-process-demo";
-  version = "0.38.1-r1";
+  version = "0.38.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/intra_process_demo/0.38.1-1.tar.gz";
-    name = "0.38.1-1.tar.gz";
-    sha256 = "58ad1283ec866fba5c9f4ef104dbd14413d479325dcaac14eccc376d482a58db";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/intra_process_demo/0.38.2-1.tar.gz";
+    name = "0.38.2-1.tar.gz";
+    sha256 = "58a05a9d419f88ce2a4464c28324195cae6b4865f22443237ba849d909776959";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, mrpt-msgs, nav-msgs, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-mola-msgs";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_msgs/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "1c257513732d623bd4d955f5f6da3db6e575635da2fec8f03e70e35f9d290d71";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_msgs/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "b2ff0583215152a676c05524ebdf97f38bcdc168176856923707d5f93153bdf2";
   };
 
   buildType = "ament_cmake";

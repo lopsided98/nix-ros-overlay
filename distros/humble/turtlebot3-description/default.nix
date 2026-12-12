@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, urdf, xacro }:
 buildRosPackage {
   pname = "ros-humble-turtlebot3-description";
-  version = "2.3.7-r1";
+  version = "2.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_description/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "4f06992eb77a255e0e13723ad0f129eaa7a4ecab19e76fcde4c1b91a652cb8bc";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_description/2.4.0-1.tar.gz";
+    name = "2.4.0-1.tar.gz";
+    sha256 = "b7da4bd124a6dcc2ef76f7ac39fbf720b9c4a86d9af54d5738cbe6b685718c83";
   };
 
   buildType = "ament_cmake";

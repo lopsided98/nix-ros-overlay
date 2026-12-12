@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, gst_all_1, launch-xml, pkg-config, rclcpp, rclcpp-components }:
 buildRosPackage {
   pname = "ros-rolling-audio-play";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/audio_play/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "9bbb82d2ae9ae14ac399a09537775c34210ba4f18d32e94fe257adb48970dc2b";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/audio_play/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "8c1c84d541de7f28e57c92ff533a1e457ce7f2d7782acb64a14db4312ea2f70d";
   };
 
   buildType = "ament_cmake";

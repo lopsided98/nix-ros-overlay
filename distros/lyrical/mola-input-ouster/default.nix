@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, curl, eigen, flatbuffers, libpng, libtins, libzip, mola-kernel, mola-yaml, mrpt-maps, mrpt-obs, openssl, zstd }:
 buildRosPackage {
   pname = "ros-lyrical-mola-input-ouster";
-  version = "0.2.0-r1";
+  version = "0.2.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_input_ouster-release/archive/release/lyrical/mola_input_ouster/0.2.0-1.tar.gz";
-    name = "0.2.0-1.tar.gz";
-    sha256 = "6959cf9098a7a41eede013470094f438b201db0cd54234fce632d218fc504fdc";
+    url = "https://github.com/ros2-gbp/mola_input_ouster-release/archive/release/lyrical/mola_input_ouster/0.2.1-1.tar.gz";
+    name = "0.2.1-1.tar.gz";
+    sha256 = "a71deac06c9184225096a320d319ee34744a2a999bf19f06795e38b5d2a7df7f";
   };
 
   buildType = "cmake";

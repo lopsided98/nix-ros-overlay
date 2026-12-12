@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-common, cli11, cmake, eigen, mola-common, mola-test-datasets, mp2p-icp, mrpt-maps, mrpt-viz, nanoflann-vendor, onetbb, python3, python3Packages, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-mola-metric-maps";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_metric_maps/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "67df2c76bcda21cd37273d0f81fc1c1a4b5890d202fd453246acf00170b0fc77";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_metric_maps/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "60686f54c3e12b5121df6f9a5bf368715f82aeae819031caa192632f462ad724";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cli11, cmake, mrpt-hwdrivers, mrpt-slam, mrpt-topography }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-libapps-cli";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_libapps_cli/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "c67c96c1b2028f2370ee0a2988da93bcb6b68b7aec926e03e5a63f11c8e7ecb1";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_libapps_cli/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "55f9185a9e1c221bda9abb0da06391fe0baf55e56fc187369a1c0c71dea8dd1b";
   };
 
   buildType = "cmake";

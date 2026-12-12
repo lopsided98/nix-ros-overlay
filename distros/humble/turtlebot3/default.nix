@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, turtlebot3-bringup, turtlebot3-cartographer, turtlebot3-description, turtlebot3-example, turtlebot3-navigation2, turtlebot3-node, turtlebot3-teleop }:
 buildRosPackage {
   pname = "ros-humble-turtlebot3";
-  version = "2.3.7-r1";
+  version = "2.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "642ebdc7cda74cbfa43f1dd08f64b5334362b58e7a93e3f3eae0ad487c28d4de";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3/2.4.0-1.tar.gz";
+    name = "2.4.0-1.tar.gz";
+    sha256 = "7571db18e547c058e0012aa2a7c335083bd018844ace9c1b35c94ba7ede42ebf";
   };
 
   buildType = "ament_cmake";

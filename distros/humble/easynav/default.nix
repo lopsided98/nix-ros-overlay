@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, easynav-common, easynav-controller, easynav-core, easynav-interfaces, easynav-localizer, easynav-maps-manager, easynav-planner, easynav-recovery, easynav-sensors, easynav-support-py, easynav-system, easynav-tools }:
 buildRosPackage {
   pname = "ros-humble-easynav";
-  version = "0.5.1-r1";
+  version = "0.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/humble/easynav/0.5.1-1.tar.gz";
-    name = "0.5.1-1.tar.gz";
-    sha256 = "a13a0343ec18a1c2ab88bc644c8f882410fd9bca27860f4be13adf90965d8cba";
+    url = "https://github.com/EasyNavigation/EasyNavigation-release/archive/release/humble/easynav/0.5.2-1.tar.gz";
+    name = "0.5.2-1.tar.gz";
+    sha256 = "35bbe0fc53182b9bdaa58e719b2b8baa2c99e62a86f90c3a165118f82a355bb1";
   };
 
   buildType = "ament_cmake";

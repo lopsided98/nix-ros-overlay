@@ -2,22 +2,22 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-lint-auto, ament-lint-common, python-qt-bindings-deps, python3, python3Packages, qt6 }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-python, ament-lint-auto, ament-lint-common, python-qt-bindings-deps, python3, python3Packages, qt6 }:
 buildRosPackage {
   pname = "ros-rolling-python-qt-binding";
-  version = "2.6.4-r1";
+  version = "2.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/python_qt_binding-release/archive/release/rolling/python_qt_binding/2.6.4-1.tar.gz";
-    name = "2.6.4-1.tar.gz";
-    sha256 = "d03f67516b36c53dc4e7fea42f7794f8eda8e926b663ee2ab47981fc50f1b1c6";
+    url = "https://github.com/ros2-gbp/python_qt_binding-release/archive/release/rolling/python_qt_binding/2.7.0-1.tar.gz";
+    name = "2.7.0-1.tar.gz";
+    sha256 = "d60a7d660715647835bbbe2545b5140863d1478993479b3b1dcff162c5676d59";
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake qt6.qtbase ];
-  checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common ];
+  buildInputs = [ ament-cmake ament-cmake-python qt6.qtbase ];
+  checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common python3Packages.pytest ];
   propagatedBuildInputs = [ python-qt-bindings-deps python3 python3Packages.pyqt6 ];
-  nativeBuildInputs = [ ament-cmake ];
+  nativeBuildInputs = [ ament-cmake ament-cmake-python ];
 
   meta = {
     description = "This stack provides Python bindings for Qt.

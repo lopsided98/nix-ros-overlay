@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, etsi-its-cam-ts-coding, etsi-its-cam-ts-msgs, etsi-its-primitives-conversion }:
 buildRosPackage {
   pname = "ros-jazzy-etsi-its-cam-ts-conversion";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/jazzy/etsi_its_cam_ts_conversion/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "403829f493407627ddfebdb82248e380781a739903bbb23c6c696b258b9430ee";
+    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/jazzy/etsi_its_cam_ts_conversion/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "144f8795893490f70711ed8f6c79d6e63b6ac338faa8a7da11c17bfb2f020628";
   };
 
   buildType = "ament_cmake";

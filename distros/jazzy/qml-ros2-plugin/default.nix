@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, ament-lint-auto, example-interfaces, image-transport, qt5, rclcpp, ros-babel-fish, ros-babel-fish-test-msgs, std-srvs, tf2-ros, yaml-cpp }:
 buildRosPackage {
   pname = "ros-jazzy-qml-ros2-plugin";
-  version = "2.26.30-r1";
+  version = "2.26.120-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/qml_ros2_plugin-release/archive/release/jazzy/qml_ros2_plugin/2.26.30-1.tar.gz";
-    name = "2.26.30-1.tar.gz";
-    sha256 = "174e4b6d26020eedff0c0972ebc7cc1e309353ddc7509dfd3668d1d7eb1bfaad";
+    url = "https://github.com/ros2-gbp/qml_ros2_plugin-release/archive/release/jazzy/qml_ros2_plugin/2.26.120-1.tar.gz";
+    name = "2.26.120-1.tar.gz";
+    sha256 = "152d6b2899b730a894f218ff586dd61126f2664afcf626a17de45b2ec255e3ce";
   };
 
   buildType = "ament_cmake";

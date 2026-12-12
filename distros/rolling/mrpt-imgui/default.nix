@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-imgui-vendor, mrpt-opengl }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-imgui";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_imgui/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "699a0f1acc7d9e90efb805ba6933101354429021f6c7b72779f02bc2a8aef0ce";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_imgui/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "0c9f6ba060db5ab8aa98a4937a584968c1ae631d05b6588701b3e8e3d40063a0";
   };
 
   buildType = "cmake";

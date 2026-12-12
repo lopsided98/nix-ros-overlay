@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-index-python, ament-pep257, ament-xmllint, python3Packages, ros2cli }:
 buildRosPackage {
   pname = "ros-rolling-ros2plugin";
-  version = "6.0.3-r1";
+  version = "6.0.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/pluginlib-release/archive/release/rolling/ros2plugin/6.0.3-1.tar.gz";
-    name = "6.0.3-1.tar.gz";
-    sha256 = "0f0264177d7391e8acde1323b65c6ae14d75503d6fde08431d8de23b2ee55f41";
+    url = "https://github.com/ros2-gbp/pluginlib-release/archive/release/rolling/ros2plugin/6.0.4-1.tar.gz";
+    name = "6.0.4-1.tar.gz";
+    sha256 = "1cc2234c1c1ee581b34257567bdb0030228c1d2d275186849b56ed0ad6c78aeb";
   };
 
   buildType = "ament_python";

@@ -5,16 +5,16 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, python3Packages, ros2cli, tracetools-trace }:
 buildRosPackage {
   pname = "ros-rolling-ros2trace";
-  version = "9.0.0-r1";
+  version = "9.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/rolling/ros2trace/9.0.0-1.tar.gz";
-    name = "9.0.0-1.tar.gz";
-    sha256 = "a0274e22c0accfb0bc14c5d2b734b78a134a52850a305f03f3dee05f149d526a";
+    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/rolling/ros2trace/9.1.0-1.tar.gz";
+    name = "9.1.0-1.tar.gz";
+    sha256 = "681c1b2f4e751ec0e0ceeddbe44e16f1d0dee43afff29305ce66780fe634ee46";
   };
 
   buildType = "ament_python";
-  checkInputs = [ ament-copyright ament-flake8 ament-mypy ament-pep257 ament-xmllint python3Packages.pytest ];
+  checkInputs = [ ament-copyright ament-flake8 ament-mypy ament-pep257 ament-xmllint python3Packages.pytest python3Packages.pytest-timeout ];
   propagatedBuildInputs = [ ros2cli tracetools-trace ];
 
   meta = {

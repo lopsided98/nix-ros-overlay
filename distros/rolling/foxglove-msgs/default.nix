@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-lint-auto, ament-lint-common, builtin-interfaces, geometry-msgs, ros-environment, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-foxglove-msgs";
-  version = "3.6.3-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/foxglove_bridge-release/archive/release/rolling/foxglove_msgs/3.6.3-1.tar.gz";
-    name = "3.6.3-1.tar.gz";
-    sha256 = "9b1943a83c2f0c84c8ecbf96b4b5af2885056ae2a3c8af7d141c59f63fefbc56";
+    url = "https://github.com/ros2-gbp/foxglove_bridge-release/archive/release/rolling/foxglove_msgs/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "708d607dd5a947c67b8d21fe3dd090ea209ebea99574e137a22f903a960b7249";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros-core, ament-index-cpp, ament-lint-auto, ament-lint-common, fastcdr, nlohmann_json, rcpputils, rcutils, rmw, rmw-test-fixture, rosidl-buffer-backend-registry, rosidl-typesupport-fastrtps-c, rosidl-typesupport-fastrtps-cpp, tracetools, zenoh-cpp-vendor }:
 buildRosPackage {
   pname = "ros-rolling-rmw-zenoh-cpp";
-  version = "0.14.1-r1";
+  version = "0.14.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_zenoh-release/archive/release/rolling/rmw_zenoh_cpp/0.14.1-1.tar.gz";
-    name = "0.14.1-1.tar.gz";
-    sha256 = "7ca44be7f6d7de5692cd5a055be07b84dabf707c0701a74bb2cc8ee0fccc9f3e";
+    url = "https://github.com/ros2-gbp/rmw_zenoh-release/archive/release/rolling/rmw_zenoh_cpp/0.14.2-1.tar.gz";
+    name = "0.14.2-1.tar.gz";
+    sha256 = "e3d5d99660dacefd9a08e83474c8260f6fedfb9c2a8b01171ecc415e37340376";
   };
 
   buildType = "ament_cmake";

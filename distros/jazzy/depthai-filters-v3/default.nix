@@ -2,19 +2,20 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake-auto, cv-bridge, depthai-ros-msgs-v3, image-transport, message-filters, opencv, rclcpp, rclcpp-components, sensor-msgs, vision-msgs, visualization-msgs }:
+{ lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-ros, cv-bridge, depthai-ros-msgs-v3, image-transport, launch-testing-ament-cmake, message-filters, opencv, python3Packages, rcl-interfaces, rclcpp, rclcpp-components, rclpy, sensor-msgs, vision-msgs, visualization-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-depthai-filters-v3";
-  version = "3.2.1-r1";
+  version = "3.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/luxonis/depthai-ros-v3-release/archive/release/jazzy/depthai_filters_v3/3.2.1-1.tar.gz";
-    name = "3.2.1-1.tar.gz";
-    sha256 = "300cff53a975cac3a25b9f6b6683dafdfdc2eeb7ef2fb95a35acc463420adb8f";
+    url = "https://github.com/luxonis/depthai-ros-v3-release/archive/release/jazzy/depthai_filters_v3/3.5.0-1.tar.gz";
+    name = "3.5.0-1.tar.gz";
+    sha256 = "319f2ccbcd19e5b646f09c22811d44d05827c3a482205c92dbb5e5895c269fcf";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
+  checkInputs = [ ament-cmake-ros launch-testing-ament-cmake python3Packages.numpy rcl-interfaces rclpy ];
   propagatedBuildInputs = [ cv-bridge depthai-ros-msgs-v3 image-transport message-filters opencv opencv.cxxdev rclcpp rclcpp-components sensor-msgs vision-msgs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake-auto ];
 

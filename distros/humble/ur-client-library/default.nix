@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, cmake }:
 buildRosPackage {
   pname = "ros-humble-ur-client-library";
-  version = "2.18.0-r1";
+  version = "2.19.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/Universal_Robots_Client_Library-release/archive/release/humble/ur_client_library/2.18.0-1.tar.gz";
-    name = "2.18.0-1.tar.gz";
-    sha256 = "be5e7acb61f6df15568942c6113c076ee34d7a483f23f2ef936fc67a6deb69ab";
+    url = "https://github.com/ros2-gbp/Universal_Robots_Client_Library-release/archive/release/humble/ur_client_library/2.19.0-1.tar.gz";
+    name = "2.19.0-1.tar.gz";
+    sha256 = "7c5795112acd9d7bbab53ea50f02d392b89f7fcce194491df0aef6cc79dbe6dd";
   };
 
   buildType = "cmake";

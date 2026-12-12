@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-bridge-ros2, mola-demos, mola-input-rawlog, mola-input-rosbag2, mola-input-video, mola-kernel, mola-launcher, mola-metric-maps, mola-pose-list, mola-relocalization, mola-traj-tools, mola-viz, mola-yaml }:
 buildRosPackage {
   pname = "ros-rolling-mola";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "0e64dfff553eb11a6e8770d37df5bbcfc0a5e2bc42007ecdb8eedc12f48d0b0c";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "db776007629f6d72e82997b7d2ff2aec2753af8dd6c5d9a96924f449c954a697";
   };
 
   buildType = "cmake";

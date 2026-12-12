@@ -2,26 +2,26 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, gps-msgs, gpsd, pkg-config, rclcpp, rclcpp-components, sensor-msgs }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-index-python, ament-lint-auto, ament-lint-common, builtin-interfaces, composition-interfaces, gps-msgs, gps-tools, gpsd, launch, launch-ros, launch-testing, launch-testing-ament-cmake, lifecycle-msgs, pkg-config, python3Packages, rclcpp, rclcpp-components, rclcpp-lifecycle, rclpy, ros-environment, ros2component, sensor-msgs }:
 buildRosPackage {
   pname = "ros-humble-gpsd-client";
-  version = "3.1.1-r1";
+  version = "4.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/gps_umd-release/archive/release/humble/gpsd_client/3.1.1-1.tar.gz";
-    name = "3.1.1-1.tar.gz";
-    sha256 = "1c04f23a6e93f92b944c952d8afb980b0e5eff9a4c90d11239e33b0eb34ee1c2";
+    url = "https://github.com/ros2-gbp/gps_umd-release/archive/release/humble/gpsd_client/4.1.0-1.tar.gz";
+    name = "4.1.0-1.tar.gz";
+    sha256 = "a920fce2c813000660c5fb1ed5ce498a555dcf515ce6baf926a62bcc9d9a3ad1";
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ];
-  checkInputs = [ ament-cmake-gtest ];
-  propagatedBuildInputs = [ gps-msgs gpsd pkg-config rclcpp rclcpp-components sensor-msgs ];
+  buildInputs = [ ament-cmake pkg-config ros-environment ];
+  checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common builtin-interfaces composition-interfaces launch-testing launch-testing-ament-cmake lifecycle-msgs rclpy ros2component ];
+  propagatedBuildInputs = [ ament-index-python gps-msgs gps-tools gpsd launch launch-ros python3Packages.pyyaml rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
 
   meta = {
-    description = "connects to a GPSd server and broadcasts GPS fixes 
-   using the NavSatFix message";
+    description = "Connects to a GPSd server and broadcasts GPS fixes
+   using the NavSatFix or GPSFix messages";
     license = with lib.licenses; [ bsdOriginal ];
   };
 }

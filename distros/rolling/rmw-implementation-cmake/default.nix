@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common }:
 buildRosPackage {
   pname = "ros-rolling-rmw-implementation-cmake";
-  version = "7.11.3-r1";
+  version = "7.11.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw-release/archive/release/rolling/rmw_implementation_cmake/7.11.3-1.tar.gz";
-    name = "7.11.3-1.tar.gz";
-    sha256 = "482717c5534adbcd6d17835bd5c8ae9b3b77cecc997ad63370020c6849497edc";
+    url = "https://github.com/ros2-gbp/rmw-release/archive/release/rolling/rmw_implementation_cmake/7.11.4-1.tar.gz";
+    name = "7.11.4-1.tar.gz";
+    sha256 = "415cbe9196ba05b0886e7328da8968281974eeb7e1727a2fe71cd01cef7ba07b";
   };
 
   buildType = "ament_cmake";

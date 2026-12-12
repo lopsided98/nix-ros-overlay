@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, cli11, cmake, mrpt-containers, mrpt-libros-bridge, mrpt-maps, mrpt-msgs, nav-msgs, rosbag2-cpp, sensor-msgs, tf2-geometry-msgs, tf2-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-humble-rosbag2rawlog";
-  version = "4.2.0-r1";
+  version = "4.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/humble/rosbag2rawlog/4.2.0-1.tar.gz";
-    name = "4.2.0-1.tar.gz";
-    sha256 = "d95131412bfc631e0140df55c82972f1e131ead58665bb0f255dcef8d2eec469";
+    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/humble/rosbag2rawlog/4.3.0-1.tar.gz";
+    name = "4.3.0-1.tar.gz";
+    sha256 = "bf63d15d8dee32eb39dc5a5ed90667825f3923733caf0e016e1e1ed71bb9c3a2";
   };
 
   buildType = "ament_cmake";

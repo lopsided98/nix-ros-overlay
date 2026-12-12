@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, launch, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-launch-xml";
-  version = "3.10.3-r1";
+  version = "3.11.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/launch-release/archive/release/rolling/launch_xml/3.10.3-1.tar.gz";
-    name = "3.10.3-1.tar.gz";
-    sha256 = "1c8f310e6a6b8bf1e45d6704c8a8e6571436dcf89573c8a4561035de54798d82";
+    url = "https://github.com/ros2-gbp/launch-release/archive/release/rolling/launch_xml/3.11.0-1.tar.gz";
+    name = "3.11.0-1.tar.gz";
+    sha256 = "1dc3e7d313377a16c8562d00980f8b27b1bb34800a18a9723a8b9883ce7bc756";
   };
 
   buildType = "ament_python";

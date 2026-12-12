@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-core, ament-index-python, ament-lint-auto, ament-lint-common, python3, rosidl-cli, rosidl-cmake, rosidl-generator-c, rosidl-generator-type-description, rosidl-parser, rosidl-pycommon, rosidl-runtime-cpp }:
 buildRosPackage {
   pname = "ros-rolling-rosidl-generator-cpp";
-  version = "5.3.2-r1";
+  version = "5.3.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_generator_cpp/5.3.2-1.tar.gz";
-    name = "5.3.2-1.tar.gz";
-    sha256 = "9d8c3a91395d3be6fa5aaa2b38cbfd47534b93f0cbc6140b7ba6cd7d75924b6c";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_generator_cpp/5.3.3-1.tar.gz";
+    name = "5.3.3-1.tar.gz";
+    sha256 = "12601af57f53a7b7e6fd0774580ad6b0345c9851032ccc17de4cb74309fee10c";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, control-msgs, controller-interface, controller-manager, generate-parameter-library, hardware-interface, hardware-interface-testing, pluginlib, rclcpp, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, ros2-control-test-assets }:
 buildRosPackage {
   pname = "ros-rolling-gpio-controllers";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/gpio_controllers/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "c08281c0db83e921d534b9da336cc9e2501d0d934d1c9c3a5f6241395f5a875e";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/gpio_controllers/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "8fd83be9f0ab1290a35c6349cde6b934af8dbe9957c38557d223388eca8430dd";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, rmw }:
 buildRosPackage {
   pname = "ros-rolling-rmw-test-fixture";
-  version = "0.16.1-r1";
+  version = "0.16.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake_ros-release/archive/release/rolling/rmw_test_fixture/0.16.1-1.tar.gz";
-    name = "0.16.1-1.tar.gz";
-    sha256 = "5cbbd0d51f33cad515e05589c3069eb09040616270036eafe2a6fa93f1f925a4";
+    url = "https://github.com/ros2-gbp/ament_cmake_ros-release/archive/release/rolling/rmw_test_fixture/0.16.2-1.tar.gz";
+    name = "0.16.2-1.tar.gz";
+    sha256 = "a9cd1dfe2cfaf7b382813b19ab46ae9a0ad249098b2caa1f47605d6878cc34cc";
   };
 
   buildType = "ament_cmake";

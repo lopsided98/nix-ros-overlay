@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-test }:
 buildRosPackage {
   pname = "ros-rolling-ament-lint-auto";
-  version = "0.21.4-r1";
+  version = "0.22.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_lint_auto/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "86c999d4f3b7b14c63875cefcaedde8e398e7614e60b0b2ccb0dd305519f7741";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_lint_auto/0.22.0-1.tar.gz";
+    name = "0.22.0-1.tar.gz";
+    sha256 = "5d2310df37360453fea8214ddad9369949b674b3fc867190457e9fb659fb3088";
   };
 
   buildType = "ament_cmake";
