@@ -28,13 +28,13 @@ let
 
   package = buildPythonPackage rec {
     pname = "colcon-core";
-    version = "0.21.3";
+    version = "0.21.4";
 
     src = fetchFromGitHub {
       owner = "colcon";
       repo = pname;
       tag = version;
-      hash = "sha256-ZjfOgw/fvRe1WhZTX7FdExsN95PNOrKcy46/m3JeerA=";
+      hash = "sha256-dNYsI8ZOfjNdFuxPL/XTXHN70JWVLSZCRQHzICItX9M=";
     };
 
     pyproject = true;
