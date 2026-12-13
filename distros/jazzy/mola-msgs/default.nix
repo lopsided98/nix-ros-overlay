@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, mrpt-msgs, nav-msgs, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-jazzy-mola-msgs";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_msgs/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "a96ba93f7319b8b52f8a687d60061c20f2a54c68204f730025aefb29aaa96440";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_msgs/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "c141f25ca3e34de0dab09c9279f06137adb836bdd95d1b691696f1d0bc9ce0d9";
   };
 
   buildType = "ament_cmake";

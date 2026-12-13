@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, mp2p-icp, mrpt-libros-bridge, mrpt-maps, mrpt-msgs, mrpt-nav-interfaces, mrpt-obs, mrpt-topography, rclcpp-components, tf2, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-map-server";
-  version = "2.9.0-r1";
+  version = "2.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_map_server/2.9.0-1.tar.gz";
-    name = "2.9.0-1.tar.gz";
-    sha256 = "1230180d622b051c7f9e097a84de069ce09b8714297fdc85d3cebb31a0618bda";
+    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_map_server/2.10.0-1.tar.gz";
+    name = "2.10.0-1.tar.gz";
+    sha256 = "9f98a898648aa456054b90074b03bb77932a470c4a0a847578b19a70a7f938a6";
   };
 
   buildType = "ament_cmake";

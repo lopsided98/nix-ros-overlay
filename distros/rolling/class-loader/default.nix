@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, console-bridge, console-bridge-vendor, rcpputils }:
 buildRosPackage {
   pname = "ros-rolling-class-loader";
-  version = "3.0.3-r1";
+  version = "3.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/class_loader-release/archive/release/rolling/class_loader/3.0.3-1.tar.gz";
-    name = "3.0.3-1.tar.gz";
-    sha256 = "b4a91b655290473f681fdf1f82ec8d748315a8461db6382be5f3592bed5d7ea6";
+    url = "https://github.com/ros2-gbp/class_loader-release/archive/release/rolling/class_loader/3.1.0-1.tar.gz";
+    name = "3.1.0-1.tar.gz";
+    sha256 = "c00255f7812010957f26de24fb8e5bd0308438c4d22a105d793589337e58ca93";
   };
 
   buildType = "ament_cmake";

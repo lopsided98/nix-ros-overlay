@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, cmake }:
 buildRosPackage {
   pname = "ros-lyrical-ur-client-library";
-  version = "2.18.0-r1";
+  version = "2.19.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/Universal_Robots_Client_Library-release/archive/release/lyrical/ur_client_library/2.18.0-1.tar.gz";
-    name = "2.18.0-1.tar.gz";
-    sha256 = "ef5285d9ce90ba0b0f5f78088bfcb21ab3aac376aee227a8f65c9c78aa8d2473";
+    url = "https://github.com/ros2-gbp/Universal_Robots_Client_Library-release/archive/release/lyrical/ur_client_library/2.19.0-1.tar.gz";
+    name = "2.19.0-1.tar.gz";
+    sha256 = "d16f1f831c3ec6ae763a8ae4f8ebd70d65256951b3f9ba0f91bcd88b73d97062";
   };
 
   buildType = "cmake";

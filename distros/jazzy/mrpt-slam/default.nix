@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-maps, mrpt-topography, onetbb, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-slam";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_slam/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "88b42f2eed32dda54ef5b7791ef90fb01bcf1ba0b43c5e3b717574ab09f58734";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_slam/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "20b480347e0906144086de56d425bc2c672b402da773bba7f724d5630e28f907";
   };
 
   buildType = "cmake";

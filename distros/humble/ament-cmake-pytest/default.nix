@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-test, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-pytest";
-  version = "1.3.15-r1";
+  version = "1.3.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/humble/ament_cmake_pytest/1.3.15-1.tar.gz";
-    name = "1.3.15-1.tar.gz";
-    sha256 = "60bb49438d4e18bcdfe285427db1613141c5b6bc97235c44d8bcd98e47a02b82";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/humble/ament_cmake_pytest/1.3.16-1.tar.gz";
+    name = "1.3.16-1.tar.gz";
+    sha256 = "3fcd00e5a116fa8142c4a038a029c4ddf4c679095d8a6de2000deb3b0cd9565a";
   };
 
   buildType = "ament_cmake";

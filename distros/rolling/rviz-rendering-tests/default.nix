@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-ros-core, ament-index-cpp, ament-lint-auto, ament-lint-common, qt6, resource-retriever, rviz-rendering }:
 buildRosPackage {
   pname = "ros-rolling-rviz-rendering-tests";
-  version = "17.0.0-r1";
+  version = "17.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rviz-release/archive/release/rolling/rviz_rendering_tests/17.0.0-1.tar.gz";
-    name = "17.0.0-1.tar.gz";
-    sha256 = "c79454dd43034d5d7717e345c786cb5e60d583e4aeac3cc5637852f3f2acd2e0";
+    url = "https://github.com/ros2-gbp/rviz-release/archive/release/rolling/rviz_rendering_tests/17.1.0-1.tar.gz";
+    name = "17.1.0-1.tar.gz";
+    sha256 = "ea9a7921b954065ed95526d833eaaed55b598fe7a6d0ee60e3d9eeaedb654786";
   };
 
   buildType = "ament_cmake";

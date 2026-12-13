@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, geometry-msgs, launch-ros, launch-xml, python3Packages, rclpy, sensor-msgs, tf2-ros-py }:
 buildRosPackage {
   pname = "ros-lyrical-examples-tf2-py";
-  version = "0.45.11-r1";
+  version = "0.45.12-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/examples_tf2_py/0.45.11-1.tar.gz";
-    name = "0.45.11-1.tar.gz";
-    sha256 = "4076101c9fd4fefe04a297f6a2a17a9f273ce755522d9263419e9fcdef6ef2de";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/examples_tf2_py/0.45.12-1.tar.gz";
+    name = "0.45.12-1.tar.gz";
+    sha256 = "962248a7e5b0db521c80a253fabd4c2249dfdf6d39b8c9e670085c65eaccf1f5";
   };
 
   buildType = "ament_python";

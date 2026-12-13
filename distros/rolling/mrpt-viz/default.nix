@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, assimp, cmake, eigen, mrpt-common, mrpt-img, mrpt-poses, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-viz";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_viz/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "b42b08f3d56b7cbb66880905f6c5d7ca42f21568ff26eb3b1ca86f5b67f68904";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_viz/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "b67989c94af10a7f3cccd9abcb567445a350336945148d5ddf78346531c75d77";
   };
 
   buildType = "cmake";

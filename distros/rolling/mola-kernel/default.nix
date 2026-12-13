@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-yaml, mrpt-maps, mrpt-obs, mrpt-topography }:
 buildRosPackage {
   pname = "ros-rolling-mola-kernel";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_kernel/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "5d7bb53f8a2ba7c03a88ec0cac0752161013c521f312d0f91bff2e11ae0f16ce";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_kernel/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "aad84284bcb8ecda7bd01667929dcf67ea300a429d15fbfbba9c826448077e98";
   };
 
   buildType = "cmake";

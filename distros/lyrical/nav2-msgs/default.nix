@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, backward-ros, builtin-interfaces, geographic-msgs, geometry-msgs, nav-msgs, nav2-common, rclcpp, rosidl-default-generators, rosidl-default-runtime, std-msgs, unique-identifier-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-msgs";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_msgs/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "bf7085732bbba4a612fc00268c905521d97ee305e5c9f202eb8b2f9df8825c67";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_msgs/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "03f025c5dd4b99e1a0ff4fe18411648f094b9d3f7498ae564ea4f5bd31a391a6";
   };
 
   buildType = "ament_cmake";

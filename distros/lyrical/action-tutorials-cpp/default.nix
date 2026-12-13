@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, example-interfaces, rclcpp, rclcpp-action, rclcpp-components }:
 buildRosPackage {
   pname = "ros-lyrical-action-tutorials-cpp";
-  version = "0.37.10-r1";
+  version = "0.37.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/action_tutorials_cpp/0.37.10-1.tar.gz";
-    name = "0.37.10-1.tar.gz";
-    sha256 = "db84eb4db801705608ee1a5d5bdc8932516706683595c7916ead37550dd6d696";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/action_tutorials_cpp/0.37.11-1.tar.gz";
+    name = "0.37.11-1.tar.gz";
+    sha256 = "72ab594619c3676377bd3b94d0d703a6483e1ebff8ab1d54de965db4b82fef91";
   };
 
   buildType = "ament_cmake";
