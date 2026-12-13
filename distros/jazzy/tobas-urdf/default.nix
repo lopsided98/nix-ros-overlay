@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-cpp, tobas-ros2-tools, tobas-string-tools, urdf, urdfdom }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-urdf";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_urdf/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "5ef0df6e6b0f9b69cddf4c258eac5700fe1bd3cab6e2c9e63876325f7a90e7b6";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_urdf/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "d628f2fb3cae749395fc7f0b60102fa38813ce19b315fc3520b8a72ed43cc048";
   };
 
   buildType = "ament_cmake";

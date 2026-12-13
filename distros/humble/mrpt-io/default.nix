@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-serialization, mrpt-system, python3, python3Packages, zlib, zstd }:
 buildRosPackage {
   pname = "ros-humble-mrpt-io";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_io/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "38a62a542bc831dee700ed79e5f482c7ed89b5b9f798cf998904673ad0ee92b5";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_io/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "213be2f3c98511dda77787d2b6d0a9a2a7ed5aa2484a550ca29e6c5c8af5c785";
   };
 
   buildType = "cmake";

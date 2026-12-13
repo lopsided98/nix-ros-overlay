@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-ssh-msgs";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ssh_msgs/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "d09ef985727f76bb54cbe2f548c8e70907ed3bd5f9112f21d722a40420a5a590";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ssh_msgs/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "86b231b5a0bc094a7adfe2f445e1e8b888533135c6007d4781e841240aac7555";
   };
 
   buildType = "ament_cmake";

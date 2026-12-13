@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, std-srvs, tobas-node, tobas-path-tools, tobas-property-common, tobas-property-msgs, tobas-property-tree }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-property-server";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_property_server/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "eda50795c075dae9086f125ea6194d04fac26394e192dedf98cd06c509a430e2";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_property_server/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "79b04d7c9a9057778b6fbfad7b503ce21778eac06e93158cf2f57b6bd15d011c";
   };
 
   buildType = "ament_cmake";

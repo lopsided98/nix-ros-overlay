@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, pkg-config, udev }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-udev";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_udev/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "e2d8729f324a1a879add8ed4a3c670e530a6ba834cce4a30a317f527a7dd3092";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_udev/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "cb7a426e9685ddc138cd5463420e33b4f269577d0b4527b570756d835ba85bd5";
   };
 
   buildType = "ament_cmake";

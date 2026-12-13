@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, gtsam, mola-common, mrpt-poses }:
 buildRosPackage {
   pname = "ros-lyrical-mola-gtsam-factors";
-  version = "3.4.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/lyrical/mola_gtsam_factors/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "320229b72d7238c6b256913b49d1bad231421a1dc17608c15f66d0e9641e884a";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/lyrical/mola_gtsam_factors/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "1fc40b022932c637ba210bb55060cc12bc5044be66c3202a5bcfca590a9df49f";
   };
 
   buildType = "cmake";

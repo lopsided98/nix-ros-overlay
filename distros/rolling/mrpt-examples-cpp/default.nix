@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-data, mrpt-graphslam, mrpt-gui, mrpt-imgui, mrpt-imgui-vendor, mrpt-libapps-cli, mrpt-libapps-gui, mrpt-nav }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-examples-cpp";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_examples_cpp/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "b46f6dd1a7d7ccf705ce0ec67c283baedff1d965a316b5301bec2ac01132ae5e";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_examples_cpp/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "376765bab9a152bc81120196437575850b74888056de8c088f8ad78dafd1ca8d";
   };
 
   buildType = "cmake";

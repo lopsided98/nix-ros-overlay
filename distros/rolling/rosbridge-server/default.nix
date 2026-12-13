@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake-mypy, ament-cmake-python, ament-cmake-ros, example-interfaces, launch, launch-ros, launch-testing-ament-cmake, python3Packages, rcl-interfaces, rclpy, rosapi, rosbridge-library, rosbridge-msgs, std-msgs, std-srvs }:
 buildRosPackage {
   pname = "ros-rolling-rosbridge-server";
-  version = "4.2.1-r1";
+  version = "4.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/rolling/rosbridge_server/4.2.1-1.tar.gz";
-    name = "4.2.1-1.tar.gz";
-    sha256 = "afa6583f19cc03c49b041d394ec5953900857c3365c7a4c74ff0b41f720489a2";
+    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/rolling/rosbridge_server/4.3.0-1.tar.gz";
+    name = "4.3.0-1.tar.gz";
+    sha256 = "5423db66e8f396cb0ab06ed6e18fc95a04cb2641b9178b3b7cc2a632a1d711bb";
   };
 
   buildType = "ament_cmake";

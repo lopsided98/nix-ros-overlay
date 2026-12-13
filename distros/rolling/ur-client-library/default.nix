@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, cmake }:
 buildRosPackage {
   pname = "ros-rolling-ur-client-library";
-  version = "2.18.0-r1";
+  version = "2.19.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/Universal_Robots_Client_Library-release/archive/release/rolling/ur_client_library/2.18.0-1.tar.gz";
-    name = "2.18.0-1.tar.gz";
-    sha256 = "3ebe0c64652bde0f33bc4bcb2561c549b749222e9c0e4ee3e53a70bf266bddda";
+    url = "https://github.com/ros2-gbp/Universal_Robots_Client_Library-release/archive/release/rolling/ur_client_library/2.19.0-1.tar.gz";
+    name = "2.19.0-1.tar.gz";
+    sha256 = "1eaf7e249b760584707a1b1558df920805c5cf455c4c1bccd487e4ccdf9c9c14";
   };
 
   buildType = "cmake";

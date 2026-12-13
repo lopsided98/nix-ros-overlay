@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-obs }:
 buildRosPackage {
   pname = "ros-humble-mola-input-rawlog";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_input_rawlog/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "4aa02d591f6e91bad151b3cef91f9317c1a48ca0e75e0ec4169d6b4c1aa812b1";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_input_rawlog/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "3cc0fa3311069d533fc5a48145d1a7d0b9f493c2df9dfbe0e6440fd52449d56b";
   };
 
   buildType = "cmake";

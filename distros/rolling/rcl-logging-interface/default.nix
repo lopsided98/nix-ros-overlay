@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, rcpputils, rcutils }:
 buildRosPackage {
   pname = "ros-rolling-rcl-logging-interface";
-  version = "3.5.1-r1";
+  version = "3.5.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcl_logging-release/archive/release/rolling/rcl_logging_interface/3.5.1-1.tar.gz";
-    name = "3.5.1-1.tar.gz";
-    sha256 = "e24d7d552d84efb52f3d5698c28bff9bc377fd683f2c893312b2a60699596f8c";
+    url = "https://github.com/ros2-gbp/rcl_logging-release/archive/release/rolling/rcl_logging_interface/3.5.2-1.tar.gz";
+    name = "3.5.2-1.tar.gz";
+    sha256 = "250cb52379b0ce9ff0d540c5955216e14bcd2af9c9d83f85b16d208414b1403c";
   };
 
   buildType = "ament_cmake";

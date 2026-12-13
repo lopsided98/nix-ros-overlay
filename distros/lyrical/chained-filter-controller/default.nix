@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, controller-interface, controller-manager, filters, generate-parameter-library, hardware-interface, hardware-interface-testing, pluginlib, rclcpp, rclcpp-lifecycle, ros2-control-cmake, ros2-control-test-assets }:
 buildRosPackage {
   pname = "ros-lyrical-chained-filter-controller";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/chained_filter_controller/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "6c12e2329c131ea45092c98c41e4d6e4f2a6d86cfc6f3bd24eaadcb8d4fb185d";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/lyrical/chained_filter_controller/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "7c2ac5d6bfaa78a01cd51f9d35bad72b819778d717732b53178da1baf2e1bdf1";
   };
 
   buildType = "ament_cmake";

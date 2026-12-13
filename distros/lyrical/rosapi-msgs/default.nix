@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-lyrical-rosapi-msgs";
-  version = "4.2.1-r1";
+  version = "4.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/lyrical/rosapi_msgs/4.2.1-1.tar.gz";
-    name = "4.2.1-1.tar.gz";
-    sha256 = "530bd7bb462b24770edc3a95303ecb17bd6a3547035a52cd5f5a12c460580bd5";
+    url = "https://github.com/ros2-gbp/rosbridge_suite-release/archive/release/lyrical/rosapi_msgs/4.3.0-1.tar.gz";
+    name = "4.3.0-1.tar.gz";
+    sha256 = "33bf2373ceec14dc21521f7fd2813a9768a74d60bb24646bbc7f6b96e4792ca2";
   };
 
   buildType = "ament_cmake";

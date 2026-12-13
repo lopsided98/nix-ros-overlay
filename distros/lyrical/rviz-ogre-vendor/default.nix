@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-vendor-package, ament-cmake-xmllint, ament-lint-auto, freetype, glew, libGL, libGLU, libx11, libxaw, libxrandr }:
 buildRosPackage {
   pname = "ros-lyrical-rviz-ogre-vendor";
-  version = "15.3.0-r1";
+  version = "15.3.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rviz-release/archive/release/lyrical/rviz_ogre_vendor/15.3.0-1.tar.gz";
-    name = "15.3.0-1.tar.gz";
-    sha256 = "af368a06e59f618e23dbd0d93e1fb6bd7e92dfc9de1f73b5544589eae5ba193b";
+    url = "https://github.com/ros2-gbp/rviz-release/archive/release/lyrical/rviz_ogre_vendor/15.3.2-1.tar.gz";
+    name = "15.3.2-1.tar.gz";
+    sha256 = "0eba7885dda32d9bd13c8f3dad8ed73d079307d8e96b54620e2cf756bad79f7c";
   };
 
   buildType = "ament_cmake";

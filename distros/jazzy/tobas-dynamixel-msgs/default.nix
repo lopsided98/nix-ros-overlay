@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-dynamixel-msgs";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_dynamixel_msgs/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "590c8cc33c9330e7cec508cfd6971ea6f0cf8c4a30db8456d97bbe3765c036c6";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_dynamixel_msgs/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "4821d3903f65febdccb0fe1d1fe5ac209e4c851f276cb5f67d8ae87aec2e98b8";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-eventdispatch-python";
-  version = "0.3.0-r1";
+  version = "0.3.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_eventdispatch-release/archive/release/rolling/eventdispatch_python/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "b00559423c84c443c8b6cef8cfbba237253e4a0c52a6f73b49dc45e5749063a2";
+    url = "https://github.com/ros2-gbp/ros2_eventdispatch-release/archive/release/rolling/eventdispatch_python/0.3.2-1.tar.gz";
+    name = "0.3.2-1.tar.gz";
+    sha256 = "5dcdba73236c756a015aa8956e3e1028074106fc3e364f30406bca1abb222885";
   };
 
   buildType = "ament_python";

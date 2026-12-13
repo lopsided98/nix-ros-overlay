@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, gst_all_1, jsk-ros1-ros2-compat, message-filters, rclcpp, ros-environment, sensor-msgs }:
 buildRosPackage {
   pname = "ros-rolling-audio-video-recorder";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jsk_common-release/archive/release/rolling/audio_video_recorder/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "6dc6e9be0c74108a4747f554ad7e71a5f88442ffb2260fca4ea77e2bd64105a4";
+    url = "https://github.com/ros2-gbp/jsk_common-release/archive/release/rolling/audio_video_recorder/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "9f927a650e65aa6a7b421c14f0a66461e753b3c737d93131f605f73e3f118607";
   };
 
   buildType = "ament_cmake";

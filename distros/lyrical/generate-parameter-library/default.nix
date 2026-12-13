@@ -2,20 +2,20 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, fmt, generate-parameter-library-py, rclcpp, rclcpp-lifecycle, rclpy, rsl, tcb-span, tl-expected-nixpkgs }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, generate-parameter-library-py, generate-parameter-library-runtime-cpp, generate-parameter-library-runtime-py }:
 buildRosPackage {
   pname = "ros-lyrical-generate-parameter-library";
-  version = "1.4.0-r1";
+  version = "1.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/generate_parameter_library-release/archive/release/lyrical/generate_parameter_library/1.4.0-1.tar.gz";
-    name = "1.4.0-1.tar.gz";
-    sha256 = "a5d11cc1cfd15f8d48fa69d018164aada5b95685f3913fb9610902d9d165184e";
+    url = "https://github.com/ros2-gbp/generate_parameter_library-release/archive/release/lyrical/generate_parameter_library/1.5.0-1.tar.gz";
+    name = "1.5.0-1.tar.gz";
+    sha256 = "097ba35499600394a0c93fba3d8bc01dcd860f754024dbf0afe5ea034fb1fc10";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
-  propagatedBuildInputs = [ fmt generate-parameter-library-py rclcpp rclcpp-lifecycle rclpy rsl tcb-span tl-expected-nixpkgs ];
+  propagatedBuildInputs = [ generate-parameter-library-py generate-parameter-library-runtime-cpp generate-parameter-library-runtime-py ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python generate-parameter-library-py ];
 
   meta = {

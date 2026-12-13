@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, example-interfaces, python3Packages, rclpy }:
 buildRosPackage {
   pname = "ros-lyrical-action-tutorials-py";
-  version = "0.37.10-r1";
+  version = "0.37.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/action_tutorials_py/0.37.10-1.tar.gz";
-    name = "0.37.10-1.tar.gz";
-    sha256 = "c0a1cb097c31a9a77de091024171641f709038c364c9ec60ce0559bfc11a578f";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/action_tutorials_py/0.37.11-1.tar.gz";
+    name = "0.37.11-1.tar.gz";
+    sha256 = "219c1abe2bc8c8926a1de84ec6b80bbe238c4b0ea1da9d14319f13b96daea99b";
   };
 
   buildType = "ament_python";

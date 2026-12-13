@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, launch, launch-ros, launch-testing, launch-testing-ros, python3Packages, rclpy, ros2cli, rosidl-runtime-py, test-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-ros2service";
-  version = "0.40.10-r1";
+  version = "0.40.11-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/lyrical/ros2service/0.40.10-1.tar.gz";
-    name = "0.40.10-1.tar.gz";
-    sha256 = "6c9fa811c587c42dc4fb62855323a295d06e98b3a61e6e5ecb606f8e1f171120";
+    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/lyrical/ros2service/0.40.11-2.tar.gz";
+    name = "0.40.11-2.tar.gz";
+    sha256 = "c5906d35c2bd4c34817d2ec8f10fb73934d0533b2f5a22958c4fb7b7ad77bcd0";
   };
 
   buildType = "ament_python";

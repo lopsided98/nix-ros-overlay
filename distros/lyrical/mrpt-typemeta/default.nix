@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-typemeta";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_typemeta/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "f7bf5b7b0da2ad715878c49bda9acfa5e4394c0f196feb018193903e324257cd";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_typemeta/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "ba59512fc77830ee4f03533bbf1b00cf13da6ca8a5423666e3ab217d98a2d0bc";
   };
 
   buildType = "cmake";

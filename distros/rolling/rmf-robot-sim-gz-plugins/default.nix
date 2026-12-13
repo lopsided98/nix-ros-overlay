@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, eigen, gz-msgs-vendor, gz-plugin-vendor, gz-rendering-vendor, gz-sim-vendor, gz-transport-vendor, rclcpp, rmf-building-map-msgs, rmf-building-sim-gz-plugins, rmf-dispenser-msgs, rmf-fleet-msgs, rmf-ingestor-msgs, rmf-robot-sim-common }:
 buildRosPackage {
   pname = "ros-rolling-rmf-robot-sim-gz-plugins";
-  version = "2.8.1-r1";
+  version = "2.8.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmf_simulation-release/archive/release/rolling/rmf_robot_sim_gz_plugins/2.8.1-1.tar.gz";
-    name = "2.8.1-1.tar.gz";
-    sha256 = "1f1b93feea0c715ecb8de7828bdd40651cc804af390f8961b69eeee94764b503";
+    url = "https://github.com/ros2-gbp/rmf_simulation-release/archive/release/rolling/rmf_robot_sim_gz_plugins/2.8.2-1.tar.gz";
+    name = "2.8.2-1.tar.gz";
+    sha256 = "e9ed019481a13179f4e2f5ae59f3342162c6327c083ec271e0d43d85be495e5a";
   };
 
   buildType = "ament_cmake";

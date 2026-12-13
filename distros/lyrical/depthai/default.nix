@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, curl, fmt, gfortran, libusb1, nlohmann_json, opencv, ros-environment, spdlog, udev, unzip, zip }:
 buildRosPackage {
   pname = "ros-lyrical-depthai";
-  version = "3.12.0-r1";
+  version = "3.13.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/luxonis/depthai-core-release/archive/release/lyrical/depthai/3.12.0-1.tar.gz";
-    name = "3.12.0-1.tar.gz";
-    sha256 = "d52f17005764e3193f358d9646f55b5fa5badd32dd4c72d3e27504a273ae5e95";
+    url = "https://github.com/luxonis/depthai-core-release/archive/release/lyrical/depthai/3.13.0-1.tar.gz";
+    name = "3.13.0-1.tar.gz";
+    sha256 = "980d24541abf02d88167c87dc77b0e7738ed8a40affa8d6e6eac6a8a0208f2c9";
   };
 
   buildType = "ament_cmake";

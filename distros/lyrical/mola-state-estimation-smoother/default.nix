@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-xmllint, boost, cmake, geometry-msgs, gtsam, launch-testing, launch-testing-ament-cmake, launch-testing-ros, mola-bridge-ros2, mola-common, mola-demos, mola-gtsam-factors, mola-imu-preintegration, mola-kernel, mola-launcher, mrpt-obs, mrpt-poses, nav-msgs, rclpy, ros-environment, rviz2, sensor-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-mola-state-estimation-smoother";
-  version = "3.4.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/lyrical/mola_state_estimation_smoother/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "4d3c44f52a81a5657462e88116141e8c37022d6c1064cd3cc3afc197de9e8f81";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/lyrical/mola_state_estimation_smoother/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "f2ae286a6f07db1562415ee2e25a9d859f464ce85b31c851eb0dfcbc0a36fb35";
   };
 
   buildType = "ament_cmake";

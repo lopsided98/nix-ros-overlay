@@ -2,20 +2,20 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-auto, ament-cmake-gtest, ament-cmake-python, ament-index-python, boost, festival-stub, gst_all_1, launch-xml, python3Packages, rclcpp, rclpy, sound-play-msgs }:
+{ lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-auto, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, ament-index-python, boost, festival-stub, gst_all_1, launch-xml, python3Packages, rclcpp, rclpy, sound-play-msgs }:
 buildRosPackage {
   pname = "ros-rolling-sound-play";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/sound_play/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "5b01ff58828692a66d5eabf728cff6e57608fd451d48e6f47f25ff46e12b96de";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/rolling/sound_play/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "12015025273dbabb14203d12e51f94fa8b70002fd6e3387d4b3ce564c9affbc6";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-auto ament-cmake-python boost python3Packages.setuptools ];
-  checkInputs = [ ament-cmake-gtest rclcpp sound-play-msgs ];
+  checkInputs = [ ament-cmake-gtest ament-cmake-pytest rclcpp sound-play-msgs ];
   propagatedBuildInputs = [ action-msgs ament-index-python festival-stub gst_all_1.gst-plugins-base gst_all_1.gst-plugins-good gst_all_1.gst-plugins-ugly gst_all_1.gstreamer launch-xml python3Packages.pygobject3 rclcpp rclpy sound-play-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto ament-cmake-python python3Packages.setuptools ];
 

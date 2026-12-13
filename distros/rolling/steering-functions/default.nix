@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, ros-environment }:
 buildRosPackage {
   pname = "ros-rolling-steering-functions";
-  version = "0.3.0-r2";
+  version = "0.3.0-r3";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/steering_functions-release/archive/release/rolling/steering_functions/0.3.0-2.tar.gz";
-    name = "0.3.0-2.tar.gz";
-    sha256 = "bd8a62bfa9d8fd622d991357d44b2eafde22dfc1e723105ce5ce154b480b532b";
+    url = "https://github.com/ros2-gbp/steering_functions-release/archive/release/rolling/steering_functions/0.3.0-3.tar.gz";
+    name = "0.3.0-3.tar.gz";
+    sha256 = "924a8e7a673e0d39ec2306abfe51c4b959773c424ecf6c53c84eb305cacb8543";
   };
 
   buildType = "cmake";

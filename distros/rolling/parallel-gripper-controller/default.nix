@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, control-msgs, control-toolbox, controller-interface, controller-manager, generate-parameter-library, hardware-interface, pluginlib, rclcpp, rclcpp-action, realtime-tools, ros2-control-cmake, ros2-control-test-assets }:
 buildRosPackage {
   pname = "ros-rolling-parallel-gripper-controller";
-  version = "6.10.1-r1";
+  version = "6.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/parallel_gripper_controller/6.10.1-1.tar.gz";
-    name = "6.10.1-1.tar.gz";
-    sha256 = "57f53e4a44d19fc010dc3281009689c7dab1d193bcfb9335b87e998bbc9c3976";
+    url = "https://github.com/ros2-gbp/ros2_controllers-release/archive/release/rolling/parallel_gripper_controller/6.11.1-1.tar.gz";
+    name = "6.11.1-1.tar.gz";
+    sha256 = "e8a757dda905e494bb78bf5bb283701feeb68e939e340bb57c6e063ced09e603";
   };
 
   buildType = "ament_cmake";

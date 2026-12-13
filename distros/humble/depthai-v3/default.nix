@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, curl, fmt, gfortran, libusb1, nlohmann_json, opencv, ros-environment, spdlog, udev, unzip, zip }:
 buildRosPackage {
   pname = "ros-humble-depthai-v3";
-  version = "3.12.0-r1";
+  version = "3.13.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/luxonis/depthai-core-v3-release/archive/release/humble/depthai_v3/3.12.0-1.tar.gz";
-    name = "3.12.0-1.tar.gz";
-    sha256 = "ca7ff53c0feb32b9a3eaa6e75ef1600580cd2fb745e7dca5fec8c3f965fc9cf0";
+    url = "https://github.com/luxonis/depthai-core-v3-release/archive/release/humble/depthai_v3/3.13.0-1.tar.gz";
+    name = "3.13.0-1.tar.gz";
+    sha256 = "84d7b1526a5a3c1fa41b0fa19a5883b647e5d75436710227a72318251427d916";
   };
 
   buildType = "ament_cmake";

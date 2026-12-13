@@ -1,0 +1,26 @@
+
+# Copyright 2026 Open Source Robotics Foundation
+# Distributed under the terms of the BSD license
+
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, cmake, gtsam, mola-common, mola-georeferencing, mola-gtsam-factors, mola-input-rosbag1, mola-input-rosbag2, mola-kernel, mola-launcher, mola-lidar-odometry, mola-sm-loop-closure, mola-state-estimation-smoother, mola-test-datasets, mola-viz, mola-yaml, mp2p-icp, mrpt-maps, mrpt-poses, ros-environment, rosbag2-storage-mcap }:
+buildRosPackage {
+  pname = "ros-jazzy-mola-mapper";
+  version = "0.3.0-r1";
+
+  src = fetchurl {
+    url = "https://github.com/ros2-gbp/mola_mapper-release/archive/release/jazzy/mola_mapper/0.3.0-1.tar.gz";
+    name = "0.3.0-1.tar.gz";
+    sha256 = "8afb2a634bfb21cff0f5549196dbba134e52b8c7b16d59bc0c6de7f676bf01e9";
+  };
+
+  buildType = "ament_cmake";
+  buildInputs = [ ament-cmake ament-cmake-gtest ament-cmake-xmllint cmake ros-environment ];
+  checkInputs = [ ament-lint-auto ament-lint-cmake mola-test-datasets rosbag2-storage-mcap ];
+  propagatedBuildInputs = [ gtsam mola-common mola-georeferencing mola-gtsam-factors mola-input-rosbag1 mola-input-rosbag2 mola-kernel mola-launcher mola-lidar-odometry mola-sm-loop-closure mola-state-estimation-smoother mola-viz mola-yaml mp2p-icp mrpt-maps mrpt-poses ];
+  nativeBuildInputs = [ ament-cmake ament-cmake-gtest cmake ];
+
+  meta = {
+    description = "Central SLAM package: online fusion of LIO/VIO/IMU/GNSS/wheels with loop closure and geo-referencing, based on MOLA and MRPT components";
+    license = with lib.licenses; [ gpl3Only ];
+  };
+}

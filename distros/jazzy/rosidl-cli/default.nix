@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-rosidl-cli";
-  version = "4.6.10-r1";
+  version = "4.6.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_cli/4.6.10-1.tar.gz";
-    name = "4.6.10-1.tar.gz";
-    sha256 = "0a2563038cd19606d85c0548af47a4f29b7b0b313326b8ff06225247ff297c30";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/jazzy/rosidl_cli/4.6.11-1.tar.gz";
+    name = "4.6.11-1.tar.gz";
+    sha256 = "a69dbaf5bf24cbd18a7535baf23decc880459f71f961f76708ab3c55564b193a";
   };
 
   buildType = "ament_python";

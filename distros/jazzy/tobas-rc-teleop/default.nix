@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, magic-enum, tobas-command-msgs-adapter, tobas-msgs-adapter, tobas-node, tobas-path-tools, tobas-ros2-tools, tobas-trajectory-generation }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-rc-teleop";
-  version = "2.16.10-r1";
+  version = "2.16.10-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rc_teleop/2.16.10-1.tar.gz";
-    name = "2.16.10-1.tar.gz";
-    sha256 = "0e9f42816e6d303d3ef6c09f8bbbbab6466368067fa54ee924ff7803973b86f7";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rc_teleop/2.16.10-2.tar.gz";
+    name = "2.16.10-2.tar.gz";
+    sha256 = "5f8dc41bf36644578307592450d5165ffa8a749fdb3b72dd4131f74921d22eed";
   };
 
   buildType = "ament_cmake";

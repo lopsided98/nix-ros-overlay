@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cli11, cmake, mrpt-hwdrivers, mrpt-slam, mrpt-topography }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-libapps-cli";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_libapps_cli/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "c75d793e62cc6eeb2bce319ad2e231c2c03fb8553ebc5814b2ff65cf4bdd570b";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_libapps_cli/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "d061f870107eba40632b7bf18a0ce53ee7e7da1d0d96195b9e34abd6f2ae68bc";
   };
 
   buildType = "cmake";

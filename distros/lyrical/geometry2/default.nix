@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tf2, tf2-bullet, tf2-eigen, tf2-eigen-kdl, tf2-geometry-msgs, tf2-kdl, tf2-msgs, tf2-py, tf2-ros, tf2-sensor-msgs, tf2-tools }:
 buildRosPackage {
   pname = "ros-lyrical-geometry2";
-  version = "0.45.10-r1";
+  version = "0.45.12-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/geometry2/0.45.10-1.tar.gz";
-    name = "0.45.10-1.tar.gz";
-    sha256 = "8e0cf41f050e60e50f20e1f1076b534480626b576ef6ec166c942b657548d939";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/geometry2/0.45.12-1.tar.gz";
+    name = "0.45.12-1.tar.gz";
+    sha256 = "573f358dbf9b6564cac6506c4d3ab0a0cab777deedd2a4be4ed2730d528b9e1d";
   };
 
   buildType = "ament_cmake";

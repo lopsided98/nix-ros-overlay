@@ -1,0 +1,25 @@
+
+# Copyright 2026 Open Source Robotics Foundation
+# Distributed under the terms of the BSD license
+
+{ lib, buildRosPackage, fetchurl, ament-cmake, image-transport, pluginlib, rclcpp, ros-environment, rosidl-default-generators, rosidl-default-runtime, sensor-msgs, std-msgs, zdepth }:
+buildRosPackage {
+  pname = "ros-jazzy-zdepth-image-transport";
+  version = "3.0.2-r2";
+
+  src = fetchurl {
+    url = "https://github.com/tork-a/jsk_3rdparty-release/archive/release/jazzy/zdepth_image_transport/3.0.2-2.tar.gz";
+    name = "3.0.2-2.tar.gz";
+    sha256 = "02fcc185d35c9cdf79e6c4efe768b9d9a7cf2928d83eafde16f56d7d6e627c9f";
+  };
+
+  buildType = "ament_cmake";
+  buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
+  propagatedBuildInputs = [ image-transport pluginlib rclcpp rosidl-default-runtime sensor-msgs std-msgs zdepth ];
+  nativeBuildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
+
+  meta = {
+    description = "The zdepth_image_transport package";
+    license = with lib.licenses; [ bsd3 ];
+  };
+}

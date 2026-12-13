@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-yaml, mrpt-maps, mrpt-obs, mrpt-topography }:
 buildRosPackage {
   pname = "ros-jazzy-mola-kernel";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_kernel/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "2a31c4eea0f9218e84b8a6ac7f99f84b6857a942d078ffd7b7d384f24c87a42b";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_kernel/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "39426d8d6eee6048f0faf1c02f2a7760f93136e8cc398a046916dba49ff7a531";
   };
 
   buildType = "cmake";

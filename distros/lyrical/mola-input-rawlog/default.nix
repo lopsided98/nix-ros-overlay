@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-obs }:
 buildRosPackage {
   pname = "ros-lyrical-mola-input-rawlog";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_input_rawlog/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "44c05bca667657b1c0ac6b215a91205479af8e27fb45f52972f835b755c600fe";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_input_rawlog/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "c70d1f56692148ccf4af62b013f1dfbf86619c146193a60681161c775b60db09";
   };
 
   buildType = "cmake";

@@ -2,20 +2,21 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, robot-state-publisher, xacro }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-index-python, depthai-ros-msgs-v3, geometry-msgs, launch, launch-ros, python3Packages, rclpy, robot-state-publisher, rviz2, sensor-msgs, visualization-msgs, xacro }:
 buildRosPackage {
   pname = "ros-jazzy-depthai-descriptions-v3";
-  version = "3.2.1-r1";
+  version = "3.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/luxonis/depthai-ros-v3-release/archive/release/jazzy/depthai_descriptions_v3/3.2.1-1.tar.gz";
-    name = "3.2.1-1.tar.gz";
-    sha256 = "a031f70990d2693611e38499a1e13b2ce13d24da5be89db41703758114e375ed";
+    url = "https://github.com/luxonis/depthai-ros-v3-release/archive/release/jazzy/depthai_descriptions_v3/3.5.0-1.tar.gz";
+    name = "3.5.0-1.tar.gz";
+    sha256 = "9e930e76f8d0e372d329474eb5dc04da5c81e3195a3e47a6d400a1ad23605178";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ robot-state-publisher xacro ];
+  checkInputs = [ ament-cmake-pytest ];
+  propagatedBuildInputs = [ ament-index-python depthai-ros-msgs-v3 geometry-msgs launch launch-ros python3Packages.pyyaml rclpy robot-state-publisher rviz2 sensor-msgs visualization-msgs xacro ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {

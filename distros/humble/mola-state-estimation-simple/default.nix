@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-imu-preintegration, mola-kernel, mola-yaml, mrpt-obs }:
 buildRosPackage {
   pname = "ros-humble-mola-state-estimation-simple";
-  version = "3.4.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_state_estimation_simple/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "9d42fd09b6e4be193052320efd2d06e6b4d9e6537166045f178bb853eaefeeb4";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_state_estimation_simple/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "426effda70877388ef73de2799e71307572e0360b4997d2aa3316df09ed6b100";
   };
 
   buildType = "cmake";

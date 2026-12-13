@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-kinematics, mrpt-maps, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-nav";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_nav/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "a98495e1116d614e0e315289ab69a9cf0a220319257ba9c99b8ad9274e4c3128";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_nav/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "12f8d526f82f6df57372a69d0599c48a3f0fe04d6e46468eab44e7ae94016a64";
   };
 
   buildType = "cmake";

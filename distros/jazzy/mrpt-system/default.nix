@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-containers, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-system";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_system/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "6c0878373829f5d628cd304483333ea6fd32941a7f6386d147c6a071ed7b1330";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_system/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "e1e71070b224f8a7d1b6d49024bf2857ab29a84566be7a84e0bc9ca8a6c2e075";
   };
 
   buildType = "cmake";

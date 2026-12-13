@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-obs }:
 buildRosPackage {
   pname = "ros-rolling-mola-input-rawlog";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_input_rawlog/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "b5927a87ce723b6f975ec28a6440eb7b882929a9f14b8e6d55a2053620e98720";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_input_rawlog/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "59f165adb6affb50f1353699adc898ffda703fe3200495a611875a2914250973";
   };
 
   buildType = "cmake";

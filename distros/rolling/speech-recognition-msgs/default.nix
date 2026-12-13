@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, ros-environment, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-speech-recognition-msgs";
-  version = "5.0.2-r1";
+  version = "5.0.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/speech_recognition_msgs/5.0.2-1.tar.gz";
-    name = "5.0.2-1.tar.gz";
-    sha256 = "bb4daab064587540517c48c732b880f26c5c80d090f03e2499ea289b831f0b93";
+    url = "https://github.com/ros2-gbp/jsk_common_msgs-release/archive/release/rolling/speech_recognition_msgs/5.0.3-1.tar.gz";
+    name = "5.0.3-1.tar.gz";
+    sha256 = "736e0987f9af48ceaa4c050f18591c39bfc417daf9f3e0d37d99b50c7c987044";
   };
 
   buildType = "ament_cmake";

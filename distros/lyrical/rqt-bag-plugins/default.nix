@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-index-python, ament-pep257, ament-xmllint, builtin-interfaces, geometry-msgs, python3Packages, rclpy, rosbag2, rqt-bag, rqt-gui, rqt-gui-py, rqt-plot, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rqt-bag-plugins";
-  version = "2.2.6-r1";
+  version = "2.2.7-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rqt_bag-release/archive/release/lyrical/rqt_bag_plugins/2.2.6-1.tar.gz";
-    name = "2.2.6-1.tar.gz";
-    sha256 = "5ea6e78ee7df697e4e41f5e0fecbe73162ece39d432de1d6e208798fd65c1a9f";
+    url = "https://github.com/ros2-gbp/rqt_bag-release/archive/release/lyrical/rqt_bag_plugins/2.2.7-1.tar.gz";
+    name = "2.2.7-1.tar.gz";
+    sha256 = "ecf5765fee63e4dbfbd1700b6f224c35436f80f30e8e327941107b12cae4214c";
   };
 
   buildType = "ament_python";

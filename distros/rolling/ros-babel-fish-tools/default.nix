@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, example-interfaces, geometry-msgs, lz4, rclcpp, ros-babel-fish, ros-babel-fish-test-msgs, std-msgs, yaml-cpp-vendor, zstd }:
 buildRosPackage {
   pname = "ros-rolling-ros-babel-fish-tools";
-  version = "5.26.90-r1";
+  version = "5.26.110-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros_babel_fish-release/archive/release/rolling/ros_babel_fish_tools/5.26.90-1.tar.gz";
-    name = "5.26.90-1.tar.gz";
-    sha256 = "beb6460ecf23550cb31151e712fe9933c9c074d65104d936983725fbb67714fd";
+    url = "https://github.com/ros2-gbp/ros_babel_fish-release/archive/release/rolling/ros_babel_fish_tools/5.26.110-1.tar.gz";
+    name = "5.26.110-1.tar.gz";
+    sha256 = "30bdb2262b4370136c1512d820e55443ee514a2a0f07ec682fdffb95b9397df2";
   };
 
   buildType = "ament_cmake";

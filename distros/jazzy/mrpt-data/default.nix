@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-data";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_data/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "8b4573bbb368dbf5e47b787450cad20b40740a94df32d751a7dd4693a9b8ac4b";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_data/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "0f8668d875d987d8f7a5dc4949b23e662cdeea2d39836f56b38264da02c41131";
   };
 
   buildType = "cmake";

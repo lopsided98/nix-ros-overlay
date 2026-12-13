@@ -1306,6 +1306,12 @@ self: super: {
 
  etsi-its-primitives-conversion = self.callPackage ./etsi-its-primitives-conversion {};
 
+ etsi-its-rtcmem-ts-coding = self.callPackage ./etsi-its-rtcmem-ts-coding {};
+
+ etsi-its-rtcmem-ts-conversion = self.callPackage ./etsi-its-rtcmem-ts-conversion {};
+
+ etsi-its-rtcmem-ts-msgs = self.callPackage ./etsi-its-rtcmem-ts-msgs {};
+
  etsi-its-rviz-plugins = self.callPackage ./etsi-its-rviz-plugins {};
 
  etsi-its-spatem-ts-coding = self.callPackage ./etsi-its-spatem-ts-coding {};
@@ -2160,6 +2166,8 @@ self: super: {
 
  marvelmind-ros2-msgs = self.callPackage ./marvelmind-ros2-msgs {};
 
+ massrobotics-amr-sender = self.callPackage ./massrobotics-amr-sender {};
+
  mavlink = self.callPackage ./mavlink {};
 
  mavros = self.callPackage ./mavros {};
@@ -2295,6 +2303,8 @@ self: super: {
  mola-launcher = self.callPackage ./mola-launcher {};
 
  mola-lidar-odometry = self.callPackage ./mola-lidar-odometry {};
+
+ mola-mapper = self.callPackage ./mola-mapper {};
 
  mola-metric-maps = self.callPackage ./mola-metric-maps {};
 
@@ -3876,6 +3886,8 @@ self: super: {
 
  rqt-gauges = self.callPackage ./rqt-gauges {};
 
+ rqt-gnss-skyview = self.callPackage ./rqt-gnss-skyview {};
+
  rqt-graph = self.callPackage ./rqt-graph {};
 
  rqt-gui = self.callPackage ./rqt-gui {};
@@ -4675,6 +4687,12 @@ self: super: {
  usb-cam = self.callPackage ./usb-cam {};
 
  v4l2-camera = self.callPackage ./v4l2-camera {};
+
+ vda5050-connector = self.callPackage ./vda5050-connector {};
+
+ vda5050-msgs = self.callPackage ./vda5050-msgs {};
+
+ vda5050-serializer = self.callPackage ./vda5050-serializer {};
 
  vector-pursuit-controller = self.callPackage ./vector-pursuit-controller {};
 

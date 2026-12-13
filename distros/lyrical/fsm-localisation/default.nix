@@ -2,7 +2,7 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, cgal_5, eigen, fftw, fftwFloat, fftwLongDouble, geometry-msgs, launch-testing-ament-cmake, launch-testing-ros, nav-msgs, pkg-config, rclcpp, sensor-msgs, std-srvs, tf2, tf2-geometry-msgs, tf2-ros }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, cgal, eigen, fftw, fftwFloat, fftwLongDouble, geometry-msgs, launch-testing-ament-cmake, launch-testing-ros, nav-msgs, pkg-config, rclcpp, sensor-msgs, std-srvs, tf2, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-fsm-localisation";
   version = "1.0.0-r2";
@@ -16,7 +16,7 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common launch-testing-ament-cmake launch-testing-ros ];
-  propagatedBuildInputs = [ cgal_5 eigen fftw fftwFloat fftwLongDouble geometry-msgs nav-msgs pkg-config rclcpp sensor-msgs std-srvs tf2 tf2-geometry-msgs tf2-ros ];
+  propagatedBuildInputs = [ cgal eigen fftw fftwFloat fftwLongDouble geometry-msgs nav-msgs pkg-config rclcpp sensor-msgs std-srvs tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
 
   meta = {

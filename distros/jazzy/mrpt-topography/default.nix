@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-topography";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_topography/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "4934fccd28a3e53ded3c1855198194ec985e9b2053d534c397885bb44256b589";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_topography/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "411a8f57cc1290874dd4477adb8ad9c3f330ec7b14b94784975f532479e2ed6e";
   };
 
   buildType = "cmake";

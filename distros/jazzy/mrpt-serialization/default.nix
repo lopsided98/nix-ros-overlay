@@ -2,20 +2,20 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-rtti, python3, python3Packages }:
+{ lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-containers, mrpt-rtti, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-serialization";
-  version = "3.6.4-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_serialization/3.6.4-1.tar.gz";
-    name = "3.6.4-1.tar.gz";
-    sha256 = "41881f2449667f6c0bc761d8369159f93d91fa81062851a7bc4af4ef6cb96d6c";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_serialization/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "64ba35acedee5021df500b2e49c122c9b65001346f3749f61f00a1849cae5f85";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake python3 python3Packages.pybind11 ];
-  propagatedBuildInputs = [ mrpt-common mrpt-rtti ];
+  propagatedBuildInputs = [ mrpt-common mrpt-containers mrpt-rtti ];
   nativeBuildInputs = [ cmake ];
 
   meta = {

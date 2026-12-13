@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, fmt, rclcpp, rsl, tcb-span, tl-expected }:
 buildRosPackage {
   pname = "ros-jazzy-parameter-traits";
-  version = "0.7.7-r1";
+  version = "0.7.8-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/generate_parameter_library-release/archive/release/jazzy/parameter_traits/0.7.7-1.tar.gz";
-    name = "0.7.7-1.tar.gz";
-    sha256 = "9cc8e35e1212211875876cdaccfcbbe2a52e6d7ce529a23f6e2345942ec9ede7";
+    url = "https://github.com/ros2-gbp/generate_parameter_library-release/archive/release/jazzy/parameter_traits/0.7.8-1.tar.gz";
+    name = "0.7.8-1.tar.gz";
+    sha256 = "1b4cec05fc54a822043924c5b369e5ed61828f2e7533b246119e953902489822";
   };
 
   buildType = "ament_cmake";

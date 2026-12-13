@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, mola-state-estimation-simple, mola-state-estimation-smoother }:
 buildRosPackage {
   pname = "ros-humble-mola-state-estimation";
-  version = "3.4.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_state_estimation/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "997b3bbf5f9b5c95334902b6f56b7ac479f3158288dad2a8226dd00c997795df";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_state_estimation/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "9c6864a84c564f97e6938cb041b2c727f075e3776d48a51b220ab240368d981f";
   };
 
   buildType = "ament_cmake";

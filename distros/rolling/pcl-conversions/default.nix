@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, eigen, message-filters, pcl, pcl-msgs, rclcpp, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-pcl-conversions";
-  version = "2.10.0-r1";
+  version = "2.11.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/perception_pcl-release/archive/release/rolling/pcl_conversions/2.10.0-1.tar.gz";
-    name = "2.10.0-1.tar.gz";
-    sha256 = "ef1707e3c15eb865ab45f5fffabc22908f24aa28996b6d26002041def58dfa89";
+    url = "https://github.com/ros2-gbp/perception_pcl-release/archive/release/rolling/pcl_conversions/2.11.0-1.tar.gz";
+    name = "2.11.0-1.tar.gz";
+    sha256 = "0affcf510de75bd33c4a9af18fa35eba742292dea9893087150dc2bf30661e85";
   };
 
   buildType = "ament_cmake";

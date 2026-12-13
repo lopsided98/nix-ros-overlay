@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, audio-common-msgs, boost, gst_all_1, launch-xml, pkg-config, rclcpp, rclcpp-components }:
 buildRosPackage {
   pname = "ros-jazzy-audio-play";
-  version = "0.4.1-r1";
+  version = "0.4.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/jazzy/audio_play/0.4.1-1.tar.gz";
-    name = "0.4.1-1.tar.gz";
-    sha256 = "cf282acaafd2d70322fc25e2b5e43cb1880c5ab07b001e0e34521b6dc6af8d1f";
+    url = "https://github.com/ros2-gbp/audio_common-release/archive/release/jazzy/audio_play/0.4.2-1.tar.gz";
+    name = "0.4.2-1.tar.gz";
+    sha256 = "cb7ee2ab31b43e506dcd5bba399c9f70867b7efd2d5e8a4ac3ee3191451ad382";
   };
 
   buildType = "ament_cmake";

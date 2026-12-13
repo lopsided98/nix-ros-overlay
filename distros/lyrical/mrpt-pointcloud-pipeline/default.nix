@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, mp2p-icp, mrpt-gui, mrpt-libros-bridge, mrpt-maps, mrpt-obs, nav-msgs, rclcpp, rclcpp-components, sensor-msgs, tf2, tf2-geometry-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-pointcloud-pipeline";
-  version = "2.9.0-r1";
+  version = "2.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_pointcloud_pipeline/2.9.0-1.tar.gz";
-    name = "2.9.0-1.tar.gz";
-    sha256 = "b28eb6d91afb2128438d8519d9658b6301e241f3b2a88681e5e0155c243a4f23";
+    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_pointcloud_pipeline/2.10.0-1.tar.gz";
+    name = "2.10.0-1.tar.gz";
+    sha256 = "bfd9339526611a1a32f00dfcac4c5521bbff7c2ea7c9183b9eec4ee0146bcf0a";
   };
 
   buildType = "ament_cmake";

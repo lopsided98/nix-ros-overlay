@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pep257, ament-cmake-xmllint, ament-lint-auto, cli11, cmake, mola-kernel, mrpt-core, onetbb, ros-environment }:
 buildRosPackage {
   pname = "ros-rolling-mola-launcher";
-  version = "3.6.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_launcher/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "90e2a0c98acff9693a38af27998f11c368cd49717e2274e3e41590b181fa976a";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_launcher/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "2b98a9c6b398df59e8fbd3b6c872057a66db22a225276979e365352e30e4440e";
   };
 
   buildType = "ament_cmake";
