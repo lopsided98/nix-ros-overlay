@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, libGL, libGLU, libxrandr, libxxf86vm, mrpt-opengl, python3, python3Packages, qt5, wxwidgets_3_2, xorg }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-gui";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_gui/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "06f445f86e728eb7b06f15236d40f8f3bc760d6484d6bfd088f468dba313330d";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_gui/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "afe621a8e72cda83a25b05aed24ae6e4d4593f6b28eb958a69c13d0795a7ba47";
   };
 
   buildType = "cmake";

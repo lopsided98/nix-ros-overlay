@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-serialization, mrpt-system, python3, python3Packages, zlib, zstd }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-io";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_io/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "261e4e63baffc9cd7e4760a53a2bc43a4e942d8acd8874a8d454f0728ba255e9";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_io/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "04bd64477a3c312bbe528c4407d12c13273bf2e98f4eb78c004815a10db6546e";
   };
 
   buildType = "cmake";

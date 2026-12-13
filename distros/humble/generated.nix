@@ -640,6 +640,8 @@ self: super: {
 
  broll = self.callPackage ./broll {};
 
+ btick = self.callPackage ./btick {};
+
  builtin-interfaces = self.callPackage ./builtin-interfaces {};
 
  callback-isolated-executor = self.callPackage ./callback-isolated-executor {};
@@ -1305,6 +1307,12 @@ self: super: {
  etsi-its-msgs-utils = self.callPackage ./etsi-its-msgs-utils {};
 
  etsi-its-primitives-conversion = self.callPackage ./etsi-its-primitives-conversion {};
+
+ etsi-its-rtcmem-ts-coding = self.callPackage ./etsi-its-rtcmem-ts-coding {};
+
+ etsi-its-rtcmem-ts-conversion = self.callPackage ./etsi-its-rtcmem-ts-conversion {};
+
+ etsi-its-rtcmem-ts-msgs = self.callPackage ./etsi-its-rtcmem-ts-msgs {};
 
  etsi-its-rviz-plugins = self.callPackage ./etsi-its-rviz-plugins {};
 
@@ -2074,6 +2082,8 @@ self: super: {
 
  libmavconn = self.callPackage ./libmavconn {};
 
+ libmiti = self.callPackage ./libmiti {};
+
  libnabo = self.callPackage ./libnabo {};
 
  libphidget22 = self.callPackage ./libphidget22 {};
@@ -2160,6 +2170,8 @@ self: super: {
 
  marvelmind-ros2-msgs = self.callPackage ./marvelmind-ros2-msgs {};
 
+ massrobotics-amr-sender = self.callPackage ./massrobotics-amr-sender {};
+
  mavlink = self.callPackage ./mavlink {};
 
  mavros = self.callPackage ./mavros {};
@@ -2169,6 +2181,8 @@ self: super: {
  mavros-extras = self.callPackage ./mavros-extras {};
 
  mavros-msgs = self.callPackage ./mavros-msgs {};
+
+ mavros-px4-events = self.callPackage ./mavros-px4-events {};
 
  mbf-abstract-core = self.callPackage ./mbf-abstract-core {};
 
@@ -2217,6 +2231,8 @@ self: super: {
  microstrain-inertial-rqt = self.callPackage ./microstrain-inertial-rqt {};
 
  mimick-vendor = self.callPackage ./mimick-vendor {};
+
+ miti-bridge = self.callPackage ./miti-bridge {};
 
  mobile-robot-simulator = self.callPackage ./mobile-robot-simulator {};
 
@@ -2914,6 +2930,8 @@ self: super: {
 
  open-manipulator-x-teleop = self.callPackage ./open-manipulator-x-teleop {};
 
+ opencv-apps = self.callPackage ./opencv-apps {};
+
  openeb-vendor = self.callPackage ./openeb-vendor {};
 
  opennav-docking = self.callPackage ./opennav-docking {};
@@ -3579,6 +3597,18 @@ self: super: {
  robotiq-controllers = self.callPackage ./robotiq-controllers {};
 
  robotiq-description = self.callPackage ./robotiq-description {};
+
+ robotiq-driver = self.callPackage ./robotiq-driver {};
+
+ robotiq-grippers-sdk-vendor = self.callPackage ./robotiq-grippers-sdk-vendor {};
+
+ robotiq-msgs = self.callPackage ./robotiq-msgs {};
+
+ robotiq-tactile-sdk-vendor = self.callPackage ./robotiq-tactile-sdk-vendor {};
+
+ robotiq-test-support = self.callPackage ./robotiq-test-support {};
+
+ robotiq-tsf = self.callPackage ./robotiq-tsf {};
 
  robotont-driver = self.callPackage ./robotont-driver {};
 
@@ -4264,6 +4294,8 @@ self: super: {
 
  test-interface-files = self.callPackage ./test-interface-files {};
 
+ test-mavros = self.callPackage ./test-mavros {};
+
  test-msgs = self.callPackage ./test-msgs {};
 
  tf2 = self.callPackage ./tf2 {};
@@ -4679,6 +4711,12 @@ self: super: {
  usb-cam = self.callPackage ./usb-cam {};
 
  v4l2-camera = self.callPackage ./v4l2-camera {};
+
+ vda5050-connector = self.callPackage ./vda5050-connector {};
+
+ vda5050-msgs = self.callPackage ./vda5050-msgs {};
+
+ vda5050-serializer = self.callPackage ./vda5050-serializer {};
 
  vector-pursuit-controller = self.callPackage ./vector-pursuit-controller {};
 

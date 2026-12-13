@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, hls-lfcd-lds-driver, robot-state-publisher, rviz2, turtlebot3-description, turtlebot3-node }:
 buildRosPackage {
   pname = "ros-humble-turtlebot3-bringup";
-  version = "2.3.7-r1";
+  version = "2.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_bringup/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "f9178fbb8f486ef46ab43224a379510a3464e57d209e71060c672557f896b12d";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_bringup/2.4.0-1.tar.gz";
+    name = "2.4.0-1.tar.gz";
+    sha256 = "4fd5d6dfd0fea9b221634e68392b3c3b10263d3c69560f624e3071c4b7d08040";
   };
 
   buildType = "ament_cmake";

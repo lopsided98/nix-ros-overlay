@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-libapps-cli }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-apps-cli";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_apps_cli/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "4547bb5f79335c1c68e9d47b7ce6eafbb4a5026003b324660f554df42d7059fc";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_apps_cli/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "e92245fa84a7cf7206f55ed32e75c672d31243f72297137735c9f4f195713785";
   };
 
   buildType = "cmake";

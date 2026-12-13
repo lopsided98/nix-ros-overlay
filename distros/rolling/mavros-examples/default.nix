@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, ament-lint-auto, ament-lint-common, eigen3-cmake-module, geometry-msgs, mavros, mavros-msgs, rclpy, sensor-msgs, std-msgs, std-srvs, trajectory-msgs }:
 buildRosPackage {
   pname = "ros-rolling-mavros-examples";
-  version = "2.17.0-r1";
+  version = "2.18.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mavros-release/archive/release/rolling/mavros_examples/2.17.0-1.tar.gz";
-    name = "2.17.0-1.tar.gz";
-    sha256 = "c112e06c4d8a9fe1cbd90eff503d2daa8abd691c1e994f863529c92fc9043fb2";
+    url = "https://github.com/ros2-gbp/mavros-release/archive/release/rolling/mavros_examples/2.18.0-1.tar.gz";
+    name = "2.18.0-1.tar.gz";
+    sha256 = "e90d910d7366aa79100cbba6477145a1b133baded45dfb2f2a994009e0df173e";
   };
 
   buildType = "ament_cmake";

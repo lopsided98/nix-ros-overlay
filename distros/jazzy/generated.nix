@@ -1160,6 +1160,14 @@ self: super: {
 
  effort-controllers = self.callPackage ./effort-controllers {};
 
+ eidos = self.callPackage ./eidos {};
+
+ eidos-msgs = self.callPackage ./eidos-msgs {};
+
+ eidos-tools = self.callPackage ./eidos-tools {};
+
+ eidos-transform = self.callPackage ./eidos-transform {};
+
  eigen3-cmake-module = self.callPackage ./eigen3-cmake-module {};
 
  eigen-stl-containers = self.callPackage ./eigen-stl-containers {};
@@ -1251,6 +1259,12 @@ self: super: {
  etsi-its-msgs-utils = self.callPackage ./etsi-its-msgs-utils {};
 
  etsi-its-primitives-conversion = self.callPackage ./etsi-its-primitives-conversion {};
+
+ etsi-its-rtcmem-ts-coding = self.callPackage ./etsi-its-rtcmem-ts-coding {};
+
+ etsi-its-rtcmem-ts-conversion = self.callPackage ./etsi-its-rtcmem-ts-conversion {};
+
+ etsi-its-rtcmem-ts-msgs = self.callPackage ./etsi-its-rtcmem-ts-msgs {};
 
  etsi-its-rviz-plugins = self.callPackage ./etsi-its-rviz-plugins {};
 
@@ -1590,6 +1604,8 @@ self: super: {
 
  gz-dartsim-vendor = self.callPackage ./gz-dartsim-vendor {};
 
+ gz-ecm-battery-plugin = self.callPackage ./gz-ecm-battery-plugin {};
+
  gz-fuel-tools-vendor = self.callPackage ./gz-fuel-tools-vendor {};
 
  gz-gui-vendor = self.callPackage ./gz-gui-vendor {};
@@ -1816,6 +1832,8 @@ self: super: {
 
  kartech-linear-actuator-msgs = self.callPackage ./kartech-linear-actuator-msgs {};
 
+ kddockwidgets-qt6-vendor = self.callPackage ./kddockwidgets-qt6-vendor {};
+
  kdl-inverse-dynamics-solver = self.callPackage ./kdl-inverse-dynamics-solver {};
 
  kdl-parser = self.callPackage ./kdl-parser {};
@@ -2028,6 +2046,8 @@ self: super: {
 
  libmavconn = self.callPackage ./libmavconn {};
 
+ libmiti = self.callPackage ./libmiti {};
+
  libnabo = self.callPackage ./libnabo {};
 
  libphidget22 = self.callPackage ./libphidget22 {};
@@ -2138,6 +2158,8 @@ self: super: {
 
  mavros-msgs = self.callPackage ./mavros-msgs {};
 
+ mavros-px4-events = self.callPackage ./mavros-px4-events {};
+
  mbf-abstract-core = self.callPackage ./mbf-abstract-core {};
 
  mbf-abstract-nav = self.callPackage ./mbf-abstract-nav {};
@@ -2181,6 +2203,8 @@ self: super: {
  microstrain-inertial-rqt = self.callPackage ./microstrain-inertial-rqt {};
 
  mimick-vendor = self.callPackage ./mimick-vendor {};
+
+ miti-bridge = self.callPackage ./miti-bridge {};
 
  mobile-robot-simulator = self.callPackage ./mobile-robot-simulator {};
 
@@ -2674,6 +2698,8 @@ self: super: {
 
  nav2-velocity-smoother = self.callPackage ./nav2-velocity-smoother {};
 
+ nav2-virtual-layer = self.callPackage ./nav2-virtual-layer {};
+
  nav2-voxel-grid = self.callPackage ./nav2-voxel-grid {};
 
  nav2-waypoint-follower = self.callPackage ./nav2-waypoint-follower {};
@@ -3152,6 +3178,8 @@ self: super: {
 
  python-qt-binding = self.callPackage ./python-qt-binding {};
 
+ qerra-core = self.callPackage ./qerra-core {};
+
  qml6-ros2-plugin = self.callPackage ./qml6-ros2-plugin {};
 
  qml-ros2-plugin = self.callPackage ./qml-ros2-plugin {};
@@ -3530,6 +3558,18 @@ self: super: {
 
  robotiq-description = self.callPackage ./robotiq-description {};
 
+ robotiq-driver = self.callPackage ./robotiq-driver {};
+
+ robotiq-grippers-sdk-vendor = self.callPackage ./robotiq-grippers-sdk-vendor {};
+
+ robotiq-msgs = self.callPackage ./robotiq-msgs {};
+
+ robotiq-tactile-sdk-vendor = self.callPackage ./robotiq-tactile-sdk-vendor {};
+
+ robotiq-test-support = self.callPackage ./robotiq-test-support {};
+
+ robotiq-tsf = self.callPackage ./robotiq-tsf {};
+
  robotis-interfaces = self.callPackage ./robotis-interfaces {};
 
  robotraconteur = self.callPackage ./robotraconteur {};
@@ -3901,6 +3941,8 @@ self: super: {
  rqt-controller-manager = self.callPackage ./rqt-controller-manager {};
 
  rqt-dotgraph = self.callPackage ./rqt-dotgraph {};
+
+ rqt-execution-flow = self.callPackage ./rqt-execution-flow {};
 
  rqt-gauges = self.callPackage ./rqt-gauges {};
 
@@ -4279,6 +4321,8 @@ self: super: {
  test-apex-test-tools = self.callPackage ./test-apex-test-tools {};
 
  test-interface-files = self.callPackage ./test-interface-files {};
+
+ test-mavros = self.callPackage ./test-mavros {};
 
  test-msgs = self.callPackage ./test-msgs {};
 

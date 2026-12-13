@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-pytest, ament-cmake-python, ament-cmake-ros, ament-cmake-test, ament-lint-auto, ament-lint-common, backward-ros, launch, launch-ros, python3Packages, rclpy }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-common";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_common/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "539bb9210d9d4d07129f9854db17f495826be4500e424ddbefd4fa2879c6acb9";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_common/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "e16421ddca0042d791c0439623258656fc5f06b86a26e33de2206f5243e78ac4";
   };
 
   buildType = "ament_cmake";

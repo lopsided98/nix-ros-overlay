@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-pep257 }:
 buildRosPackage {
   pname = "ros-rolling-ament-cmake-pep257";
-  version = "0.21.4-r1";
+  version = "0.22.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_pep257/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "71e04e38b0ffebb162d87cdf357e59f9fd7ac97d1971c7e1d03bf555e909d4b8";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_pep257/0.22.0-1.tar.gz";
+    name = "0.22.0-1.tar.gz";
+    sha256 = "fc65c2a0e4dea98f0a20c52691693d0e487f4661a5a0bb38a1acbd9a942682f9";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, ament-cmake-ros, ament-lint-auto, ament-lint-common, builtin-interfaces, rclcpp, rclcpp-lifecycle, rclpy, rcutils, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-message-filters";
-  version = "7.4.3-r1";
+  version = "7.4.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_message_filters-release/archive/release/lyrical/message_filters/7.4.3-1.tar.gz";
-    name = "7.4.3-1.tar.gz";
-    sha256 = "f460b0f8da701b58342ede04fa68265152bb6309fb0cb12186be5027b8cf540d";
+    url = "https://github.com/ros2-gbp/ros2_message_filters-release/archive/release/lyrical/message_filters/7.4.4-1.tar.gz";
+    name = "7.4.4-1.tar.gz";
+    sha256 = "a3a2b65dad8591e13116bad1eaafb98d880aaa84bc3b3606ccb9c4f2377b78fb";
   };
 
   buildType = "ament_cmake";

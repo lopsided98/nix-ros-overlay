@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, example-interfaces, launch, launch-ros, launch-testing, rclcpp, rclcpp-components, rcutils, rmw, rmw-implementation-cmake, sensor-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-quality-of-service-demo-cpp";
-  version = "0.37.10-r1";
+  version = "0.37.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/quality_of_service_demo_cpp/0.37.10-1.tar.gz";
-    name = "0.37.10-1.tar.gz";
-    sha256 = "9f2881a52936e39b7a6276aec7eba57dfecd4d2929aa54411545f524364191bb";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/quality_of_service_demo_cpp/0.37.11-1.tar.gz";
+    name = "0.37.11-1.tar.gz";
+    sha256 = "6e31f5e4d07d2a449220b3bb00ad3aa023375838f80ec60bd1e4c712fc53680c";
   };
 
   buildType = "ament_cmake";

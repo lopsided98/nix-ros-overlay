@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-common, cli11, cmake, controller-manager, cppzmq, diagnostic-msgs, diff-drive-controller, eigen, hardware-interface, joint-state-broadcaster, mrpt-imgui, mrpt-imgui-vendor, mrpt-libros-bridge, mrpt-maps, mrpt-tfest, mrpt-topography, nav-msgs, onetbb, protobuf, python3, python3Packages, robot-state-publisher, ros-environment, ros2launch, sensor-msgs, simulation-interfaces, stereo-msgs, tf2, tf2-geometry-msgs, unzip, visualization-msgs, wget }:
 buildRosPackage {
   pname = "ros-lyrical-mvsim";
-  version = "2.3.0-r1";
+  version = "2.3.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mvsim-release/archive/release/lyrical/mvsim/2.3.0-1.tar.gz";
-    name = "2.3.0-1.tar.gz";
-    sha256 = "c95c65a40eb0acfde6245e4ecc96105030b58215f07211c07935b9f75c22e9f2";
+    url = "https://github.com/ros2-gbp/mvsim-release/archive/release/lyrical/mvsim/2.3.1-1.tar.gz";
+    name = "2.3.1-1.tar.gz";
+    sha256 = "15c84d6b3b2f16b3fc4b9d38bdc66790a9630c5f1b77009a3a9053f73ec2bab9";
   };
 
   buildType = "ament_cmake";

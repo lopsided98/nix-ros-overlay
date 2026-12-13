@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, nav2-bringup }:
 buildRosPackage {
   pname = "ros-humble-turtlebot3-navigation2";
-  version = "2.3.7-r1";
+  version = "2.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_navigation2/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "d3399d672a6e34c47a4c73f4f07f536533275646047a85b7126030b373fb99f1";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_navigation2/2.4.0-1.tar.gz";
+    name = "2.4.0-1.tar.gz";
+    sha256 = "da63e6bc2799b17ce2de943410a4fc48465affb2ebf918933b9633b9b8c2129b";
   };
 
   buildType = "ament_cmake";

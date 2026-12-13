@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common }:
 buildRosPackage {
   pname = "ros-rolling-rti-connext-dds-cmake-module";
-  version = "1.3.2-r1";
+  version = "1.3.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_connextdds-release/archive/release/rolling/rti_connext_dds_cmake_module/1.3.2-1.tar.gz";
-    name = "1.3.2-1.tar.gz";
-    sha256 = "2edd46d991b4bb049fe829c1ce725a7c4a72a22353be2f6c54fee19dd533dd59";
+    url = "https://github.com/ros2-gbp/rmw_connextdds-release/archive/release/rolling/rti_connext_dds_cmake_module/1.3.3-1.tar.gz";
+    name = "1.3.3-1.tar.gz";
+    sha256 = "c876b278b41478e5fb632e558c68869b59fef0d08900dc1ecac2b95610e132e5";
   };
 
   buildType = "ament_cmake";

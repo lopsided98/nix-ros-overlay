@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, _unresolved_python3-portpicker, ament-copyright, ament-flake8, ament-pep257, launch-xml, python3Packages, rclpy, rmf-fleet-adapter-python, rmf-fleet-msgs, rmf-task-msgs }:
 buildRosPackage {
   pname = "ros-rolling-rmf-demos-fleet-adapter";
-  version = "2.11.0-r1";
+  version = "2.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_fleet_adapter/2.11.0-1.tar.gz";
-    name = "2.11.0-1.tar.gz";
-    sha256 = "7437df5abc8aedacf1236d7c966e9cdb78888db8f7195ac6ee800993ddae4542";
+    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_fleet_adapter/2.11.1-1.tar.gz";
+    name = "2.11.1-1.tar.gz";
+    sha256 = "da379268b7f7376d5a2b55c79607a484f5fef75367c8639330bbe7a2aae91414";
   };
 
   buildType = "ament_python";

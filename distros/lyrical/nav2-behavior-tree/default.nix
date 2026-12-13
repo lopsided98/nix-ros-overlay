@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, backward-ros, behaviortree-cpp, geometry-msgs, lifecycle-msgs, nav-msgs, nav2-common, nav2-msgs, nav2-ros-common, nav2-util, rclcpp, rclcpp-action, sensor-msgs, std-msgs, std-srvs, test-msgs, tf2, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-behavior-tree";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_behavior_tree/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "c675ef9aa8203902a73f6833bebc53dd5a055f826ce500b287da578b68705987";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_behavior_tree/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "2f0dfa518e24825cb04abf63988e554924ac1f9039b41f8aeb84ffa583f4fa9e";
   };
 
   buildType = "ament_cmake";

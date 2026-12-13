@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-index-python, ament-mypy, ament-pep257, ament-xmllint, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-launch";
-  version = "3.9.9-r1";
+  version = "3.9.10-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/launch-release/archive/release/lyrical/launch/3.9.9-1.tar.gz";
-    name = "3.9.9-1.tar.gz";
-    sha256 = "1c90188a9b8c2f19c09dba0cc2462c73fba68ebd3e93a229891891c42cc0216e";
+    url = "https://github.com/ros2-gbp/launch-release/archive/release/lyrical/launch/3.9.10-1.tar.gz";
+    name = "3.9.10-1.tar.gz";
+    sha256 = "94b6eed5bfcf2397128411d77a823537c37543c85b892128b6cfca68bb0f9e45";
   };
 
   buildType = "ament_python";

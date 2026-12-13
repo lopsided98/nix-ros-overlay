@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-flake8 }:
 buildRosPackage {
   pname = "ros-rolling-ament-cmake-flake8";
-  version = "0.21.4-r1";
+  version = "0.22.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_flake8/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "97186f6cfb5b9769bac7ee4369b02a971c5b9b1c762fadf3d1555b19e045d533";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_flake8/0.22.0-1.tar.gz";
+    name = "0.22.0-1.tar.gz";
+    sha256 = "30bf4036af1da1953c182d4c59206edd9d3be743ebe244f3f9ddbb84be6b3294";
   };
 
   buildType = "ament_cmake";
