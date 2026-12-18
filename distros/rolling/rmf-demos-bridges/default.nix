@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, python3Packages, rmf-building-map-tools, rmf-fleet-msgs, rmf-site-map-msgs, rmf-traffic-msgs }:
 buildRosPackage {
   pname = "ros-rolling-rmf-demos-bridges";
-  version = "2.11.0-r1";
+  version = "2.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_bridges/2.11.0-1.tar.gz";
-    name = "2.11.0-1.tar.gz";
-    sha256 = "faa7e3698713a98273c70108cde9ca0a7048f275d4c9c763f4108117d4169a71";
+    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_bridges/2.11.1-1.tar.gz";
+    name = "2.11.1-1.tar.gz";
+    sha256 = "a23e1c57469d5c811c73a24e656e39760c9d8090a76855a746d4ee9ba49f4ced";
   };
 
   buildType = "ament_python";

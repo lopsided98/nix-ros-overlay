@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-ros, ament-lint-auto, ament-lint-common, backward-ros, geometry-msgs, nav-msgs, nav2-common, nav2-lifecycle-manager, nav2-msgs, nav2-ros-common, nav2-route, nav2-util, pluginlib, qt6, rclcpp, rclcpp-action, rviz-common, rviz-default-plugins, rviz-ogre-vendor, rviz-rendering, std-msgs, tf2-geometry-msgs, visualization-msgs, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-rviz-plugins";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_rviz_plugins/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "9b6d81f7b8bced4b2cc5eed660867c97b839274e7f6eb7f598984f53c9e00d73";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_rviz_plugins/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "edbc358718a749647dbf6b0156ce507b07b5cf8c11bbf53357eca090feb2d5e0";
   };
 
   buildType = "ament_cmake";

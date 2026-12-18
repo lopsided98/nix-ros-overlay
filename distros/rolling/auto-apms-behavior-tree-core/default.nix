@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-copyright, ament-cmake-gtest, ament-cmake-python, ament-index-cpp, ament-index-python, auto-apms-util, behaviortree-cpp, eigen, example-interfaces, rclcpp, rclcpp-action, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-rolling-auto-apms-behavior-tree-core";
-  version = "1.7.0-r1";
+  version = "1.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/rolling/auto_apms_behavior_tree_core/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "ae2e5ccc4e18c43f60ab72493fb3080ceb30522570e5809b94de250b537be969";
+    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/rolling/auto_apms_behavior_tree_core/1.8.0-1.tar.gz";
+    name = "1.8.0-1.tar.gz";
+    sha256 = "916c77bb7b31ac0b69bfda422fbc18aafb1c35d5df96a377ebc81a49e05ba2e5";
   };
 
   buildType = "ament_cmake";

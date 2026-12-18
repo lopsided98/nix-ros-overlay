@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, builtin-interfaces, geometry-msgs, rosidl-cmake, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-sensor-msgs";
-  version = "5.10.3-r1";
+  version = "5.11.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/sensor_msgs/5.10.3-1.tar.gz";
-    name = "5.10.3-1.tar.gz";
-    sha256 = "66b4f377840e367bc1a19f24e6cf5864d75e3d17e292542798de282be6a4df27";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/sensor_msgs/5.11.0-1.tar.gz";
+    name = "5.11.0-1.tar.gz";
+    sha256 = "2437eca5616ce7eb5939bc40a7ca6843329c7a1e720298fc0f48e281ff022b8b";
   };
 
   buildType = "ament_cmake";

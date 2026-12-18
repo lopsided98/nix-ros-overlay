@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, builtin-interfaces, diagnostic-msgs, geometry-msgs, nav-msgs, sensor-msgs, shape-msgs, std-msgs, std-srvs, stereo-msgs, trajectory-msgs, visualization-msgs }:
 buildRosPackage {
   pname = "ros-rolling-common-interfaces";
-  version = "5.10.3-r1";
+  version = "5.11.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/common_interfaces/5.10.3-1.tar.gz";
-    name = "5.10.3-1.tar.gz";
-    sha256 = "b033ad1cf291e1288f47f7c991b86410c746d92ab693335c808747c2a1ae03ad";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/common_interfaces/5.11.0-1.tar.gz";
+    name = "5.11.0-1.tar.gz";
+    sha256 = "b18a52fc36bc47ffa011f52ab02ca1ff5fdcef512fe44981edd79394cbc4b23a";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, control-msgs, rclpy, roboplan-core, sensor-msgs, std-msgs, visualization-msgs }:
 buildRosPackage {
   pname = "ros-rolling-roboplan-ros-examples";
-  version = "0.8.0-r1";
+  version = "0.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/roboplan_ros-release/archive/release/rolling/roboplan_ros_examples/0.8.0-1.tar.gz";
-    name = "0.8.0-1.tar.gz";
-    sha256 = "0be701a0c61808d1ecf5f2252b4e01882e385008359cdb18c57cbe9ef165479c";
+    url = "https://github.com/ros2-gbp/roboplan_ros-release/archive/release/rolling/roboplan_ros_examples/0.9.0-1.tar.gz";
+    name = "0.9.0-1.tar.gz";
+    sha256 = "3c9e5d4379396b64c5635fad13fe43f586b3cfd803f76e4a4f2c42c8837de5d9";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-ros, ament-lint-auto, autoware-cmake, autoware-lint-common, diagnostic-msgs, diagnostic-updater, rclcpp }:
 buildRosPackage {
   pname = "ros-humble-autoware-utils-diagnostics";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_diagnostics/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "357c3944e79f97607102706eb0ac94d7aa94503ff75c85a8e6111816cf12b324";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_diagnostics/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "576abda48d8aa493fa3eaf7574c1eaac7b90ad54b8ad1b080423c1efd4989495";
   };
 
   buildType = "ament_cmake";

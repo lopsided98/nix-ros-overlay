@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, nav2-bringup }:
 buildRosPackage {
   pname = "ros-jazzy-turtlebot3-navigation2";
-  version = "2.3.7-r1";
+  version = "2.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/jazzy/turtlebot3_navigation2/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "2f8baf8a0bfb465df990b96209ba43a2c78014aed6674c74c54426f8dfcf63cf";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/jazzy/turtlebot3_navigation2/2.4.1-1.tar.gz";
+    name = "2.4.1-1.tar.gz";
+    sha256 = "994bc7a2a911a64781de146dcaf9ac566f283b6bb9043b1316a35a5d67da866e";
   };
 
   buildType = "ament_cmake";

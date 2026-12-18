@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-ros, ament-lint-auto, autoware-cmake, autoware-lint-common, logging-demo, rclcpp, rcutils }:
 buildRosPackage {
   pname = "ros-humble-autoware-utils-logging";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_logging/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "aa732545a3bd674740a1c2cdecafdb21a0a57169189ec75f44d23f331adc53f3";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_logging/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "516f6a414aa8bd902e8bd52e1e1a8c85a5b2374c2d9cef7a7c91b40dd4d7aadb";
   };
 
   buildType = "ament_cmake";

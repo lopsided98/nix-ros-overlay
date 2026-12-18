@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-config, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-bayes";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_bayes/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "605886a33c74fd09cba318dece71c8a0197379fe6856d4391139accadc34e628";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_bayes/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "35c539a4a3cdb22d0964c1ac1ae9239503cd7d6e6ce84c8cfacba17f43744fbb";
   };
 
   buildType = "cmake";

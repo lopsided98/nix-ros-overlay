@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-topography";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_topography/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "6dc240a95a37b83353a4fe705b32b1082f353f372986d7c11985aab4b7026225";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_topography/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "26b5c7d3d6ed94e3eefa17de8f73c103ce7b57f4ca6b71ab0e9ba5db3c60e33e";
   };
 
   buildType = "cmake";

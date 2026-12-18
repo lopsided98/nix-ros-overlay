@@ -336,6 +336,8 @@ self: super: {
 
  autoware-gyro-odometer = self.callPackage ./autoware-gyro-odometer {};
 
+ autoware-internal-control-msgs = self.callPackage ./autoware-internal-control-msgs {};
+
  autoware-internal-debug-msgs = self.callPackage ./autoware-internal-debug-msgs {};
 
  autoware-internal-localization-msgs = self.callPackage ./autoware-internal-localization-msgs {};
@@ -364,6 +366,8 @@ self: super: {
 
  autoware-localization-msgs = self.callPackage ./autoware-localization-msgs {};
 
+ autoware-localization-rviz-plugin = self.callPackage ./autoware-localization-rviz-plugin {};
+
  autoware-localization-util = self.callPackage ./autoware-localization-util {};
 
  autoware-map-height-fitter = self.callPackage ./autoware-map-height-fitter {};
@@ -375,6 +379,10 @@ self: super: {
  autoware-map-projection-loader = self.callPackage ./autoware-map-projection-loader {};
 
  autoware-marker-utils = self.callPackage ./autoware-marker-utils {};
+
+ autoware-minimap-overlay-rviz-plugin = self.callPackage ./autoware-minimap-overlay-rviz-plugin {};
+
+ autoware-mission-details-overlay-rviz-plugin = self.callPackage ./autoware-mission-details-overlay-rviz-plugin {};
 
  autoware-mission-planner = self.callPackage ./autoware-mission-planner {};
 
@@ -398,21 +406,29 @@ self: super: {
 
  autoware-osqp-interface = self.callPackage ./autoware-osqp-interface {};
 
+ autoware-overlay-rviz-plugin = self.callPackage ./autoware-overlay-rviz-plugin {};
+
  autoware-path-generator = self.callPackage ./autoware-path-generator {};
 
  autoware-perception-msgs = self.callPackage ./autoware-perception-msgs {};
 
  autoware-perception-objects-converter = self.callPackage ./autoware-perception-objects-converter {};
 
+ autoware-perception-rviz-plugin = self.callPackage ./autoware-perception-rviz-plugin {};
+
  autoware-planning-factor-interface = self.callPackage ./autoware-planning-factor-interface {};
 
  autoware-planning-msgs = self.callPackage ./autoware-planning-msgs {};
+
+ autoware-planning-rviz-plugin = self.callPackage ./autoware-planning-rviz-plugin {};
 
  autoware-planning-test-manager = self.callPackage ./autoware-planning-test-manager {};
 
  autoware-planning-topic-converter = self.callPackage ./autoware-planning-topic-converter {};
 
  autoware-point-types = self.callPackage ./autoware-point-types {};
+
+ autoware-polar-grid = self.callPackage ./autoware-polar-grid {};
 
  autoware-pose-initializer = self.callPackage ./autoware-pose-initializer {};
 
@@ -438,6 +454,8 @@ self: super: {
 
  autoware-stop-filter = self.callPackage ./autoware-stop-filter {};
 
+ autoware-string-stamped-rviz-plugin = self.callPackage ./autoware-string-stamped-rviz-plugin {};
+
  autoware-system-msgs = self.callPackage ./autoware-system-msgs {};
 
  autoware-test-node = self.callPackage ./autoware-test-node {};
@@ -445,6 +463,8 @@ self: super: {
  autoware-test-utils = self.callPackage ./autoware-test-utils {};
 
  autoware-testing = self.callPackage ./autoware-testing {};
+
+ autoware-topic-text-overlay-rviz-plugin = self.callPackage ./autoware-topic-text-overlay-rviz-plugin {};
 
  autoware-trajectory = self.callPackage ./autoware-trajectory {};
 
@@ -457,6 +477,8 @@ self: super: {
  autoware-utils-diagnostics = self.callPackage ./autoware-utils-diagnostics {};
 
  autoware-utils-geometry = self.callPackage ./autoware-utils-geometry {};
+
+ autoware-utils-launch = self.callPackage ./autoware-utils-launch {};
 
  autoware-utils-logging = self.callPackage ./autoware-utils-logging {};
 
@@ -1160,6 +1182,14 @@ self: super: {
 
  effort-controllers = self.callPackage ./effort-controllers {};
 
+ eidos = self.callPackage ./eidos {};
+
+ eidos-msgs = self.callPackage ./eidos-msgs {};
+
+ eidos-tools = self.callPackage ./eidos-tools {};
+
+ eidos-transform = self.callPackage ./eidos-transform {};
+
  eigen3-cmake-module = self.callPackage ./eigen3-cmake-module {};
 
  eigen-stl-containers = self.callPackage ./eigen-stl-containers {};
@@ -1251,6 +1281,12 @@ self: super: {
  etsi-its-msgs-utils = self.callPackage ./etsi-its-msgs-utils {};
 
  etsi-its-primitives-conversion = self.callPackage ./etsi-its-primitives-conversion {};
+
+ etsi-its-rtcmem-ts-coding = self.callPackage ./etsi-its-rtcmem-ts-coding {};
+
+ etsi-its-rtcmem-ts-conversion = self.callPackage ./etsi-its-rtcmem-ts-conversion {};
+
+ etsi-its-rtcmem-ts-msgs = self.callPackage ./etsi-its-rtcmem-ts-msgs {};
 
  etsi-its-rviz-plugins = self.callPackage ./etsi-its-rviz-plugins {};
 
@@ -1476,6 +1512,8 @@ self: super: {
 
  fusioncore-ublox = self.callPackage ./fusioncore-ublox {};
 
+ g1-description = self.callPackage ./g1-description {};
+
  game-controller-spl = self.callPackage ./game-controller-spl {};
 
  game-controller-spl-interfaces = self.callPackage ./game-controller-spl-interfaces {};
@@ -1590,6 +1628,8 @@ self: super: {
 
  gz-dartsim-vendor = self.callPackage ./gz-dartsim-vendor {};
 
+ gz-ecm-battery-plugin = self.callPackage ./gz-ecm-battery-plugin {};
+
  gz-fuel-tools-vendor = self.callPackage ./gz-fuel-tools-vendor {};
 
  gz-gui-vendor = self.callPackage ./gz-gui-vendor {};
@@ -1671,6 +1711,8 @@ self: super: {
  iceoryx-posh = self.callPackage ./iceoryx-posh {};
 
  ifm3d-core = self.callPackage ./ifm3d-core {};
+
+ igo-nav2-controller = self.callPackage ./igo-nav2-controller {};
 
  image-common = self.callPackage ./image-common {};
 
@@ -1815,6 +1857,8 @@ self: super: {
  kairos = self.callPackage ./kairos {};
 
  kartech-linear-actuator-msgs = self.callPackage ./kartech-linear-actuator-msgs {};
+
+ kddockwidgets-qt6-vendor = self.callPackage ./kddockwidgets-qt6-vendor {};
 
  kdl-inverse-dynamics-solver = self.callPackage ./kdl-inverse-dynamics-solver {};
 
@@ -2028,6 +2072,8 @@ self: super: {
 
  libmavconn = self.callPackage ./libmavconn {};
 
+ libmiti = self.callPackage ./libmiti {};
+
  libnabo = self.callPackage ./libnabo {};
 
  libphidget22 = self.callPackage ./libphidget22 {};
@@ -2138,6 +2184,8 @@ self: super: {
 
  mavros-msgs = self.callPackage ./mavros-msgs {};
 
+ mavros-px4-events = self.callPackage ./mavros-px4-events {};
+
  mbf-abstract-core = self.callPackage ./mbf-abstract-core {};
 
  mbf-abstract-nav = self.callPackage ./mbf-abstract-nav {};
@@ -2153,6 +2201,10 @@ self: super: {
  mbf-utility = self.callPackage ./mbf-utility {};
 
  mcap-vendor = self.callPackage ./mcap-vendor {};
+
+ mcp-cpp-sdk = self.callPackage ./mcp-cpp-sdk {};
+
+ mcp-ros2 = self.callPackage ./mcp-ros2 {};
 
  mecanum-drive-controller = self.callPackage ./mecanum-drive-controller {};
 
@@ -2181,6 +2233,8 @@ self: super: {
  microstrain-inertial-rqt = self.callPackage ./microstrain-inertial-rqt {};
 
  mimick-vendor = self.callPackage ./mimick-vendor {};
+
+ miti-bridge = self.callPackage ./miti-bridge {};
 
  mobile-robot-simulator = self.callPackage ./mobile-robot-simulator {};
 
@@ -2674,6 +2728,8 @@ self: super: {
 
  nav2-velocity-smoother = self.callPackage ./nav2-velocity-smoother {};
 
+ nav2-virtual-layer = self.callPackage ./nav2-virtual-layer {};
+
  nav2-voxel-grid = self.callPackage ./nav2-voxel-grid {};
 
  nav2-waypoint-follower = self.callPackage ./nav2-waypoint-follower {};
@@ -2727,6 +2783,8 @@ self: super: {
  nebula-hesai-hw-interfaces = self.callPackage ./nebula-hesai-hw-interfaces {};
 
  nebula-msgs = self.callPackage ./nebula-msgs {};
+
+ nebula-py = self.callPackage ./nebula-py {};
 
  nebula-robosense = self.callPackage ./nebula-robosense {};
 
@@ -3152,6 +3210,8 @@ self: super: {
 
  python-qt-binding = self.callPackage ./python-qt-binding {};
 
+ qerra-core = self.callPackage ./qerra-core {};
+
  qml6-ros2-plugin = self.callPackage ./qml6-ros2-plugin {};
 
  qml-ros2-plugin = self.callPackage ./qml-ros2-plugin {};
@@ -3530,6 +3590,18 @@ self: super: {
 
  robotiq-description = self.callPackage ./robotiq-description {};
 
+ robotiq-driver = self.callPackage ./robotiq-driver {};
+
+ robotiq-grippers-sdk-vendor = self.callPackage ./robotiq-grippers-sdk-vendor {};
+
+ robotiq-msgs = self.callPackage ./robotiq-msgs {};
+
+ robotiq-tactile-sdk-vendor = self.callPackage ./robotiq-tactile-sdk-vendor {};
+
+ robotiq-test-support = self.callPackage ./robotiq-test-support {};
+
+ robotiq-tsf = self.callPackage ./robotiq-tsf {};
+
  robotis-interfaces = self.callPackage ./robotis-interfaces {};
 
  robotraconteur = self.callPackage ./robotraconteur {};
@@ -3901,6 +3973,8 @@ self: super: {
  rqt-controller-manager = self.callPackage ./rqt-controller-manager {};
 
  rqt-dotgraph = self.callPackage ./rqt-dotgraph {};
+
+ rqt-execution-flow = self.callPackage ./rqt-execution-flow {};
 
  rqt-gauges = self.callPackage ./rqt-gauges {};
 
@@ -4280,6 +4354,8 @@ self: super: {
 
  test-interface-files = self.callPackage ./test-interface-files {};
 
+ test-mavros = self.callPackage ./test-mavros {};
+
  test-msgs = self.callPackage ./test-msgs {};
 
  tf2 = self.callPackage ./tf2 {};
@@ -4319,6 +4395,8 @@ self: super: {
  tf-tree-terminal = self.callPackage ./tf-tree-terminal {};
 
  theora-image-transport = self.callPackage ./theora-image-transport {};
+
+ tier4-datetime-rviz-plugin = self.callPackage ./tier4-datetime-rviz-plugin {};
 
  tile-map = self.callPackage ./tile-map {};
 
@@ -4913,6 +4991,8 @@ self: super: {
  uncrustify-vendor = self.callPackage ./uncrustify-vendor {};
 
  unique-identifier-msgs = self.callPackage ./unique-identifier-msgs {};
+
+ unitree-sdk2 = self.callPackage ./unitree-sdk2 {};
 
  ur = self.callPackage ./ur {};
 

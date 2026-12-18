@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, eigen, geometry-msgs, mrpt-graphs, mrpt-libros-bridge, mrpt-msgs, mrpt-obs, rclcpp, ros-environment, tf2 }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-msgs-bridge";
-  version = "2.9.0-r1";
+  version = "2.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_msgs_bridge/2.9.0-1.tar.gz";
-    name = "2.9.0-1.tar.gz";
-    sha256 = "f3242ad871184296df076f5ea3ce0ba750c640ab850a2b5e847122e3fa02db3a";
+    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_msgs_bridge/2.10.0-1.tar.gz";
+    name = "2.10.0-1.tar.gz";
+    sha256 = "89bdad4f448af60a0ba2f63661b3f75d854a544fd9807f09993a5923da1466c6";
   };
 
   buildType = "ament_cmake";

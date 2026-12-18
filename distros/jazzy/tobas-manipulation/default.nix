@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-drone-msgs-adapter, tobas-kdl-conversions, tobas-msgs-adapter, tobas-node, tobas-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-manipulation";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_manipulation/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "43ae95705a9d9ee139b7a8aa469c00903c278ea4500b75346dd40464405c4533";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_manipulation/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "6c3157e935870fcd5ec16185cd6abaa5bd0497c2314994e2bd392dd697f66b03";
   };
 
   buildType = "ament_cmake";

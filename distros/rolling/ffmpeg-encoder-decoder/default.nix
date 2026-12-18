@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, cv-bridge, ffmpeg, ffmpeg-image-transport-msgs, opencv, pkg-config, rclcpp, ros-environment, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-ffmpeg-encoder-decoder";
-  version = "3.0.1-r2";
+  version = "3.0.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ffmpeg_encoder_decoder-release/archive/release/rolling/ffmpeg_encoder_decoder/3.0.1-2.tar.gz";
-    name = "3.0.1-2.tar.gz";
-    sha256 = "5287c8bac3726df688276badbcd9e53667ccdfb137e4136aed8549032c9502cd";
+    url = "https://github.com/ros2-gbp/ffmpeg_encoder_decoder-release/archive/release/rolling/ffmpeg_encoder_decoder/3.0.2-1.tar.gz";
+    name = "3.0.2-1.tar.gz";
+    sha256 = "44d9eedc8bc0b5ca682dd22138d997fea062d1b206f474b37bd9b5b3fb8a21cc";
   };
 
   buildType = "ament_cmake";

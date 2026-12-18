@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-ros, ament-lint-auto, autoware-cmake, autoware-lint-common, autoware-utils-geometry, geometry-msgs, rclcpp, tf2-ros }:
 buildRosPackage {
   pname = "ros-humble-autoware-utils-tf";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_tf/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "08606b7fd1eec66da42c7876124f151d95bf81918e829919617ae89ff0556241";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_tf/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "cc287a8351e258aa3aed9b82223cf131a1ba36e49fd83cd5a6ed0bb57608d07f";
   };
 
   buildType = "ament_cmake";

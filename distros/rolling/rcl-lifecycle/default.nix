@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-ros, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, lifecycle-msgs, osrf-testing-tools-cpp, rcl, rcutils, rmw, rosidl-runtime-c, tracetools }:
 buildRosPackage {
   pname = "ros-rolling-rcl-lifecycle";
-  version = "10.6.2-r1";
+  version = "10.6.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcl-release/archive/release/rolling/rcl_lifecycle/10.6.2-1.tar.gz";
-    name = "10.6.2-1.tar.gz";
-    sha256 = "a4d8d11e0313083f7bc1d63849a574125378b3087b57899718d0f7216294baf7";
+    url = "https://github.com/ros2-gbp/rcl-release/archive/release/rolling/rcl_lifecycle/10.6.3-1.tar.gz";
+    name = "10.6.3-1.tar.gz";
+    sha256 = "3d770e0980bd23389456d37a307a5f7cffea8835a2041f497f98d8f600a70f7d";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ffmpeg, scenario-execution }:
 buildRosPackage {
   pname = "ros-jazzy-scenario-execution-x11";
-  version = "1.9.0-r1";
+  version = "1.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/scenario_execution-release/archive/release/jazzy/scenario_execution_x11/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "e1b041960d6e7c9c4ecede171aba5bfe897d1e6cae5a285762c912ae87dd5c77";
+    url = "https://github.com/ros2-gbp/scenario_execution-release/archive/release/jazzy/scenario_execution_x11/1.10.0-1.tar.gz";
+    name = "1.10.0-1.tar.gz";
+    sha256 = "7d05f237954ecbe4b18dd497b700ad8790620d8a7580052a3cd4fe87258e86cc";
   };
 
   buildType = "ament_python";

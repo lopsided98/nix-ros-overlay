@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, cmake, python3, python3Packages, ros-environment }:
 buildRosPackage {
   pname = "ros-lyrical-mavlink";
-  version = "2026.11.11-r1";
+  version = "2026.12.12-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mavlink-gbp-release/archive/release/lyrical/mavlink/2026.11.11-1.tar.gz";
-    name = "2026.11.11-1.tar.gz";
-    sha256 = "1a3f3e0f09ad4b5e5cc5048a18bd12ce65da7058d76bf3a15dd890d13dc44fe7";
+    url = "https://github.com/ros2-gbp/mavlink-gbp-release/archive/release/lyrical/mavlink/2026.12.12-1.tar.gz";
+    name = "2026.12.12-1.tar.gz";
+    sha256 = "b98116c75ba9afac640ad670db0ab77b089a5626d0476f12ef97714ad90cb7a7";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-command-msgs-adapter, tobas-geographic, tobas-mission-items, tobas-mission-msgs, tobas-msgs-adapter, tobas-node, tobas-trajectory-generation }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-mission-execution-mc";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_mission_execution_mc/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "a77cf7f610227eda327df2f6a764b4cb85917a2c45356b4c55a1b643e807d4d8";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_mission_execution_mc/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "a8b281372ab4273eec7c9a0cfa712ff9269e6a41b5bc3d05310abcaeb709f9b5";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, can-msgs, dataspeed-can-msg-filters, dataspeed-can-usb, ds-dbw-msgs, rclcpp, rclcpp-components, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-ds-dbw-can";
-  version = "2.4.0-r1";
+  version = "2.4.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/DataspeedInc-release/dbw_ros-release/archive/release/jazzy/ds_dbw_can/2.4.0-1.tar.gz";
-    name = "2.4.0-1.tar.gz";
-    sha256 = "b16b5ec66bc0a2f4b6ca40406cd0f28e3195d54bf1f517549e718d913cc92063";
+    url = "https://github.com/DataspeedInc-release/dbw_ros-release/archive/release/jazzy/ds_dbw_can/2.4.4-1.tar.gz";
+    name = "2.4.4-1.tar.gz";
+    sha256 = "f8389f227ea8806fb21e65dae53bbee0c22f82423cdd1495a727a9a6c8522bc3";
   };
 
   buildType = "ament_cmake";

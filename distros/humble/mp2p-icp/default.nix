@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mp2p-icp-core, mp2p-icp-viz }:
 buildRosPackage {
   pname = "ros-humble-mp2p-icp";
-  version = "3.3.0-r1";
+  version = "3.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp/3.3.0-1.tar.gz";
-    name = "3.3.0-1.tar.gz";
-    sha256 = "5b3439b96c0b5056b2d961b1c4c821a659f31f36e9115d1812cb60da489839b4";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp/3.4.0-1.tar.gz";
+    name = "3.4.0-1.tar.gz";
+    sha256 = "18a7367db43cbe1985ff6e7c19b7b503096f93104169adc2c8f1acb1a4c3a143";
   };
 
   buildType = "cmake";

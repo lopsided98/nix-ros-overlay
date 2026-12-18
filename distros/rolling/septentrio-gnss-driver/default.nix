@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros, boost, diagnostic-msgs, geographiclib, geometry-msgs, gps-msgs, gtest-vendor, libpcap, nav-msgs, nmea-msgs, rclcpp, rclcpp-components, ros-environment, rosidl-default-generators, rosidl-default-runtime, sensor-msgs, std-msgs, tf2, tf2-eigen, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-rolling-septentrio-gnss-driver";
-  version = "1.5.0-r1";
+  version = "1.5.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/septentrio_gnss_driver_ros2-release/archive/release/rolling/septentrio_gnss_driver/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "550bff33ab35b0c9bdf2fc643af137ceee1b9cb79ac28aef0bf86aaac849c859";
+    url = "https://github.com/ros2-gbp/septentrio_gnss_driver_ros2-release/archive/release/rolling/septentrio_gnss_driver/1.5.1-1.tar.gz";
+    name = "1.5.1-1.tar.gz";
+    sha256 = "ef814b135dbaa39c7efff2a8b16b09cb2ded52902fb0ece9a260b69f0870253a";
   };
 
   buildType = "ament_cmake";

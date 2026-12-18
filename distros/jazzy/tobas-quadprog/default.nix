@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-eigen-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-quadprog";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_quadprog/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "5395154bbdc65952b6f03c7f6a31933a2822afc2875d4479f14912b99db2f33f";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_quadprog/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "12f9d939ccd092caf484dcbab435fb7a731c20d25b0a6f0e796e3bd506d3874c";
   };
 
   buildType = "ament_cmake";

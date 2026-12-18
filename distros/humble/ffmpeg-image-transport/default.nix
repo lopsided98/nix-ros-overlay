@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-black, ament-cmake-clang-format, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, ffmpeg-encoder-decoder, ffmpeg-image-transport-msgs, image-transport, pluginlib, rclcpp, rcutils, ros-environment, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-ffmpeg-image-transport";
-  version = "3.0.5-r1";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ffmpeg_image_transport-release/archive/release/humble/ffmpeg_image_transport/3.0.5-1.tar.gz";
-    name = "3.0.5-1.tar.gz";
-    sha256 = "793ad85296d2cab15d90ac701799941f53acb823dd024f5cba79c622c02a969a";
+    url = "https://github.com/ros2-gbp/ffmpeg_image_transport-release/archive/release/humble/ffmpeg_image_transport/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "e93a2e677d11724b2b3930ecd7f0aac1bfc590b940b1493b1e5cbe7763523501";
   };
 
   buildType = "ament_cmake";

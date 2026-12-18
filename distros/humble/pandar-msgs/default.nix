@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-pandar-msgs";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/pandar_msgs/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "a85d970245883cb33ededad2315a256c06203bd3075fca9e090a75d8a2be987a";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/pandar_msgs/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "ba6748be6aa5145ace7b5aeabf80e65904a4941be3f2a775e39a4e6d2402c08e";
   };
 
   buildType = "ament_cmake";

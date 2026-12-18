@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, nebula-continental, nebula-hesai, nebula-robosense, nebula-velodyne, ros-testing }:
 buildRosPackage {
   pname = "ros-jazzy-nebula";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "4b6bcb436e7c27a04b51aa2bcdd3d956c4f05531029b511c007e54a6a31715b7";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "abd0d67768aa22d105e521a7edcf0aceec022109e67d6aad320696f1ee9aa79e";
   };
 
   buildType = "ament_cmake";
