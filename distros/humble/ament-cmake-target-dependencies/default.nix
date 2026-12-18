@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-include-directories, ament-cmake-libraries }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-target-dependencies";
-  version = "1.3.15-r1";
+  version = "1.3.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/humble/ament_cmake_target_dependencies/1.3.15-1.tar.gz";
-    name = "1.3.15-1.tar.gz";
-    sha256 = "4b7750e778cdf1cb9cc1b5755477d0312e351a9e80b878fcba341908f9b1d259";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/humble/ament_cmake_target_dependencies/1.3.16-1.tar.gz";
+    name = "1.3.16-1.tar.gz";
+    sha256 = "6274169953f9049fc297855c821214695435a9e4e8f48116d9f22980919fbcb7";
   };
 
   buildType = "ament_cmake";

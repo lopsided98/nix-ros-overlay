@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-uncrustify }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-uncrustify";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_uncrustify/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "90a4cec49016f40c219562c5c9a8b964852cf9196a88c3727c21b0283587a1df";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_uncrustify/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "630a2be7150ac5d6427e7f2dade8565d6ca53df34615320fb8e4e7ac0e0faafa";
   };
 
   buildType = "ament_cmake";

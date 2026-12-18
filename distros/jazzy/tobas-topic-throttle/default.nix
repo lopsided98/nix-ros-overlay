@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-msgs-adapter, tobas-node, tobas-real-common, tobas-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-topic-throttle";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_topic_throttle/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "e9583a9d3e9ff8a85a622e35cfc92be95bd1a04ddd24289cc00331c236f8058c";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_topic_throttle/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "1d4d70cbdafdd0245f7e54fc39f862de07a14d1e6aeb6e4c0e1d8689f901f79d";
   };
 
   buildType = "ament_cmake";

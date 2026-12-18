@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, launch, launch-ros, tobas-drone-msgs-adapter, tobas-fc2xx-core, tobas-ic-drivers, tobas-msgs-adapter, tobas-node, tobas-real-common, tobas-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-fc2xx-ros";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fc2xx_ros/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "a41e7804eb34096588561c55810c94924ba75dd2b4046fcee8a2cb1fe6171e2c";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fc2xx_ros/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "3415f9753154cdb04eec41d2c6a6224b4da5b76725d03bf4a5e8c9b8001e3f48";
   };
 
   buildType = "ament_cmake";

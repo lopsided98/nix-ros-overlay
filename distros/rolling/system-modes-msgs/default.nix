@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-cppcheck, ament-cmake-cpplint, ament-lint-auto, ament-lint-common, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-system-modes-msgs";
-  version = "0.9.0-r6";
+  version = "0.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/system_modes-release/archive/release/rolling/system_modes_msgs/0.9.0-6.tar.gz";
-    name = "0.9.0-6.tar.gz";
-    sha256 = "63c6cf44b701d276091837aa972445afb5d4705366f900061ffb9a892ed8f3fc";
+    url = "https://github.com/ros2-gbp/system_modes-release/archive/release/rolling/system_modes_msgs/0.10.0-1.tar.gz";
+    name = "0.10.0-1.tar.gz";
+    sha256 = "b3dcc1787e0f602db361953925829c45ce8a2cbec55a6d5fd657f63bb4253cfd";
   };
 
   buildType = "ament_cmake";

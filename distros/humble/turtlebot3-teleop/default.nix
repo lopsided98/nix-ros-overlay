@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, geometry-msgs, rclpy }:
 buildRosPackage {
   pname = "ros-humble-turtlebot3-teleop";
-  version = "2.3.7-r1";
+  version = "2.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_teleop/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "95a69fdc25ec7d7bcc2dc52e36385a8f28bd8521bfdbd906bf0a36779e0e28d1";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_teleop/2.4.1-1.tar.gz";
+    name = "2.4.1-1.tar.gz";
+    sha256 = "bb9b56409bdff81321df14e637bb5e67e0a750cb437923de84df6329947d3bd1";
   };
 
   buildType = "ament_python";

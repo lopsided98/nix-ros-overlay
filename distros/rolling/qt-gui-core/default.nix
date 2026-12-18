@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, qt-dotgraph, qt-gui, qt-gui-app, qt-gui-cpp, qt-gui-py-common }:
 buildRosPackage {
   pname = "ros-rolling-qt-gui-core";
-  version = "3.0.4-r1";
+  version = "3.0.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/qt_gui_core-release/archive/release/rolling/qt_gui_core/3.0.4-1.tar.gz";
-    name = "3.0.4-1.tar.gz";
-    sha256 = "4f911b3ac8baece9ae64487ff62702a5d88c8d6a5a9c50839e507b3f1d31fe33";
+    url = "https://github.com/ros2-gbp/qt_gui_core-release/archive/release/rolling/qt_gui_core/3.0.5-1.tar.gz";
+    name = "3.0.5-1.tar.gz";
+    sha256 = "2e7d161aa91037819114a1a7174bf54cb9f428aae11a03f8cf1a1cd55ec74189";
   };
 
   buildType = "ament_cmake";

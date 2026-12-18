@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, gz-plugin-vendor, gz-sim-vendor, sensor-msgs, std-srvs, tobas-drone-tools, tobas-dsp, tobas-gazebo-common, tobas-gazebo-conversions, tobas-gazebo-msgs, tobas-gazebo-tools, tobas-geographic, tobas-msgs-adapter, tobas-nlp, tobas-node, tobas-tools, tobas-wind-model }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-gazebo-system-plugins";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gazebo_system_plugins/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "9f14db9a86d930cfd6363181ee361bdda405cd6189ba21022ee5b2a0231f4024";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_gazebo_system_plugins/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "75aebf212fdb86bf7ad0bcea256886a5f56d2bff0604ed853b1f989332627f1b";
   };
 
   buildType = "ament_cmake";

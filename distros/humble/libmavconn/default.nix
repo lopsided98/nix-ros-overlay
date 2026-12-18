@@ -2,21 +2,21 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-google-benchmark, ament-cmake-gtest, ament-cmake-pytest, ament-lint-auto, ament-lint-common, asio, console-bridge, mavlink, python3Packages }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-google-benchmark, ament-cmake-gtest, ament-cmake-pytest, ament-lint-auto, ament-lint-common, asio, console-bridge, mavlink, openssl, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-libmavconn";
-  version = "2.17.0-r1";
+  version = "2.18.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mavros-release/archive/release/humble/libmavconn/2.17.0-1.tar.gz";
-    name = "2.17.0-1.tar.gz";
-    sha256 = "c45a941e475635ca4e2e9038dd99dd1fa5f6d06c5b0911f092ac06893438ca2f";
+    url = "https://github.com/ros2-gbp/mavros-release/archive/release/humble/libmavconn/2.18.0-1.tar.gz";
+    name = "2.18.0-1.tar.gz";
+    sha256 = "3fb12a4ec08eef268a284ed38e76592296cae0832e28366c7e70205ceaa9fe6d";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake python3Packages.empy ];
-  checkInputs = [ ament-cmake-google-benchmark ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ asio console-bridge mavlink ];
+  checkInputs = [ ament-cmake-google-benchmark ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common python3Packages.websockets ];
+  propagatedBuildInputs = [ asio console-bridge mavlink openssl ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {

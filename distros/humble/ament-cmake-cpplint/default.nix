@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-cpplint }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-cpplint";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_cpplint/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "d1827d8f4d31ef3b8b97777eac62817827f12acafda5044ad4118f0f313c51ae";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_cpplint/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "d5e9d3d4da64c3e4b55eabfff8941a7b9e034acc06d0f9255ac89758324c9819";
   };
 
   buildType = "ament_cmake";

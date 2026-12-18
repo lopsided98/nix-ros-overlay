@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake }:
 buildRosPackage {
   pname = "ros-jazzy-sick-safevisionary-base";
-  version = "1.0.1-r3";
+  version = "1.0.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/sick_safevisionary_base-release/archive/release/jazzy/sick_safevisionary_base/1.0.1-3.tar.gz";
-    name = "1.0.1-3.tar.gz";
-    sha256 = "ed614b4caaf5a3201907a363280c6609325fcde12ff1017e8e9d7f09eb69f6d7";
+    url = "https://github.com/ros2-gbp/sick_safevisionary_base-release/archive/release/jazzy/sick_safevisionary_base/1.0.2-1.tar.gz";
+    name = "1.0.2-1.tar.gz";
+    sha256 = "9fc312033da9c86f036f0221d9bbe977b6c03bec5efb35462ab0332dde7828d5";
   };
 
   buildType = "cmake";
@@ -18,7 +18,7 @@ buildRosPackage {
   nativeBuildInputs = [ cmake ];
 
   meta = {
-    description = "The package provides the basic hardware interface to the SICK Safevisionary sensor";
-    license = with lib.licenses; [ asl20 ];
+    description = "The package provides the basic hardware interface to the SICK safeVisionary sensor";
+    license = with lib.licenses; [ asl20 zlib "Unlicense" ];
   };
 }

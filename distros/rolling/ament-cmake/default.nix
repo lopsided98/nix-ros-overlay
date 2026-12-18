@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-export-definitions, ament-cmake-export-dependencies, ament-cmake-export-include-directories, ament-cmake-export-libraries, ament-cmake-export-link-flags, ament-cmake-export-targets, ament-cmake-gen-version-h, ament-cmake-libraries, ament-cmake-python, ament-cmake-target-dependencies, ament-cmake-test, ament-cmake-version, cmake }:
 buildRosPackage {
   pname = "ros-rolling-ament-cmake";
-  version = "2.9.3-r1";
+  version = "2.9.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/rolling/ament_cmake/2.9.3-1.tar.gz";
-    name = "2.9.3-1.tar.gz";
-    sha256 = "c8dc7bd84453797ca80b5cf2a4ad5a7ce5a50a505bf9c6d229545bc1a9b39202";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/rolling/ament_cmake/2.9.4-1.tar.gz";
+    name = "2.9.4-1.tar.gz";
+    sha256 = "fc0c745d6c39c4c3b27f5f84e8e3641a304bed68eaf3fd802db3045d270d032e";
   };
 
   buildType = "ament_cmake";

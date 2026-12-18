@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-lint-auto, autoware-cmake, autoware-lint-common, autoware-utils-tf, pcl-conversions, pcl-ros, sensor-msgs }:
 buildRosPackage {
   pname = "ros-humble-autoware-utils-pcl";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_pcl/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "79f5c9e03b4154a807883ab67de24a1dc0f311b20df0eb3f503fce30ccccfb5f";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_pcl/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "c2e316b876d7b89504312c4c162ca878111f0c28877ae61373e60491cde535c5";
   };
 
   buildType = "ament_cmake";

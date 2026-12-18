@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-python, ament-lint-auto, ament-lint-common, python-qt-binding, python3Packages, tango-icons-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-qt-gui";
-  version = "2.11.1-r1";
+  version = "2.11.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/qt_gui_core-release/archive/release/lyrical/qt_gui/2.11.1-1.tar.gz";
-    name = "2.11.1-1.tar.gz";
-    sha256 = "e78db40d3661d3fb7ff462018a319ee42b3941ec21648602bd57268166731342";
+    url = "https://github.com/ros2-gbp/qt_gui_core-release/archive/release/lyrical/qt_gui/2.11.2-1.tar.gz";
+    name = "2.11.2-1.tar.gz";
+    sha256 = "6747c34857f7a2798034ff442a153c3a68a5451fff5ca4b33cd300b895a047a4";
   };
 
   buildType = "ament_cmake";

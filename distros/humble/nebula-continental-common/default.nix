@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, boost, nebula-core-common, ros-environment }:
 buildRosPackage {
   pname = "ros-humble-nebula-continental-common";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_continental_common/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "a65b9943998e4745c22facabf92d2b3da6c0dfea95bd43e8ceafee316058f4b7";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_continental_common/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "8c98e9d0291f3ecae9b22cbb9f7efc1543d361e5ccb5dd33e772e0f5cf878fe8";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, cppzmq, git, rclcpp, ros-environment, sqlite, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-rolling-behaviortree-cpp";
-  version = "4.11.1-r1";
+  version = "4.11.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/behaviortree_cpp_v4-release/archive/release/rolling/behaviortree_cpp/4.11.1-1.tar.gz";
-    name = "4.11.1-1.tar.gz";
-    sha256 = "c2bc7f5bfd1881d6467436d58fdad87fc84bd6d680e34cb2e4d0820ec8f6147a";
+    url = "https://github.com/ros2-gbp/behaviortree_cpp_v4-release/archive/release/rolling/behaviortree_cpp/4.11.2-1.tar.gz";
+    name = "4.11.2-1.tar.gz";
+    sha256 = "76275bc5b7d78fcf8ea5a10e824dc8909f0d35387340c40a783c278526b3adf2";
   };
 
   buildType = "ament_cmake";

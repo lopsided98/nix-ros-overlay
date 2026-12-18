@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, lifecycle-msgs, mimick-vendor, performance-test-fixture, rcl, rcl-interfaces, rcl-lifecycle, rclcpp, rcpputils, rcutils, rmw, rosidl-typesupport-cpp, test-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rclcpp-lifecycle";
-  version = "32.0.5-r1";
+  version = "32.0.7-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp_lifecycle/32.0.5-1.tar.gz";
-    name = "32.0.5-1.tar.gz";
-    sha256 = "32cdb1ffd4e78f18de742d36a494fa9ce50c2844b73034f41ffa87ac21c4bc50";
+    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp_lifecycle/32.0.7-1.tar.gz";
+    name = "32.0.7-1.tar.gz";
+    sha256 = "7f5b7da467a4786523adf24148716e5a842f55d90c9050aa032501c8c175fdf5";
   };
 
   buildType = "ament_cmake";

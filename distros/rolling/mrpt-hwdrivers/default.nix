@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, ffmpeg, libdc1394, libpcap, libusb1, mrpt-comms, mrpt-maps, mrpt-viz, openni2, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-hwdrivers";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_hwdrivers/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "54b1d3799105fad57ffd5744157dcfd6994b4b0b201041ea1bda364ca7460701";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_hwdrivers/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "a65bbe53148e396ee2694299887c49ca3eb84262cf0d5f2bdf95a17e4b3235a5";
   };
 
   buildType = "cmake";

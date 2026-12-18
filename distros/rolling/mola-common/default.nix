@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-common, cmake, ros-environment }:
 buildRosPackage {
   pname = "ros-rolling-mola-common";
-  version = "0.7.0-r1";
+  version = "0.7.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_common-release/archive/release/rolling/mola_common/0.7.0-1.tar.gz";
-    name = "0.7.0-1.tar.gz";
-    sha256 = "a9179e0a5d390f21e2aaddfd2035580c07230b8638fc373ee88673f4644d424e";
+    url = "https://github.com/ros2-gbp/mola_common-release/archive/release/rolling/mola_common/0.7.1-1.tar.gz";
+    name = "0.7.1-1.tar.gz";
+    sha256 = "430e3bd6db7325a70cb95cfb1f3141d8ea385bd395354321118dc6e3830395fd";
   };
 
   buildType = "ament_cmake";

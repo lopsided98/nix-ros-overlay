@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, geographic-msgs, geometry-msgs, rcl-interfaces, rosidl-default-generators, rosidl-default-runtime, sensor-msgs }:
 buildRosPackage {
   pname = "ros-humble-mavros-msgs";
-  version = "2.17.0-r1";
+  version = "2.18.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mavros-release/archive/release/humble/mavros_msgs/2.17.0-1.tar.gz";
-    name = "2.17.0-1.tar.gz";
-    sha256 = "a355e18f16c3089116959cbf653dec6d2ab0e5b78bdef83d5caeb2f2709a2276";
+    url = "https://github.com/ros2-gbp/mavros-release/archive/release/humble/mavros_msgs/2.18.0-1.tar.gz";
+    name = "2.18.0-1.tar.gz";
+    sha256 = "af7b579088715325e690b12593be1e9609f390e2f4120294a7614f11e7e14229";
   };
 
   buildType = "ament_cmake";
@@ -20,7 +20,7 @@ buildRosPackage {
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
 
   meta = {
-    description = "Messages for <a href=\"http://wiki.ros.org/mavros\">MAVROS</a>.";
+    description = "Messages for <a href=\"https://mavros.readthedocs.io/\">MAVROS</a>.";
     license = with lib.licenses; [ gpl3Only lgpl3Only bsdOriginal ];
   };
 }

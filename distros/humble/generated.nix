@@ -410,6 +410,8 @@ self: super: {
 
  autoware-gyro-odometer = self.callPackage ./autoware-gyro-odometer {};
 
+ autoware-internal-control-msgs = self.callPackage ./autoware-internal-control-msgs {};
+
  autoware-internal-debug-msgs = self.callPackage ./autoware-internal-debug-msgs {};
 
  autoware-internal-localization-msgs = self.callPackage ./autoware-internal-localization-msgs {};
@@ -451,6 +453,8 @@ self: super: {
  autoware-map-projection-loader = self.callPackage ./autoware-map-projection-loader {};
 
  autoware-marker-utils = self.callPackage ./autoware-marker-utils {};
+
+ autoware-minimap-overlay-rviz-plugin = self.callPackage ./autoware-minimap-overlay-rviz-plugin {};
 
  autoware-mission-details-overlay-rviz-plugin = self.callPackage ./autoware-mission-details-overlay-rviz-plugin {};
 
@@ -497,6 +501,8 @@ self: super: {
  autoware-planning-topic-converter = self.callPackage ./autoware-planning-topic-converter {};
 
  autoware-point-types = self.callPackage ./autoware-point-types {};
+
+ autoware-polar-grid = self.callPackage ./autoware-polar-grid {};
 
  autoware-pose-initializer = self.callPackage ./autoware-pose-initializer {};
 
@@ -545,6 +551,8 @@ self: super: {
  autoware-utils-diagnostics = self.callPackage ./autoware-utils-diagnostics {};
 
  autoware-utils-geometry = self.callPackage ./autoware-utils-geometry {};
+
+ autoware-utils-launch = self.callPackage ./autoware-utils-launch {};
 
  autoware-utils-logging = self.callPackage ./autoware-utils-logging {};
 
@@ -639,6 +647,8 @@ self: super: {
  bosch-navigator-bridge = self.callPackage ./bosch-navigator-bridge {};
 
  broll = self.callPackage ./broll {};
+
+ btick = self.callPackage ./btick {};
 
  builtin-interfaces = self.callPackage ./builtin-interfaces {};
 
@@ -1305,6 +1315,12 @@ self: super: {
  etsi-its-msgs-utils = self.callPackage ./etsi-its-msgs-utils {};
 
  etsi-its-primitives-conversion = self.callPackage ./etsi-its-primitives-conversion {};
+
+ etsi-its-rtcmem-ts-coding = self.callPackage ./etsi-its-rtcmem-ts-coding {};
+
+ etsi-its-rtcmem-ts-conversion = self.callPackage ./etsi-its-rtcmem-ts-conversion {};
+
+ etsi-its-rtcmem-ts-msgs = self.callPackage ./etsi-its-rtcmem-ts-msgs {};
 
  etsi-its-rviz-plugins = self.callPackage ./etsi-its-rviz-plugins {};
 
@@ -2074,6 +2090,8 @@ self: super: {
 
  libmavconn = self.callPackage ./libmavconn {};
 
+ libmiti = self.callPackage ./libmiti {};
+
  libnabo = self.callPackage ./libnabo {};
 
  libphidget22 = self.callPackage ./libphidget22 {};
@@ -2160,6 +2178,8 @@ self: super: {
 
  marvelmind-ros2-msgs = self.callPackage ./marvelmind-ros2-msgs {};
 
+ massrobotics-amr-sender = self.callPackage ./massrobotics-amr-sender {};
+
  mavlink = self.callPackage ./mavlink {};
 
  mavros = self.callPackage ./mavros {};
@@ -2169,6 +2189,8 @@ self: super: {
  mavros-extras = self.callPackage ./mavros-extras {};
 
  mavros-msgs = self.callPackage ./mavros-msgs {};
+
+ mavros-px4-events = self.callPackage ./mavros-px4-events {};
 
  mbf-abstract-core = self.callPackage ./mbf-abstract-core {};
 
@@ -2217,6 +2239,8 @@ self: super: {
  microstrain-inertial-rqt = self.callPackage ./microstrain-inertial-rqt {};
 
  mimick-vendor = self.callPackage ./mimick-vendor {};
+
+ miti-bridge = self.callPackage ./miti-bridge {};
 
  mobile-robot-simulator = self.callPackage ./mobile-robot-simulator {};
 
@@ -2746,6 +2770,8 @@ self: super: {
 
  nebula-msgs = self.callPackage ./nebula-msgs {};
 
+ nebula-py = self.callPackage ./nebula-py {};
+
  nebula-robosense = self.callPackage ./nebula-robosense {};
 
  nebula-robosense-common = self.callPackage ./nebula-robosense-common {};
@@ -2913,6 +2939,8 @@ self: super: {
  open-manipulator-x-playground = self.callPackage ./open-manipulator-x-playground {};
 
  open-manipulator-x-teleop = self.callPackage ./open-manipulator-x-teleop {};
+
+ opencv-apps = self.callPackage ./opencv-apps {};
 
  openeb-vendor = self.callPackage ./openeb-vendor {};
 
@@ -3579,6 +3607,18 @@ self: super: {
  robotiq-controllers = self.callPackage ./robotiq-controllers {};
 
  robotiq-description = self.callPackage ./robotiq-description {};
+
+ robotiq-driver = self.callPackage ./robotiq-driver {};
+
+ robotiq-grippers-sdk-vendor = self.callPackage ./robotiq-grippers-sdk-vendor {};
+
+ robotiq-msgs = self.callPackage ./robotiq-msgs {};
+
+ robotiq-tactile-sdk-vendor = self.callPackage ./robotiq-tactile-sdk-vendor {};
+
+ robotiq-test-support = self.callPackage ./robotiq-test-support {};
+
+ robotiq-tsf = self.callPackage ./robotiq-tsf {};
 
  robotont-driver = self.callPackage ./robotont-driver {};
 
@@ -4264,6 +4304,8 @@ self: super: {
 
  test-interface-files = self.callPackage ./test-interface-files {};
 
+ test-mavros = self.callPackage ./test-mavros {};
+
  test-msgs = self.callPackage ./test-msgs {};
 
  tf2 = self.callPackage ./tf2 {};
@@ -4379,6 +4421,8 @@ self: super: {
  tiago-robot = self.callPackage ./tiago-robot {};
 
  tiago-simulation = self.callPackage ./tiago-simulation {};
+
+ tier4-datetime-rviz-plugin = self.callPackage ./tier4-datetime-rviz-plugin {};
 
  tile-map = self.callPackage ./tile-map {};
 
@@ -4679,6 +4723,12 @@ self: super: {
  usb-cam = self.callPackage ./usb-cam {};
 
  v4l2-camera = self.callPackage ./v4l2-camera {};
+
+ vda5050-connector = self.callPackage ./vda5050-connector {};
+
+ vda5050-msgs = self.callPackage ./vda5050-msgs {};
+
+ vda5050-serializer = self.callPackage ./vda5050-serializer {};
 
  vector-pursuit-controller = self.callPackage ./vector-pursuit-controller {};
 

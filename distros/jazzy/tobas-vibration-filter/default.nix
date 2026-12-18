@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-dsp, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-vibration-filter";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_vibration_filter/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "30da845d6709c07d1f27e4f86f7ea37a09a3c5d4c44b16a0680ef1c57b4af4af";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_vibration_filter/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "4abf2a05b8acbc597c6f3e830111a85a52883497ed19224beb94e87685a2857e";
   };
 
   buildType = "ament_cmake";

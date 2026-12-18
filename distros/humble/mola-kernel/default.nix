@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-yaml, mrpt-maps, mrpt-obs, mrpt-topography }:
 buildRosPackage {
   pname = "ros-humble-mola-kernel";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_kernel/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "a6fee362f0941eb203e43ba5814b6fd70eea34fa91ce366d8acd5be7be9d40d1";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_kernel/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "e24e8ba31a578e57202916aeccd0b695eb1f32d2467f55bc7c35c3fc2e319115";
   };
 
   buildType = "cmake";

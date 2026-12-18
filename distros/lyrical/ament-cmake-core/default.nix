@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-package, cmake, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-ament-cmake-core";
-  version = "2.8.9-r1";
+  version = "2.8.10-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/lyrical/ament_cmake_core/2.8.9-1.tar.gz";
-    name = "2.8.9-1.tar.gz";
-    sha256 = "cd2c810a34cead7f348c3b2d0db3b0dc22bc45431882b3ee3cd78b303cee5a96";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/lyrical/ament_cmake_core/2.8.10-1.tar.gz";
+    name = "2.8.10-1.tar.gz";
+    sha256 = "a181d6ca176e09bb18d2e77e8a41b0de8213f6bd55ba111af4258c6627db896f";
   };
 
   buildType = "ament_cmake";

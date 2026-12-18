@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-ros, ament-lint-auto, autoware-cmake, autoware-lint-common, diagnostic-msgs, diagnostic-updater, rclcpp }:
 buildRosPackage {
   pname = "ros-jazzy-autoware-utils-diagnostics";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_diagnostics/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "43494091424e3a3b2e6d4b42b20a8eab75ebd179acfbee159ff16b2fab30d436";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_diagnostics/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "c7210cd74df7c31f5f74a067c139901b1011b2d0d514b0a7fb1c94c8427d8204";
   };
 
   buildType = "ament_cmake";

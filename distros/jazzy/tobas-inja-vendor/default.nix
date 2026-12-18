@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, nlohmann_json }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-inja-vendor";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_inja_vendor/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "91a639b39c3ce1e33cf0d736fb20269192d4ce6f522379c61af79f01312cc92a";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_inja_vendor/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "e66ed69451e9ea2965b8583c4db9443e227506c958d9aede51d6cf22b3fabc16";
   };
 
   buildType = "ament_cmake";

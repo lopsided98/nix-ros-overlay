@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-continental-msgs";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/continental_msgs/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "abb304818608a1f906eb8c663a2e91de7fa5e880418401845a03ccd0887fb9a4";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/continental_msgs/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "d3ca97391657597e7bdfb6783e74f9a8202f37eaef9625a780cf3c8ac58cbe52";
   };
 
   buildType = "ament_cmake";

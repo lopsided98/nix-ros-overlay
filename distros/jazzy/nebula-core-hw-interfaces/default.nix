@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-lint-auto, autoware-cmake, nebula-core-common }:
 buildRosPackage {
   pname = "ros-jazzy-nebula-core-hw-interfaces";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_core_hw_interfaces/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "f34e76cf6fd985cf80bb0be9ade8923500ce7967b80bc9c3bb93e2ad3fbaca87";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_core_hw_interfaces/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "72a6d687c67c518a4df5c1ae91fe2d1d6de8ff18fa8a6a434c6b1aebc775a02b";
   };
 
   buildType = "ament_cmake";

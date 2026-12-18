@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-lint-auto, autoware-cmake, nebula-core-common, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-nebula-robosense-common";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_robosense_common/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "0cd4c781bb3cb73393ea0a788ab61c14606cb20a77d1ac974266d79721e2027c";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_robosense_common/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "a847fee4a8090c80b26771b8cf93c5e012c25cd1cad3effaae438d1f508d1e89";
   };
 
   buildType = "ament_cmake";

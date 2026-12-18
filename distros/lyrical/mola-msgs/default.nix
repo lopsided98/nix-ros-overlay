@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, mrpt-msgs, nav-msgs, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-lyrical-mola-msgs";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_msgs/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "3bf65027850dec88d35966629ec2bde56f93842d8c55b768b3541b5395a31b5d";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_msgs/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "eac8c0c57e6ebafd9a290cead1f060ede830d34583d2526bd1389a0e1190eba8";
   };
 
   buildType = "ament_cmake";

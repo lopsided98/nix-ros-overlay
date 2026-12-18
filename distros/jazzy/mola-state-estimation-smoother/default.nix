@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-xmllint, boost, cmake, geometry-msgs, gtsam, launch-testing, launch-testing-ament-cmake, launch-testing-ros, mola-bridge-ros2, mola-common, mola-demos, mola-gtsam-factors, mola-imu-preintegration, mola-kernel, mola-launcher, mrpt-obs, mrpt-poses, nav-msgs, rclpy, ros-environment, rviz2, sensor-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-jazzy-mola-state-estimation-smoother";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/jazzy/mola_state_estimation_smoother/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "692bf6a44324e5cb298b1049c4297f449b016168cac1869f7b8fd0e8387d43ad";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/jazzy/mola_state_estimation_smoother/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "63191493e9b2cf5670717f991d701a9bbae9e1453ca370aeb3c6e2accfeefb2c";
   };
 
   buildType = "ament_cmake";
