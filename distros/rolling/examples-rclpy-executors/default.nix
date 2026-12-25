@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, python3Packages, rclpy, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-examples-rclpy-executors";
-  version = "0.22.1-r1";
+  version = "0.23.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclpy_executors/0.22.1-1.tar.gz";
-    name = "0.22.1-1.tar.gz";
-    sha256 = "dd0173d033e51471ec3490078df729565d4e70e7d6029fcb039dcd6db147a14e";
+    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclpy_executors/0.23.0-1.tar.gz";
+    name = "0.23.0-1.tar.gz";
+    sha256 = "d85f28f64dd402f47604685f5cfb7f26b5a14ca3553e772546d8a735b445218b";
   };
 
   buildType = "ament_python";

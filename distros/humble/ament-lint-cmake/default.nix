@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-ament-lint-cmake";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_lint_cmake/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "c3da5c73308d68c9e65afa46e3b0e5b2ff2a3845919cb108f8cd3b43a631ed71";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_lint_cmake/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "ec8ef3060c8af1b98b665acc9527a1f9d61b3a06f65858d563a00d92ccdae576";
   };
 
   buildType = "ament_python";

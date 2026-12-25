@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-tf2-msgs";
-  version = "0.46.5-r1";
+  version = "0.48.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2_msgs/0.46.5-1.tar.gz";
-    name = "0.46.5-1.tar.gz";
-    sha256 = "11a83143ef81f799408f8b7c3658178613c192ce72e713146b5edcfb51bf443a";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2_msgs/0.48.0-1.tar.gz";
+    name = "0.48.0-1.tar.gz";
+    sha256 = "5f341eefcb808c1b9bf6f96ed2b5b08564703e27167054e2e8b7352e09cef4ff";
   };
 
   buildType = "ament_cmake";

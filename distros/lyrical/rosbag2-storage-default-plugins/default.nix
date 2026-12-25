@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosbag2-storage-mcap, rosbag2-storage-sqlite3 }:
 buildRosPackage {
   pname = "ros-lyrical-rosbag2-storage-default-plugins";
-  version = "0.33.5-r1";
+  version = "0.33.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_storage_default_plugins/0.33.5-1.tar.gz";
-    name = "0.33.5-1.tar.gz";
-    sha256 = "b9592ca0b22e27ea1fa31a1a94045f9cf5182a1c6a32b81f89b1a95fa2de5840";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_storage_default_plugins/0.33.6-1.tar.gz";
+    name = "0.33.6-1.tar.gz";
+    sha256 = "3914bdf65458ed8d42cd90e78bce7f8b11faa303ceda53023e62067fa35926ed";
   };
 
   buildType = "ament_cmake";

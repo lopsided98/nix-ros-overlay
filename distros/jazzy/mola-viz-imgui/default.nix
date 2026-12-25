@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, glfw3, mola-kernel, mrpt-gui, mrpt-imgui, mrpt-maps, mrpt-obs, mrpt-opengl, mrpt-viz }:
 buildRosPackage {
   pname = "ros-jazzy-mola-viz-imgui";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_viz_imgui/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "58310f502fcbbd95193c56bb2b132724aa61a3182fb1c6a82d5c04888957d486";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_viz_imgui/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "c93cc2c6a1bf50f31d16f5492fc3246dc5b078c4b8bdcf64d383d4249b4ebae6";
   };
 
   buildType = "cmake";

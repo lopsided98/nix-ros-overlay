@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-kdl-conversions, tobas-urdf }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-kdl-parser";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_kdl_parser/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "6ed33c2b568162075e34ac4bbd305f2e1e5b15f824dc5ea3d90db283c12541d9";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_kdl_parser/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "cd8635ef7fa40cf5ed7154728b9343c76a75a0e7626a54745349b7a20f66762a";
   };
 
   buildType = "ament_cmake";

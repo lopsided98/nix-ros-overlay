@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, ament-cmake-ros, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, opencv, python3Packages, sensor-msgs }:
 buildRosPackage {
   pname = "ros-rolling-image-geometry";
-  version = "4.1.1-r1";
+  version = "5.0.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/vision_opencv-release/archive/release/rolling/image_geometry/4.1.1-1.tar.gz";
-    name = "4.1.1-1.tar.gz";
-    sha256 = "d4d78d65be86ae306fe4810c7e0fbdfadb9bd0a1cf5fd150bf05e817518e3f5d";
+    url = "https://github.com/ros2-gbp/vision_opencv-release/archive/release/rolling/image_geometry/5.0.0-1.tar.gz";
+    name = "5.0.0-1.tar.gz";
+    sha256 = "690ccf34fcd6a71ceee3af4e70cb9dcdaadfb9a0022672161c71417f26bfaa1f";
   };
 
   buildType = "ament_cmake";

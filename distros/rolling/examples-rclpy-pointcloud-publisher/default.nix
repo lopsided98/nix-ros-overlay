@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, python3Packages, rclpy, sensor-msgs, sensor-msgs-py, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-examples-rclpy-pointcloud-publisher";
-  version = "0.22.1-r1";
+  version = "0.23.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclpy_pointcloud_publisher/0.22.1-1.tar.gz";
-    name = "0.22.1-1.tar.gz";
-    sha256 = "0ffc8e65b96fe9c68e59579b3186bec37a2e2e70bc652f60aae809840fe1001c";
+    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclpy_pointcloud_publisher/0.23.0-1.tar.gz";
+    name = "0.23.0-1.tar.gz";
+    sha256 = "19a590b80fc609559b94d6745043c2031508ada9cf039b926d9203f3ff7ea2e7";
   };
 
   buildType = "ament_python";

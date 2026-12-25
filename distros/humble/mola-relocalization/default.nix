@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mola-pose-list, mola-test-datasets, mp2p-icp, mrpt-maps, mrpt-obs }:
 buildRosPackage {
   pname = "ros-humble-mola-relocalization";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_relocalization/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "6f4ecb6ba402678739ab3e79e5755d7f9a57ef31fa173937a2d0d66befd72cc3";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_relocalization/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "71e1d1de1a2937aea9fec7ed4e4d82236517ad88fc6dfa4a0463d76ff3e64476";
   };
 
   buildType = "cmake";

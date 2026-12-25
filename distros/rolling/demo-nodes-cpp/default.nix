@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, example-interfaces, launch, launch-ros, launch-testing, launch-testing-ament-cmake, launch-testing-ros, launch-xml, rcl, rcl-interfaces, rclcpp, rclcpp-components, rcpputils, rcutils, rmw }:
 buildRosPackage {
   pname = "ros-rolling-demo-nodes-cpp";
-  version = "0.38.1-r1";
+  version = "0.38.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/demo_nodes_cpp/0.38.1-1.tar.gz";
-    name = "0.38.1-1.tar.gz";
-    sha256 = "6146c6facca51babd79ad0ec384b1df84fd488e612cea14a512e53886b559671";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/demo_nodes_cpp/0.38.2-1.tar.gz";
+    name = "0.38.2-1.tar.gz";
+    sha256 = "7bbf38684a2e55dd14f316fc272ce78af5c258e60a734e156835b608037ae742";
   };
 
   buildType = "ament_cmake";

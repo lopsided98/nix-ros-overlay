@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-fc2xx-core, tobas-ic-drivers, tobas-sbus-driver }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-fc2xx-test";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fc2xx_test/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "070aca8fed0c112f88e5725483e633d008311bd0da337853ce83be81b1cfc848";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fc2xx_test/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "71a02da1bcb9a80d0b3f6079c816585f66f7dd6cdd1b0ff3e81ea50ff83291ba";
   };
 
   buildType = "ament_cmake";

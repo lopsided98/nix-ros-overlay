@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, python3Packages, rclpy, tobas-ssh-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-ssh-server";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ssh_server/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "1ef85b2e5fcf6f6bf111394fed4a0b3367dafd9b8722a40c57a3a2148d6d7f14";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ssh_server/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "04503638f0594b04d2582cb83eecbd444fb2bc80ec87397bdeaf8c4663906bce";
   };
 
   buildType = "ament_python";

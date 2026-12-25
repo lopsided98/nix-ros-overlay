@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-ros, ament-lint-auto, ament-lint-common, builtin-interfaces, geometry-msgs, message-filters, rcl-interfaces, rclcpp, rclcpp-action, rclcpp-components, rcpputils, rosgraph-msgs, tf2, tf2-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-tf2-ros";
-  version = "0.45.11-r1";
+  version = "0.45.13-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_ros/0.45.11-1.tar.gz";
-    name = "0.45.11-1.tar.gz";
-    sha256 = "701aee90272838d01f3227d4b1a2415838f5a7f3e96eb6d1c509803bf09ca844";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_ros/0.45.13-1.tar.gz";
+    name = "0.45.13-1.tar.gz";
+    sha256 = "545d8a97de2a8b678affa664edccb9a4438256d40310406b118dc589ad2c349b";
   };
 
   buildType = "ament_cmake";

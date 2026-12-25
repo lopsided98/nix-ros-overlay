@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-maps, mrpt-topography, onetbb, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-slam";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_slam/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "4c801476325f4f588f7bc81e52421c535d46739739ceb6192de90bf570f62250";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_slam/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "24eef8cdff6a8fb6648de320bcb034dbaf8adcb29c8842b7264f650651995886";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-python, python3Packages, rclpy, ros-environment, yasmin, yasmin-factory, yasmin-plugins-manager, yasmin-ros }:
 buildRosPackage {
   pname = "ros-humble-yasmin-editor";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/humble/yasmin_editor/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "62daa3a97b4fda5ca51404b349ce03536975d4bfbac052e39e10a602197a8cd5";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/humble/yasmin_editor/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "48fc480b8c1d6c60798ae57e1f3afd6eba2d6c7295782c6c99b3fcc83d743507";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-lint-auto, ament-lint-common, eigen, eigen3-cmake-module, geometry-msgs, python3Packages, rclcpp, sensor-msgs, sensor-msgs-py, std-msgs, tf2, tf2-geometry-msgs, tf2-ros, tf2-ros-py }:
 buildRosPackage {
   pname = "ros-lyrical-tf2-sensor-msgs";
-  version = "0.45.11-r1";
+  version = "0.45.13-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_sensor_msgs/0.45.11-1.tar.gz";
-    name = "0.45.11-1.tar.gz";
-    sha256 = "26dd8f375baaa07fa288e1b11cd346ddeab2bb8c732747a1163610229caeb132";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2_sensor_msgs/0.45.13-1.tar.gz";
+    name = "0.45.13-1.tar.gz";
+    sha256 = "6c96db3449391321ccc5877c7457a308e8dff1cfe2b3780b585364b81698d8c7";
   };
 
   buildType = "ament_cmake";

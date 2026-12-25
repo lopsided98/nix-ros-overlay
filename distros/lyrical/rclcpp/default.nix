@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-google-benchmark, ament-cmake-gtest, ament-cmake-ros, ament-cmake-ros-core, ament-index-cpp, ament-lint-auto, ament-lint-common, builtin-interfaces, libstatistics-collector, mimick-vendor, performance-test-fixture, python3, python3Packages, rcl, rcl-interfaces, rcl-logging-interface, rcl-yaml-param-parser, rcpputils, rcutils, rmw, rmw-implementation-cmake, rosgraph-msgs, rosidl-default-generators, rosidl-dynamic-typesupport, rosidl-runtime-c, rosidl-runtime-cpp, rosidl-typesupport-c, rosidl-typesupport-cpp, statistics-msgs, test-msgs, tracetools }:
 buildRosPackage {
   pname = "ros-lyrical-rclcpp";
-  version = "32.0.5-r1";
+  version = "32.0.8-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp/32.0.5-1.tar.gz";
-    name = "32.0.5-1.tar.gz";
-    sha256 = "c81a9e24a4369bbce1c9287abb442055f05fff912322c8285f59e6c8aeabbe05";
+    url = "https://github.com/ros2-gbp/rclcpp-release/archive/release/lyrical/rclcpp/32.0.8-1.tar.gz";
+    name = "32.0.8-1.tar.gz";
+    sha256 = "e54948f67cf10546f4fd03840dfd8bbdef6904f886bc382545c1bcf891903846";
   };
 
   buildType = "ament_cmake";

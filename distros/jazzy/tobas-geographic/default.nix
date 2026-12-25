@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-cpp, geographiclib, pkg-config, tobas-std-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-geographic";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_geographic/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "912e6e2222482c58f0665eba665952c9213150b3d0c63a52d87777dc0b3a6cfa";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_geographic/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "54fea0449f7da8399e4c174f8dffe544174c7332a82801296fed7da3b4456adc";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-linux, tobas-ros2-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-colcon-cpp";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_colcon_cpp/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "aba1eddde4bdd22af485fb16fca267d8897508d47b3434e1977f1d2cdaf1c5e9";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_colcon_cpp/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "db396fabfc597351707a1f950ee6452a498eafa98c6b38b2dfdf3c376a6137c9";
   };
 
   buildType = "ament_cmake";

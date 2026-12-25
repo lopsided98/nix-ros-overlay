@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, boost, cmake, eigen, gtest, opencv, robotraconteur, yaml-cpp }:
 buildRosPackage {
   pname = "ros-rolling-robotraconteur-companion";
-  version = "0.4.4-r1";
+  version = "0.4.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robotraconteur_companion-release/archive/release/rolling/robotraconteur_companion/0.4.4-1.tar.gz";
-    name = "0.4.4-1.tar.gz";
-    sha256 = "9b7758ed05dfc15b23e5e438fd80442cdf308d991d13cee7e0c01c5330dc3441";
+    url = "https://github.com/ros2-gbp/robotraconteur_companion-release/archive/release/rolling/robotraconteur_companion/0.4.5-1.tar.gz";
+    name = "0.4.5-1.tar.gz";
+    sha256 = "da91f72587a13d3fbee68eb4d7fa29ab4b550b028851171f3656dcb7bbe0c690";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-ros, ament-lint-auto, ament-lint-common, backward-ros, eigen, geometry-msgs, graphicsmagick, launch, launch-ros, launch-testing, lifecycle-msgs, nav-msgs, nav2-common, nav2-msgs, nav2-ros-common, nav2-util, rclcpp, rclcpp-lifecycle, tf2, tf2-ros, util-linux, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-map-server";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_map_server/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "a23a413c68e6a03b361eb1c072c1fbbf090699ff89bfc7d9349cd473f68d9bce";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_map_server/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "7bc3a0e178b9839370ce6b2e8007bdeab7cb0ae70e7015315fe2f4b4a09d6bbe";
   };
 
   buildType = "ament_cmake";

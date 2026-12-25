@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-math, tobas-std-tools, yaml-cpp }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-yaml-tools";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_yaml_tools/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "d13e384b55d3f14e875aa50ee49ca3501c8ba663c6e9534223a473b3aac7ec75";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_yaml_tools/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "701d0af9062c8ecbaf6bcb282f945421722458f3cb7b79c40b28ef40a0ee0f0c";
   };
 
   buildType = "ament_cmake";

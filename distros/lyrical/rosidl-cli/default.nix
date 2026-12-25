@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-rosidl-cli";
-  version = "5.2.3-r1";
+  version = "5.2.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/lyrical/rosidl_cli/5.2.3-1.tar.gz";
-    name = "5.2.3-1.tar.gz";
-    sha256 = "a3e1262a6bfdc7b941fad761e3802a707ca130b9a44ef2a2a8b8c8096e169e9a";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/lyrical/rosidl_cli/5.2.4-1.tar.gz";
+    name = "5.2.4-1.tar.gz";
+    sha256 = "a5147c5c4b71b74dee3d04e297e89242c280770c42cf50ef5cd297252c4752d7";
   };
 
   buildType = "ament_python";

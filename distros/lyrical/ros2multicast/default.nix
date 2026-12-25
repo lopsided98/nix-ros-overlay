@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, python3Packages, ros2cli }:
 buildRosPackage {
   pname = "ros-lyrical-ros2multicast";
-  version = "0.40.11-r2";
+  version = "0.40.12-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/lyrical/ros2multicast/0.40.11-2.tar.gz";
-    name = "0.40.11-2.tar.gz";
-    sha256 = "49e76280b2f3fcc15559c065e9c17da87241e33365fd4e519785bb945a89ba94";
+    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/lyrical/ros2multicast/0.40.12-1.tar.gz";
+    name = "0.40.12-1.tar.gz";
+    sha256 = "d4f2cbecabf7b67cc314fd681e13440916655e5c6a18d23635e2dd986f97d7ce";
   };
 
   buildType = "ament_python";

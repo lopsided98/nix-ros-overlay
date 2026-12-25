@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gtest, ament-lint-auto, ament-lint-common, ros2-medkit-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-ros2-medkit-fault-detection";
-  version = "0.7.2-r1";
+  version = "0.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_fault_detection/0.7.2-1.tar.gz";
-    name = "0.7.2-1.tar.gz";
-    sha256 = "db5695cca9502ce8905498bf757ae6f0cbaed97bf0c06dd8efdd2824a4833d79";
+    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_fault_detection/0.8.0-1.tar.gz";
+    name = "0.8.0-1.tar.gz";
+    sha256 = "a2c120a21abe23148ffbbccbecbe3363f61ed82ce579d469ad4a50901b032902";
   };
 
   buildType = "ament_cmake";

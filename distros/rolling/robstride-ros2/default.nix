@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, robstride-driver, robstride-examples, robstride-ros2-control }:
 buildRosPackage {
   pname = "ros-rolling-robstride-ros2";
-  version = "0.3.0-r1";
+  version = "0.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/rolling/robstride_ros2/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "b7d8b19fc5a56e5eb3ed54a79bb0d3dea5b3e97b8e5a391c88e75b6a9d157c77";
+    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/rolling/robstride_ros2/0.4.0-1.tar.gz";
+    name = "0.4.0-1.tar.gz";
+    sha256 = "a9a07794086b59e8c5c735865668e009b271ac5587f0fda2ce777d9a88a2e999";
   };
 
   buildType = "ament_cmake";

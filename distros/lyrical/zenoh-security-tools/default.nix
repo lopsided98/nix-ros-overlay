@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-lint-auto, ament-lint-common, nlohmann_json, rcpputils, rcutils, rmw-security-common, tinyxml-2, zenoh-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-zenoh-security-tools";
-  version = "0.10.8-r1";
+  version = "0.10.10-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_zenoh-release/archive/release/lyrical/zenoh_security_tools/0.10.8-1.tar.gz";
-    name = "0.10.8-1.tar.gz";
-    sha256 = "e6344b8b99a7f97b42fc3cbde8952c6c779f63bd99db0167aee5ac7e23b10457";
+    url = "https://github.com/ros2-gbp/rmw_zenoh-release/archive/release/lyrical/zenoh_security_tools/0.10.10-1.tar.gz";
+    name = "0.10.10-1.tar.gz";
+    sha256 = "82e43c98ae20dd5ec6ce3ff2deae8e81703ca9f8055e2b95d798bb960613ea0e";
   };
 
   buildType = "ament_cmake";

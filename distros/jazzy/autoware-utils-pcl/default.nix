@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-lint-auto, autoware-cmake, autoware-lint-common, autoware-utils-tf, pcl-conversions, pcl-ros, sensor-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-autoware-utils-pcl";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_pcl/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "8ba02ff03052420dbf8ec3b2286fed5ede0d08ff3bd677c50f6e506c221be9a4";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_pcl/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "67180cf86deae2dca9cb37b2f9515a8f67e3132d83a70631d6c94eee265b426c";
   };
 
   buildType = "ament_cmake";

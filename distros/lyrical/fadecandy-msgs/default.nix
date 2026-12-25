@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-fadecandy-msgs";
-  version = "1.0.2-r1";
+  version = "1.0.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/eurogroep/fadecandy_ros-release/archive/release/lyrical/fadecandy_msgs/1.0.2-1.tar.gz";
-    name = "1.0.2-1.tar.gz";
-    sha256 = "c27065235464062a04948e93338a9b56c52ef3a16217bfb73532e12848af6bef";
+    url = "https://github.com/eurogroep/fadecandy_ros-release/archive/release/lyrical/fadecandy_msgs/1.0.3-1.tar.gz";
+    name = "1.0.3-1.tar.gz";
+    sha256 = "5958123b56d3e979f073dc55a9d3278fa33992616e7fedc8012a3abd376d662a";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, geometry-msgs, nav-msgs, rclcpp, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-rolling-odom-to-tf-ros2";
-  version = "1.1.1-r3";
+  version = "1.1.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/odom_to_tf_ros2-release/archive/release/rolling/odom_to_tf_ros2/1.1.1-3.tar.gz";
-    name = "1.1.1-3.tar.gz";
-    sha256 = "262254644d74671da8f44bccf380980e95e20ceecc19ad4072c390fdd10d1dfc";
+    url = "https://github.com/ros2-gbp/odom_to_tf_ros2-release/archive/release/rolling/odom_to_tf_ros2/1.1.2-1.tar.gz";
+    name = "1.1.2-1.tar.gz";
+    sha256 = "6c03e056ae88c29aa6c12f4e55fa94f21d52859a9492a36f512bcbe6a477f3da";
   };
 
   buildType = "ament_cmake";

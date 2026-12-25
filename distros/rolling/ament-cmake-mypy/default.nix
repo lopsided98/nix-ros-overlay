@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-mypy }:
 buildRosPackage {
   pname = "ros-rolling-ament-cmake-mypy";
-  version = "0.21.4-r1";
+  version = "0.22.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_mypy/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "d993179191110b060e7dd7d4505e48761af5a49861aafb27c739b2e71525ce99";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_mypy/0.22.1-1.tar.gz";
+    name = "0.22.1-1.tar.gz";
+    sha256 = "29a7a02facdf3ebfe64b064dc8ea48fb814ea55233148101c35cbbebfe2d7830";
   };
 
   buildType = "ament_cmake";

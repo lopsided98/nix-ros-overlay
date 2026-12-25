@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, rosidl-default-generators, rosidl-default-runtime, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-stereo-msgs";
-  version = "5.9.4-r1";
+  version = "5.9.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/stereo_msgs/5.9.4-1.tar.gz";
-    name = "5.9.4-1.tar.gz";
-    sha256 = "971f2ec36b49c376c1a29d4e0f389a007cd8ce59e5042df3c367deb56a0f060e";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/stereo_msgs/5.9.5-1.tar.gz";
+    name = "5.9.5-1.tar.gz";
+    sha256 = "653780401e01cbb3c8230457e97ac71240f68590adf2f24d3d9827db34533ca5";
   };
 
   buildType = "ament_cmake";

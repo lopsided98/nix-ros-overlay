@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, eigen, rclcpp, rclcpp-lifecycle }:
 buildRosPackage {
   pname = "ros-humble-kinematics-interface";
-  version = "0.4.3-r1";
+  version = "0.4.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/kinematics_interface-release/archive/release/humble/kinematics_interface/0.4.3-1.tar.gz";
-    name = "0.4.3-1.tar.gz";
-    sha256 = "480f32f35248d132ed49ecb6941cc6ae38fedc7449f3a54a5c2758bd0dae2170";
+    url = "https://github.com/ros2-gbp/kinematics_interface-release/archive/release/humble/kinematics_interface/0.4.4-1.tar.gz";
+    name = "0.4.4-1.tar.gz";
+    sha256 = "920678fe3218dca9b24703a248ea8e9b9a84ee449728364256b40639542d2b0a";
   };
 
   buildType = "ament_cmake";

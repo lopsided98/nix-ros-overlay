@@ -2,20 +2,20 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, tf2, tf2-bullet, tf2-eigen, tf2-eigen-kdl, tf2-geometry-msgs, tf2-kdl, tf2-msgs, tf2-py, tf2-ros, tf2-sensor-msgs, tf2-tools }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, tf2, tf2-bullet, tf2-eigen, tf2-eigen-kdl, tf2-geometry-msgs, tf2-kdl, tf2-kdl-py, tf2-msgs, tf2-py, tf2-ros, tf2-ros-py, tf2-sensor-msgs, tf2-tools }:
 buildRosPackage {
   pname = "ros-rolling-geometry2";
-  version = "0.46.5-r1";
+  version = "0.48.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/geometry2/0.46.5-1.tar.gz";
-    name = "0.46.5-1.tar.gz";
-    sha256 = "5532846492ac1c62533d5823ca7a7ab6d4215033e2ceac3813023a1b05396961";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/geometry2/0.48.0-1.tar.gz";
+    name = "0.48.0-1.tar.gz";
+    sha256 = "a511197d300ff59951329a24eb22c2fb090f96db905bc9b8fcde3e16c137c078";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tf2 tf2-bullet tf2-eigen tf2-eigen-kdl tf2-geometry-msgs tf2-kdl tf2-msgs tf2-py tf2-ros tf2-sensor-msgs tf2-tools ];
+  propagatedBuildInputs = [ tf2 tf2-bullet tf2-eigen tf2-eigen-kdl tf2-geometry-msgs tf2-kdl tf2-kdl-py tf2-msgs tf2-py tf2-ros tf2-ros-py tf2-sensor-msgs tf2-tools ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {

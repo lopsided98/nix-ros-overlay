@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-vendor-package, cargo, clang, git }:
 buildRosPackage {
   pname = "ros-lyrical-zenoh-cpp-vendor";
-  version = "0.10.8-r1";
+  version = "0.10.10-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_zenoh-release/archive/release/lyrical/zenoh_cpp_vendor/0.10.8-1.tar.gz";
-    name = "0.10.8-1.tar.gz";
-    sha256 = "6342edb058799dc21ceed388972c68c3a51c45cfb7b897b29daa2dc9c67179eb";
+    url = "https://github.com/ros2-gbp/rmw_zenoh-release/archive/release/lyrical/zenoh_cpp_vendor/0.10.10-1.tar.gz";
+    name = "0.10.10-1.tar.gz";
+    sha256 = "27ce43192716ec3d9616541731549e6aa32a0d23b37a99d21201f5a3dac4bbf8";
   };
 
   buildType = "ament_cmake";

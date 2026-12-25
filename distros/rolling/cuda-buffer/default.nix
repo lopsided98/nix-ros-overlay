@@ -2,21 +2,21 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, cuda-buffer-backend-msgs, cudaPackages, rcutils, rmw, rosidl-buffer }:
+{ lib, buildRosPackage, fetchurl, _unresolved_cuda-toolkit, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, cuda-buffer-backend-msgs, rcutils, rmw, rosidl-buffer }:
 buildRosPackage {
   pname = "ros-rolling-cuda-buffer";
-  version = "0.1.2-r1";
+  version = "0.1.3-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/rolling/cuda_buffer/0.1.2-1.tar.gz";
-    name = "0.1.2-1.tar.gz";
-    sha256 = "99b3bc96b4b3597036a3341779211df979f5675c20237bf3d32f1619fff14d38";
+    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/rolling/cuda_buffer/0.1.3-2.tar.gz";
+    name = "0.1.3-2.tar.gz";
+    sha256 = "8ef1cd3ca6aaf5d5a9890a08127d79a0c71c47939974284c6f2f1a7e7d9f400b";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ cuda-buffer-backend-msgs cudaPackages.cudatoolkit rcutils rmw rosidl-buffer ];
+  propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer-backend-msgs rcutils rmw rosidl-buffer ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {

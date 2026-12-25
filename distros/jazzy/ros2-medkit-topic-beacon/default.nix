@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gtest, ament-lint-auto, ament-lint-common, diagnostic-msgs, nlohmann_json, rclcpp, ros2-medkit-beacon-common, ros2-medkit-cmake, ros2-medkit-gateway, ros2-medkit-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-ros2-medkit-topic-beacon";
-  version = "0.7.2-r1";
+  version = "0.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_topic_beacon/0.7.2-1.tar.gz";
-    name = "0.7.2-1.tar.gz";
-    sha256 = "40e3576abe1ae1ad50b3e9eca464694d4036ca241f5e506b692764cad50d000c";
+    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_topic_beacon/0.8.0-1.tar.gz";
+    name = "0.8.0-1.tar.gz";
+    sha256 = "648b2e2e1e6b1c1c4411cda51da001ec44bdf01149419288ecbd122ed7dffb5f";
   };
 
   buildType = "ament_cmake";

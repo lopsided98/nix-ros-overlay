@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, eigen, pluginlib, rclcpp, rclcpp-lifecycle, ros2-control-cmake, ros2-control-test-assets }:
 buildRosPackage {
   pname = "ros-rolling-kinematics-interface";
-  version = "2.4.3-r1";
+  version = "2.4.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/kinematics_interface-release/archive/release/rolling/kinematics_interface/2.4.3-1.tar.gz";
-    name = "2.4.3-1.tar.gz";
-    sha256 = "cadb19f84a9551011bd9481919d719549dafd4181370da4a37c652c51dabe18b";
+    url = "https://github.com/ros2-gbp/kinematics_interface-release/archive/release/rolling/kinematics_interface/2.4.4-1.tar.gz";
+    name = "2.4.4-1.tar.gz";
+    sha256 = "6c343a834d6c0023c3e75238036e084b204333f132ec18eedd9dafb075b5d02e";
   };
 
   buildType = "ament_cmake";

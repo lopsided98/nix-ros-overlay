@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, eigen, tobas-std-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-eigen-tools";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eigen_tools/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "8a35dce0a859c6d296d163607641a078d1b7278b5cdd5345d9ce3df4dad00516";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eigen_tools/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "3bf410923ac77722c2a79419f86ce78ea0b929d4b4d5421766cb23da65bd62dc";
   };
 
   buildType = "ament_cmake";

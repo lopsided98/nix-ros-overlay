@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-python, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, pluginlib, rcpputils, rcutils, rosbag2-storage, rosbag2-test-common, sqlite, std-msgs, yaml-cpp }:
 buildRosPackage {
   pname = "ros-rolling-rosbag2-storage-sqlite3";
-  version = "0.35.0-r1";
+  version = "0.36.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/rolling/rosbag2_storage_sqlite3/0.35.0-1.tar.gz";
-    name = "0.35.0-1.tar.gz";
-    sha256 = "99ed9bf6d2899a763d0460b68664de830fecd06cce25e73f069b6ed676776121";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/rolling/rosbag2_storage_sqlite3/0.36.0-1.tar.gz";
+    name = "0.36.0-1.tar.gz";
+    sha256 = "8549087a080106064e6cc03392eb9686384edc057ead7f04ff4ddf80d2440f13";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-lyrical-tensor-msgs";
-  version = "0.1.2-r1";
+  version = "0.1.3-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/lyrical/tensor_msgs/0.1.2-1.tar.gz";
-    name = "0.1.2-1.tar.gz";
-    sha256 = "a552261da8bc5728432ce12ca57c48adfc4bcc8af3486de440108acfa966ba92";
+    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/lyrical/tensor_msgs/0.1.3-2.tar.gz";
+    name = "0.1.3-2.tar.gz";
+    sha256 = "c4e3d8a0c9e45615968cb856e54566034f70a3c386b8947aa9056220dd4d1b49";
   };
 
   buildType = "ament_cmake";

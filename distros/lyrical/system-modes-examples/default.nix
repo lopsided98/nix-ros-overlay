@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-cppcheck, ament-cmake-cpplint, ament-cmake-flake8, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-pep257, ament-cmake-uncrustify, ament-lint-auto, launch, launch-system-modes, rclcpp, rclcpp-lifecycle, ros2launch, system-modes, system-modes-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-system-modes-examples";
-  version = "0.9.0-r7";
+  version = "0.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/system_modes-release/archive/release/lyrical/system_modes_examples/0.9.0-7.tar.gz";
-    name = "0.9.0-7.tar.gz";
-    sha256 = "df1599ab516e2902ccc1a37de5257afc6745e581a38dd113aa0ee82cca1270b0";
+    url = "https://github.com/ros2-gbp/system_modes-release/archive/release/lyrical/system_modes_examples/0.10.0-1.tar.gz";
+    name = "0.10.0-1.tar.gz";
+    sha256 = "9b9882f0c5ae7912de804138da9d74fd194b033b439207f24c1e144f58c733e0";
   };
 
   buildType = "ament_cmake";

@@ -4,8 +4,6 @@
 
 self: super: {
 
- acado-vendor = self.callPackage ./acado-vendor {};
-
  ackermann-msgs = self.callPackage ./ackermann-msgs {};
 
  ackermann-nlmpc = self.callPackage ./ackermann-nlmpc {};
@@ -21,8 +19,6 @@ self: super: {
  action-tutorials-py = self.callPackage ./action-tutorials-py {};
 
  actuator-msgs = self.callPackage ./actuator-msgs {};
-
- adaptive-component = self.callPackage ./adaptive-component {};
 
  adi-iio = self.callPackage ./adi-iio {};
 
@@ -260,10 +256,6 @@ self: super: {
 
  autoware-internal-planning-msgs = self.callPackage ./autoware-internal-planning-msgs {};
 
- autoware-lanelet2-extension = self.callPackage ./autoware-lanelet2-extension {};
-
- autoware-lanelet2-extension-python = self.callPackage ./autoware-lanelet2-extension-python {};
-
  autoware-lint-common = self.callPackage ./autoware-lint-common {};
 
  autoware-localization-msgs = self.callPackage ./autoware-localization-msgs {};
@@ -430,8 +422,6 @@ self: super: {
 
  coin-d4-driver = self.callPackage ./coin-d4-driver {};
 
- color-names = self.callPackage ./color-names {};
-
  color-util = self.callPackage ./color-util {};
 
  common-interfaces = self.callPackage ./common-interfaces {};
@@ -449,8 +439,6 @@ self: super: {
  compressed-image-transport = self.callPackage ./compressed-image-transport {};
 
  console-bridge-vendor = self.callPackage ./console-bridge-vendor {};
-
- control-box-rst = self.callPackage ./control-box-rst {};
 
  control-msgs = self.callPackage ./control-msgs {};
 
@@ -501,6 +489,8 @@ self: super: {
  cuda-buffer-backend = self.callPackage ./cuda-buffer-backend {};
 
  cuda-buffer-backend-msgs = self.callPackage ./cuda-buffer-backend-msgs {};
+
+ cuda-buffer-py = self.callPackage ./cuda-buffer-py {};
 
  cudnn-cmake-module = self.callPackage ./cudnn-cmake-module {};
 
@@ -621,8 +611,6 @@ self: super: {
  ds-dbw-msgs = self.callPackage ./ds-dbw-msgs {};
 
  dual-arm-panda-moveit-config = self.callPackage ./dual-arm-panda-moveit-config {};
-
- dual-laser-merger = self.callPackage ./dual-laser-merger {};
 
  dummy-map-server = self.callPackage ./dummy-map-server {};
 
@@ -772,6 +760,88 @@ self: super: {
 
  emotion-analyzer = self.callPackage ./emotion-analyzer {};
 
+ etsi-its-cam-coding = self.callPackage ./etsi-its-cam-coding {};
+
+ etsi-its-cam-conversion = self.callPackage ./etsi-its-cam-conversion {};
+
+ etsi-its-cam-msgs = self.callPackage ./etsi-its-cam-msgs {};
+
+ etsi-its-cam-ts-coding = self.callPackage ./etsi-its-cam-ts-coding {};
+
+ etsi-its-cam-ts-conversion = self.callPackage ./etsi-its-cam-ts-conversion {};
+
+ etsi-its-cam-ts-msgs = self.callPackage ./etsi-its-cam-ts-msgs {};
+
+ etsi-its-coding = self.callPackage ./etsi-its-coding {};
+
+ etsi-its-conversion = self.callPackage ./etsi-its-conversion {};
+
+ etsi-its-conversion-srvs = self.callPackage ./etsi-its-conversion-srvs {};
+
+ etsi-its-cpm-ts-coding = self.callPackage ./etsi-its-cpm-ts-coding {};
+
+ etsi-its-cpm-ts-conversion = self.callPackage ./etsi-its-cpm-ts-conversion {};
+
+ etsi-its-cpm-ts-msgs = self.callPackage ./etsi-its-cpm-ts-msgs {};
+
+ etsi-its-denm-coding = self.callPackage ./etsi-its-denm-coding {};
+
+ etsi-its-denm-conversion = self.callPackage ./etsi-its-denm-conversion {};
+
+ etsi-its-denm-msgs = self.callPackage ./etsi-its-denm-msgs {};
+
+ etsi-its-denm-ts-coding = self.callPackage ./etsi-its-denm-ts-coding {};
+
+ etsi-its-denm-ts-conversion = self.callPackage ./etsi-its-denm-ts-conversion {};
+
+ etsi-its-denm-ts-msgs = self.callPackage ./etsi-its-denm-ts-msgs {};
+
+ etsi-its-ivim-ts-coding = self.callPackage ./etsi-its-ivim-ts-coding {};
+
+ etsi-its-ivim-ts-conversion = self.callPackage ./etsi-its-ivim-ts-conversion {};
+
+ etsi-its-ivim-ts-msgs = self.callPackage ./etsi-its-ivim-ts-msgs {};
+
+ etsi-its-mapem-ts-coding = self.callPackage ./etsi-its-mapem-ts-coding {};
+
+ etsi-its-mapem-ts-conversion = self.callPackage ./etsi-its-mapem-ts-conversion {};
+
+ etsi-its-mapem-ts-msgs = self.callPackage ./etsi-its-mapem-ts-msgs {};
+
+ etsi-its-mcm-uulm-coding = self.callPackage ./etsi-its-mcm-uulm-coding {};
+
+ etsi-its-mcm-uulm-conversion = self.callPackage ./etsi-its-mcm-uulm-conversion {};
+
+ etsi-its-mcm-uulm-msgs = self.callPackage ./etsi-its-mcm-uulm-msgs {};
+
+ etsi-its-messages = self.callPackage ./etsi-its-messages {};
+
+ etsi-its-msgs = self.callPackage ./etsi-its-msgs {};
+
+ etsi-its-msgs-utils = self.callPackage ./etsi-its-msgs-utils {};
+
+ etsi-its-primitives-conversion = self.callPackage ./etsi-its-primitives-conversion {};
+
+ etsi-its-rtcmem-ts-coding = self.callPackage ./etsi-its-rtcmem-ts-coding {};
+
+ etsi-its-rtcmem-ts-conversion = self.callPackage ./etsi-its-rtcmem-ts-conversion {};
+
+ etsi-its-rtcmem-ts-msgs = self.callPackage ./etsi-its-rtcmem-ts-msgs {};
+
+ etsi-its-rviz-plugins = self.callPackage ./etsi-its-rviz-plugins {};
+
+ etsi-its-spatem-ts-coding = self.callPackage ./etsi-its-spatem-ts-coding {};
+
+ etsi-its-spatem-ts-conversion = self.callPackage ./etsi-its-spatem-ts-conversion {};
+
+ etsi-its-spatem-ts-msgs = self.callPackage ./etsi-its-spatem-ts-msgs {};
+
+ etsi-its-vam-ts-coding = self.callPackage ./etsi-its-vam-ts-coding {};
+
+ etsi-its-vam-ts-conversion = self.callPackage ./etsi-its-vam-ts-conversion {};
+
+ etsi-its-vam-ts-msgs = self.callPackage ./etsi-its-vam-ts-msgs {};
+
  event-camera-codecs = self.callPackage ./event-camera-codecs {};
 
  event-camera-msgs = self.callPackage ./event-camera-msgs {};
@@ -834,6 +904,16 @@ self: super: {
 
  executive-smach = self.callPackage ./executive-smach {};
 
+ executorch-conversions = self.callPackage ./executorch-conversions {};
+
+ executorch-conversions-cpu = self.callPackage ./executorch-conversions-cpu {};
+
+ executorch-conversions-cuda = self.callPackage ./executorch-conversions-cuda {};
+
+ executorch-cuda-vendor = self.callPackage ./executorch-cuda-vendor {};
+
+ executorch-vendor = self.callPackage ./executorch-vendor {};
+
  fadecandy-driver = self.callPackage ./fadecandy-driver {};
 
  fadecandy-msgs = self.callPackage ./fadecandy-msgs {};
@@ -841,8 +921,6 @@ self: super: {
  fastcdr = self.callPackage ./fastcdr {};
 
  fastdds = self.callPackage ./fastdds {};
-
- feetech-ros2-driver = self.callPackage ./feetech-ros2-driver {};
 
  ffmpeg-encoder-decoder = self.callPackage ./ffmpeg-encoder-decoder {};
 
@@ -994,6 +1072,36 @@ self: super: {
 
  greenwave-monitor-interfaces = self.callPackage ./greenwave-monitor-interfaces {};
 
+ grid-map = self.callPackage ./grid-map {};
+
+ grid-map-cmake-helpers = self.callPackage ./grid-map-cmake-helpers {};
+
+ grid-map-core = self.callPackage ./grid-map-core {};
+
+ grid-map-costmap-2d = self.callPackage ./grid-map-costmap-2d {};
+
+ grid-map-cv = self.callPackage ./grid-map-cv {};
+
+ grid-map-demos = self.callPackage ./grid-map-demos {};
+
+ grid-map-filters = self.callPackage ./grid-map-filters {};
+
+ grid-map-loader = self.callPackage ./grid-map-loader {};
+
+ grid-map-msgs = self.callPackage ./grid-map-msgs {};
+
+ grid-map-octomap = self.callPackage ./grid-map-octomap {};
+
+ grid-map-pcl = self.callPackage ./grid-map-pcl {};
+
+ grid-map-ros = self.callPackage ./grid-map-ros {};
+
+ grid-map-rviz-plugin = self.callPackage ./grid-map-rviz-plugin {};
+
+ grid-map-sdf = self.callPackage ./grid-map-sdf {};
+
+ grid-map-visualization = self.callPackage ./grid-map-visualization {};
+
  gscam = self.callPackage ./gscam {};
 
  gstreamer-ros-babel-fish = self.callPackage ./gstreamer-ros-babel-fish {};
@@ -1060,13 +1168,9 @@ self: super: {
 
  hls-lfcd-lds-driver = self.callPackage ./hls-lfcd-lds-driver {};
 
- hri = self.callPackage ./hri {};
-
  hri-actions-msgs = self.callPackage ./hri-actions-msgs {};
 
  hri-msgs = self.callPackage ./hri-msgs {};
-
- hri-rviz = self.callPackage ./hri-rviz {};
 
  human-description = self.callPackage ./human-description {};
 
@@ -1079,8 +1183,6 @@ self: super: {
  iceoryx-introspection = self.callPackage ./iceoryx-introspection {};
 
  iceoryx-posh = self.callPackage ./iceoryx-posh {};
-
- ifm3d-core = self.callPackage ./ifm3d-core {};
 
  image-common = self.callPackage ./image-common {};
 
@@ -1123,8 +1225,6 @@ self: super: {
  influxdb-store = self.callPackage ./influxdb-store {};
 
  int2dds-ffi-vendor = self.callPackage ./int2dds-ffi-vendor {};
-
- interactive-marker-twist-server = self.callPackage ./interactive-marker-twist-server {};
 
  interactive-markers = self.callPackage ./interactive-markers {};
 
@@ -1238,28 +1338,6 @@ self: super: {
 
  kortex-driver = self.callPackage ./kortex-driver {};
 
- lanelet2 = self.callPackage ./lanelet2 {};
-
- lanelet2-core = self.callPackage ./lanelet2-core {};
-
- lanelet2-examples = self.callPackage ./lanelet2-examples {};
-
- lanelet2-io = self.callPackage ./lanelet2-io {};
-
- lanelet2-maps = self.callPackage ./lanelet2-maps {};
-
- lanelet2-matching = self.callPackage ./lanelet2-matching {};
-
- lanelet2-projection = self.callPackage ./lanelet2-projection {};
-
- lanelet2-python = self.callPackage ./lanelet2-python {};
-
- lanelet2-routing = self.callPackage ./lanelet2-routing {};
-
- lanelet2-traffic-rules = self.callPackage ./lanelet2-traffic-rules {};
-
- lanelet2-validation = self.callPackage ./lanelet2-validation {};
-
  laser-filters = self.callPackage ./laser-filters {};
 
  laser-geometry = self.callPackage ./laser-geometry {};
@@ -1330,8 +1408,6 @@ self: super: {
 
  lgsvl-msgs = self.callPackage ./lgsvl-msgs {};
 
- libbno055-linux = self.callPackage ./libbno055-linux {};
-
  libcaer-driver = self.callPackage ./libcaer-driver {};
 
  libcaer-vendor = self.callPackage ./libcaer-vendor {};
@@ -1347,6 +1423,8 @@ self: super: {
  librealsense2 = self.callPackage ./librealsense2 {};
 
  libstatistics-collector = self.callPackage ./libstatistics-collector {};
+
+ libtorch-cuda-vendor = self.callPackage ./libtorch-cuda-vendor {};
 
  libtorch-vendor = self.callPackage ./libtorch-vendor {};
 
@@ -1430,6 +1508,8 @@ self: super: {
 
  mavros-msgs = self.callPackage ./mavros-msgs {};
 
+ mavros-px4-events = self.callPackage ./mavros-px4-events {};
+
  mbf-abstract-core = self.callPackage ./mbf-abstract-core {};
 
  mbf-abstract-nav = self.callPackage ./mbf-abstract-nav {};
@@ -1445,6 +1525,8 @@ self: super: {
  mbf-utility = self.callPackage ./mbf-utility {};
 
  mcap-vendor = self.callPackage ./mcap-vendor {};
+
+ mcp-cpp-sdk = self.callPackage ./mcp-cpp-sdk {};
 
  mecanum-drive-controller = self.callPackage ./mecanum-drive-controller {};
 
@@ -1846,8 +1928,6 @@ self: super: {
 
  mrpt-viz = self.callPackage ./mrpt-viz {};
 
- mrt-cmake-modules = self.callPackage ./mrt-cmake-modules {};
-
  mujoco-3d-lidar = self.callPackage ./mujoco-3d-lidar {};
 
  mujoco-ros2-control = self.callPackage ./mujoco-ros2-control {};
@@ -2168,8 +2248,6 @@ self: super: {
 
  perception-pcl = self.callPackage ./perception-pcl {};
 
- performance-test = self.callPackage ./performance-test {};
-
  performance-test-fixture = self.callPackage ./performance-test-fixture {};
 
  persist-parameter-server = self.callPackage ./persist-parameter-server {};
@@ -2272,8 +2350,6 @@ self: super: {
 
  plotjuggler-msgs = self.callPackage ./plotjuggler-msgs {};
 
- plotjuggler-ros = self.callPackage ./plotjuggler-ros {};
-
  pluginlib = self.callPackage ./pluginlib {};
 
  point-cloud-interfaces = self.callPackage ./point-cloud-interfaces {};
@@ -2330,9 +2406,11 @@ self: super: {
 
  pybind11-vendor = self.callPackage ./pybind11-vendor {};
 
- pyhri = self.callPackage ./pyhri {};
-
  pymoveit2 = self.callPackage ./pymoveit2 {};
+
+ python3-torch-cuda-vendor = self.callPackage ./python3-torch-cuda-vendor {};
+
+ python3-torch-vendor = self.callPackage ./python3-torch-vendor {};
 
  python-cmake-module = self.callPackage ./python-cmake-module {};
 
@@ -2342,11 +2420,17 @@ self: super: {
 
  python-qt-binding = self.callPackage ./python-qt-binding {};
 
+ qc-buffer = self.callPackage ./qc-buffer {};
+
+ qc-buffer-backend = self.callPackage ./qc-buffer-backend {};
+
+ qc-buffer-backend-msgs = self.callPackage ./qc-buffer-backend-msgs {};
+
+ qc-buffer-tutorial = self.callPackage ./qc-buffer-tutorial {};
+
  qml6-ros2-plugin = self.callPackage ./qml6-ros2-plugin {};
 
  qml-ros2-plugin = self.callPackage ./qml-ros2-plugin {};
-
- qpoases-vendor = self.callPackage ./qpoases-vendor {};
 
  qt-dotgraph = self.callPackage ./qt-dotgraph {};
 
@@ -2377,6 +2461,8 @@ self: super: {
  raspimouse-msgs = self.callPackage ./raspimouse-msgs {};
 
  rawlog2rosbag = self.callPackage ./rawlog2rosbag {};
+
+ rbq-msgs = self.callPackage ./rbq-msgs {};
 
  rc-common-msgs = self.callPackage ./rc-common-msgs {};
 
@@ -2447,8 +2533,6 @@ self: super: {
  rcss3d-agent-msgs = self.callPackage ./rcss3d-agent-msgs {};
 
  rcss3d-agent-msgs-to-soccer-interfaces = self.callPackage ./rcss3d-agent-msgs-to-soccer-interfaces {};
-
- rcss3d-nao = self.callPackage ./rcss3d-nao {};
 
  rcutils = self.callPackage ./rcutils {};
 
@@ -2654,8 +2738,6 @@ self: super: {
 
  roboplan-toppra = self.callPackage ./roboplan-toppra {};
 
- robot-arm-demo = self.callPackage ./robot-arm-demo {};
-
  robot-calibration = self.callPackage ./robot-calibration {};
 
  robot-calibration-msgs = self.callPackage ./robot-calibration-msgs {};
@@ -2667,6 +2749,18 @@ self: super: {
  robotiq-controllers = self.callPackage ./robotiq-controllers {};
 
  robotiq-description = self.callPackage ./robotiq-description {};
+
+ robotiq-driver = self.callPackage ./robotiq-driver {};
+
+ robotiq-grippers-sdk-vendor = self.callPackage ./robotiq-grippers-sdk-vendor {};
+
+ robotiq-msgs = self.callPackage ./robotiq-msgs {};
+
+ robotiq-tactile-sdk-vendor = self.callPackage ./robotiq-tactile-sdk-vendor {};
+
+ robotiq-test-support = self.callPackage ./robotiq-test-support {};
+
+ robotiq-tsf = self.callPackage ./robotiq-tsf {};
 
  robotis-interfaces = self.callPackage ./robotis-interfaces {};
 
@@ -2986,11 +3080,7 @@ self: super: {
 
  rosx-introspection = self.callPackage ./rosx-introspection {};
 
- rot-conv = self.callPackage ./rot-conv {};
-
  rplidar-driver = self.callPackage ./rplidar-driver {};
-
- rplidar-ros = self.callPackage ./rplidar-ros {};
 
  rpyutils = self.callPackage ./rpyutils {};
 
@@ -3077,12 +3167,6 @@ self: super: {
  rsl = self.callPackage ./rsl {};
 
  rslidar-msg = self.callPackage ./rslidar-msg {};
-
- rt-manipulators-cpp = self.callPackage ./rt-manipulators-cpp {};
-
- rt-manipulators-examples = self.callPackage ./rt-manipulators-examples {};
-
- rt-usb-9axisimu-driver = self.callPackage ./rt-usb-9axisimu-driver {};
 
  rtabmap = self.callPackage ./rtabmap {};
 
@@ -3262,8 +3346,6 @@ self: super: {
 
  smclib = self.callPackage ./smclib {};
 
- snowbot-operating-system = self.callPackage ./snowbot-operating-system {};
-
  soccer-geometry-msgs = self.callPackage ./soccer-geometry-msgs {};
 
  soccer-interfaces = self.callPackage ./soccer-interfaces {};
@@ -3382,6 +3464,8 @@ self: super: {
 
  test-interface-files = self.callPackage ./test-interface-files {};
 
+ test-mavros = self.callPackage ./test-mavros {};
+
  test-msgs = self.callPackage ./test-msgs {};
 
  tf2 = self.callPackage ./tf2 {};
@@ -3444,6 +3528,16 @@ self: super: {
 
  torch-conversions = self.callPackage ./torch-conversions {};
 
+ torch-conversions-cpu = self.callPackage ./torch-conversions-cpu {};
+
+ torch-conversions-cuda = self.callPackage ./torch-conversions-cuda {};
+
+ torch-conversions-py = self.callPackage ./torch-conversions-py {};
+
+ torch-conversions-py-cpu = self.callPackage ./torch-conversions-py-cpu {};
+
+ torch-conversions-py-cuda = self.callPackage ./torch-conversions-py-cuda {};
+
  trac-ik = self.callPackage ./trac-ik {};
 
  trac-ik-kinematics-plugin = self.callPackage ./trac-ik-kinematics-plugin {};
@@ -3490,6 +3584,8 @@ self: super: {
 
  turtle-tf2-py = self.callPackage ./turtle-tf2-py {};
 
+ turtlebot3 = self.callPackage ./turtlebot3 {};
+
  turtlebot3-applications-msgs = self.callPackage ./turtlebot3-applications-msgs {};
 
  turtlebot3-autorace = self.callPackage ./turtlebot3-autorace {};
@@ -3500,13 +3596,27 @@ self: super: {
 
  turtlebot3-autorace-mission = self.callPackage ./turtlebot3-autorace-mission {};
 
+ turtlebot3-bringup = self.callPackage ./turtlebot3-bringup {};
+
+ turtlebot3-cartographer = self.callPackage ./turtlebot3-cartographer {};
+
+ turtlebot3-description = self.callPackage ./turtlebot3-description {};
+
+ turtlebot3-example = self.callPackage ./turtlebot3-example {};
+
  turtlebot3-fake-node = self.callPackage ./turtlebot3-fake-node {};
 
  turtlebot3-gazebo = self.callPackage ./turtlebot3-gazebo {};
 
  turtlebot3-msgs = self.callPackage ./turtlebot3-msgs {};
 
+ turtlebot3-navigation2 = self.callPackage ./turtlebot3-navigation2 {};
+
+ turtlebot3-node = self.callPackage ./turtlebot3-node {};
+
  turtlebot3-simulations = self.callPackage ./turtlebot3-simulations {};
+
+ turtlebot3-teleop = self.callPackage ./turtlebot3-teleop {};
 
  turtlesim = self.callPackage ./turtlesim {};
 
@@ -3533,8 +3643,6 @@ self: super: {
  tuw-object-msgs = self.callPackage ./tuw-object-msgs {};
 
  tuw-std-msgs = self.callPackage ./tuw-std-msgs {};
-
- tvm-vendor = self.callPackage ./tvm-vendor {};
 
  twist-mux = self.callPackage ./twist-mux {};
 
@@ -3634,8 +3742,6 @@ self: super: {
 
  vision-msgs = self.callPackage ./vision-msgs {};
 
- vision-msgs-layers = self.callPackage ./vision-msgs-layers {};
-
  vision-msgs-rviz-plugins = self.callPackage ./vision-msgs-rviz-plugins {};
 
  vision-opencv = self.callPackage ./vision-opencv {};
@@ -3692,6 +3798,8 @@ self: super: {
 
  wireless-watcher = self.callPackage ./wireless-watcher {};
 
+ wirestead = self.callPackage ./wirestead {};
+
  wuji-bringup = self.callPackage ./wuji-bringup {};
 
  wuji-glove-driver = self.callPackage ./wuji-glove-driver {};
@@ -3746,15 +3854,11 @@ self: super: {
 
  zed-msgs = self.callPackage ./zed-msgs {};
 
- zenoh-bridge-dds = self.callPackage ./zenoh-bridge-dds {};
-
  zenoh-cpp-vendor = self.callPackage ./zenoh-cpp-vendor {};
 
  zenoh-security-tools = self.callPackage ./zenoh-security-tools {};
 
  zlib-point-cloud-transport = self.callPackage ./zlib-point-cloud-transport {};
-
- zmqpp-vendor = self.callPackage ./zmqpp-vendor {};
 
  zstd-cmake-module = self.callPackage ./zstd-cmake-module {};
 

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-lint-auto, autoware-cmake, autoware-internal-debug-msgs, autoware-internal-msgs, autoware-internal-planning-msgs, autoware-lint-common, autoware-perception-msgs, autoware-planning-msgs, autoware-utils-debug, autoware-utils-diagnostics, autoware-utils-geometry, autoware-utils-logging, autoware-utils-math, autoware-utils-pcl, autoware-utils-rclcpp, autoware-utils-system, autoware-utils-tf, autoware-utils-uuid, autoware-utils-visualization }:
 buildRosPackage {
   pname = "ros-humble-autoware-utils";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "c31a9ff295893dea437c6f566a654ab8066382b6d28ecd40de079efa06bc057f";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "e6c2a232f72d3ef24a35f52906737aab5cd7d273748c340a5f46ed9da4aa41bc";
   };
 
   buildType = "ament_cmake";

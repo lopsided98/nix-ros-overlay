@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-cuda-buffer-backend-msgs";
-  version = "0.1.2-r1";
+  version = "0.1.3-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/rolling/cuda_buffer_backend_msgs/0.1.2-1.tar.gz";
-    name = "0.1.2-1.tar.gz";
-    sha256 = "7023a3950252db20eb279b40f881adac4caa8c55108fea1b527b5517da5605b1";
+    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/rolling/cuda_buffer_backend_msgs/0.1.3-2.tar.gz";
+    name = "0.1.3-2.tar.gz";
+    sha256 = "c346c748f5ffd9c18e5fb9b19d157c0a4d6b4b73ce143d2cdbb1d6a6e6306332";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ds-dbw-can, ds-dbw-msgs, joy, rclcpp, rclcpp-components, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-ds-dbw-joystick-demo";
-  version = "2.4.0-r1";
+  version = "2.4.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/DataspeedInc-release/dbw_ros-release/archive/release/lyrical/ds_dbw_joystick_demo/2.4.0-1.tar.gz";
-    name = "2.4.0-1.tar.gz";
-    sha256 = "4371b2c9e2fc44bff16ed05b1e77fe47e4f0d3d23374ae0530b7405ef84fa448";
+    url = "https://github.com/DataspeedInc-release/dbw_ros-release/archive/release/lyrical/ds_dbw_joystick_demo/2.4.4-1.tar.gz";
+    name = "2.4.4-1.tar.gz";
+    sha256 = "bb1cba703aef5678e380ee2d45ab5bc912cd69ef49e859220094c97d04229a60";
   };
 
   buildType = "ament_cmake";

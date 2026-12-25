@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-geometry-msgs";
-  version = "5.10.3-r1";
+  version = "5.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/geometry_msgs/5.10.3-1.tar.gz";
-    name = "5.10.3-1.tar.gz";
-    sha256 = "52b52dbafb5e35453c4cf55b70bc8f4343e7ddc86ae6f92c8e6c09c3c5e119e6";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/geometry_msgs/5.12.0-1.tar.gz";
+    name = "5.12.0-1.tar.gz";
+    sha256 = "8acf31eaaf1d40e0bf2fd9632a7228b0bda2a6d8950ffe775c37f9203ce0d8f8";
   };
 
   buildType = "ament_cmake";

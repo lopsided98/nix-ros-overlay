@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-index-python, ament-pep257, ament-xmllint, launch-testing, launch-testing-ros, python3Packages, rclpy, ros2cli, rosbag2-py, rosbag2-storage-default-plugins, rosbag2-test-common }:
 buildRosPackage {
   pname = "ros-lyrical-ros2bag";
-  version = "0.33.5-r1";
+  version = "0.33.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/ros2bag/0.33.5-1.tar.gz";
-    name = "0.33.5-1.tar.gz";
-    sha256 = "eddc6a956ad1e32f394a9448d3b62b20ead42118d47ab47affcd0276dcfcde77";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/ros2bag/0.33.6-1.tar.gz";
+    name = "0.33.6-1.tar.gz";
+    sha256 = "b68608846d49c57e2abb083a1e6c484461e0930488e5a06b13202b35fe98bd40";
   };
 
   buildType = "ament_python";

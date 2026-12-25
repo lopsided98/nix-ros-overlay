@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-package, cmake, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-ament-cmake-core";
-  version = "2.9.3-r1";
+  version = "2.9.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/rolling/ament_cmake_core/2.9.3-1.tar.gz";
-    name = "2.9.3-1.tar.gz";
-    sha256 = "21156b7ac86b2975e8a6ed6bf3b862a80d5b3dde33a3e8978ce826d22309d69e";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/rolling/ament_cmake_core/2.9.4-1.tar.gz";
+    name = "2.9.4-1.tar.gz";
+    sha256 = "57aa08e939b9c1cbc16b4b0501e4078ee938fbb123fb2f6a3a2ef7690b0e555b";
   };
 
   buildType = "ament_cmake";

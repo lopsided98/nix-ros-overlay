@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-dynamixel-ros-interface";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_dynamixel_ros_interface/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "1f220779a60d71e6dcacbdf5b33be82608b3000e030c5e024a51e070dd07c677";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_dynamixel_ros_interface/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "f86ff6da9c0474d4d98488956ef4581d9aeef011f2cb856482468222c1967b0f";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-clang-format, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test }:
 buildRosPackage {
   pname = "ros-rolling-ament-cmake-clang-format";
-  version = "0.21.4-r1";
+  version = "0.22.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_clang_format/0.21.4-1.tar.gz";
-    name = "0.21.4-1.tar.gz";
-    sha256 = "17a65109cd69a941be4d4f446fa69dca7bdab17885a8a284eb6fe750d18c65b0";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/rolling/ament_cmake_clang_format/0.22.1-1.tar.gz";
+    name = "0.22.1-1.tar.gz";
+    sha256 = "76b976d5ce6d79f5a46e60d45042268ac4fc7b18fe54d746c7849b80fd9d9b18";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, ament-index-cpp, ament-index-python, class-loader, pluginlib, python3, python3Packages, rclcpp, rclcpp-action, rclpy, tinyxml2-vendor, yasmin, yasmin-msgs, yasmin-ros, yasmin-viewer }:
 buildRosPackage {
   pname = "ros-rolling-yasmin-factory";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/rolling/yasmin_factory/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "84bed0a218311c70f27b1873f2fac54026d57a3f0797bbbe5f17833a1a4fe6a8";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/rolling/yasmin_factory/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "5d2a2c76750cb05712d78973a1fe1b2f792cbc3cc8c7fb68f80a35d9f527a081";
   };
 
   buildType = "ament_cmake";

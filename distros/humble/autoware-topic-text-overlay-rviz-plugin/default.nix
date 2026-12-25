@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-lint-auto, autoware-cmake, autoware-internal-debug-msgs, autoware-lint-common, pluginlib, rclcpp, rviz-2d-overlay-msgs, rviz-2d-overlay-plugins, rviz-common, rviz-ogre-vendor, rviz-rendering, visualization-msgs }:
 buildRosPackage {
   pname = "ros-humble-autoware-topic-text-overlay-rviz-plugin";
-  version = "0.5.0-r1";
+  version = "0.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_rviz_plugins-release/archive/release/humble/autoware_topic_text_overlay_rviz_plugin/0.5.0-1.tar.gz";
-    name = "0.5.0-1.tar.gz";
-    sha256 = "98ab3bc24dd4bd01880c1cc083ecd12ac526884ffd5a3803c7806decb4c164d0";
+    url = "https://github.com/ros2-gbp/autoware_rviz_plugins-release/archive/release/humble/autoware_topic_text_overlay_rviz_plugin/0.7.0-1.tar.gz";
+    name = "0.7.0-1.tar.gz";
+    sha256 = "17c8bdc9a13333ad15d10ebb9c57a4d7d7871305a89f97cea1a74e5d6dceed0f";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, asio, cmake, fastcdr, foonathan-memory-vendor, openssl, python3, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-lyrical-fastdds";
-  version = "3.6.3-r1";
+  version = "3.6.3-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/fastdds-release/archive/release/lyrical/fastdds/3.6.3-1.tar.gz";
-    name = "3.6.3-1.tar.gz";
-    sha256 = "80e404c0e97fc49783156e12ef87c27759c11d1d44f4eebf9f1cd42e2b16ae2b";
+    url = "https://github.com/ros2-gbp/fastdds-release/archive/release/lyrical/fastdds/3.6.3-2.tar.gz";
+    name = "3.6.3-2.tar.gz";
+    sha256 = "79775d2960a1d27d2f21b5592029e382df7be7b1f563b1f1c4d26472b09e3dae";
   };
 
   buildType = "cmake";

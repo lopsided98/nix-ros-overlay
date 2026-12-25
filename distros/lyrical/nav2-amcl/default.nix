@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros, ament-lint-auto, ament-lint-common, backward-ros, geometry-msgs, message-filters, nav-msgs, nav2-common, nav2-msgs, nav2-ros-common, nav2-util, pluginlib, rclcpp, rclcpp-components, rclcpp-lifecycle, sensor-msgs, std-srvs, tf2, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-amcl";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_amcl/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "f296ab1fa5ad2d80f429f28e540b23595f3d32f5de6f6fe136eb5aafa57d080c";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_amcl/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "28df7d5b275a672eb4d9a7af8dd1c47c46e25aa9ec4ff52b0dab9e97f2e67843";
   };
 
   buildType = "ament_cmake";

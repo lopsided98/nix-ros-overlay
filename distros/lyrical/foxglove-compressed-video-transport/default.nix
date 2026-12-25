@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, ffmpeg-encoder-decoder, foxglove-msgs, image-transport, pluginlib, rclcpp, rcutils, ros-environment, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-foxglove-compressed-video-transport";
-  version = "3.0.3-r1";
+  version = "3.0.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/foxglove_compressed_video_transport-release/archive/release/lyrical/foxglove_compressed_video_transport/3.0.3-1.tar.gz";
-    name = "3.0.3-1.tar.gz";
-    sha256 = "6d14647bb5dcb876d091e637ebb6e93201f728b324e16c0a82caf8a26f217af8";
+    url = "https://github.com/ros2-gbp/foxglove_compressed_video_transport-release/archive/release/lyrical/foxglove_compressed_video_transport/3.0.4-1.tar.gz";
+    name = "3.0.4-1.tar.gz";
+    sha256 = "0eb03490e66f13cd9d1b72b75053aa60050c14de51cd09453fe609ccbca8e692";
   };
 
   buildType = "ament_cmake";
