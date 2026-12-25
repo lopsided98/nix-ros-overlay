@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, can-msgs, diagnostic-msgs, rclcpp }:
 buildRosPackage {
   pname = "ros-jazzy-robstride-driver";
-  version = "0.3.0-r1";
+  version = "0.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/jazzy/robstride_driver/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "48e1839b8acbf8d8d35581742a9dbd2bd608f0794059679bffe9287acb4b6de3";
+    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/jazzy/robstride_driver/0.4.0-1.tar.gz";
+    name = "0.4.0-1.tar.gz";
+    sha256 = "9269ef5b1916c70a0bbc4e2aa0db424ffbf011fff14b52bc3f1d868bb30aded0";
   };
 
   buildType = "ament_cmake";

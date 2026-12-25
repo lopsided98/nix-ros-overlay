@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, auto-apms-behavior-tree, auto-apms-util, rclcpp-components }:
 buildRosPackage {
   pname = "ros-lyrical-auto-apms-mission";
-  version = "1.7.0-r1";
+  version = "1.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/lyrical/auto_apms_mission/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "a8838fdfc745f468eb06b7cb968cd309ec421095b4e55ee2ac0f00266974f268";
+    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/lyrical/auto_apms_mission/1.8.0-1.tar.gz";
+    name = "1.8.0-1.tar.gz";
+    sha256 = "31736bda2863de67632c8237a684c65b49854142953dcb89db966d8b81160fd9";
   };
 
   buildType = "ament_cmake";

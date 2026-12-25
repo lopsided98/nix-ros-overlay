@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-index-python, controller-manager, controller-manager-msgs, forward-command-controller, joint-state-broadcaster, launch, launch-ros, lifecycle-msgs, rclpy, robot-state-publisher, robstride-ros2-control, ros2-socketcan, ros2run, sensor-msgs, std-msgs, xacro }:
 buildRosPackage {
   pname = "ros-jazzy-robstride-examples";
-  version = "0.3.0-r1";
+  version = "0.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/jazzy/robstride_examples/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "3184c661b015acefd59cce33e05c0a65f427963e61f5e31d43223fe20cf10a91";
+    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/jazzy/robstride_examples/0.4.0-1.tar.gz";
+    name = "0.4.0-1.tar.gz";
+    sha256 = "856cf0a2b04e799c141e0fabba2ee2ac1738dc9b2748c7cc90c88b62fed6ac0f";
   };
 
   buildType = "ament_cmake";

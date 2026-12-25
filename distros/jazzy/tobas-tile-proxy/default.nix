@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-tile-proxy";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_tile_proxy/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "433beb2b81916cc47e6be653a9c6c09ce6f4e081d452a98293a592fe392024a8";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_tile_proxy/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "1c31c82e11058abedc72d5e32cabd85dade9dc39ab68242cded3588e447beeb5";
   };
 
   buildType = "ament_python";

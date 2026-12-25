@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros-core, ament-index-cpp, ament-lint-auto, ament-lint-common, performance-test-fixture, rcpputils, rcutils, rmw, rmw-connextdds, rmw-cyclonedds-cpp, rmw-fastrtps-cpp, rmw-implementation-cmake, rmw-zenoh-cpp }:
 buildRosPackage {
   pname = "ros-rolling-rmw-implementation";
-  version = "3.2.4-r1";
+  version = "3.2.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_implementation-release/archive/release/rolling/rmw_implementation/3.2.4-1.tar.gz";
-    name = "3.2.4-1.tar.gz";
-    sha256 = "50d7acb4df6cff8445a18c6eea7c3c4a68b403c76faac2daeab5277792a81e76";
+    url = "https://github.com/ros2-gbp/rmw_implementation-release/archive/release/rolling/rmw_implementation/3.2.5-1.tar.gz";
+    name = "3.2.5-1.tar.gz";
+    sha256 = "4b8ea3d890d48de0b49202f5655ba9329f964f61e1c6925480cd4f9a198b671e";
   };
 
   buildType = "ament_cmake";

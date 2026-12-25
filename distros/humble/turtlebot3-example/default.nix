@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, geometry-msgs, nav-msgs, rclpy, sensor-msgs, tf-transformations, turtlebot3-msgs, visualization-msgs }:
 buildRosPackage {
   pname = "ros-humble-turtlebot3-example";
-  version = "2.3.7-r1";
+  version = "2.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_example/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "f754f235b6253785715e0066267026babe2fe7c707b8767f1bec9797934410f9";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_example/2.4.1-1.tar.gz";
+    name = "2.4.1-1.tar.gz";
+    sha256 = "635558dc9d81c1bedafc26fc80ceb873854b57ee39cc004fc0698246ac321c8a";
   };
 
   buildType = "ament_python";

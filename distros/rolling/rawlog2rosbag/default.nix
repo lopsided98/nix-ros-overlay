@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, cli11, geometry-msgs, mrpt-libros-bridge, mrpt-maps, mrpt-obs, nav-msgs, rclcpp, rosbag2-cpp, rosbag2-storage, rosbag2-storage-default-plugins, rosbag2-storage-mcap, sensor-msgs, std-msgs, tf2, tf2-msgs }:
 buildRosPackage {
   pname = "ros-rolling-rawlog2rosbag";
-  version = "4.3.0-r1";
+  version = "4.3.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/rolling/rawlog2rosbag/4.3.0-1.tar.gz";
-    name = "4.3.0-1.tar.gz";
-    sha256 = "38ba63d220a8bb21ce63fc3cbf7525ce95ed7b7a2bbccad4bf4065cb001fb904";
+    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/rolling/rawlog2rosbag/4.3.1-1.tar.gz";
+    name = "4.3.1-1.tar.gz";
+    sha256 = "756ebb5d0c4251290e7b624e6b3c71a730d79ae420f01f9cf5ec0ca64989fa43";
   };
 
   buildType = "ament_cmake";
@@ -21,6 +21,6 @@ buildRosPackage {
 
   meta = {
     description = "CLI tool to convert MRPT rawlog datasets into ROS 2 bags (mcap, sqlite3).";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

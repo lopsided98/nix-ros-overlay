@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-lyrical-yasmin-msgs";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_msgs/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "fd209a322e1cf053fe51074aeabda48aed47844157db081503f43db1b9dab469";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_msgs/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "a5f68ad24f920786669852e70e39aca26b50ed2590b063f536248c07dc460363";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-pycodestyle, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-ament-pyflakes";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_pyflakes/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "b3c3371f43b654ac655f39bf19e1c0987fae137c8532b202fbe67b623f8dc08a";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_pyflakes/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "d216bf384800cc32e3baeab10c4c467e737cddd27f34dc4cd706f09094f1babf";
   };
 
   buildType = "ament_python";

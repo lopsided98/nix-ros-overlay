@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, diagnostic-msgs, diagnostic-updater, nebula-core-common, nebula-core-ros, nebula-msgs, nebula-sample-common, nebula-sample-decoders, nebula-sample-hw-interfaces, rclcpp, rclcpp-components, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-nebula-sample";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_sample/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "b0b9f75a64ebcf069b519b25cf2bd19c6ffb1d31d311abb7389863d782e4ac6d";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_sample/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "8968183eaad74e49fedd67eb716646fc5e4babefc908013b855c21902ededa7f";
   };
 
   buildType = "ament_cmake";

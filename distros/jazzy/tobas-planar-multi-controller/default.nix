@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-debug-msgs-adapter, tobas-drone-msgs-adapter, tobas-drone-tools, tobas-node, tobas-tools, tobas-trajectory-generation }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-planar-multi-controller";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_planar_multi_controller/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "c5dde951670bf579fe0f16c1b046137fc8516ab2ca7681284324b2f4adc3570e";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_planar_multi_controller/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "bb8031e38376d82c6f4e90db28705240712219ff75af889fa7172f6f7d0c7b21";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, rclcpp, rclcpp-lifecycle }:
 buildRosPackage {
   pname = "ros-rolling-ros2lifecycle-test-fixtures";
-  version = "0.42.2-r1";
+  version = "0.44.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/rolling/ros2lifecycle_test_fixtures/0.42.2-1.tar.gz";
-    name = "0.42.2-1.tar.gz";
-    sha256 = "d7de7bd94c0199b13cd5464feeab27c278dc4227b4b1b99986438afb35554276";
+    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/rolling/ros2lifecycle_test_fixtures/0.44.0-1.tar.gz";
+    name = "0.44.0-1.tar.gz";
+    sha256 = "21ba0fc30602108d4e3c1126d323eafdf5971e051e9bd2a1751c85a41c25ab33";
   };
 
   buildType = "ament_cmake";

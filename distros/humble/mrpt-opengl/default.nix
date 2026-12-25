@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, libGL, libGLU, libglvnd, mrpt-img, mrpt-poses, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-opengl";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_opengl/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "a60710197dc279cc261e695295b4264a6090a25149da8fb7a6b56c9732e8ee97";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_opengl/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "eee998117e3154f90455698f5870ba529189e02dffc60bb7fbe9cfac6a567418";
   };
 
   buildType = "cmake";

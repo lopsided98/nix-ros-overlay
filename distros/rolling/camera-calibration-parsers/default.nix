@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-ros, ament-cmake-ros-core, ament-index-python, ament-lint-auto, ament-lint-common, python3Packages, rclcpp, sensor-msgs, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-rolling-camera-calibration-parsers";
-  version = "7.0.5-r1";
+  version = "7.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/image_common-release/archive/release/rolling/camera_calibration_parsers/7.0.5-1.tar.gz";
-    name = "7.0.5-1.tar.gz";
-    sha256 = "9bac29437f603cb8332290544f698040a12aae6da861b867400f26559a517aaa";
+    url = "https://github.com/ros2-gbp/image_common-release/archive/release/rolling/camera_calibration_parsers/7.1.0-1.tar.gz";
+    name = "7.1.0-1.tar.gz";
+    sha256 = "462c70d91953699675ffc5147ff0a28b1d7d86bb34c0233501439c9b1310eacc";
   };
 
   buildType = "ament_cmake";

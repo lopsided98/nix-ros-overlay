@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, py-trees, python3Packages, rclpy, scenario-execution-ros, simulation-interfaces }:
 buildRosPackage {
   pname = "ros-jazzy-scenario-execution-sim";
-  version = "1.9.0-r1";
+  version = "1.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/scenario_execution-release/archive/release/jazzy/scenario_execution_sim/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "ffb04af3884b218ee6a85b86e36befdc6f481923c4a8250bf2bddbf67c18b3ba";
+    url = "https://github.com/ros2-gbp/scenario_execution-release/archive/release/jazzy/scenario_execution_sim/1.10.0-1.tar.gz";
+    name = "1.10.0-1.tar.gz";
+    sha256 = "a5bfe8814443e1d82ef880acf43d61d180fae463ad0c413e9596dddf53b6021c";
   };
 
   buildType = "ament_python";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-config, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-bayes";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_bayes/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "9e048fd96e84cb5bd523d923856f2444a17fbcc6082a739b81d7f77cd163780e";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_bayes/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "ddea4b90dcbfab780781c6242092fc0eddd308ab47584d584f28f014c0f52588";
   };
 
   buildType = "cmake";

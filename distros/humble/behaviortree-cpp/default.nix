@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, cppzmq, git, rclcpp, ros-environment, sqlite, tinyxml-2, tinyxml2-vendor }:
 buildRosPackage {
   pname = "ros-humble-behaviortree-cpp";
-  version = "4.11.1-r1";
+  version = "4.11.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/behaviortree_cpp_v4-release/archive/release/humble/behaviortree_cpp/4.11.1-1.tar.gz";
-    name = "4.11.1-1.tar.gz";
-    sha256 = "90b4ccf640e8ea5747ec17f195a48f5935304e6c4eee30132071a8159d6772a8";
+    url = "https://github.com/ros2-gbp/behaviortree_cpp_v4-release/archive/release/humble/behaviortree_cpp/4.11.2-1.tar.gz";
+    name = "4.11.2-1.tar.gz";
+    sha256 = "f039003c4da0e16de79fb3ba4bf30cac0dee75f8213ace22ab8fb243598e39ca";
   };
 
   buildType = "ament_cmake";

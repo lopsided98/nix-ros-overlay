@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-ros, ament-cmake-ros-core, ament-index-cpp, ament-lint-auto, ament-lint-common, geometry-msgs, gz-math-vendor, image-transport, interactive-markers, laser-geometry, map-msgs, nav-msgs, pluginlib, point-cloud-transport, qt6, rclcpp, resource-retriever, resource-retriever-service-plugin, rviz-common, rviz-ogre-vendor, rviz-rendering, rviz-rendering-tests, rviz-visual-testing-framework, tf2, tf2-geometry-msgs, tf2-ros, urdf, visualization-msgs }:
 buildRosPackage {
   pname = "ros-rolling-rviz-default-plugins";
-  version = "17.0.0-r1";
+  version = "17.2.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rviz-release/archive/release/rolling/rviz_default_plugins/17.0.0-1.tar.gz";
-    name = "17.0.0-1.tar.gz";
-    sha256 = "4c151c4a550f4efbcc85c65a4a4c1f390f491cf58d416c7addb39a2bab9cf53f";
+    url = "https://github.com/ros2-gbp/rviz-release/archive/release/rolling/rviz_default_plugins/17.2.0-1.tar.gz";
+    name = "17.2.0-1.tar.gz";
+    sha256 = "ff6941aa5fe53855a8d361154069739f86fbc2276c9b7325ef7c0e1e6d044401";
   };
 
   buildType = "ament_cmake";

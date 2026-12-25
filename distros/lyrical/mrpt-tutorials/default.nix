@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, cmake, mvsim, teleop-twist-keyboard }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-tutorials";
-  version = "2.9.0-r1";
+  version = "2.10.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_tutorials/2.9.0-1.tar.gz";
-    name = "2.9.0-1.tar.gz";
-    sha256 = "76ce298ab07c95bf10f863279d1c5ba6d0988b54959d5e6e5189734b477b7ab2";
+    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/lyrical/mrpt_tutorials/2.10.1-1.tar.gz";
+    name = "2.10.1-1.tar.gz";
+    sha256 = "d6a6b9ea565b76262ce3a60c058dd31d43f672385e75445333df8a48bc418f6e";
   };
 
   buildType = "ament_cmake";
@@ -20,6 +20,6 @@ buildRosPackage {
 
   meta = {
     description = "Example files used as tutorials for MRPT ROS packages";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

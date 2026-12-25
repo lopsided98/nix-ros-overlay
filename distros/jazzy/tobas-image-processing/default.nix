@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, cv-bridge, ffmpeg, ffmpeg-encoder-decoder, ffmpeg-image-transport-msgs, launch, launch-ros, opencv, pkg-config, sensor-msgs, tobas-camera-msgs, tobas-camera-ros-interface, tobas-ic-drivers, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-image-processing";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_image_processing/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "7f7362c7e4cec03c7b370eb721dce7f689cbbdb5125e84c659afbbf8ae256ea2";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_image_processing/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "c9bd3345944fadf5e91e7d28bbaca97297392abf90c0a7bd16083bc69affddec";
   };
 
   buildType = "ament_cmake";

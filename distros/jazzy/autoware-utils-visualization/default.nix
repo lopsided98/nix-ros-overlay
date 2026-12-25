@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-lint-auto, autoware-cmake, autoware-lint-common, rclcpp, visualization-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-autoware-utils-visualization";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_visualization/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "3be6c95dd546739e29d96507fcf3a19a35d31c13cbaaeb436acb9ac5621ab2b8";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_visualization/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "e708172c510d6850d5a0b8d4566727ce16a0e3da221e5851a8160e730655f00d";
   };
 
   buildType = "ament_cmake";

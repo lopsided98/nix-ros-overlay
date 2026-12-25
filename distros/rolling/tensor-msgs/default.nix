@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-tensor-msgs";
-  version = "0.1.2-r1";
+  version = "0.1.3-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/rolling/tensor_msgs/0.1.2-1.tar.gz";
-    name = "0.1.2-1.tar.gz";
-    sha256 = "3c2d594a37d149da857c787e819fdc0e2c0b4aeb175b09aef68913a8a31f657d";
+    url = "https://github.com/ros2-gbp/rosidl_buffer_backends-release/archive/release/rolling/tensor_msgs/0.1.3-2.tar.gz";
+    name = "0.1.3-2.tar.gz";
+    sha256 = "56346d4be513a3cf6c051911377cac0ce1f2031c42b710ee5b879d1774c3b091";
   };
 
   buildType = "ament_cmake";

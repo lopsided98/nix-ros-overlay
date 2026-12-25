@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, boost, cmake, spdlog }:
 buildRosPackage {
   pname = "ros-humble-wirestead";
-  version = "0.10.2-r1";
+  version = "0.10.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/wirestead-release/archive/release/humble/wirestead/0.10.2-1.tar.gz";
-    name = "0.10.2-1.tar.gz";
-    sha256 = "631748eb0a83e41a927d655caaa13a368564b7259bdea86b63cb307ccb1b4ff3";
+    url = "https://github.com/ros2-gbp/wirestead-release/archive/release/humble/wirestead/0.10.3-1.tar.gz";
+    name = "0.10.3-1.tar.gz";
+    sha256 = "fa26d9833a03ed22e481ec48194cecc74932b4004ee098ab537bece5a30ec122";
   };
 
   buildType = "cmake";

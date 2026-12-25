@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, control-msgs, eigen, filters, fmt, generate-parameter-library, geometry-msgs, pluginlib, rclcpp, rclcpp-lifecycle, rcutils, realtime-tools, ros2-control-cmake, rsl, tf2, tf2-geometry-msgs, tf2-ros, tl-expected-nixpkgs }:
 buildRosPackage {
   pname = "ros-jazzy-control-toolbox";
-  version = "4.11.1-r1";
+  version = "4.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/control_toolbox-release/archive/release/jazzy/control_toolbox/4.11.1-1.tar.gz";
-    name = "4.11.1-1.tar.gz";
-    sha256 = "b69c8dd1e38f9c45227d8453569242ccb1f55b823bd429d8350e106501a51f66";
+    url = "https://github.com/ros2-gbp/control_toolbox-release/archive/release/jazzy/control_toolbox/4.12.0-1.tar.gz";
+    name = "4.12.0-1.tar.gz";
+    sha256 = "0da0225e221d1eb675e20fd3e94765e8ca58dbad87c19329f75a900239276ac1";
   };
 
   buildType = "ament_cmake";

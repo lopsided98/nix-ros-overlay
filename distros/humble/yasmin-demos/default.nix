@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, ament-index-cpp, example-interfaces, geometry-msgs, nav-msgs, pluginlib, rclcpp, rclcpp-action, rclpy, ros-environment, yasmin, yasmin-factory, yasmin-ros, yasmin-viewer }:
 buildRosPackage {
   pname = "ros-humble-yasmin-demos";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/humble/yasmin_demos/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "4fe003184b1c0b87171ce1aebe6619ce61d198f2cfa1a394c710b17a4188ab95";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/humble/yasmin_demos/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "ca30ea68edc075ccdf74cac358cbb697e313526c147758017b1f33b1440dec6b";
   };
 
   buildType = "ament_cmake";

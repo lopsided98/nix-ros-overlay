@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-io, mrpt-random, mrpt-serialization, mrpt-system, nanoflann-vendor, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-math";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_math/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "96d98819daaa4f95950fa58e556e4f96d48fbb1cd39d69579e3b89ef9cea0c63";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_math/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "b46c46470eaefc28f0464306a40a677453517146c7e2d484af6d7bda953f6642";
   };
 
   buildType = "cmake";

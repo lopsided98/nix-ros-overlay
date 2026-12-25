@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, boost, rviz-2d-overlay-msgs, rviz-common, rviz-ogre-vendor, rviz-rendering, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-rviz-2d-overlay-plugins";
-  version = "1.4.2-r1";
+  version = "1.4.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rviz_2d_overlay_plugins-release/archive/release/lyrical/rviz_2d_overlay_plugins/1.4.2-1.tar.gz";
-    name = "1.4.2-1.tar.gz";
-    sha256 = "a3a44e59646e3d500c1330f665dd1c4058b03c6b6779da24fdaebaa4428b3996";
+    url = "https://github.com/ros2-gbp/rviz_2d_overlay_plugins-release/archive/release/lyrical/rviz_2d_overlay_plugins/1.4.3-1.tar.gz";
+    name = "1.4.3-1.tar.gz";
+    sha256 = "4c56bfb8122c7bf2c732791ccdb0e8e45a92df64c5096446a4645b3c51c8a86b";
   };
 
   buildType = "ament_cmake";

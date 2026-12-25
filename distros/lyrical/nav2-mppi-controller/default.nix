@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, angles, backward-ros, eigen, gbenchmark, geometry-msgs, nav-msgs, nav2-common, nav2-core, nav2-costmap-2d, nav2-msgs, nav2-ros-common, nav2-util, pluginlib, rclcpp, rclcpp-lifecycle, std-msgs, tf2, tf2-geometry-msgs, visualization-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-mppi-controller";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_mppi_controller/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "3c6411a6b1d6c930600a58612b910cdf374d1b57d9580e0de13d45e0f2614fb4";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_mppi_controller/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "7ef5d80d0a14492ff6f316e7d9b4a120404154a1cf12ae26b7a72b359f2956ba";
   };
 
   buildType = "ament_cmake";

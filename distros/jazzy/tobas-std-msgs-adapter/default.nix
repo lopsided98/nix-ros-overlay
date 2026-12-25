@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rclcpp, tobas-std-msgs, tobas-std-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-std-msgs-adapter";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_std_msgs_adapter/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "289f5c545e65114a475d2d7034def630b37ddca68d0c0c70e7c912c6d685c5f6";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_std_msgs_adapter/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "eb0686e5f2f7a6a984b463bacebcbc246a3b48f34f53a70dc8417d488f6b8cf5";
   };
 
   buildType = "ament_cmake";

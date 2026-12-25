@@ -1,0 +1,26 @@
+
+# Copyright 2026 Open Source Robotics Foundation
+# Distributed under the terms of the BSD license
+
+{ lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-gtest, ament-index-cpp, ament-lint-auto, autoware-adapi-v1-msgs, autoware-cmake, autoware-geography-utils, autoware-lanelet2-extension, autoware-lint-common, autoware-map-msgs, boost, geometry-msgs, lanelet2-core, lanelet2-io, pluginlib, qt5, rclcpp, rviz-2d-overlay-msgs, rviz-2d-overlay-plugins, rviz-common, rviz-ogre-vendor, rviz-rendering }:
+buildRosPackage {
+  pname = "ros-jazzy-autoware-minimap-overlay-rviz-plugin";
+  version = "0.7.0-r1";
+
+  src = fetchurl {
+    url = "https://github.com/ros2-gbp/autoware_rviz_plugins-release/archive/release/jazzy/autoware_minimap_overlay_rviz_plugin/0.7.0-1.tar.gz";
+    name = "0.7.0-1.tar.gz";
+    sha256 = "9ecae1e88e42f90c6ba62872e6677a5734b024e1ca065240536cf9920df2d7d0";
+  };
+
+  buildType = "ament_cmake";
+  buildInputs = [ ament-cmake-auto autoware-cmake boost qt5.qtbase ];
+  checkInputs = [ ament-cmake-gtest ament-lint-auto autoware-lint-common ];
+  propagatedBuildInputs = [ ament-index-cpp autoware-adapi-v1-msgs autoware-geography-utils autoware-lanelet2-extension autoware-map-msgs geometry-msgs lanelet2-core lanelet2-io pluginlib qt5.qtsvg rclcpp rviz-2d-overlay-msgs rviz-2d-overlay-plugins rviz-common rviz-ogre-vendor rviz-rendering ];
+  nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+
+  meta = {
+    description = "RViz overlay that shows a map around the vehicle, with the goal pose and the route to it.";
+    license = with lib.licenses; [ asl20 ];
+  };
+}

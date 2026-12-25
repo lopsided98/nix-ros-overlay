@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, gtest }:
 buildRosPackage {
   pname = "ros-rolling-nanoflann-vendor";
-  version = "2.0.2-r1";
+  version = "2.1.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nanoflann-release/archive/release/rolling/nanoflann_vendor/2.0.2-1.tar.gz";
-    name = "2.0.2-1.tar.gz";
-    sha256 = "03e8c87b5a33677eb5d1916040b048ebdc6aac436bdb15f01883227ffcc80af0";
+    url = "https://github.com/ros2-gbp/nanoflann-release/archive/release/rolling/nanoflann_vendor/2.1.1-1.tar.gz";
+    name = "2.1.1-1.tar.gz";
+    sha256 = "ca2b1b60526002818b36d94d61b9d17f9684a349317a96834cadd2e9f0591b89";
   };
 
   buildType = "cmake";

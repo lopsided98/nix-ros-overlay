@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-python, python3, python3Packages, roboplan-common, roboplan-core, roboplan-example-models, roboplan-oink, roboplan-toppra }:
 buildRosPackage {
   pname = "ros-lyrical-roboplan-cartesian-planning";
-  version = "0.8.0-r1";
+  version = "0.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/lyrical/roboplan_cartesian_planning/0.8.0-1.tar.gz";
-    name = "0.8.0-1.tar.gz";
-    sha256 = "3c78fb9c9ee0869b539e07d5b57721b0a8aa59cbd934a88dd7090b9a3b9af735";
+    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/lyrical/roboplan_cartesian_planning/0.9.0-1.tar.gz";
+    name = "0.9.0-1.tar.gz";
+    sha256 = "23c3ed7982647facd47a804a01affdfaa91ac31c52684dbec182552772db8b94";
   };
 
   buildType = "ament_cmake";

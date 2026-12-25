@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, boost, fmt, libcap, lifecycle-msgs, rclcpp, rclcpp-action, rclcpp-lifecycle, ros2-control-cmake, test-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-realtime-tools";
-  version = "5.6.0-r1";
+  version = "5.6.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/realtime_tools-release/archive/release/lyrical/realtime_tools/5.6.0-1.tar.gz";
-    name = "5.6.0-1.tar.gz";
-    sha256 = "6122c7f2a3f4a205a8cb6e7326a76dae643a0447cd13f1ec60bba723acc183c0";
+    url = "https://github.com/ros2-gbp/realtime_tools-release/archive/release/lyrical/realtime_tools/5.6.1-1.tar.gz";
+    name = "5.6.1-1.tar.gz";
+    sha256 = "350ca1f126908086806225f95073dff57daf678144fa0107e5aff49ad1a1c381";
   };
 
   buildType = "ament_cmake";

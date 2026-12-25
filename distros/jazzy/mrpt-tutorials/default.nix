@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, cmake, mvsim, teleop-twist-keyboard }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-tutorials";
-  version = "2.9.0-r1";
+  version = "2.10.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/jazzy/mrpt_tutorials/2.9.0-1.tar.gz";
-    name = "2.9.0-1.tar.gz";
-    sha256 = "681d92940330a2fa270d8211f5198a81c6aeb5929f7cbc5f5c909ffd1ccd6bc0";
+    url = "https://github.com/ros2-gbp/mrpt_navigation-release/archive/release/jazzy/mrpt_tutorials/2.10.1-1.tar.gz";
+    name = "2.10.1-1.tar.gz";
+    sha256 = "38664f7188d18795061032ea6784ad0e9176adfb4ae656a6a82af508b55a6371";
   };
 
   buildType = "ament_cmake";
@@ -20,6 +20,6 @@ buildRosPackage {
 
   meta = {
     description = "Example files used as tutorials for MRPT ROS packages";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

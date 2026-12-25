@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, rclcpp, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-examples-rclcpp-multithreaded-executor";
-  version = "0.22.1-r1";
+  version = "0.23.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_multithreaded_executor/0.22.1-1.tar.gz";
-    name = "0.22.1-1.tar.gz";
-    sha256 = "8eb57cbf79ea2836baf8ae8caed947fa5b2a2a483c513dbee4e1cda0baf75cab";
+    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_multithreaded_executor/0.23.0-1.tar.gz";
+    name = "0.23.0-1.tar.gz";
+    sha256 = "d8b9032dca25f2c3fde472bc4540e84ff40cac11bc100a9153fa63845c327247";
   };
 
   buildType = "ament_cmake";

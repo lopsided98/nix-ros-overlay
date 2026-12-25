@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-lyrical-rosbag2-interfaces";
-  version = "0.33.5-r1";
+  version = "0.33.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_interfaces/0.33.5-1.tar.gz";
-    name = "0.33.5-1.tar.gz";
-    sha256 = "fa074074f7b50c70f1b3c2203409259e8cec62530820e124c44b93b0c60ee4ab";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/lyrical/rosbag2_interfaces/0.33.6-1.tar.gz";
+    name = "0.33.6-1.tar.gz";
+    sha256 = "68ac181cb3b5a23a7a7511e22296f2b9d2448c3b3ad1656d40283f1796ca853b";
   };
 
   buildType = "ament_cmake";

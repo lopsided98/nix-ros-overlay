@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-gtest, ament-cmake-python, ament-index-cpp, ament-index-python, auto-apms-interfaces, generate-parameter-library, pluginlib, rclcpp, rclcpp-action, rcpputils, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-jazzy-auto-apms-util";
-  version = "1.7.0-r1";
+  version = "1.8.0-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_util/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "279832565a7529f58d220aab4c2b31a4f198e9d7a76038227906ffc43c3142f4";
+    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_util/1.8.0-2.tar.gz";
+    name = "1.8.0-2.tar.gz";
+    sha256 = "6881281bdf5d932caffecd9056dcd40a7b44a357e4fd20a14138e4c1b12360b4";
   };
 
   buildType = "ament_cmake";

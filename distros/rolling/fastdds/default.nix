@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, asio, cmake, fastcdr, foonathan-memory-vendor, openssl, python3, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-rolling-fastdds";
-  version = "3.6.3-r1";
+  version = "3.6.3-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/fastdds-release/archive/release/rolling/fastdds/3.6.3-1.tar.gz";
-    name = "3.6.3-1.tar.gz";
-    sha256 = "3ded34f694b9d92dee65339b13761230d0cea3150e0cf4a4dc292e717a361f4c";
+    url = "https://github.com/ros2-gbp/fastdds-release/archive/release/rolling/fastdds/3.6.3-2.tar.gz";
+    name = "3.6.3-2.tar.gz";
+    sha256 = "949ec9c8b32db331907eb48a2a2805d3fac797480ab94a8897d460a7a472c3a2";
   };
 
   buildType = "cmake";

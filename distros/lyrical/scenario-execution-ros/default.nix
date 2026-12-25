@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, py-trees, py-trees-ros, py-trees-ros-interfaces, python3Packages, rcl-interfaces, rclpy, rosgraph-msgs, scenario-execution, visualization-msgs, xacro }:
 buildRosPackage {
   pname = "ros-lyrical-scenario-execution-ros";
-  version = "1.7.0-r1";
+  version = "1.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/scenario_execution-release/archive/release/lyrical/scenario_execution_ros/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "e19d534c01a2852c89a35641265f7bd86b93bc002a4ce4f4db34b57cbf6b2917";
+    url = "https://github.com/ros2-gbp/scenario_execution-release/archive/release/lyrical/scenario_execution_ros/1.10.0-1.tar.gz";
+    name = "1.10.0-1.tar.gz";
+    sha256 = "c537c26e5307f687c2906017060aece8947715878abdd4d48ea1e4dddd3062e2";
   };
 
   buildType = "ament_python";

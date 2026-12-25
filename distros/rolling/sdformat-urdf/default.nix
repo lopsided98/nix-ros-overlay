@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, pluginlib, rcutils, sdformat-test-files, sdformat-vendor, tinyxml-2, urdf, urdf-parser-plugin, urdfdom-headers }:
 buildRosPackage {
   pname = "ros-rolling-sdformat-urdf";
-  version = "3.0.0-r1";
+  version = "3.0.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/sdformat_urdf-release/archive/release/rolling/sdformat_urdf/3.0.0-1.tar.gz";
-    name = "3.0.0-1.tar.gz";
-    sha256 = "09a84eaece8d43c6f086d2a508af1cee9d079956a3c3fab78159bfbbe8d9a31e";
+    url = "https://github.com/ros2-gbp/sdformat_urdf-release/archive/release/rolling/sdformat_urdf/3.0.1-1.tar.gz";
+    name = "3.0.1-1.tar.gz";
+    sha256 = "d084c3a2f22e256ab18ab42c9eb301a15a857f3db8618ad323158f83c95705f4";
   };
 
   buildType = "ament_cmake";

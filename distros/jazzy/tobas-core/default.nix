@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-camera, tobas-command-msgs, tobas-command-msgs-adapter, tobas-common, tobas-components-rt, tobas-config-servers, tobas-connection-monitor, tobas-constants, tobas-controllers, tobas-cui, tobas-debug-msgs, tobas-debug-msgs-adapter, tobas-debug-tools, tobas-description, tobas-disturbance-observer, tobas-dparam, tobas-drone, tobas-dummy-pkg, tobas-eskf, tobas-failsafe, tobas-fake-publishers, tobas-hardware, tobas-joint-states-bridge, tobas-landing-detection, tobas-manipulation, tobas-mission, tobas-msgs, tobas-msgs-adapter, tobas-node, tobas-pose-pid, tobas-property, tobas-rc-teleop, tobas-real, tobas-ros-interface, tobas-rosbag-recorder, tobas-rotor-anomaly-detection, tobas-rotor-controller, tobas-tools, tobas-topic-throttle, tobas-tree-server, tobas-version, tobas-vibration-filter, tobas-wind-model }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-core";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_core/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "8990a95c2bb3b8743a64b001660fac4bc280237c5df5cf5787ffeab852b4b693";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_core/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "83fb562d3a3a0b78f7752d54e614353cf3dd4be30476f6e576469b10b8e70c68";
   };
 
   buildType = "ament_cmake";

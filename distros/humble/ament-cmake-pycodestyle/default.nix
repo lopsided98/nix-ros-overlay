@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-pycodestyle }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-pycodestyle";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_pycodestyle/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "918834136d91bf06806728a8a8dc44a961a41153b7df9b8bcfded20cc5b89d54";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_pycodestyle/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "9ff74ca4b88cf6f11260cd80be4c3cf42fc8a112944e31464494a89478c57f82";
   };
 
   buildType = "ament_cmake";

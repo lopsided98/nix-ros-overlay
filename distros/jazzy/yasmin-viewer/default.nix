@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, ament-index-cpp, boost, rclcpp, rclpy, yasmin, yasmin-msgs, yasmin-ros }:
 buildRosPackage {
   pname = "ros-jazzy-yasmin-viewer";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/jazzy/yasmin_viewer/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "cc3dbd80da395fa3e1c2d166999c1ee8166aea78ff182a70d9d5c2992afd3e7e";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/jazzy/yasmin_viewer/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "26e44875e02ffcac9f0dbdc0063cb0f97342dc6c8a320456f1a2ff9354cb55e9";
   };
 
   buildType = "ament_cmake";

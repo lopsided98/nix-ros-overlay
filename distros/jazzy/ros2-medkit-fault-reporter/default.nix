@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-clang-tidy, ament-cmake-gtest, ament-lint-auto, ament-lint-common, launch-testing-ament-cmake, launch-testing-ros, rcl-interfaces, rclcpp, rclcpp-lifecycle, rclpy, ros2-medkit-cmake, ros2-medkit-fault-detection, ros2-medkit-fault-manager, ros2-medkit-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-ros2-medkit-fault-reporter";
-  version = "0.7.2-r1";
+  version = "0.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_fault_reporter/0.7.2-1.tar.gz";
-    name = "0.7.2-1.tar.gz";
-    sha256 = "d8a04537b410a82228d4915433311ba11ccb51c63eaca8b26e471704ae4bbbe3";
+    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_fault_reporter/0.8.0-1.tar.gz";
+    name = "0.8.0-1.tar.gz";
+    sha256 = "3acded8000fd2215ba1b7bbec76007e628e4e08d8ffbdbe27a1943e0b456127b";
   };
 
   buildType = "ament_cmake";

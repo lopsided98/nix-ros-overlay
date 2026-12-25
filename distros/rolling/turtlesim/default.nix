@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-cpp, ament-lint-auto, ament-lint-common, geometry-msgs, launch, launch-ros, qt6, rcl-interfaces, rclcpp, rclcpp-action, std-srvs, turtlesim-msgs }:
 buildRosPackage {
   pname = "ros-rolling-turtlesim";
-  version = "1.11.4-r1";
+  version = "1.11.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros_tutorials-release/archive/release/rolling/turtlesim/1.11.4-1.tar.gz";
-    name = "1.11.4-1.tar.gz";
-    sha256 = "e99ef3cb781f0dc179e274d52977c84ffc3644149084da1579c1456f29a5897f";
+    url = "https://github.com/ros2-gbp/ros_tutorials-release/archive/release/rolling/turtlesim/1.11.5-1.tar.gz";
+    name = "1.11.5-1.tar.gz";
+    sha256 = "b363d8f8485f80fd86d9247dff9d865b9ba3f38bdbab153bc48e8d875dc6798e";
   };
 
   buildType = "ament_cmake";
