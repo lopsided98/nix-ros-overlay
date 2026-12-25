@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, example-interfaces, rclcpp }:
 buildRosPackage {
   pname = "ros-rolling-examples-rclcpp-minimal-client";
-  version = "0.22.1-r1";
+  version = "0.23.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_minimal_client/0.22.1-1.tar.gz";
-    name = "0.22.1-1.tar.gz";
-    sha256 = "6ab179e2e96e553953fa4f4ade87e8e3362d86c689d0822e0187db0d96dc2f75";
+    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_minimal_client/0.23.0-1.tar.gz";
+    name = "0.23.0-1.tar.gz";
+    sha256 = "311a452dbae97611176f7c991c3a345ea0afa34a505429f987881e799b351695";
   };
 
   buildType = "ament_cmake";

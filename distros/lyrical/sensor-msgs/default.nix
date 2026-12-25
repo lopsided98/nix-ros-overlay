@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, builtin-interfaces, geometry-msgs, rosidl-cmake, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-sensor-msgs";
-  version = "5.9.4-r1";
+  version = "5.9.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/sensor_msgs/5.9.4-1.tar.gz";
-    name = "5.9.4-1.tar.gz";
-    sha256 = "0ffeb868599a7501c07a10159db29ea4274063685591f205f19978f765e84aa7";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/sensor_msgs/5.9.5-1.tar.gz";
+    name = "5.9.5-1.tar.gz";
+    sha256 = "2a8b3d42ae77ed588272622258e57b9caf8074bcc7e0f24e0ed6a512ff5f8509";
   };
 
   buildType = "ament_cmake";

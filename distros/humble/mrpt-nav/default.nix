@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-kinematics, mrpt-maps, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-mrpt-nav";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_nav/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "4e03a3e06fc107628a5239b22280c5aa21cddee1e8701b49ed79278c4d4c3711";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_nav/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "33a32a7b2aa2fe98bbe810e5969bc93166f2c8ec09ba007f879f525f5990e5bc";
   };
 
   buildType = "cmake";

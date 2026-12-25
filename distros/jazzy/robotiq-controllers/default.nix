@@ -2,21 +2,21 @@
 # Copyright 2026 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, controller-interface, std-srvs }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, controller-interface, hardware-interface, parallel-gripper-controller, rclcpp-action, realtime-tools, robotiq-driver, robotiq-msgs, robotiq-test-support, ros-environment, sensor-msgs, std-srvs, tinyxml2-vendor }:
 buildRosPackage {
   pname = "ros-jazzy-robotiq-controllers";
-  version = "0.0.1-r3";
+  version = "1.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_robotiq_gripper-release/archive/release/jazzy/robotiq_controllers/0.0.1-3.tar.gz";
-    name = "0.0.1-3.tar.gz";
-    sha256 = "e429584dc4ededa45c8a75cdc760a55460e91326c6e8e5f81b1d9fc8fd8c167b";
+    url = "https://github.com/ros2-gbp/robotiq-ros-release/archive/release/jazzy/robotiq_controllers/1.4.1-1.tar.gz";
+    name = "1.4.1-1.tar.gz";
+    sha256 = "118479270c32ea8ac889b4a9661ccad8e8fba573246518674af3e292f9b379ca";
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ];
-  checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ controller-interface std-srvs ];
+  buildInputs = [ ament-cmake ros-environment ];
+  checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common robotiq-test-support ];
+  propagatedBuildInputs = [ controller-interface hardware-interface parallel-gripper-controller rclcpp-action realtime-tools robotiq-driver robotiq-msgs sensor-msgs std-srvs tinyxml2-vendor ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {

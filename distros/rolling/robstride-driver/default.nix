@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, can-msgs, diagnostic-msgs, rclcpp }:
 buildRosPackage {
   pname = "ros-rolling-robstride-driver";
-  version = "0.3.0-r1";
+  version = "0.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/rolling/robstride_driver/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "10421653c50f40bc66341a8b2c5b66805e8847c4e067c7dbf927670af45c1aba";
+    url = "https://github.com/ros2-gbp/robstride_ros2-release/archive/release/rolling/robstride_driver/0.4.0-1.tar.gz";
+    name = "0.4.0-1.tar.gz";
+    sha256 = "32f144edf97a5ee9ecef5bc0521b52c57605fd4c38bc70645ae72209aa3dee3f";
   };
 
   buildType = "ament_cmake";

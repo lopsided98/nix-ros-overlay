@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-auto, ament-cmake-copyright, ament-cmake-cppcheck, ament-cmake-lint-cmake, ament-cmake-pep257, ament-cmake-uncrustify, ament-cmake-xmllint, ament-lint-auto, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, shape-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-zed-msgs";
-  version = "5.6.0-r1";
+  version = "5.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/zed-ros2-interfaces-release/archive/release/rolling/zed_msgs/5.6.0-1.tar.gz";
-    name = "5.6.0-1.tar.gz";
-    sha256 = "15694c5822049baaed6a97df48fd28dd6537cf4e4fdf2ec557ad3546ca6ba984";
+    url = "https://github.com/ros2-gbp/zed-ros2-interfaces-release/archive/release/rolling/zed_msgs/5.7.0-1.tar.gz";
+    name = "5.7.0-1.tar.gz";
+    sha256 = "2065f820c89775c0db7eabed6e0a2d1fc7db11eb0cf4bf33a6ae70aa41c3274a";
   };
 
   buildType = "ament_cmake";

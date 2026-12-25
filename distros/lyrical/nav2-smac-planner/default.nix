@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros, ament-index-cpp, ament-lint-auto, ament-lint-common, angles, backward-ros, eigen, geometry-msgs, nav-msgs, nav2-common, nav2-core, nav2-costmap-2d, nav2-ros-common, nav2-util, nlohmann_json, ompl, pluginlib, rcl-interfaces, rclcpp, rclcpp-lifecycle, tf2, tf2-ros, visualization-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-smac-planner";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_smac_planner/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "699c3f145e2fce8cf4b014dc919485fb97ff5e055cdaec5433614d0e9cb6f9ba";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_smac_planner/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "273b8369845910b12fcf8532b0a15c617bc85aba57d4c5075d736adcb74e8203";
   };
 
   buildType = "ament_cmake";

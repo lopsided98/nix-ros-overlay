@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, dynamixel-sdk, geometry-msgs, message-filters, nav-msgs, rclcpp, rcutils, sensor-msgs, std-msgs, std-srvs, tf2, tf2-ros, turtlebot3-msgs }:
 buildRosPackage {
   pname = "ros-humble-turtlebot3-node";
-  version = "2.3.7-r1";
+  version = "2.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_node/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "d40f945c9e28057427a8bd88f6d35c8a4847f38c1061a1690daa36a7a4faf8c9";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/humble/turtlebot3_node/2.4.1-1.tar.gz";
+    name = "2.4.1-1.tar.gz";
+    sha256 = "3c41a7d61bdfef6b72491f1dd4ae060e8b35dbf828f03b12f2a4917cbc34271a";
   };
 
   buildType = "ament_cmake";

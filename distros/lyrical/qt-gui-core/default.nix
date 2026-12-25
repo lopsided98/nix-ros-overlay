@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, qt-dotgraph, qt-gui, qt-gui-app, qt-gui-cpp, qt-gui-py-common }:
 buildRosPackage {
   pname = "ros-lyrical-qt-gui-core";
-  version = "2.11.1-r1";
+  version = "2.11.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/qt_gui_core-release/archive/release/lyrical/qt_gui_core/2.11.1-1.tar.gz";
-    name = "2.11.1-1.tar.gz";
-    sha256 = "4a53e5c2ca00bc412aed56a6522e944217d83127413e8c8bf289bfc51337d9c7";
+    url = "https://github.com/ros2-gbp/qt_gui_core-release/archive/release/lyrical/qt_gui_core/2.11.3-1.tar.gz";
+    name = "2.11.3-1.tar.gz";
+    sha256 = "3e963938f34453a64a60e0df2e72f3d30a08b3167ac8ad08828009ce5bbc5cc2";
   };
 
   buildType = "ament_cmake";

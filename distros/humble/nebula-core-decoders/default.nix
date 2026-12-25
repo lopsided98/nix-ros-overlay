@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-lint-auto, autoware-cmake, boost, eigen, libpng, nebula-core-common, ros-environment, zlib }:
 buildRosPackage {
   pname = "ros-humble-nebula-core-decoders";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_core_decoders/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "be8b0a24999cefbba7d6a9b48e0b6cf5a84c59206a986a5c2cd0faf71d82a4d0";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_core_decoders/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "b858c183346a6dfbcad6492d9d11957d5370c7516952f663c99ded268c057769";
   };
 
   buildType = "ament_cmake";

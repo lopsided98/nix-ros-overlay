@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, ament-lint-auto, ament-lint-common, angles, diagnostic-msgs, diagnostic-updater, eigen, eigen-stl-containers, eigen3-cmake-module, geographic-msgs, geographiclib, geometry-msgs, gtest, libmavconn, mavlink, mavros, mavros-msgs, message-filters, nav-msgs, pluginlib, python3Packages, rclcpp, rclcpp-components, rclpy, rcpputils, rosidl-default-runtime, sensor-msgs, std-msgs, std-srvs, tf2-eigen, tf2-ros, trajectory-msgs, urdf, visualization-msgs, yaml-cpp, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-mavros-extras";
-  version = "2.17.0-r1";
+  version = "2.18.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mavros-release/archive/release/lyrical/mavros_extras/2.17.0-1.tar.gz";
-    name = "2.17.0-1.tar.gz";
-    sha256 = "99a0c21176bc2a4db769c579ee57bf6243d1ab2c9dd68d3965ca398f9e93f096";
+    url = "https://github.com/ros2-gbp/mavros-release/archive/release/lyrical/mavros_extras/2.18.0-1.tar.gz";
+    name = "2.18.0-1.tar.gz";
+    sha256 = "43aecd43bedbdbd5a5d3c69e6881abfdd3ef99fcff4f9f5f58f6efc67996e9d6";
   };
 
   buildType = "ament_cmake";
@@ -20,7 +20,7 @@ buildRosPackage {
   nativeBuildInputs = [ ament-cmake ament-cmake-python eigen3-cmake-module ];
 
   meta = {
-    description = "Extra nodes and plugins for <a href=\"http://wiki.ros.org/mavros\">MAVROS</a>.";
+    description = "Extra nodes and plugins for <a href=\"https://mavros.readthedocs.io/\">MAVROS</a>.";
     license = with lib.licenses; [ gpl3Only lgpl3Only bsdOriginal ];
   };
 }

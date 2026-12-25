@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-control, tobas-debug-msgs-adapter, tobas-drone-msgs-adapter, tobas-drone-tools, tobas-node, tobas-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-fixed-wing-controller";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fixed_wing_controller/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "cc38e2111d1211e9c2175ca6c739656b6fbe7ff18adc870298f744ec26a9c56f";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fixed_wing_controller/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "f06b3a9a8ad76f50318bb5293f516918a498b1af472984aa552cf439c74931ae";
   };
 
   buildType = "ament_cmake";

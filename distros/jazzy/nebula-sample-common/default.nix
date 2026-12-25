@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, nebula-core-common, nebula-core-decoders, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-nebula-sample-common";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_sample_common/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "97f238ed8a500dbc3825db04786512f4ad8815bbc2da7b54aa631f17552fb81c";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_sample_common/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "8cd013f32e23ca2dbe2cf3710f52bba2890bfb7af4ed1c4935ad4824f69da6e7";
   };
 
   buildType = "ament_cmake";

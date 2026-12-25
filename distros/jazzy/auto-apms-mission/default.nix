@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, auto-apms-behavior-tree, auto-apms-util, rclcpp-components }:
 buildRosPackage {
   pname = "ros-jazzy-auto-apms-mission";
-  version = "1.7.0-r1";
+  version = "1.8.0-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_mission/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "d3ad3208a48fbd38e6d42acdd6278c185ed8dfd4eac25d665a105b2134c8af32";
+    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_mission/1.8.0-2.tar.gz";
+    name = "1.8.0-2.tar.gz";
+    sha256 = "51b7dcb2956c61c2bab9f9e6e9b12b5c937e9b392e3f2d4fe1f39684045516cb";
   };
 
   buildType = "ament_cmake";

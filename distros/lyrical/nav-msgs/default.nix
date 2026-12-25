@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-nav-msgs";
-  version = "5.9.4-r1";
+  version = "5.9.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/nav_msgs/5.9.4-1.tar.gz";
-    name = "5.9.4-1.tar.gz";
-    sha256 = "b75c849af523397dea1143605475f69cd24462548d303b83e5d9b369a7137ed2";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/nav_msgs/5.9.5-1.tar.gz";
+    name = "5.9.5-1.tar.gz";
+    sha256 = "c3caf8955d72c7db5c8607b4f3c331c10d0ca1344701f3333db378d783a1ee72";
   };
 
   buildType = "ament_cmake";

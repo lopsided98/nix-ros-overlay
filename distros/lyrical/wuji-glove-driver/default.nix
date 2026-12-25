@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-lint-auto, ament-lint-common, rclcpp, sensor-msgs, std-msgs, wuji-msgs, wuji-sdk-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-wuji-glove-driver";
-  version = "2026.10.26-r1";
+  version = "2026.12.7-r1";
 
   src = fetchurl {
-    url = "https://github.com/wuji-technology/wuji-ros2-release/archive/release/lyrical/wuji_glove_driver/2026.10.26-1.tar.gz";
-    name = "2026.10.26-1.tar.gz";
-    sha256 = "994b87df6f3fc31e0187ab7bbaa5b45562de29db90f03ede6dd9e39d244a68a7";
+    url = "https://github.com/wuji-technology/wuji-ros2-release/archive/release/lyrical/wuji_glove_driver/2026.12.7-1.tar.gz";
+    name = "2026.12.7-1.tar.gz";
+    sha256 = "0295209114c16ef46ad9c7d065a408a58b2438a2871a09a12693880557c6f7fe";
   };
 
   buildType = "ament_cmake";

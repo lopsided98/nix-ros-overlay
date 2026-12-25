@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-black, ament-cmake-clang-format, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, ffmpeg-encoder-decoder, ffmpeg-image-transport-msgs, image-transport, pluginlib, rclcpp, rcutils, ros-environment, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-ffmpeg-image-transport";
-  version = "3.0.5-r2";
+  version = "3.0.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ffmpeg_image_transport-release/archive/release/jazzy/ffmpeg_image_transport/3.0.5-2.tar.gz";
-    name = "3.0.5-2.tar.gz";
-    sha256 = "7a142da46bcc1dc6461f7be6a63c8e43c8a6f65c2bf8ab3378f2872a7155ab06";
+    url = "https://github.com/ros2-gbp/ffmpeg_image_transport-release/archive/release/jazzy/ffmpeg_image_transport/3.0.6-1.tar.gz";
+    name = "3.0.6-1.tar.gz";
+    sha256 = "37bcbc31bc26626c30cf9843e1129a7cb706185c4b60571ac7e8f585f1f21c86";
   };
 
   buildType = "ament_cmake";

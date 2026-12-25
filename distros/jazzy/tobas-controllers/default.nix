@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-fixed-wing-controller, tobas-nonplanar-multi-controller, tobas-planar-multi-controller, tobas-random-axis-tilt-multi-controller, tobas-y-axis-tilt-multi-controller }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-controllers";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_controllers/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "9194c10457373ded1a45e481b5e5ecc1a94fd8944f6bf4c95bbf137bf0fe6585";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_controllers/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "59a303c0601b57ca99cd64faae4a636589255518cef040285b695774b839fa87";
   };
 
   buildType = "ament_cmake";

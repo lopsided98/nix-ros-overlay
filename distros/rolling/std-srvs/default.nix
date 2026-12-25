@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-std-srvs";
-  version = "5.10.3-r1";
+  version = "5.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/std_srvs/5.10.3-1.tar.gz";
-    name = "5.10.3-1.tar.gz";
-    sha256 = "bac322595164991d849d74d9d21cdc71f258b90de8a1ea085ed4a2f6f698f5d2";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/rolling/std_srvs/5.12.0-1.tar.gz";
+    name = "5.12.0-1.tar.gz";
+    sha256 = "61aef15057b941994ca7ddaf3fd2e99076e20a005fa9fdfd144a827a5ef020dc";
   };
 
   buildType = "ament_cmake";

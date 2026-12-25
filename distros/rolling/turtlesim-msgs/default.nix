@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-turtlesim-msgs";
-  version = "1.11.4-r1";
+  version = "1.11.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros_tutorials-release/archive/release/rolling/turtlesim_msgs/1.11.4-1.tar.gz";
-    name = "1.11.4-1.tar.gz";
-    sha256 = "2df276cd526bf46b5a8710e0f7d4f3227790aecf82d13d6a6bf9f0a6464e4b86";
+    url = "https://github.com/ros2-gbp/ros_tutorials-release/archive/release/rolling/turtlesim_msgs/1.11.5-1.tar.gz";
+    name = "1.11.5-1.tar.gz";
+    sha256 = "51cd158870075ee1512a02c3dce69652ec748da4692664ed7d7d19e3cd590a63";
   };
 
   buildType = "ament_cmake";

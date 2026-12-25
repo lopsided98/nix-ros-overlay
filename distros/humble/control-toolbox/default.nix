@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-gtest, control-msgs, eigen, filters, generate-parameter-library, geometry-msgs, pluginlib, rclcpp, rclcpp-lifecycle, rcutils, realtime-tools, rsl, tl-expected-nixpkgs }:
 buildRosPackage {
   pname = "ros-humble-control-toolbox";
-  version = "3.7.1-r1";
+  version = "3.7.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/control_toolbox-release/archive/release/humble/control_toolbox/3.7.1-1.tar.gz";
-    name = "3.7.1-1.tar.gz";
-    sha256 = "1dab068e6e40ccd6e3028bd44265007e22e0699ad43f94287d93b312b39f93f6";
+    url = "https://github.com/ros2-gbp/control_toolbox-release/archive/release/humble/control_toolbox/3.7.2-1.tar.gz";
+    name = "3.7.2-1.tar.gz";
+    sha256 = "d112e70982b82e9d1855f67e27282349a6e499cdb878f1d933d3a52993054759";
   };
 
   buildType = "ament_cmake";

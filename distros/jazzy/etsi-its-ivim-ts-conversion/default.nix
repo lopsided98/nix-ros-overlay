@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, etsi-its-ivim-ts-coding, etsi-its-ivim-ts-msgs, etsi-its-primitives-conversion }:
 buildRosPackage {
   pname = "ros-jazzy-etsi-its-ivim-ts-conversion";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/jazzy/etsi_its_ivim_ts_conversion/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "cb634512ff584be10d84171c11432830454b712a68749be63fffef41ff7a83e0";
+    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/jazzy/etsi_its_ivim_ts_conversion/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "8787dc76f856ab85d2c56fd034698d9ffbdcdc0a80aea8bae5137798c2365b6b";
   };
 
   buildType = "ament_cmake";

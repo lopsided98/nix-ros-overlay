@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, diagnostic-msgs, diagnostic-updater, nebula-core-common, nebula-core-ros, nebula-msgs, nebula-sample-common, nebula-sample-decoders, nebula-sample-hw-interfaces, rclcpp, rclcpp-components, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-nebula-sample";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_sample/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "eb43c92466c2b4c32271a2b8436fce9d880140d5a0630c334ec9cac1ee119a01";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_sample/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "c89d92e3c066e45a954b01f3e7ca23e00b3055853a0960f7fb6ff9bb179c196c";
   };
 
   buildType = "ament_cmake";

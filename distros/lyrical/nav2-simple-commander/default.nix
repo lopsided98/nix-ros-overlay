@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, action-msgs, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, geometry-msgs, lifecycle-msgs, nav2-msgs, python3Packages, rclpy }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-simple-commander";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_simple_commander/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "7a1e8bfc25e14ae1eccc629c067c2d82c56eaca54123ee5485863c890902108b";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_simple_commander/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "c7dd16c8258326dc650be23043dd24624d35ba112be444c99295c47dc8f6a14d";
   };
 
   buildType = "ament_python";

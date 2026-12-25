@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rmf-building-map-tools, ros2run }:
 buildRosPackage {
   pname = "ros-rolling-rmf-demos-maps";
-  version = "2.11.0-r1";
+  version = "2.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_maps/2.11.0-1.tar.gz";
-    name = "2.11.0-1.tar.gz";
-    sha256 = "30582ae62bdbbca0fad356dc4820532375db7a1316e40670ddea99183ada9027";
+    url = "https://github.com/ros2-gbp/rmf_demos-release/archive/release/rolling/rmf_demos_maps/2.11.1-1.tar.gz";
+    name = "2.11.1-1.tar.gz";
+    sha256 = "af1ff42bce0e213830a265812ad0f83b585d603c5cf396a17358433e8aca5bfb";
   };
 
   buildType = "ament_cmake";

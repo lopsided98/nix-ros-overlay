@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-cpplint, ament-cmake-gtest, eigen, geometry-msgs, grasping-msgs, moveit-msgs, pcl, pcl-conversions, pcl-ros, rclcpp, rclcpp-action, rclcpp-components, sensor-msgs, shape-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-rolling-simple-grasping";
-  version = "0.6.0-r2";
+  version = "0.6.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/simple_grasping-release/archive/release/rolling/simple_grasping/0.6.0-2.tar.gz";
-    name = "0.6.0-2.tar.gz";
-    sha256 = "c11ded67b83bcbe1a81d5c60bcae50055ec02f248b3e8f68220e4503f94c92bf";
+    url = "https://github.com/ros2-gbp/simple_grasping-release/archive/release/rolling/simple_grasping/0.6.1-1.tar.gz";
+    name = "0.6.1-1.tar.gz";
+    sha256 = "09fb06793bdb722aebaf348c4acf31aba012afcba84da599f62e0aa0aa7e9084";
   };
 
   buildType = "ament_cmake";

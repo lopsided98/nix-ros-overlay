@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, boost, catch2, cmake, doxygen, eigen, git, matio, pkg-config, python3Packages, simde }:
 buildRosPackage {
   pname = "ros-lyrical-jrl-cmakemodules";
-  version = "2.3.0-r1";
+  version = "2.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/jrl_cmakemodules-release/archive/release/lyrical/jrl_cmakemodules/2.3.0-1.tar.gz";
-    name = "2.3.0-1.tar.gz";
-    sha256 = "8c6c54dcc38fdfacbc574e5c040631aa757b0ee9026a64d5b2dbf5c48cc8aed3";
+    url = "https://github.com/ros2-gbp/jrl_cmakemodules-release/archive/release/lyrical/jrl_cmakemodules/2.5.0-1.tar.gz";
+    name = "2.5.0-1.tar.gz";
+    sha256 = "759a404c208ec4bf33714546ddb7166bd8d4f22bf0e986b8d92d1453c28637c6";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, cmake, geometry-msgs, gps-msgs, mrpt-img, mrpt-maps, mrpt-obs, nav-msgs, rmw, rmw-implementation, ros-environment, rosbag2-cpp, rosidl-typesupport-cpp, sensor-msgs, std-msgs, stereo-msgs, tf2, tf2-geometry-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-libros-bridge";
-  version = "4.3.0-r1";
+  version = "4.3.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/lyrical/mrpt_libros_bridge/4.3.0-1.tar.gz";
-    name = "4.3.0-1.tar.gz";
-    sha256 = "d0b6f5582c79268254f1d52cb775229393db8c9c5b2250b2c815b9094aceb538";
+    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/lyrical/mrpt_libros_bridge/4.3.1-1.tar.gz";
+    name = "4.3.1-1.tar.gz";
+    sha256 = "bf7a325fdd2ea3fb6af76d90e6eb3bfbd3eef3a4b6ba54db5335dd90c7d1023b";
   };
 
   buildType = "cmake";
@@ -21,6 +21,6 @@ buildRosPackage {
 
   meta = {
     description = "Mobile Robot Programming Toolkit (MRPT) ros2bridge C++ library";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

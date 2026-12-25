@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-lyrical-pendulum-msgs";
-  version = "0.37.10-r1";
+  version = "0.37.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/pendulum_msgs/0.37.10-1.tar.gz";
-    name = "0.37.10-1.tar.gz";
-    sha256 = "6bdfd438d157876fab641c3613cbb217db4023b0b53ea2940ee68bedadeacaa3";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/pendulum_msgs/0.37.11-1.tar.gz";
+    name = "0.37.11-1.tar.gz";
+    sha256 = "b1606b894b9bb7170e097cb81efaa801972f153c4178debbb288832cc390daaa";
   };
 
   buildType = "ament_cmake";

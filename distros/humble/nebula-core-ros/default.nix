@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-lint-auto, autoware-cmake, boost, diagnostic-msgs, diagnostic-updater, nebula-core-common, rclcpp, ros-environment, ros-testing, rosbag2-storage, sensor-msgs }:
 buildRosPackage {
   pname = "ros-humble-nebula-core-ros";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_core_ros/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "da001dfdd918c40f8f41ab60d63fa62b218a6db546ff90df441ff870d5813fef";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_core_ros/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "5d7cc0076d38dfe763920c6a049002c8519d0274562a13db278ca5ffbf53ff57";
   };
 
   buildType = "ament_cmake";

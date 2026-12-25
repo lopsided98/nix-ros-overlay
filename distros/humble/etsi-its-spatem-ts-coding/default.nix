@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-humble-etsi-its-spatem-ts-coding";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_spatem_ts_coding/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "0af79aba30a46c6059f5ca3df3c9cde34ae1b011262e7ca2610455f330aad402";
+    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_spatem_ts_coding/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "59d73cd8435398638b03c5b096b5bfb6a532d2cdc85861040305fbf3effe8f70";
   };
 
   buildType = "ament_cmake";

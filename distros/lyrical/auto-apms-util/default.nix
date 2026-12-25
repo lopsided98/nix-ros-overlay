@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-gtest, ament-cmake-python, ament-index-cpp, ament-index-python, auto-apms-interfaces, generate-parameter-library, pluginlib, rclcpp, rclcpp-action, rcpputils, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-auto-apms-util";
-  version = "1.7.0-r1";
+  version = "1.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/lyrical/auto_apms_util/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "cfd68d6b8c415e7783b6c5665ec33968d51160ffcacf28e239fac5ea53608fdb";
+    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/lyrical/auto_apms_util/1.8.0-1.tar.gz";
+    name = "1.8.0-1.tar.gz";
+    sha256 = "87c0c607d6b193f23bf79be029626af5956ad84da5d47b6c87303ee06779f0f4";
   };
 
   buildType = "ament_cmake";

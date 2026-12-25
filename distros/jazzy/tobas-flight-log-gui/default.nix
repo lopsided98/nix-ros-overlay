@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, libsForQt5, tobas-debug-msgs, tobas-gui-common, tobas-kdl, tobas-msgs, tobas-property-client, tobas-qt-tools, tobas-qwt-wrapper, tobas-ros2-tools, tobas-rqt-bridge, tobas-string-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-flight-log-gui";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_flight_log_gui/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "4b46a71448f672d73a2ffe357d9975b612027cb596fb554341c1e1ddb7052be8";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_flight_log_gui/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "257f69a0e8525dc0971f5ef35e139ea0be7d90e81dd48d05aab4cd6b0c5c8933";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-kdl }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-pose-pid";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_pose_pid/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "1c802eca03ce5c3274cad738bac9dde0815a1e6efffbc80d51f65552458472dd";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_pose_pid/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "09efe86ff05f0746b7990678396fed86965842634a75fbb388d23cb4d13f8441";
   };
 
   buildType = "ament_cmake";

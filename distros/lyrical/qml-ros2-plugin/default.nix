@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, ament-lint-auto, example-interfaces, image-transport, qt5, rclcpp, ros-babel-fish, ros-babel-fish-test-msgs, std-srvs, tf2-ros, yaml-cpp }:
 buildRosPackage {
   pname = "ros-lyrical-qml-ros2-plugin";
-  version = "3.26.30-r3";
+  version = "4.26.120-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/qml_ros2_plugin-release/archive/release/lyrical/qml_ros2_plugin/3.26.30-3.tar.gz";
-    name = "3.26.30-3.tar.gz";
-    sha256 = "a62009fd79534a173caab26651c208052f9f106d6564c2054e84697ede56327b";
+    url = "https://github.com/ros2-gbp/qml_ros2_plugin-release/archive/release/lyrical/qml_ros2_plugin/4.26.120-1.tar.gz";
+    name = "4.26.120-1.tar.gz";
+    sha256 = "8315c0163029bffbff471fef1748f220f23f65f40630f097e3d71e0132688676";
   };
 
   buildType = "ament_cmake";

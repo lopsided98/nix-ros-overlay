@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-export-dependencies, ament-cmake-python, ament-cmake-test, google-benchmark-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-ament-cmake-google-benchmark";
-  version = "2.8.9-r1";
+  version = "2.8.10-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/lyrical/ament_cmake_google_benchmark/2.8.9-1.tar.gz";
-    name = "2.8.9-1.tar.gz";
-    sha256 = "13c5e8ab47db5388b2c7e32018e394f0114dba642f481a7f24f04f6dcc7555db";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/lyrical/ament_cmake_google_benchmark/2.8.10-1.tar.gz";
+    name = "2.8.10-1.tar.gz";
+    sha256 = "6383d0f183343b869eba4618e92d2d32b7cb8c15345e700a7700f58721cd3eaa";
   };
 
   buildType = "ament_cmake";

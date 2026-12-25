@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-ament-pycodestyle";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_pycodestyle/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "0ebd0b93cdbe42e21b280addd748e4db511027b497d83ab26cc12c49db2a8b68";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_pycodestyle/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "7e4ce06037b6e82b24a7dc28a705b5747442fcebde980296f2ba0ee601978f17";
   };
 
   buildType = "ament_python";

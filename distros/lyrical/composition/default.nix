@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-lint-auto, ament-lint-common, example-interfaces, launch, launch-ros, launch-testing, launch-testing-ament-cmake, launch-testing-ros, rclcpp, rclcpp-components, rcutils, rmw-implementation-cmake }:
 buildRosPackage {
   pname = "ros-lyrical-composition";
-  version = "0.37.10-r1";
+  version = "0.37.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/composition/0.37.10-1.tar.gz";
-    name = "0.37.10-1.tar.gz";
-    sha256 = "76d9b7a070a99cf43069c547bbf2773e782e4f3ad2fe620585f011425cd6d8ce";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/composition/0.37.11-1.tar.gz";
+    name = "0.37.11-1.tar.gz";
+    sha256 = "7f66938ea131d5d6a8ac537bcbad45d0ce5a418c7b0a2a6faa5e7cef4c0a0e1e";
   };
 
   buildType = "ament_cmake";

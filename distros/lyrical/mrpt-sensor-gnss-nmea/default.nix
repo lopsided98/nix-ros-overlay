@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-xmllint, ament-lint-auto, mrpt-hwdrivers, mrpt-libros-bridge, mrpt-msgs, mrpt-sensorlib, nmea-msgs, rclcpp-components, ros-environment, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-sensor-gnss-nmea";
-  version = "0.5.0-r1";
+  version = "0.5.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_sensors-release/archive/release/lyrical/mrpt_sensor_gnss_nmea/0.5.0-1.tar.gz";
-    name = "0.5.0-1.tar.gz";
-    sha256 = "116c51746b8eb14f4feb77eaac24b15025026fe977b0ae271393c1705e30ae5e";
+    url = "https://github.com/ros2-gbp/mrpt_sensors-release/archive/release/lyrical/mrpt_sensor_gnss_nmea/0.5.1-1.tar.gz";
+    name = "0.5.1-1.tar.gz";
+    sha256 = "20e63aefe2c7d59351ec38d2b2f0ac05790fbfcbe7af479642af0e1d74c74873";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-python, python3Packages, rclpy, ros-environment, yasmin, yasmin-factory, yasmin-plugins-manager, yasmin-ros }:
 buildRosPackage {
   pname = "ros-jazzy-yasmin-editor";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/jazzy/yasmin_editor/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "9e415ed949f7626af0bcb101a3348fcf08ff1062b66827327b71384a9aafa50e";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/jazzy/yasmin_editor/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "65fd841d1ba8a1b0fc58ca178b26137144a28d0447655a52a5bbfb96c635c4a9";
   };
 
   buildType = "ament_cmake";

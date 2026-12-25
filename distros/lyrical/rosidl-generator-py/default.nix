@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-cppcheck, ament-cmake-cpplint, ament-cmake-flake8, ament-cmake-mypy, ament-cmake-pep257, ament-cmake-pytest, ament-cmake-uncrustify, ament-index-python, ament-lint-auto, ament-lint-common, python3Packages, rmw, rosidl-buffer-py, rosidl-cli, rosidl-cmake, rosidl-generator-c, rosidl-generator-cpp, rosidl-parser, rosidl-pycommon, rosidl-runtime-c, rosidl-typesupport-c, rosidl-typesupport-fastrtps-c, rosidl-typesupport-interface, rosidl-typesupport-introspection-c, rpyutils, test-interface-files }:
 buildRosPackage {
   pname = "ros-lyrical-rosidl-generator-py";
-  version = "0.27.2-r3";
+  version = "0.27.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl_python-release/archive/release/lyrical/rosidl_generator_py/0.27.2-3.tar.gz";
-    name = "0.27.2-3.tar.gz";
-    sha256 = "4c6d9582a5dcc083409a2600fb7b28e51146d296e22f437868a1050ca048fb2f";
+    url = "https://github.com/ros2-gbp/rosidl_python-release/archive/release/lyrical/rosidl_generator_py/0.27.3-1.tar.gz";
+    name = "0.27.3-1.tar.gz";
+    sha256 = "bd22dea5f906d5d9be16c114f8d37aa7eb2f431c0e8cf881b13511a528461ddb";
   };
 
   buildType = "ament_cmake";

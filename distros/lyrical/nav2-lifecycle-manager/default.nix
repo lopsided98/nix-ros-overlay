@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-ros, ament-lint-auto, ament-lint-common, backward-ros, bondcpp, diagnostic-updater, lifecycle-msgs, nav2-common, nav2-msgs, nav2-ros-common, nav2-util, rclcpp, rclcpp-components, rclcpp-lifecycle, std-srvs }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-lifecycle-manager";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_lifecycle_manager/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "87dc543662327c3b2699a941e7ebf5403c8c2db5327f230f29e05e5e81b44182";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_lifecycle_manager/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "8d89c64f2488b2fda72f0d5690469196f769a7fedd9e51e5d6be4dd7ce27058f";
   };
 
   buildType = "ament_cmake";

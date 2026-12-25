@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-vendor-package, git, glfw3, patchelf, pkg-config }:
 buildRosPackage {
   pname = "ros-jazzy-mujoco-vendor";
-  version = "0.1.2-r1";
+  version = "0.1.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mujoco_vendor-release/archive/release/jazzy/mujoco_vendor/0.1.2-1.tar.gz";
-    name = "0.1.2-1.tar.gz";
-    sha256 = "2ae6268fe37f9f0bcd2439ee36a29ebaaed7871051983976874770278eda5f9a";
+    url = "https://github.com/ros2-gbp/mujoco_vendor-release/archive/release/jazzy/mujoco_vendor/0.1.3-1.tar.gz";
+    name = "0.1.3-1.tar.gz";
+    sha256 = "8220dde7b3fbe03c0f949e301ad810e640f0f24425b535277ec98394628a3526";
   };
 
   buildType = "ament_cmake";
@@ -18,7 +18,7 @@ buildRosPackage {
   nativeBuildInputs = [ ament-cmake ament-cmake-vendor-package git patchelf ];
 
   meta = {
-    description = "Vendor package for MuJoCo simulator of version 3.12.0";
+    description = "Vendor package for MuJoCo simulator of version 4.2.0";
     license = with lib.licenses; [ asl20 ];
   };
 }

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, example-interfaces, rclcpp, rcutils, sensor-msgs, statistics-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-topic-statistics-demo";
-  version = "0.37.10-r1";
+  version = "0.37.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/topic_statistics_demo/0.37.10-1.tar.gz";
-    name = "0.37.10-1.tar.gz";
-    sha256 = "5bb3fee099290d72c8eeec3ace1297b61313f564944108a45af6d75dfa0f3b7a";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/lyrical/topic_statistics_demo/0.37.11-1.tar.gz";
+    name = "0.37.11-1.tar.gz";
+    sha256 = "b07273a2f470beaa2b4236137aae2f12d7e2ec6a6e1d0d3e0eacbe77e138e559";
   };
 
   buildType = "ament_cmake";

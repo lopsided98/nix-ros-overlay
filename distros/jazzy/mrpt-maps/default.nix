@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, lz4, mrpt-graphs, mrpt-obs, octomap, python3, python3Packages, zstd }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-maps";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_maps/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "fedcd006c5c24b8395e126167ad7e6ef4be03e8b20fb535b4f96b344919c9396";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_maps/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "4037896df5bc3f5a024837c2e4fcc044f74d6c0b6a590ae0dac9c359603c6330";
   };
 
   buildType = "cmake";

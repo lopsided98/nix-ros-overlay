@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-tfest, mrpt-viz, python3, python3Packages, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-humble-mrpt-obs";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_obs/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "2dd96568b48363da331ed7fb2a405b6c45bd88fa7a434f192d2b13f9051ea5fb";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_obs/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "61abbf7daab8ab75ac09da878540715d83baf7582c9707606535ee92de3a5860";
   };
 
   buildType = "cmake";

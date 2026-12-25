@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-ros, ament-lint-auto, autoware-cmake, autoware-lint-common, autoware-utils-geometry, geometry-msgs, rclcpp, tf2-ros }:
 buildRosPackage {
   pname = "ros-jazzy-autoware-utils-tf";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_tf/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "76fd8619019af814721e1a3b43c6a9210bf62e97444e294492d4f58c647e2c3d";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/jazzy/autoware_utils_tf/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "65c4cf70276ec1a08cd8a5ea1012b678be30034a188160fc1095e63fe6eebbae";
   };
 
   buildType = "ament_cmake";

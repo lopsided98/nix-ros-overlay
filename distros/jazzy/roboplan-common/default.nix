@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, python3 }:
 buildRosPackage {
   pname = "ros-jazzy-roboplan-common";
-  version = "0.8.0-r1";
+  version = "0.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/jazzy/roboplan_common/0.8.0-1.tar.gz";
-    name = "0.8.0-1.tar.gz";
-    sha256 = "782b06597215a0d6ee093b9e8c06f44a708aeded3b568f419fb74ed9683a18df";
+    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/jazzy/roboplan_common/0.9.0-1.tar.gz";
+    name = "0.9.0-1.tar.gz";
+    sha256 = "0bb23783fe7a12691692e966f6f2615cd4284b5df9296bb4b4bb8bfc89f1c1ef";
   };
 
   buildType = "ament_cmake";

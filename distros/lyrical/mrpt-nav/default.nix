@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-kinematics, mrpt-maps, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-nav";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_nav/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "c7c31f9c80d307ef1501dd4a2425c20e9cfbb177268b5b159ed1f07591b4338e";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_nav/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "c262a67bbaac77c04cf3f0afb1b6f6e0a3340f3fbe5ddaddbfe99421fc22eec4";
   };
 
   buildType = "cmake";

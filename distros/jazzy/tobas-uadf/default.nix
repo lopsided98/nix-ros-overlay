@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-urdf, tobas-xml-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-uadf";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_uadf/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "208f5c17e462b2672c847556170a4f2c253b9005b7505316c0ad903061bdf539";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_uadf/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "1935da61b6e84d7d5adb816d26acd88fe73afd28c4759b412ef77865c764715e";
   };
 
   buildType = "ament_cmake";

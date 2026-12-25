@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-algorithm, tobas-linux, tobas-std-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-fc2xx-core";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fc2xx_core/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "dcf3ba04f75ed2a18c2c66b7e2a2be6225a252163a2ea68e47f6032b2de450e2";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fc2xx_core/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "3db9a36fcca96318a8438e93ac4a6b2d1fb2035730cc21d499ba3ff879a773f2";
   };
 
   buildType = "ament_cmake";

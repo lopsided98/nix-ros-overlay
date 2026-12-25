@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, rclcpp, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-examples-rclcpp-cbg-executor";
-  version = "0.22.1-r1";
+  version = "0.23.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_cbg_executor/0.22.1-1.tar.gz";
-    name = "0.22.1-1.tar.gz";
-    sha256 = "35656cea6e64e67fb870af29ff4226423c148011629598579f6ef34bd97a2334";
+    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_cbg_executor/0.23.0-1.tar.gz";
+    name = "0.23.0-1.tar.gz";
+    sha256 = "cd65e3406bdb41c3fa6f8a51ec5f38f486f4da15f32738aa0cf123998d00aaa4";
   };
 
   buildType = "ament_cmake";

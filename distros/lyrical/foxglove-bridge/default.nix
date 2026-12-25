@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, ament-lint-auto, asio, geometry-msgs, nlohmann_json, rcl-interfaces, rclcpp, rclcpp-components, rcpputils, rcutils, resource-retriever, ros-environment, rosgraph-msgs, rosidl-typesupport-introspection-cpp, rosx-introspection, sensor-msgs, service-msgs, std-msgs, std-srvs, test-msgs, websocketpp }:
 buildRosPackage {
   pname = "ros-lyrical-foxglove-bridge";
-  version = "3.7.0-r1";
+  version = "3.7.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/foxglove_bridge-release/archive/release/lyrical/foxglove_bridge/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "03c79443cf84e274ab271ea3db9dc33243afe704388eca9f53f22dd0145e5296";
+    url = "https://github.com/ros2-gbp/foxglove_bridge-release/archive/release/lyrical/foxglove_bridge/3.7.1-1.tar.gz";
+    name = "3.7.1-1.tar.gz";
+    sha256 = "c631a7571e63c2db58ef8596dd51650c90cc31798f387b9a29811f7fa8526a7f";
   };
 
   buildType = "ament_cmake";

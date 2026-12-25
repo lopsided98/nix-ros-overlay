@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rviz-common }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-rviz-wrapper";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rviz_wrapper/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "420cc15d830332cd542c800ede2a9b368ad1cc5750f413057284b807fb9d9465";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rviz_wrapper/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "5011d299b6484f7a5bf2fc02876112ad0bc6d587beeb716615a738e38eba44ab";
   };
 
   buildType = "ament_cmake";

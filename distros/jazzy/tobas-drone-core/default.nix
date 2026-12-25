@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-constants, tobas-kdl, tobas-nlp, tobas-yaml-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-drone-core";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_drone_core/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "17ec8c7aa9174181ad7135d50472a6b0b1fe00092c5a518b39b98c0e6edf953c";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_drone_core/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "ae22066097460e7608912ada785654683bf091b91d403d9721d481436ad452b8";
   };
 
   buildType = "ament_cmake";

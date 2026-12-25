@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-index-python, ament-pep257, ament-xmllint, python-qt-binding, python3Packages, qt-gui, rcl-interfaces, rclpy, rqt-gui, rqt-gui-py, rqt-py-common }:
 buildRosPackage {
   pname = "ros-rolling-rqt-console";
-  version = "3.0.3-r1";
+  version = "3.0.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rqt_console-release/archive/release/rolling/rqt_console/3.0.3-1.tar.gz";
-    name = "3.0.3-1.tar.gz";
-    sha256 = "b8929d21424acf1e8cc3d633d8a19ef52b7d91a5348b3cd5f8362ae93f429221";
+    url = "https://github.com/ros2-gbp/rqt_console-release/archive/release/rolling/rqt_console/3.0.4-1.tar.gz";
+    name = "3.0.4-1.tar.gz";
+    sha256 = "1c95a58289fa76b4cad8e178aa40d088fce2861db61853476753a3e587f97bec";
   };
 
   buildType = "ament_python";

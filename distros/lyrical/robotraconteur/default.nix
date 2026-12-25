@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, bluez, boost, cmake, dbus, gtest, libusb1, openssl, python3, python3Packages, swig, zlib }:
 buildRosPackage {
   pname = "ros-lyrical-robotraconteur";
-  version = "1.3.2-r1";
+  version = "1.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/robotraconteur-release/archive/release/lyrical/robotraconteur/1.3.2-1.tar.gz";
-    name = "1.3.2-1.tar.gz";
-    sha256 = "3f5d9d20d90fb3e4642413185c1aa2c5da9163ec243c13405780fe07af154d02";
+    url = "https://github.com/ros2-gbp/robotraconteur-release/archive/release/lyrical/robotraconteur/1.4.0-1.tar.gz";
+    name = "1.4.0-1.tar.gz";
+    sha256 = "71bc696bae92aa335963d15c49c24e90ab7028d8ef4d09ff740ac84802d55726";
   };
 
   buildType = "cmake";

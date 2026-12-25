@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-vendor-package, ament-lint-auto, ament-lint-common, console-bridge, performance-test-fixture }:
 buildRosPackage {
   pname = "ros-rolling-console-bridge-vendor";
-  version = "1.10.0-r1";
+  version = "1.10.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/console_bridge_vendor-release/archive/release/rolling/console_bridge_vendor/1.10.0-1.tar.gz";
-    name = "1.10.0-1.tar.gz";
-    sha256 = "62d6e9716b13e372fb725a2ba8e343dbe60c51103d6ba31502bdfb0cd9fb2140";
+    url = "https://github.com/ros2-gbp/console_bridge_vendor-release/archive/release/rolling/console_bridge_vendor/1.10.1-1.tar.gz";
+    name = "1.10.1-1.tar.gz";
+    sha256 = "6b690bc0f3a5654b78af9093a5bf80643dd7a6f80a0e27c18d16611a57a5859a";
   };
 
   buildType = "ament_cmake";

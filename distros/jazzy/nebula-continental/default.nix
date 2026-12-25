@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-lint-auto, autoware-cmake, autoware-sensing-msgs, continental-msgs, continental-srvs, diagnostic-msgs, diagnostic-updater, geometry-msgs, message-filters, nebula-continental-common, nebula-continental-decoders, nebula-continental-hw-interfaces, nebula-core-common, nebula-core-ros, nebula-msgs, radar-msgs, rclcpp, rclcpp-components, ros-environment, ros-testing, rosbag2-cpp, sensor-msgs, sync-tooling-msgs, tf2-ros, visualization-msgs, yaml-cpp }:
 buildRosPackage {
   pname = "ros-jazzy-nebula-continental";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_continental/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "98082c78934b39bf4bf2211485521073637e241dd61e3110b5da4e701c029bfc";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_continental/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "bb31d744a4a135d1451b1b5484312584b30dd512fe1cd1807489488a10a3b0e5";
   };
 
   buildType = "ament_cmake";

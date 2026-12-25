@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, libftdi1, mrpt-common, mrpt-io, mrpt-poses, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-comms";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_comms/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "d44faaf5c9466ca164b9aa58644b820630cf464e354dbb7363ff49cc4e30477b";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_comms/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "61b9fb6254afc36bcfe25881ba42781bc56cb0ddffeb441e329eff8f40fdb9f3";
   };
 
   buildType = "cmake";

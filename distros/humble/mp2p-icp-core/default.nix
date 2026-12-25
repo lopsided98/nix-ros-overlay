@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cli11, cmake, eigen, mola-common, mola-imu-preintegration, mola-test-datasets, mrpt-containers, mrpt-maps, mrpt-obs, mrpt-poses, mrpt-rtti, mrpt-serialization, mrpt-system, mrpt-tfest, mrpt-topography, onetbb, python3, python3Packages, ros-environment, zlib }:
 buildRosPackage {
   pname = "ros-humble-mp2p-icp-core";
-  version = "3.3.0-r1";
+  version = "3.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp_core/3.3.0-1.tar.gz";
-    name = "3.3.0-1.tar.gz";
-    sha256 = "206206fe742755daf41628d5b6f484eae49779328687b542560d81eda617af34";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp_core/3.4.0-1.tar.gz";
+    name = "3.4.0-1.tar.gz";
+    sha256 = "0bd59adaf2e0d203d35a0d0f99ec37215fda9fd2ac8cc64358fc852b68a42b7b";
   };
 
   buildType = "cmake";

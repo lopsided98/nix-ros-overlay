@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-trajectory-msgs";
-  version = "5.9.4-r1";
+  version = "5.9.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/trajectory_msgs/5.9.4-1.tar.gz";
-    name = "5.9.4-1.tar.gz";
-    sha256 = "d2475930d4e35efbeeab9bb9a51dcf5bc2efe7883ee2efa92c2613cba7949d66";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/trajectory_msgs/5.9.5-1.tar.gz";
+    name = "5.9.5-1.tar.gz";
+    sha256 = "9ac7faf4a456f9d64638368a0098c235a52ea6900336919a2b11c52941f1b89a";
   };
 
   buildType = "ament_cmake";

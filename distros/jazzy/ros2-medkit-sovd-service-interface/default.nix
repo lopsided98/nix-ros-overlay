@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gtest, ament-lint-auto, ament-lint-common, nlohmann_json, rclcpp, ros2-medkit-cmake, ros2-medkit-gateway, ros2-medkit-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-ros2-medkit-sovd-service-interface";
-  version = "0.7.2-r1";
+  version = "0.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_sovd_service_interface/0.7.2-1.tar.gz";
-    name = "0.7.2-1.tar.gz";
-    sha256 = "2d6847b85cbdeac5aab9c0d3ac98f94733b9c2d41b56ec35767a07150d485d32";
+    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/jazzy/ros2_medkit_sovd_service_interface/0.8.0-1.tar.gz";
+    name = "0.8.0-1.tar.gz";
+    sha256 = "667072dd335c2c4c9b55b2a4ee02d0ece0320d4ccbd9ecfa06ad1c99a34be84a";
   };
 
   buildType = "ament_cmake";

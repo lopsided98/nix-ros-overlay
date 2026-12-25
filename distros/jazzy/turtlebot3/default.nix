@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, turtlebot3-bringup, turtlebot3-cartographer, turtlebot3-description, turtlebot3-example, turtlebot3-navigation2, turtlebot3-node, turtlebot3-teleop }:
 buildRosPackage {
   pname = "ros-jazzy-turtlebot3";
-  version = "2.3.7-r1";
+  version = "2.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/jazzy/turtlebot3/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "6398d7f3f88818ed533a5e195e8aa5cf778457905fa90e737a4b18157922b12d";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/jazzy/turtlebot3/2.4.1-1.tar.gz";
+    name = "2.4.1-1.tar.gz";
+    sha256 = "d389edf6ce0b70e56187a77fce50cec84b7bd2ef6877faf6bdcc677a2fc10bcb";
   };
 
   buildType = "ament_cmake";

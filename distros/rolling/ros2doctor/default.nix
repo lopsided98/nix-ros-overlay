@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-index-python, ament-pep257, ament-xmllint, launch, launch-ros, launch-testing, launch-testing-ros, python3Packages, rclpy, ros-environment, ros2action, ros2cli, std-msgs, std-srvs, test-msgs }:
 buildRosPackage {
   pname = "ros-rolling-ros2doctor";
-  version = "0.42.2-r1";
+  version = "0.44.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/rolling/ros2doctor/0.42.2-1.tar.gz";
-    name = "0.42.2-1.tar.gz";
-    sha256 = "7c73dd7ddb5da0aba95342cc260bb0d8c610a1811a9f3e1c548fbb4f45da94fa";
+    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/rolling/ros2doctor/0.44.0-1.tar.gz";
+    name = "0.44.0-1.tar.gz";
+    sha256 = "949afda690640786f0335903fc88a100d1d9ff332f582af4e6a315a26ed6c478";
   };
 
   buildType = "ament_python";

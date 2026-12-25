@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-lint-auto, autoware-cmake, autoware-internal-debug-msgs, autoware-utils-debug, boost, diagnostic-msgs, diagnostic-updater, nebula-core-common, nebula-core-decoders, nebula-core-hw-interfaces, nebula-core-ros, nebula-hesai-common, nebula-hesai-decoders, nebula-hesai-hw-interfaces, nebula-msgs, pandar-msgs, rclcpp, rclcpp-components, ros-environment, ros-testing, rosbag2-cpp, sensor-msgs, sync-tooling-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-nebula-hesai";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_hesai/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "03733ff375038ace220a27039ffc7d94bf241f9642f085959438691ee459c431";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_hesai/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "e98a5d5cebdd82c71e079b7f796cf58311ab8dc404574f8f4aea2f5e73356214";
   };
 
   buildType = "ament_cmake";

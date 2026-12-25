@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, cv-bridge, image-geometry }:
 buildRosPackage {
   pname = "ros-rolling-vision-opencv";
-  version = "4.1.1-r1";
+  version = "5.0.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/vision_opencv-release/archive/release/rolling/vision_opencv/4.1.1-1.tar.gz";
-    name = "4.1.1-1.tar.gz";
-    sha256 = "8ba90a002aa7f92cdd1f58d52d56ad6e7ca3b9d8186dc551667c20154434cbe4";
+    url = "https://github.com/ros2-gbp/vision_opencv-release/archive/release/rolling/vision_opencv/5.0.0-1.tar.gz";
+    name = "5.0.0-1.tar.gz";
+    sha256 = "6f342e6bb675669781f7065b8b55fca0e1ef8d1b5925f5bc083ca5f21e4b36fd";
   };
 
   buildType = "ament_cmake";

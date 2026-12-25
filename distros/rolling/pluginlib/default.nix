@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros-core, ament-index-cpp, ament-lint-auto, ament-lint-common, class-loader, rcpputils, rcutils, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-rolling-pluginlib";
-  version = "6.0.3-r1";
+  version = "6.0.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/pluginlib-release/archive/release/rolling/pluginlib/6.0.3-1.tar.gz";
-    name = "6.0.3-1.tar.gz";
-    sha256 = "108373ee76e50458d434e957ece315b3e652e584306be6e157d8527a649a32bd";
+    url = "https://github.com/ros2-gbp/pluginlib-release/archive/release/rolling/pluginlib/6.0.4-1.tar.gz";
+    name = "6.0.4-1.tar.gz";
+    sha256 = "1485f39965c06d8817f809fd25da7df7850d3866ff74c58a468eb8b0d5cb9a35";
   };
 
   buildType = "ament_cmake";

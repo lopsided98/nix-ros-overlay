@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, backward-ros, nav2-common, nav2-costmap-2d }:
 buildRosPackage {
   pname = "ros-lyrical-costmap-queue";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/costmap_queue/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "f1831360c1ee3ba86a83541642fd6f218e914406367457537598118070a430ae";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/costmap_queue/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "89f5c8a423ed99e39198151f1d8a3868a59142ef5525404b53a97062a1c1f84f";
   };
 
   buildType = "ament_cmake";

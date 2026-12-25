@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-catch2, cmake, eigen, nlohmann_json, rmf-battery, rmf-traffic, rmf-utils }:
 buildRosPackage {
   pname = "ros-rolling-rmf-task";
-  version = "2.12.0-r1";
+  version = "2.12.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmf_task-release/archive/release/rolling/rmf_task/2.12.0-1.tar.gz";
-    name = "2.12.0-1.tar.gz";
-    sha256 = "91d59204889d652610668904c3fffc05205d279e33d9859334bd603d36626659";
+    url = "https://github.com/ros2-gbp/rmf_task-release/archive/release/rolling/rmf_task/2.12.1-1.tar.gz";
+    name = "2.12.1-1.tar.gz";
+    sha256 = "c8c8e24245d5f88d4fc0f382761bd076f055d6458d428552416b7d77793b3ddb";
   };
 
   buildType = "cmake";

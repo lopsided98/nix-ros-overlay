@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosbag2-cpp, std-srvs, tobas-command-msgs-adapter, tobas-debug-msgs-adapter, tobas-drone-msgs-adapter, tobas-linux, tobas-msgs-adapter, tobas-node, tobas-path-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-rosbag-recorder";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rosbag_recorder/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "d6245a7e01d1c537714d5e1c1d60e85c6c01670efd8ec61b627479803cbe051f";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rosbag_recorder/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "02cb4143e073aa1105af66898504eba483cfb6556764e32d9327738f0a212663";
   };
 
   buildType = "ament_cmake";

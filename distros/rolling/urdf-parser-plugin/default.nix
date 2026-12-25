@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-ros, ament-lint-auto, ament-lint-common, urdfdom-headers }:
 buildRosPackage {
   pname = "ros-rolling-urdf-parser-plugin";
-  version = "2.14.1-r1";
+  version = "2.16.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/urdf-release/archive/release/rolling/urdf_parser_plugin/2.14.1-1.tar.gz";
-    name = "2.14.1-1.tar.gz";
-    sha256 = "221d960d1ded828b8a87e40b5debd3b5653df6c570a0c4f53fa3470cd06da3ce";
+    url = "https://github.com/ros2-gbp/urdf-release/archive/release/rolling/urdf_parser_plugin/2.16.0-1.tar.gz";
+    name = "2.16.0-1.tar.gz";
+    sha256 = "f28efde1d851b2c592fab7ea088cb153c0807b4579ab0e36f0c89d8ce759b1bb";
   };
 
   buildType = "ament_cmake";

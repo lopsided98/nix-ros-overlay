@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, libx11 }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-keyboard";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_keyboard/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "2ac52aada8bebe0be461ddb69177d16a93530408544c882b03c2c52bef99ee7d";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_keyboard/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "d486e0dda5719221d0a3c734ca2d01df98ff3abe503c6b40248c66ad8647bd40";
   };
 
   buildType = "ament_cmake";

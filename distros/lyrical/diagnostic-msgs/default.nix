@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, builtin-interfaces, geometry-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-diagnostic-msgs";
-  version = "5.9.4-r1";
+  version = "5.9.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/diagnostic_msgs/5.9.4-1.tar.gz";
-    name = "5.9.4-1.tar.gz";
-    sha256 = "8875d1bf9597c209cdd138d2f8521de2d732cb9c7013359424722c6bf07b78df";
+    url = "https://github.com/ros2-gbp/common_interfaces-release/archive/release/lyrical/diagnostic_msgs/5.9.5-1.tar.gz";
+    name = "5.9.5-1.tar.gz";
+    sha256 = "286ed85be6a114043d002efc9de26ad914d3312e1de34edb3565dee4007d593d";
   };
 
   buildType = "ament_cmake";

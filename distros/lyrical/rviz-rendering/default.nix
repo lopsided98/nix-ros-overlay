@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gmock, ament-cmake-gtest, ament-cmake-ros, ament-index-cpp, ament-lint-auto, ament-lint-common, assimp, eigen, eigen3-cmake-module, qt5or6, resource-retriever, rviz-ogre-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-rviz-rendering";
-  version = "15.3.1-r1";
+  version = "15.3.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rviz-release/archive/release/lyrical/rviz_rendering/15.3.1-1.tar.gz";
-    name = "15.3.1-1.tar.gz";
-    sha256 = "5a0e51ae8cb07a455dea2ee4867ac177a70b636df2ddb41aa7bac6683c4a04c9";
+    url = "https://github.com/ros2-gbp/rviz-release/archive/release/lyrical/rviz_rendering/15.3.3-1.tar.gz";
+    name = "15.3.3-1.tar.gz";
+    sha256 = "e115f3ee667a33344aef9dfb26dffb5e8f263ae4a66400bf6288683a9a9276da";
   };
 
   buildType = "ament_cmake";

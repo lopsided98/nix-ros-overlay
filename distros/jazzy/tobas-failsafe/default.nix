@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-drone-msgs-adapter, tobas-dsp, tobas-mission-items, tobas-mission-msgs, tobas-msgs-adapter, tobas-node, tobas-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-failsafe";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_failsafe/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "d57329cf905019ed53747e6fa25c3bf496b2202a9196dadc79e8939a2dfe3582";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_failsafe/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "7d4353b6043dd3bd7b6d52eee35b00c0c2b1da932898d823716fe405ce61b237";
   };
 
   buildType = "ament_cmake";

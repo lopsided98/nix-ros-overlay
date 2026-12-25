@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-hwdrivers, mrpt-obs }:
 buildRosPackage {
   pname = "ros-humble-mola-input-video";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_input_video/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "f5b50ddea010b7d1d991958d28ab83fd555ff7986fc7591b6fbda4091db1ca30";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/humble/mola_input_video/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "19438621bb7e68237a792825a0b9604c6779d8250c83fcd80e18de19c9def0ac";
   };
 
   buildType = "cmake";

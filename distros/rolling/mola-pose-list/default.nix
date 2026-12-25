@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-maps, mrpt-poses }:
 buildRosPackage {
   pname = "ros-rolling-mola-pose-list";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_pose_list/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "97103a5815fb47c2ad59c09976ae01a534a2090625dc3b4af552b0fe226dd2f5";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_pose_list/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "4e27cc1fe33a5777be94d6244d33d574a001f10fc329918fb2b2a91e7a30a7fd";
   };
 
   buildType = "cmake";

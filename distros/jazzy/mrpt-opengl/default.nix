@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, libGL, libGLU, libglvnd, mrpt-img, mrpt-poses, mrpt-viz, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-opengl";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_opengl/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "1eaf57a9400b55ab678b6cf4ccdac66fac7dc7fa79ae7bc2cd8e7604dd90e476";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_opengl/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "b85b45cf26540ec413c178b765be694c6d4ecdaaca1ab35abe09057836758df1";
   };
 
   buildType = "cmake";

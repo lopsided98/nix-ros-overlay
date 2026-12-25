@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-xmllint, ament-lint-auto, geometry-msgs, mrpt-hwdrivers, mrpt-sensorlib, rclcpp, ros-environment, sensor-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-humble-mrpt-sensor-bumblebee-stereo";
-  version = "0.5.0-r1";
+  version = "0.5.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_sensors-release/archive/release/humble/mrpt_sensor_bumblebee_stereo/0.5.0-1.tar.gz";
-    name = "0.5.0-1.tar.gz";
-    sha256 = "171cd9e50eed2c6dc1bcb2f4f622882c1dc7904926a7837073e2b08c0005c1df";
+    url = "https://github.com/ros2-gbp/mrpt_sensors-release/archive/release/humble/mrpt_sensor_bumblebee_stereo/0.5.1-1.tar.gz";
+    name = "0.5.1-1.tar.gz";
+    sha256 = "af24235f1cbae138d8759a580955dc1fd424319205ad68e450add2a60281b7bc";
   };
 
   buildType = "ament_cmake";

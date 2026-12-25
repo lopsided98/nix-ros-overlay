@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, boost, nebula-core-common, nebula-core-hw-interfaces, nebula-velodyne-common }:
 buildRosPackage {
   pname = "ros-humble-nebula-velodyne-hw-interfaces";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_velodyne_hw_interfaces/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "142a0f5171fb3cec36b5bf4db2d61578c3fbc83695e899932a796e9f3ac04321";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula_velodyne_hw_interfaces/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "0152f2bd511764391b4899b32b4e5c5e3e562ebd196181c5ceec234ed302aa84";
   };
 
   buildType = "ament_cmake";

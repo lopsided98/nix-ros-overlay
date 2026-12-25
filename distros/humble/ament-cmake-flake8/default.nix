@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test, ament-flake8 }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-flake8";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_flake8/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "f344ec2a60b6126b02708d3a9722b1a572c9d206bd4497b92f234d5539e097b2";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_flake8/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "86f1b03bde5b3466c9a833a44ec3d3fbf82fa2549a52594304df3f150ab9402f";
   };
 
   buildType = "ament_cmake";

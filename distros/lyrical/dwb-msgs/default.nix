@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, backward-ros, builtin-interfaces, geometry-msgs, nav-2d-msgs, nav-msgs, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-dwb-msgs";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/dwb_msgs/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "042e66886430f4d62ded75c857a6866b3b40229b3609da958ff829fd37c53a30";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/dwb_msgs/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "42f53c9082c35deae4bfed36999e6ef230e1f90dd14d4935cdff0031577c3881";
   };
 
   buildType = "ament_cmake";

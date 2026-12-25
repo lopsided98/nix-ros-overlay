@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, iceoryx-hoofs, iceoryx-posh, openssl }:
 buildRosPackage {
   pname = "ros-rolling-cyclonedds";
-  version = "11.0.1-r3";
+  version = "11.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/cyclonedds-release/archive/release/rolling/cyclonedds/11.0.1-3.tar.gz";
-    name = "11.0.1-3.tar.gz";
-    sha256 = "a8ae16f7c7ba039277b42495e21e2b7fb301fc8228cc973fe4e512bdb8ba2c03";
+    url = "https://github.com/ros2-gbp/cyclonedds-release/archive/release/rolling/cyclonedds/11.1.0-1.tar.gz";
+    name = "11.1.0-1.tar.gz";
+    sha256 = "c47b25aca1cbce79eb90f9dbf4a5c5fb3e75aae25bbe4a3f2dd3179c9b9e88ee";
   };
 
   buildType = "cmake";

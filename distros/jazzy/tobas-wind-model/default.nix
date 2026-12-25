@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-constants, tobas-std-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-wind-model";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_wind_model/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "441a49c32011a447d05d8589eddfa9e61ffe8226c43aaac777b5f953a856bdf1";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_wind_model/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "f6c5c9ad765624f4bc3af8e9d28a4a9d53af13bd3fa6bbd7f0302a027405181e";
   };
 
   buildType = "ament_cmake";

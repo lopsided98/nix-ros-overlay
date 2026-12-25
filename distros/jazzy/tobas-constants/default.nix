@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, yaml-cpp }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-constants";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_constants/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "20fe98d7b01a5e8c95ed26204c1e2214996b952bb4c1727b5e4e169b1ecf8eb0";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_constants/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "3ca73a333b2cd2ddf14921755b97fc1090b6abfcd47a272ce93eadeb73774f80";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, performance-test-fixture, rcutils, rosidl-buffer, rosidl-typesupport-interface }:
 buildRosPackage {
   pname = "ros-rolling-rosidl-runtime-c";
-  version = "5.3.3-r1";
+  version = "5.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_runtime_c/5.3.3-1.tar.gz";
-    name = "5.3.3-1.tar.gz";
-    sha256 = "fb6c37ca94e6b48c95ca0ee5075f06e23cc66d8c3c7b44129475f8389afb69ee";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_runtime_c/5.4.1-1.tar.gz";
+    name = "5.4.1-1.tar.gz";
+    sha256 = "efc72f6b2b170dca6c68ceb93fc1362b221df389e43d3dda0291055196ef0f71";
   };
 
   buildType = "ament_cmake";

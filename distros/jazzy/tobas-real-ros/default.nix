@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, magic-enum, sensor-msgs, tobas-drone-msgs-adapter, tobas-dsp, tobas-linux, tobas-msgs-adapter, tobas-node, tobas-property-tree, tobas-real-common, tobas-real-msgs, tobas-string-tools, tobas-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-real-ros";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_real_ros/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "4ed3396904ebcd5872fe1e8edb3c4e37992bd27f9648d76090b1d25da81daa13";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_real_ros/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "ad7f14321fc995ba12ddbd998eeb07f5df1097826a72a6268cee4915a9efb491";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, backward-ros, costmap-queue, dwb-core, dwb-critics, dwb-msgs, dwb-plugins, nav-2d-msgs, nav-2d-utils, nav2-common }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-dwb-controller";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_dwb_controller/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "64f8e2645796fee25b38bf9863c705d6a2442eefb440ac996d4185d3de6d0dba";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_dwb_controller/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "a031892bd1ed225266bdae3b5859be26dc2142475faf560efe108ce079243758";
   };
 
   buildType = "ament_cmake";

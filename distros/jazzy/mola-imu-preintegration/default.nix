@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mrpt-containers, mrpt-obs, mrpt-poses }:
 buildRosPackage {
   pname = "ros-jazzy-mola-imu-preintegration";
-  version = "3.1.0-r1";
+  version = "3.1.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_imu_preintegration-release/archive/release/jazzy/mola_imu_preintegration/3.1.0-1.tar.gz";
-    name = "3.1.0-1.tar.gz";
-    sha256 = "7e559eac44246df54db96122a15a60d2e203b11226ebb25165b2ecd9662a7ee8";
+    url = "https://github.com/ros2-gbp/mola_imu_preintegration-release/archive/release/jazzy/mola_imu_preintegration/3.1.1-1.tar.gz";
+    name = "3.1.1-1.tar.gz";
+    sha256 = "39e04cf4309c1788569c9bf7f0652ad2691013b23e968c013e02f18eb9aca0fa";
   };
 
   buildType = "cmake";

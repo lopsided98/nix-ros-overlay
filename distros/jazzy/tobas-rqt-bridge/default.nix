@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, qt5, tobas-constants, tobas-msgs-adapter, tobas-path-tools, tobas-real-common, tobas-ros2-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-rqt-bridge";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rqt_bridge/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "706c15a9fb12cad475e541591db0f0f6495eea24f7bfaf8373fa257506dcccdb";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_rqt_bridge/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "26d6a906bb08292dac1b70a246d07799856f284b451642410c06137c14fb95c5";
   };
 
   buildType = "ament_cmake";

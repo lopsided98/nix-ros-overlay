@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, cmake, gtsam, mola-common, mola-georeferencing, mola-gtsam-factors, mola-input-rosbag1, mola-input-rosbag2, mola-kernel, mola-launcher, mola-lidar-odometry, mola-sm-loop-closure, mola-state-estimation-smoother, mola-test-datasets, mola-viz, mola-yaml, mp2p-icp, mrpt-maps, mrpt-poses, ros-environment, rosbag2-storage-mcap }:
 buildRosPackage {
   pname = "ros-rolling-mola-mapper";
-  version = "0.2.0-r1";
+  version = "0.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_mapper-release/archive/release/rolling/mola_mapper/0.2.0-1.tar.gz";
-    name = "0.2.0-1.tar.gz";
-    sha256 = "5f26a6702a5c4e1cbd074b89327397904f5f3c0871f945859da6a7dbf813e98c";
+    url = "https://github.com/ros2-gbp/mola_mapper-release/archive/release/rolling/mola_mapper/0.3.0-1.tar.gz";
+    name = "0.3.0-1.tar.gz";
+    sha256 = "f5723cf7687f848bdd188c08e786b821999a8d81724ad9a16faf6d07a32c5378";
   };
 
   buildType = "ament_cmake";

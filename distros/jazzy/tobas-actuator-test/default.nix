@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, libsForQt5, tobas-dparam-client, tobas-drone-core, tobas-gui-common, tobas-qt-tools, tobas-rqt-bridge }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-actuator-test";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_actuator_test/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "7440d506c556c761e7dadfdbbf4459abcbb42e38f35d4cdb2a56cb6e9ed02623";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_actuator_test/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "bbd1c161b773a169c58046019a9e3280d78507b22b6cef1342ec562093854ac0";
   };
 
   buildType = "ament_cmake";

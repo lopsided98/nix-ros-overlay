@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, nebula-continental, nebula-hesai, nebula-robosense, nebula-velodyne, ros-testing }:
 buildRosPackage {
   pname = "ros-humble-nebula";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "b24223dcb9082e8201649bd68e9af588ac12d428d71b5622fded5c7e49e25467";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/nebula/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "a910b8cd4cf76251c56d8c9791f75bb50fa11441496c3f967340b3d764407b23";
   };
 
   buildType = "ament_cmake";

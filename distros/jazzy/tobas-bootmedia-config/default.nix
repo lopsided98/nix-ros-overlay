@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-cpp, magic-enum, simpleini, tobas-constants, tobas-crypt, tobas-gui-common, tobas-inja-vendor, tobas-path-tools, tobas-qt-tools, tobas-ssh-authkey, tobas-udev, tobas-wpa-supplicant }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-bootmedia-config";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_bootmedia_config/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "68cc33ba158533414e72ee4ba17a43dd684306989ce74e5d73d7c55dbbea8ce1";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_bootmedia_config/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "1a9212f91f0ddeabc901657eef4c134be9918ba8772817b919e36fdc6376b2a6";
   };
 
   buildType = "ament_cmake";

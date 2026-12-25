@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros-core, ament-index-python, ament-lint-auto, ament-lint-common, python3, rosidl-buffer, rosidl-cli, rosidl-cmake, rosidl-generator-c, rosidl-parser, rosidl-pycommon, rosidl-runtime-c, rosidl-typesupport-interface }:
 buildRosPackage {
   pname = "ros-rolling-rosidl-typesupport-introspection-c";
-  version = "5.3.3-r1";
+  version = "5.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_typesupport_introspection_c/5.3.3-1.tar.gz";
-    name = "5.3.3-1.tar.gz";
-    sha256 = "9b4e859452970a355b554c2690aa1606e6a4285cb3cede0800bf44d12f5c5bf1";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_typesupport_introspection_c/5.4.1-1.tar.gz";
+    name = "5.4.1-1.tar.gz";
+    sha256 = "b41f20854c8f42e13f417b617c5f36211b3e78b2afb78b89c1d9ff125a0da33e";
   };
 
   buildType = "ament_cmake";

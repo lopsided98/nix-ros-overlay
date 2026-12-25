@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, auto-apms-behavior-tree, auto-apms-interfaces, auto-apms-mission, auto-apms-ros2behavior, auto-apms-util, rclcpp-components }:
 buildRosPackage {
   pname = "ros-jazzy-auto-apms-examples";
-  version = "1.7.0-r1";
+  version = "1.8.0-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_examples/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "30b517d4257dfeabaa2d028dea2d20d86c2029a0473ed15c6041cb8220c67c64";
+    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_examples/1.8.0-2.tar.gz";
+    name = "1.8.0-2.tar.gz";
+    sha256 = "638e84af08f6b9c900404f8fc2578b078976705ab6a5220cf5d2d9c934d8ac3c";
   };
 
   buildType = "ament_cmake";

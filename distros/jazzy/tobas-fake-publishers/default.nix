@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-constants, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-fake-publishers";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fake_publishers/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "177d7edd347a5adb858a1317fc6f7f5116944fcb67ef757b3329c7017b82e9da";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_fake_publishers/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "9884f541e3c36a7e9fb412fd617a38321dbea40f3b84ead4526036879766dfd5";
   };
 
   buildType = "ament_cmake";

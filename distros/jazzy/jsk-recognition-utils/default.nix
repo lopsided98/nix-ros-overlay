@@ -16,7 +16,7 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake python3Packages.cython python3Packages.setuptools ros-environment ];
   checkInputs = [ ament-cmake-gtest ];
-  propagatedBuildInputs = [ boost eigen geometry-msgs image-geometry jsk-recognition-msgs jsoncpp opencv opencv.cxxdev pcl pcl-conversions pcl-msgs python3Packages.scikitimage python3Packages.shapely rclcpp sensor-msgs std-msgs visualization-msgs yaml-cpp ];
+  propagatedBuildInputs = [ boost eigen geometry-msgs image-geometry jsk-recognition-msgs jsoncpp opencv opencv.cxxdev pcl pcl-conversions pcl-msgs python3Packages.scikit-image python3Packages.shapely rclcpp sensor-msgs std-msgs visualization-msgs yaml-cpp ];
   nativeBuildInputs = [ ament-cmake python3Packages.setuptools ];
 
   meta = {

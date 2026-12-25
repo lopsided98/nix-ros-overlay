@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-cpp, builtin-interfaces, eigen, geometry-msgs, pinocchio, python3, python3Packages, roboplan-core, roboplan-example-models, rosidl-generator-cpp, sensor-msgs, tf2-eigen, trajectory-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-roboplan-ros-cpp";
-  version = "0.8.0-r2";
+  version = "0.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/roboplan_ros-release/archive/release/lyrical/roboplan_ros_cpp/0.8.0-2.tar.gz";
-    name = "0.8.0-2.tar.gz";
-    sha256 = "4de91f41f92714b32f9c137fb0d450c3e0091d205dca08c3f48f70d506046f7a";
+    url = "https://github.com/ros2-gbp/roboplan_ros-release/archive/release/lyrical/roboplan_ros_cpp/0.9.0-1.tar.gz";
+    name = "0.9.0-1.tar.gz";
+    sha256 = "81a2f8dbd33e6d4f1fac6e4954589f1f6e1bc98812e6ac76e1b5f719bdacba2a";
   };
 
   buildType = "ament_cmake";

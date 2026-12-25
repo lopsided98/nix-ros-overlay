@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, python-qt-binding, python3Packages, qt-gui, rclpy, rqt-gui }:
 buildRosPackage {
   pname = "ros-rolling-rqt-gui-py";
-  version = "2.0.5-r1";
+  version = "2.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rqt-release/archive/release/rolling/rqt_gui_py/2.0.5-1.tar.gz";
-    name = "2.0.5-1.tar.gz";
-    sha256 = "6b3aa8ae7322797f21c3be69ada10e386a56da9b7c685118eb299753398b3e4a";
+    url = "https://github.com/ros2-gbp/rqt-release/archive/release/rolling/rqt_gui_py/2.1.0-1.tar.gz";
+    name = "2.1.0-1.tar.gz";
+    sha256 = "9cb24edbf159387b983c249972de498a393069b81d55fd84fba37f69c7ad4f0f";
   };
 
   buildType = "ament_python";

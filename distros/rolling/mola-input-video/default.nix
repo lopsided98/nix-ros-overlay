@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-kernel, mrpt-hwdrivers, mrpt-obs }:
 buildRosPackage {
   pname = "ros-rolling-mola-input-video";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_input_video/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "09f46fd6f51893f88294db8854b2317a26ba1e8f9a1c4db5e7df03094a708bc0";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_input_video/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "81dcc30350c15dc4c46b3a6006ce6904b41d8522f0f14d8f63b334ec2854c717";
   };
 
   buildType = "cmake";

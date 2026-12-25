@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-dparam-client, tobas-drone-core, tobas-gui-common, tobas-qt-tools, tobas-ros2-tools, tobas-ssh-client, tobas-string-tools }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-parameter-tuning";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_parameter_tuning/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "63a8cceb73a59f92ac3a403d4a577400196a0d8e46132dc5d3acdf09515385fd";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_parameter_tuning/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "e9ce285bb68b172a95b9e9df6286802c5fdf3b104a2b8021e073579558d2be42";
   };
 
   buildType = "ament_cmake";

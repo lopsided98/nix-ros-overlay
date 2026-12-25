@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, python3Packages, rqt-gui, rqt-gui-cpp, rqt-gui-py, rqt-py-common }:
 buildRosPackage {
   pname = "ros-rolling-rqt";
-  version = "2.0.5-r1";
+  version = "2.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rqt-release/archive/release/rolling/rqt/2.0.5-1.tar.gz";
-    name = "2.0.5-1.tar.gz";
-    sha256 = "cd70fdf949c7f37179b8076adb436c4a79b929674786660796caa7d2f2bba5d3";
+    url = "https://github.com/ros2-gbp/rqt-release/archive/release/rolling/rqt/2.1.0-1.tar.gz";
+    name = "2.1.0-1.tar.gz";
+    sha256 = "f626abbc6987371eb036049c6badaa29eadd9b42b12870b82617ae30c94061d1";
   };
 
   buildType = "ament_python";

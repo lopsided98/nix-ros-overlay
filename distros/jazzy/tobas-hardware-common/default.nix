@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, std-srvs, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-hardware-common";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_hardware_common/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "ca282bab9313a721d99a60226ccfed5b7f3bd1b184e44686df4cb00c03ca238b";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_hardware_common/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "44a7cb5a45997349df8ce60d5300829e0125f53f609b6c810b575e37a7e6dbd2";
   };
 
   buildType = "ament_cmake";

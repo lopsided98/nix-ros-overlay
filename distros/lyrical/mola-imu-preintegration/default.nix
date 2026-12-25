@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mrpt-containers, mrpt-obs, mrpt-poses }:
 buildRosPackage {
   pname = "ros-lyrical-mola-imu-preintegration";
-  version = "3.1.0-r1";
+  version = "3.1.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_imu_preintegration-release/archive/release/lyrical/mola_imu_preintegration/3.1.0-1.tar.gz";
-    name = "3.1.0-1.tar.gz";
-    sha256 = "bcb4130633196292ca5760426b18b1cc92b03b13f99b0e3d9a9d184d74a5a252";
+    url = "https://github.com/ros2-gbp/mola_imu_preintegration-release/archive/release/lyrical/mola_imu_preintegration/3.1.1-1.tar.gz";
+    name = "3.1.1-1.tar.gz";
+    sha256 = "18cf934e0d1910575334693b1a2134b142356929f5b2cd022b3afeca3d050cec";
   };
 
   buildType = "cmake";

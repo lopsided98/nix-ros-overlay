@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, diagnostic-msgs, lttng-tools, rcl, rclcpp, rclpy, ros2run, rosgraph-monitor-msgs, statistics-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-ros2-pulse";
-  version = "0.9.3-r1";
+  version = "0.10.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_pulse-release/archive/release/rolling/ros2_pulse/0.9.3-1.tar.gz";
-    name = "0.9.3-1.tar.gz";
-    sha256 = "736810e800e3eca6fbebefa4287667fa64fec14ac7da2d2553b8541cfcdfea63";
+    url = "https://github.com/ros2-gbp/ros2_pulse-release/archive/release/rolling/ros2_pulse/0.10.0-1.tar.gz";
+    name = "0.10.0-1.tar.gz";
+    sha256 = "967d1c3e349053295b97cbaacf73a05b1a7790a025295567a40c5238a11b94db";
   };
 
   buildType = "ament_cmake";

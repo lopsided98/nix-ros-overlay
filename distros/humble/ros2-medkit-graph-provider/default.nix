@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gtest, ament-lint-auto, ament-lint-common, diagnostic-msgs, nlohmann_json, rclcpp, ros2-medkit-cmake, ros2-medkit-gateway }:
 buildRosPackage {
   pname = "ros-humble-ros2-medkit-graph-provider";
-  version = "0.7.2-r1";
+  version = "0.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/humble/ros2_medkit_graph_provider/0.7.2-1.tar.gz";
-    name = "0.7.2-1.tar.gz";
-    sha256 = "28977ce93694f2b6dae21ffbf60424b1be6e228a961d22e6d238fcebf50614e9";
+    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/humble/ros2_medkit_graph_provider/0.8.0-1.tar.gz";
+    name = "0.8.0-1.tar.gz";
+    sha256 = "510d0ea34a9ec9391f65683f8fee665e881b0563758b2e61113f34746cd6620d";
   };
 
   buildType = "ament_cmake";

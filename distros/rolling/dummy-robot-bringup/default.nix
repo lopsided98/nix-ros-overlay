@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-python, ament-lint-auto, ament-lint-common, dummy-map-server, dummy-sensors, launch, launch-ros, robot-state-publisher, rviz2 }:
 buildRosPackage {
   pname = "ros-rolling-dummy-robot-bringup";
-  version = "0.38.1-r1";
+  version = "0.38.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/dummy_robot_bringup/0.38.1-1.tar.gz";
-    name = "0.38.1-1.tar.gz";
-    sha256 = "47d7d3230b463aba50691ed5b2ada726b806bdd054d950e11f8fcf70689ef55a";
+    url = "https://github.com/ros2-gbp/demos-release/archive/release/rolling/dummy_robot_bringup/0.38.2-1.tar.gz";
+    name = "0.38.2-1.tar.gz";
+    sha256 = "6ffe12ef84778fe8bdfdc91eeb0de0aad21b87b8e38ec6970589e3e8ce90f6e1";
   };
 
   buildType = "ament_cmake";

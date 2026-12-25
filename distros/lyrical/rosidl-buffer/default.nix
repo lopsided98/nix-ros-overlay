@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common }:
 buildRosPackage {
   pname = "ros-lyrical-rosidl-buffer";
-  version = "5.2.3-r1";
+  version = "5.2.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/lyrical/rosidl_buffer/5.2.3-1.tar.gz";
-    name = "5.2.3-1.tar.gz";
-    sha256 = "68d738c78d35c5c3846c6c64939c95921a65a83af5e8d27a9102a676301d1b9b";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/lyrical/rosidl_buffer/5.2.4-1.tar.gz";
+    name = "5.2.4-1.tar.gz";
+    sha256 = "7e0d47ae5e87c229b43a6e41fdb23ae2955fc8ce986080b1709943f6a66dd812";
   };
 
   buildType = "ament_cmake";

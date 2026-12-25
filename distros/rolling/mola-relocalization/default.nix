@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mola-pose-list, mola-test-datasets, mp2p-icp, mrpt-maps, mrpt-obs }:
 buildRosPackage {
   pname = "ros-rolling-mola-relocalization";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_relocalization/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "9d988265240f1d49d4103b039f833d1eb8e81e7cf30b0ddfa3c5dff03c1a6926";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_relocalization/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "d5597f45205572660593999813f18d27be1c5af9686cefb1991a9719fb151bda";
   };
 
   buildType = "cmake";

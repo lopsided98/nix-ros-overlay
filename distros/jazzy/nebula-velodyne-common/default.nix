@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-lint-auto, autoware-cmake, nebula-core-common, ros-environment, yaml-cpp }:
 buildRosPackage {
   pname = "ros-jazzy-nebula-velodyne-common";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_velodyne_common/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "a22479e6c396c591b279a632062d4df9ad308d968d190364edfeca9742e7e868";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/jazzy/nebula_velodyne_common/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "26e18b494801b59b86c03a966cc60e391cdca2d79a1260ad6c47bddae7b84c23";
   };
 
   buildType = "ament_cmake";

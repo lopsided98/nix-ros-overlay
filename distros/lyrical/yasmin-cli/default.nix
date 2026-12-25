@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-index-python, rclpy, ros2cli, yasmin, yasmin-editor, yasmin-factory, yasmin-plugins-manager, yasmin-viewer }:
 buildRosPackage {
   pname = "ros-lyrical-yasmin-cli";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_cli/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "1315d20f48f817449def2783604e4eb4b16322c0dbcba2229de45412233ca1b5";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_cli/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "c31d723313dac4e70fb9c91dfe0c1be1c53592d5e99137ca375b617e53b3bb4b";
   };
 
   buildType = "ament_python";

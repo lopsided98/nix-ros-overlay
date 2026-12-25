@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-io, mrpt-random, mrpt-serialization, mrpt-system, nanoflann-vendor, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-math";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_math/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "bd54bc4fe16e3deee8853644c4a21b110fb67a7979b2c6ed7279c479a965a9df";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_math/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "983d42a8071844020f853fc23af7044dc5932c35fcb7ed8e642f74d57df33454";
   };
 
   buildType = "cmake";

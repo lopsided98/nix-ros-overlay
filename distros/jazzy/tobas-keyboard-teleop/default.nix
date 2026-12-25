@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-command-msgs-adapter, tobas-keyboard, tobas-mission-items, tobas-mission-msgs, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-keyboard-teleop";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_keyboard_teleop/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "f0ac2f3e955a9b1ab9cd4c890c608baafc914f8dc210c9acb51044eb8f7b8594";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_keyboard_teleop/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "8d1693768b43d3a6e8e255dc7e7b5709c7a521394b7d652d900f63dcdf25069c";
   };
 
   buildType = "ament_cmake";

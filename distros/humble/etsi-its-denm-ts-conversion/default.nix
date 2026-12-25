@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, etsi-its-denm-ts-coding, etsi-its-denm-ts-msgs, etsi-its-primitives-conversion }:
 buildRosPackage {
   pname = "ros-humble-etsi-its-denm-ts-conversion";
-  version = "3.5.0-r1";
+  version = "3.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_denm_ts_conversion/3.5.0-1.tar.gz";
-    name = "3.5.0-1.tar.gz";
-    sha256 = "2c3da8ffb26f9daba8ed46e32150e08823daccd2b3289be5a5a5cc0ddfcd5efe";
+    url = "https://github.com/ros2-gbp/etsi_its_messages-release/archive/release/humble/etsi_its_denm_ts_conversion/3.6.0-1.tar.gz";
+    name = "3.6.0-1.tar.gz";
+    sha256 = "b49181e8a9ce70d4a104e81bc2abe360bb8f56cdd952a01355fbdea0355d98a7";
   };
 
   buildType = "ament_cmake";

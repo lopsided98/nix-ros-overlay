@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, lz4 }:
 buildRosPackage {
   pname = "ros-rolling-lz4-cmake-module";
-  version = "0.35.0-r1";
+  version = "0.36.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/rolling/lz4_cmake_module/0.35.0-1.tar.gz";
-    name = "0.35.0-1.tar.gz";
-    sha256 = "dad4abfa2701c022ad895ced15eee7d96cf68f9a0854c8f38a0b58e09487d237";
+    url = "https://github.com/ros2-gbp/rosbag2-release/archive/release/rolling/lz4_cmake_module/0.36.0-1.tar.gz";
+    name = "0.36.0-1.tar.gz";
+    sha256 = "7102ccab8e54c6fbb377754018c3bdeb80a28aca72c036864a5fbc2d181fd27e";
   };
 
   buildType = "ament_cmake";

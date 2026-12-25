@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-ros, ament-index-cpp, ament-lint-auto, ament-lint-common, geometry-msgs, launch, launch-ros, launch-testing, lcov, nav-msgs, nav2-amcl, nav2-behavior-tree, nav2-bringup, nav2-common, nav2-lifecycle-manager, nav2-map-server, nav2-minimal-tb3-sim, nav2-msgs, nav2-navfn-planner, nav2-planner, nav2-ros-common, nav2-util, navigation2, python3Packages, rclcpp, rclcpp-lifecycle, rclpy, robot-state-publisher, std-msgs, tf2, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-nav2-system-tests";
-  version = "1.5.3-r1";
+  version = "1.5.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_system_tests/1.5.3-1.tar.gz";
-    name = "1.5.3-1.tar.gz";
-    sha256 = "5d30fffc36e9bd1cb7d3a17dda6302c70204f4e49d8f6cbda8ca4f3488254eda";
+    url = "https://github.com/ros2-gbp/navigation2-release/archive/release/lyrical/nav2_system_tests/1.5.4-1.tar.gz";
+    name = "1.5.4-1.tar.gz";
+    sha256 = "db898d96502bd8188588eb69d99cd354e28c761168e6253a6a63da8bbc6ece31";
   };
 
   buildType = "ament_cmake";

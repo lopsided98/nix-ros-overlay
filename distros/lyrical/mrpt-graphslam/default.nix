@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-gui, mrpt-slam, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-graphslam";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_graphslam/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "3739269fe0cc5b344f6b3ce0e155e393a818bd8fe721eec98f009fcc1b9573b9";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_graphslam/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "9555aae57b6efb596876bcf73c80453c6e0ff0844ce6a19c2072cf9858a5d7bc";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, cppzmq, git, rclcpp, ros-environment, sqlite, tinyxml-2, tinyxml2-vendor }:
 buildRosPackage {
   pname = "ros-jazzy-behaviortree-cpp";
-  version = "4.11.1-r1";
+  version = "4.11.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/behaviortree_cpp_v4-release/archive/release/jazzy/behaviortree_cpp/4.11.1-1.tar.gz";
-    name = "4.11.1-1.tar.gz";
-    sha256 = "bb30fb8616f7b6ea2321be899f820a571adba168e45ab822af0dff9547a198b2";
+    url = "https://github.com/ros2-gbp/behaviortree_cpp_v4-release/archive/release/jazzy/behaviortree_cpp/4.11.2-1.tar.gz";
+    name = "4.11.2-1.tar.gz";
+    sha256 = "b1c3274160a58c1082681e81332cb96815fe56c761cc6e0ec9107fd13f7e873b";
   };
 
   buildType = "ament_cmake";

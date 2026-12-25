@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-python, python3, python3Packages, roboplan-common, roboplan-core, roboplan-example-models, toppra }:
 buildRosPackage {
   pname = "ros-jazzy-roboplan-toppra";
-  version = "0.8.0-r1";
+  version = "0.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/jazzy/roboplan_toppra/0.8.0-1.tar.gz";
-    name = "0.8.0-1.tar.gz";
-    sha256 = "ef99126314d933efe98e5f7e7edb8775427669838e50270c39c649e47da41339";
+    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/jazzy/roboplan_toppra/0.9.0-1.tar.gz";
+    name = "0.9.0-1.tar.gz";
+    sha256 = "56e929604206956e5debed82fbf32344ce98b06a6eed8337e28bddc57e1f19c9";
   };
 
   buildType = "ament_cmake";

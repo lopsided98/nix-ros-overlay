@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-cppcheck, ament-cmake-cpplint, ament-cmake-google-benchmark, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-ros, ament-cmake-uncrustify, ament-cmake-xmllint, builtin-interfaces, geometry-msgs, rcutils, rosidl-runtime-cpp }:
 buildRosPackage {
   pname = "ros-lyrical-tf2";
-  version = "0.45.11-r1";
+  version = "0.45.13-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2/0.45.11-1.tar.gz";
-    name = "0.45.11-1.tar.gz";
-    sha256 = "9d4aa76435b13a6a18c1870f36c49bb7d1134cfc3d505cb014d9b47b6a662c46";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/lyrical/tf2/0.45.13-1.tar.gz";
+    name = "0.45.13-1.tar.gz";
+    sha256 = "081344c02b030326f504cf61fe1645fc1dbd9450c74fa20f4a20c488f97af776";
   };
 
   buildType = "ament_cmake";

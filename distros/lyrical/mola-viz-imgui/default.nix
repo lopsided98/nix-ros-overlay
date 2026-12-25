@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, glfw3, mola-kernel, mrpt-gui, mrpt-imgui, mrpt-maps, mrpt-obs, mrpt-opengl, mrpt-viz }:
 buildRosPackage {
   pname = "ros-lyrical-mola-viz-imgui";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_viz_imgui/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "426478d2567570bbc46736d28b33af57b28de58d3cf2b5c519d80da7a566b97d";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_viz_imgui/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "b17f1aea63389ce77199b03567832316124b618654cc9112060c368686c43dfb";
   };
 
   buildType = "cmake";

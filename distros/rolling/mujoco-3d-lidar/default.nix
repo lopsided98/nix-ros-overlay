@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, mujoco-vendor }:
 buildRosPackage {
   pname = "ros-rolling-mujoco-3d-lidar";
-  version = "0.1.4-r1";
+  version = "0.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mujoco_ros2_control-release/archive/release/rolling/mujoco_3d_lidar/0.1.4-1.tar.gz";
-    name = "0.1.4-1.tar.gz";
-    sha256 = "94865a2de05ee056c4274df67153490f3a2e6aee0b47aa8fd1312edad50af2cd";
+    url = "https://github.com/ros2-gbp/mujoco_ros2_control-release/archive/release/rolling/mujoco_3d_lidar/0.1.5-1.tar.gz";
+    name = "0.1.5-1.tar.gz";
+    sha256 = "fe165fce3d02eb8282cb8c9474af655d3d715bbda03003cefd39f12db7bf81f7";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, rclcpp, sensor-msgs, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-camera-calibration-parsers";
-  version = "6.4.10-r1";
+  version = "6.4.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/image_common-release/archive/release/lyrical/camera_calibration_parsers/6.4.10-1.tar.gz";
-    name = "6.4.10-1.tar.gz";
-    sha256 = "3da4f7847106279004e40b6a55d527311f753c2ffc22afa60b168dc1347e5249";
+    url = "https://github.com/ros2-gbp/image_common-release/archive/release/lyrical/camera_calibration_parsers/6.4.11-1.tar.gz";
+    name = "6.4.11-1.tar.gz";
+    sha256 = "a56f56c75f81786c2c3cd73a6049c689350a1afc7d3cc72948a7e22ae3c54a01";
   };
 
   buildType = "ament_cmake";

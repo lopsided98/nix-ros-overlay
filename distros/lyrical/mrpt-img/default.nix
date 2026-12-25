@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, libjpeg_turbo, mrpt-common, mrpt-config, mrpt-io, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-img";
-  version = "3.8.0-r1";
+  version = "3.8.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_img/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "99a484650c3dc746d7417b675e5f03e7ad32d6438d00953deddb8436dc7f21f6";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_img/3.8.1-1.tar.gz";
+    name = "3.8.1-1.tar.gz";
+    sha256 = "2be51210a1c148afa73ce91c9299754ed6ccdf915db50a1c2cfb5cb5c3a3fa7d";
   };
 
   buildType = "cmake";

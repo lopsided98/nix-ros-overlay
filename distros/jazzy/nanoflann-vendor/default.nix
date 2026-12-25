@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, gtest }:
 buildRosPackage {
   pname = "ros-jazzy-nanoflann-vendor";
-  version = "2.0.2-r1";
+  version = "2.1.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nanoflann-release/archive/release/jazzy/nanoflann_vendor/2.0.2-1.tar.gz";
-    name = "2.0.2-1.tar.gz";
-    sha256 = "da9e1294b7e1d4b0f5b96740d5fcf4daa57216a099f8213ba4530f00849daf66";
+    url = "https://github.com/ros2-gbp/nanoflann-release/archive/release/jazzy/nanoflann_vendor/2.1.1-1.tar.gz";
+    name = "2.1.1-1.tar.gz";
+    sha256 = "2969cac7f499b380f96aaaae9e3b226bb59e55eaf59ee42b6b5deedc3b27e953";
   };
 
   buildType = "cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-debug-msgs-adapter, tobas-eigen-tools, tobas-geographic, tobas-kdl-conversions, tobas-msgs-adapter, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-eskf";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eskf/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "8a5b3c4c0de4460bb43289110264cb407f65d568e3f4749c5d19120f265e3c19";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_eskf/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "920ab959e8e82542b4d0d1012682d6f75b493b933294111a276611310a47647b";
   };
 
   buildType = "ament_cmake";

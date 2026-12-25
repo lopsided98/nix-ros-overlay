@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, fastcdr, rcpputils, rcutils, rmw, rosidl-runtime-c, rosidl-typesupport-cpp, rosidl-typesupport-fastrtps-c, rosidl-typesupport-fastrtps-cpp, test-msgs, tracetools }:
 buildRosPackage {
   pname = "ros-rolling-rmw-unix-socket-cpp";
-  version = "0.6.0-r1";
+  version = "0.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_unix_socket_cpp-release/archive/release/rolling/rmw_unix_socket_cpp/0.6.0-1.tar.gz";
-    name = "0.6.0-1.tar.gz";
-    sha256 = "40f4921afaea96e07ad274314fd8a78c3db08cbcbb0f54ccb00047814c38de7c";
+    url = "https://github.com/ros2-gbp/rmw_unix_socket_cpp-release/archive/release/rolling/rmw_unix_socket_cpp/0.7.0-1.tar.gz";
+    name = "0.7.0-1.tar.gz";
+    sha256 = "f98b779593f54c53cfb018c2bec6024fbf4b2c44f53820d231479cd3bcf2ccaa";
   };
 
   buildType = "ament_cmake";

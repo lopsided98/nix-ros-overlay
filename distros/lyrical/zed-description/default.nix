@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-auto, ament-cmake-copyright, ament-cmake-cppcheck, ament-cmake-lint-cmake, ament-cmake-pep257, ament-cmake-uncrustify, ament-cmake-xmllint, ament-lint-auto, rviz2, xacro }:
 buildRosPackage {
   pname = "ros-lyrical-zed-description";
-  version = "0.2.0-r1";
+  version = "0.3.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/zed-ros2-description-release/archive/release/lyrical/zed_description/0.2.0-1.tar.gz";
-    name = "0.2.0-1.tar.gz";
-    sha256 = "bf63fd51af493daca9a92327de174fcab2488bdf7919a05401474b5a92123282";
+    url = "https://github.com/ros2-gbp/zed-ros2-description-release/archive/release/lyrical/zed_description/0.3.1-1.tar.gz";
+    name = "0.3.1-1.tar.gz";
+    sha256 = "fda5c7444f63489995ae6f4068f5d5e4e62be0efdceba4b60fcbd6c0f6c65074";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, fastcdr, osrf-testing-tools-cpp, rcpputils, rcutils, rmw, rmw-dds-common, rmw-security-common, rosidl-runtime-c, rosidl-runtime-cpp, rosidl-typesupport-fastrtps-c, rosidl-typesupport-fastrtps-cpp, rosidl-typesupport-introspection-c, rosidl-typesupport-introspection-cpp, rti-connext-dds-cmake-module, test-msgs, tracetools }:
 buildRosPackage {
   pname = "ros-rolling-rmw-connextdds";
-  version = "1.3.2-r1";
+  version = "1.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rmw_connextdds-release/archive/release/rolling/rmw_connextdds/1.3.2-1.tar.gz";
-    name = "1.3.2-1.tar.gz";
-    sha256 = "5883c7b925e9638b4eefcef90ad6a927654130acd946f3ca3ceafa3bce3ad303";
+    url = "https://github.com/ros2-gbp/rmw_connextdds-release/archive/release/rolling/rmw_connextdds/1.4.0-1.tar.gz";
+    name = "1.4.0-1.tar.gz";
+    sha256 = "cfa3fab47516d90d48c62ba8c885e77ed3c284fdcae3a35746e92be9981f4463";
   };
 
   buildType = "ament_cmake";

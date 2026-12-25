@@ -5,18 +5,18 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gtest, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, lttng-tools, lttng-ust, pkg-config }:
 buildRosPackage {
   pname = "ros-rolling-tracetools";
-  version = "9.0.0-r1";
+  version = "9.1.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/rolling/tracetools/9.0.0-1.tar.gz";
-    name = "9.0.0-1.tar.gz";
-    sha256 = "dbe614f43a387cb44442fc4276d7e0043ff974158c7f0b844acf4964f3f3ee74";
+    url = "https://github.com/ros2-gbp/ros2_tracing-release/archive/release/rolling/tracetools/9.1.0-1.tar.gz";
+    name = "9.1.0-1.tar.gz";
+    sha256 = "18952d6830ebb049b55013154ce1b17d79acc856097c2ef6cbe827b89d554bfa";
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-gen-version-h ament-cmake-ros-core pkg-config ];
+  buildInputs = [ ament-cmake ament-cmake-gen-version-h pkg-config ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ lttng-tools lttng-ust ];
+  propagatedBuildInputs = [ ament-cmake-ros-core lttng-tools lttng-ust ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ament-cmake-ros-core pkg-config ];
 
   meta = {

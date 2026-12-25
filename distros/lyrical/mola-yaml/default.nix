@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-containers, mrpt-system }:
 buildRosPackage {
   pname = "ros-lyrical-mola-yaml";
-  version = "3.7.0-r1";
+  version = "3.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_yaml/3.7.0-1.tar.gz";
-    name = "3.7.0-1.tar.gz";
-    sha256 = "812959162cd048d04a92c126368a650cce0f8dd2c40f02649fb9dac8d5ca6883";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_yaml/3.8.0-1.tar.gz";
+    name = "3.8.0-1.tar.gz";
+    sha256 = "9801d89d4a6af30e944b9b1e904973e392041697084f44c2aec4d351a92e087d";
   };
 
   buildType = "cmake";

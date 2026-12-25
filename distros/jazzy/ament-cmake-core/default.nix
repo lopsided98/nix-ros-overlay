@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-package, cmake, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-ament-cmake-core";
-  version = "2.5.7-r1";
+  version = "2.5.8-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/jazzy/ament_cmake_core/2.5.7-1.tar.gz";
-    name = "2.5.7-1.tar.gz";
-    sha256 = "0071e9455ba5495e79135a7ceaefe094dfc6843b4b4fe34e42e506f3ace0ba89";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/jazzy/ament_cmake_core/2.5.8-1.tar.gz";
+    name = "2.5.8-1.tar.gz";
+    sha256 = "a88345a93caab4ec1d4990dcf677767a3d9d2e85032c936234110d65684f5098";
   };
 
   buildType = "ament_cmake";

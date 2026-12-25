@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-core, ament-cmake-include-directories, ament-cmake-libraries }:
 buildRosPackage {
   pname = "ros-jazzy-ament-cmake-target-dependencies";
-  version = "2.5.7-r1";
+  version = "2.5.8-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/jazzy/ament_cmake_target_dependencies/2.5.7-1.tar.gz";
-    name = "2.5.7-1.tar.gz";
-    sha256 = "fb22dfb0de1b24d0835b763778048f50041e599379953a919f0e067afecb0a20";
+    url = "https://github.com/ros2-gbp/ament_cmake-release/archive/release/jazzy/ament_cmake_target_dependencies/2.5.8-1.tar.gz";
+    name = "2.5.8-1.tar.gz";
+    sha256 = "d5de89bfb5cb498799d16c4841f8e2f95a77d473155324f6d2e5785f1a9099d2";
   };
 
   buildType = "ament_cmake";

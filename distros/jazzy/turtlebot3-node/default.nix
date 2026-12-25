@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, dynamixel-sdk, geometry-msgs, message-filters, nav-msgs, rclcpp, rcutils, sensor-msgs, std-msgs, std-srvs, tf2, tf2-ros, turtlebot3-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-turtlebot3-node";
-  version = "2.3.7-r1";
+  version = "2.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/jazzy/turtlebot3_node/2.3.7-1.tar.gz";
-    name = "2.3.7-1.tar.gz";
-    sha256 = "cafe265efaa5c1f25b445d390b2edf49bd17168e168d99fcbd73620ec905e780";
+    url = "https://github.com/ros2-gbp/turtlebot3-release/archive/release/jazzy/turtlebot3_node/2.4.1-1.tar.gz";
+    name = "2.4.1-1.tar.gz";
+    sha256 = "be62418abaa20c3df750cf1aa4e76bb7bcdf8660acc7a5c4937949b10ddc8512";
   };
 
   buildType = "ament_cmake";

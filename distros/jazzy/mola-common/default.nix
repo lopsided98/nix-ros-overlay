@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-common, cmake, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-mola-common";
-  version = "0.7.0-r1";
+  version = "0.7.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_common-release/archive/release/jazzy/mola_common/0.7.0-1.tar.gz";
-    name = "0.7.0-1.tar.gz";
-    sha256 = "deb3ca3ef4baba86c79e2e235b098f347dfbc3b99ed66fac8e1690199f1bd2cf";
+    url = "https://github.com/ros2-gbp/mola_common-release/archive/release/jazzy/mola_common/0.7.1-1.tar.gz";
+    name = "0.7.1-1.tar.gz";
+    sha256 = "647dc4872b98a9be9ce2629bb6bf00dce459cef855d0ab27bf128779ce38544e";
   };
 
   buildType = "ament_cmake";

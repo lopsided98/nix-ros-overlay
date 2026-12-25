@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-lint-auto, autoware-cmake, autoware-lint-common, rclcpp, visualization-msgs }:
 buildRosPackage {
   pname = "ros-humble-autoware-utils-visualization";
-  version = "1.9.0-r1";
+  version = "1.12.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_visualization/1.9.0-1.tar.gz";
-    name = "1.9.0-1.tar.gz";
-    sha256 = "70de299803cf72e2240b279a92461a7b62608953b774a89ea3ddfb309e911ef8";
+    url = "https://github.com/ros2-gbp/autoware_utils-release/archive/release/humble/autoware_utils_visualization/1.12.0-1.tar.gz";
+    name = "1.12.0-1.tar.gz";
+    sha256 = "33364d317091945a9bd9660a46d70e681ad0df52d4550e05a126fce4fa48e51d";
   };
 
   buildType = "ament_cmake";

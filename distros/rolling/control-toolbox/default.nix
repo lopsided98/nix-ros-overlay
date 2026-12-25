@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, backward-ros, control-msgs, eigen, filters, fmt, generate-parameter-library, geometry-msgs, pluginlib, rclcpp, rclcpp-lifecycle, rcutils, realtime-tools, ros2-control-cmake, rsl, tf2, tf2-geometry-msgs, tf2-ros, tl-expected-nixpkgs }:
 buildRosPackage {
   pname = "ros-rolling-control-toolbox";
-  version = "6.5.0-r1";
+  version = "6.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/control_toolbox-release/archive/release/rolling/control_toolbox/6.5.0-1.tar.gz";
-    name = "6.5.0-1.tar.gz";
-    sha256 = "99145f75197388f37b09307e313b82faa28d001f7dafaf79c1c727fd6435921f";
+    url = "https://github.com/ros2-gbp/control_toolbox-release/archive/release/rolling/control_toolbox/6.6.0-1.tar.gz";
+    name = "6.6.0-1.tar.gz";
+    sha256 = "feb458fdc5eebe9563cadf0ceea8b701f0c0ad33783f675095b3a9913b4e0a8e";
   };
 
   buildType = "ament_cmake";

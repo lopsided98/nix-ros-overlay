@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, ament-index-cpp, example-interfaces, geometry-msgs, nav-msgs, pluginlib, rclcpp, rclcpp-action, rclpy, ros-environment, yasmin, yasmin-factory, yasmin-ros, yasmin-viewer }:
 buildRosPackage {
   pname = "ros-lyrical-yasmin-demos";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_demos/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "a76ea41834f1ffa3a4655f4c08b1d61ef57a179c1c336fb4599b7454b1234410";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_demos/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "148b37be7505ccbf0517051c323fbdf78616068d01227f23e1dc75b5d99a6c4f";
   };
 
   buildType = "ament_cmake";

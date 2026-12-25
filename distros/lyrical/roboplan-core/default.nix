@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-pytest, ament-cmake-python, eigen, gtest, pinocchio, python3, python3Packages, roboplan-common, roboplan-example-models, tinyxml-2, tl-expected-nixpkgs, yaml-cpp-vendor }:
 buildRosPackage {
   pname = "ros-lyrical-roboplan-core";
-  version = "0.8.0-r1";
+  version = "0.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/lyrical/roboplan_core/0.8.0-1.tar.gz";
-    name = "0.8.0-1.tar.gz";
-    sha256 = "7739a21f4fbf96411ebef35d3b10ba1433a1be4c96f76e8dc346576238aed793";
+    url = "https://github.com/ros2-gbp/roboplan-release/archive/release/lyrical/roboplan_core/0.9.0-1.tar.gz";
+    name = "0.9.0-1.tar.gz";
+    sha256 = "ff72223f07472dc3e34aaa182c8f24da0c9486f07a82c453ad8035d132931b89";
   };
 
   buildType = "ament_cmake";

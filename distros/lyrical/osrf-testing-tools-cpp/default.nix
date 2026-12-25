@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, cmake }:
 buildRosPackage {
   pname = "ros-lyrical-osrf-testing-tools-cpp";
-  version = "2.3.1-r1";
+  version = "2.3.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/osrf_testing_tools_cpp-release/archive/release/lyrical/osrf_testing_tools_cpp/2.3.1-1.tar.gz";
-    name = "2.3.1-1.tar.gz";
-    sha256 = "11158f00e57ad101257b7abf529a8ec7dba950136a5f76231199b657ff72d033";
+    url = "https://github.com/ros2-gbp/osrf_testing_tools_cpp-release/archive/release/lyrical/osrf_testing_tools_cpp/2.3.2-1.tar.gz";
+    name = "2.3.2-1.tar.gz";
+    sha256 = "7cda9d6c7a85dc37d32df2b1b650d20e720d9cc93aac8e76e551f406e1e88c78";
   };
 
   buildType = "cmake";

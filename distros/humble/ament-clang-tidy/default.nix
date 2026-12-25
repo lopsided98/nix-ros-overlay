@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, clang, python3Packages }:
 buildRosPackage {
   pname = "ros-humble-ament-clang-tidy";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_clang_tidy/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "27f9bfc637492fc1adc5fe833a4c8826de1cb5cfe32b90c5a759d591320214cd";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_clang_tidy/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "f0040619a83c3e150b47186e26fed222c40da28cc2660ccd433da9e9f82a7aac";
   };
 
   buildType = "ament_python";

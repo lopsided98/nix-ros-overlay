@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-continental-srvs";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/continental_srvs/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "e52f987385bc9a8ebdc761186ba793a0273f0f7a67548c5fda2361dc4a785165";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/continental_srvs/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "ea8e6aa2f40af348a1865f0ee391c3d9949c3c5caf70f1875ba07639121a35cd";
   };
 
   buildType = "ament_cmake";

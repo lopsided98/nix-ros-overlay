@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-index-python, auto-apms-behavior-tree, auto-apms-interfaces, python3Packages, rcl-interfaces, rclpy, ros2cli, ros2param, ros2run, std-srvs }:
 buildRosPackage {
   pname = "ros-jazzy-auto-apms-ros2behavior";
-  version = "1.7.0-r1";
+  version = "1.8.0-r2";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_ros2behavior/1.7.0-1.tar.gz";
-    name = "1.7.0-1.tar.gz";
-    sha256 = "bd9f737fdce7bd3a90ad2215e5baa8141dc3b89392b15dff922cbf4d79428243";
+    url = "https://github.com/ros2-gbp/autoapms-release/archive/release/jazzy/auto_apms_ros2behavior/1.8.0-2.tar.gz";
+    name = "1.8.0-2.tar.gz";
+    sha256 = "5ead5b2e65eb516f068700e40ed2ac035194a211e2eb738fec6a579de721af48";
   };
 
   buildType = "ament_python";

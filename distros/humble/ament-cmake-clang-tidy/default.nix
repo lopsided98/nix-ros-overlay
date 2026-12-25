@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-clang-tidy, ament-cmake-copyright, ament-cmake-core, ament-cmake-lint-cmake, ament-cmake-test }:
 buildRosPackage {
   pname = "ros-humble-ament-cmake-clang-tidy";
-  version = "0.12.15-r1";
+  version = "0.12.16-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_clang_tidy/0.12.15-1.tar.gz";
-    name = "0.12.15-1.tar.gz";
-    sha256 = "12f146db14ba03f663f630fe75b3df1daf3dab194df89d3da89239b22725d495";
+    url = "https://github.com/ros2-gbp/ament_lint-release/archive/release/humble/ament_cmake_clang_tidy/0.12.16-1.tar.gz";
+    name = "0.12.16-1.tar.gz";
+    sha256 = "43c9b37862995b5d247ff89448c9d0356421164546ec7ecc39e0fca6efabe21d";
   };
 
   buildType = "ament_cmake";

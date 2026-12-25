@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pytest, ament-cmake-python, example-interfaces, geometry-msgs, pluginlib, python3Packages, rclcpp, rclcpp-action, rclpy, ros-environment, rosidl-runtime-py, std-msgs, std-srvs, tf2, tf2-msgs, tf2-py, tf2-ros, tf2-ros-py, yasmin }:
 buildRosPackage {
   pname = "ros-humble-yasmin-ros";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/humble/yasmin_ros/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "57a71f75435eb66cf80c63ad568d1e3cac9c5ed8cc8b936cf771d66f0c637f08";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/humble/yasmin_ros/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "1d248c69625e77dabd816db0c31ba6c49b2b0d5dbd051543fa8aa129d4edddfd";
   };
 
   buildType = "ament_cmake";

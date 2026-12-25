@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, rclcpp }:
 buildRosPackage {
   pname = "ros-rolling-examples-rclcpp-minimal-timer";
-  version = "0.22.1-r1";
+  version = "0.23.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_minimal_timer/0.22.1-1.tar.gz";
-    name = "0.22.1-1.tar.gz";
-    sha256 = "a8044e4979c1017eba8cbfc95ea0d517f83e5aa9f4f7cc99e507907e14cb35d2";
+    url = "https://github.com/ros2-gbp/examples-release/archive/release/rolling/examples_rclcpp_minimal_timer/0.23.0-1.tar.gz";
+    name = "0.23.0-1.tar.gz";
+    sha256 = "b220c8648bcbebac9bbfdf5f9829551c03b98aafb7b85c50e63dca12b5ddd9a7";
   };
 
   buildType = "ament_cmake";

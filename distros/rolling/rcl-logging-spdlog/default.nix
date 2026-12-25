@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, ament-cmake-ros-core, ament-lint-auto, ament-lint-common, performance-test-fixture, rcl-logging-interface, rcpputils, rcutils, spdlog }:
 buildRosPackage {
   pname = "ros-rolling-rcl-logging-spdlog";
-  version = "3.5.2-r1";
+  version = "3.5.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rcl_logging-release/archive/release/rolling/rcl_logging_spdlog/3.5.2-1.tar.gz";
-    name = "3.5.2-1.tar.gz";
-    sha256 = "7eb00399c73b54d7762ea3d24de06d7e34e7e9b5374e9c7699cfaa5a7eb35d4f";
+    url = "https://github.com/ros2-gbp/rcl_logging-release/archive/release/rolling/rcl_logging_spdlog/3.5.3-1.tar.gz";
+    name = "3.5.3-1.tar.gz";
+    sha256 = "99b647bc3c1b0e79ace4d80e09703275c4b5b4ee6acd6774ac6b1303d4695d93";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, geometry-msgs, nav-msgs, rclcpp, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-jazzy-odom-to-tf-ros2";
-  version = "1.1.1-r1";
+  version = "1.1.2-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/odom_to_tf_ros2-release/archive/release/jazzy/odom_to_tf_ros2/1.1.1-1.tar.gz";
-    name = "1.1.1-1.tar.gz";
-    sha256 = "1096de2a4ad876cc027f0cd610c789a561e5e03a3f81174a088455fd0dc2f1b2";
+    url = "https://github.com/ros2-gbp/odom_to_tf_ros2-release/archive/release/jazzy/odom_to_tf_ros2/1.1.2-1.tar.gz";
+    name = "1.1.2-1.tar.gz";
+    sha256 = "807a05b9a2fa641a26d0c3ff433be1cfdf9ff1bdca0a5f69beb386583b47d9b9";
   };
 
   buildType = "ament_cmake";

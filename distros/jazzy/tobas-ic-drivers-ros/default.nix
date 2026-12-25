@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, geometry-msgs, rclcpp, rclcpp-components, tobas-ic-drivers }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-ic-drivers-ros";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ic_drivers_ros/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "ed209ead4bc2057fb7168285033064ac34cf943246bd36fe4cdac24d085f08d1";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_ic_drivers_ros/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "843d3d90c1c0b24d08a3e5b55ba884843d0e07c5af6cde1a5ee0a2f959eb3f29";
   };
 
   buildType = "ament_cmake";

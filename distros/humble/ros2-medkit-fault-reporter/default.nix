@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-clang-tidy, ament-cmake-gtest, ament-lint-auto, ament-lint-common, launch-testing-ament-cmake, launch-testing-ros, rcl-interfaces, rclcpp, rclcpp-lifecycle, rclpy, ros2-medkit-cmake, ros2-medkit-fault-detection, ros2-medkit-fault-manager, ros2-medkit-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-ros2-medkit-fault-reporter";
-  version = "0.7.2-r1";
+  version = "0.8.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/humble/ros2_medkit_fault_reporter/0.7.2-1.tar.gz";
-    name = "0.7.2-1.tar.gz";
-    sha256 = "caa03c24eb7952de882c0371b400444143240c3fa29e4cd4cc50b3f28b12ae58";
+    url = "https://github.com/ros2-gbp/ros2_medkit-release/archive/release/humble/ros2_medkit_fault_reporter/0.8.0-1.tar.gz";
+    name = "0.8.0-1.tar.gz";
+    sha256 = "7b6f21fae4cf9d5811ca4da78659b7791d17aa8a0214b5009a37f57ecbc33c32";
   };
 
   buildType = "ament_cmake";

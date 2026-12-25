@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, pcl, pcl-conversions, pluginlib, sensor-msgs, yasmin }:
 buildRosPackage {
   pname = "ros-lyrical-yasmin-pcl";
-  version = "6.1.4-r1";
+  version = "6.1.5-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_pcl/6.1.4-1.tar.gz";
-    name = "6.1.4-1.tar.gz";
-    sha256 = "7fb29dff53fd2aaca6109b220c3a9f3491789f93ed2c55f71056af5f8cf62c83";
+    url = "https://github.com/ros2-gbp/yasmin-release/archive/release/lyrical/yasmin_pcl/6.1.5-1.tar.gz";
+    name = "6.1.5-1.tar.gz";
+    sha256 = "1585b7af0ad3fd45c85d8090544a45f15c0b783c0c7bc907d706b6371f04ed99";
   };
 
   buildType = "ament_cmake";

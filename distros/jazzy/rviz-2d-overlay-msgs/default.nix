@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-rviz-2d-overlay-msgs";
-  version = "1.4.2-r1";
+  version = "1.4.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rviz_2d_overlay_plugins-release/archive/release/jazzy/rviz_2d_overlay_msgs/1.4.2-1.tar.gz";
-    name = "1.4.2-1.tar.gz";
-    sha256 = "13d76efa1af8af0463439f6c7609aaec3482d5364146c98e0f26e206393a17a4";
+    url = "https://github.com/ros2-gbp/rviz_2d_overlay_plugins-release/archive/release/jazzy/rviz_2d_overlay_msgs/1.4.3-1.tar.gz";
+    name = "1.4.3-1.tar.gz";
+    sha256 = "db3228fc8ccbf298c964f7a16c78064ea489f5094d8f385aa7aea279cad9bb87";
   };
 
   buildType = "ament_cmake";

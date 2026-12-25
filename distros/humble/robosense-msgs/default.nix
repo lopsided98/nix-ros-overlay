@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, autoware-cmake, builtin-interfaces, rosidl-default-generators, rosidl-default-runtime, std-msgs }:
 buildRosPackage {
   pname = "ros-humble-robosense-msgs";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/robosense_msgs/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "f0629146bdfa46b1d8183f9c40076af3c85e36470ef8b5ecb23e82128e4c3e58";
+    url = "https://github.com/ros2-gbp/nebula-release/archive/release/humble/robosense_msgs/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "cf0f446e9936d6059343a9d14b60d409034895001786cd7efb3779120755b2db";
   };
 
   buildType = "ament_cmake";

@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-test, launch-testing }:
 buildRosPackage {
   pname = "ros-rolling-launch-testing-ament-cmake";
-  version = "3.10.3-r1";
+  version = "3.11.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/launch-release/archive/release/rolling/launch_testing_ament_cmake/3.10.3-1.tar.gz";
-    name = "3.10.3-1.tar.gz";
-    sha256 = "6f18aee097c850f40e37c1382116e94d67c5e4402d9ba7c1bbd92984daa83bf2";
+    url = "https://github.com/ros2-gbp/launch-release/archive/release/rolling/launch_testing_ament_cmake/3.11.1-1.tar.gz";
+    name = "3.11.1-1.tar.gz";
+    sha256 = "c272ff79ea1c079934a9c7e3a2a5ce99c96036e899a8b4b3dbe26afa3f92e9d6";
   };
 
   buildType = "ament_cmake";

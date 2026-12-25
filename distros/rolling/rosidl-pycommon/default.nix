@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-mypy, ament-pep257, ament-xmllint, python3Packages, rosidl-parser }:
 buildRosPackage {
   pname = "ros-rolling-rosidl-pycommon";
-  version = "5.3.3-r1";
+  version = "5.4.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_pycommon/5.3.3-1.tar.gz";
-    name = "5.3.3-1.tar.gz";
-    sha256 = "ab27038687618c9c9d102b76bb9641b18e7539d7653cd85b7ad99df4f470da01";
+    url = "https://github.com/ros2-gbp/rosidl-release/archive/release/rolling/rosidl_pycommon/5.4.1-1.tar.gz";
+    name = "5.4.1-1.tar.gz";
+    sha256 = "96993715457bc69e8dbfa4612e5c0d0746b5f94b4c4369f11f02bca07debf7cb";
   };
 
   buildType = "ament_python";

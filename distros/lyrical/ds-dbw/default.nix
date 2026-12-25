@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ds-dbw-can, ds-dbw-joystick-demo, ds-dbw-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-ds-dbw";
-  version = "2.4.0-r1";
+  version = "2.4.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/DataspeedInc-release/dbw_ros-release/archive/release/lyrical/ds_dbw/2.4.0-1.tar.gz";
-    name = "2.4.0-1.tar.gz";
-    sha256 = "a066a767bda58ccd695034998364410563bfa5b610600451357d6fe638547b10";
+    url = "https://github.com/DataspeedInc-release/dbw_ros-release/archive/release/lyrical/ds_dbw/2.4.4-1.tar.gz";
+    name = "2.4.4-1.tar.gz";
+    sha256 = "8fb5acbcce709190ea55e7d9864010e576b72d346ef5f210445f4bcd649b73d8";
   };
 
   buildType = "ament_cmake";

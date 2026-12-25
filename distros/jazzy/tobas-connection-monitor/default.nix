@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, tobas-constants, tobas-msgs, tobas-node }:
 buildRosPackage {
   pname = "ros-jazzy-tobas-connection-monitor";
-  version = "2.16.10-r2";
+  version = "2.16.11-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_connection_monitor/2.16.10-2.tar.gz";
-    name = "2.16.10-2.tar.gz";
-    sha256 = "26f1fa0033bc69ee16b485aa9059d38ddd264ad5c470932a0b13dc5c5cbd6c0f";
+    url = "https://github.com/ros2-gbp/tobas-release/archive/release/jazzy/tobas_connection_monitor/2.16.11-1.tar.gz";
+    name = "2.16.11-1.tar.gz";
+    sha256 = "0e7a6bcd95bf907a7d1fd463b06dfc8914501a1ad1a9c08713b942111c988b0e";
   };
 
   buildType = "ament_cmake";

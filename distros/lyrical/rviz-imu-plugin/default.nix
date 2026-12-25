@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, message-filters, pluginlib, qt5or6, rclcpp, rviz-common, rviz-ogre-vendor, rviz-rendering, sensor-msgs, tf2, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-rviz-imu-plugin";
-  version = "2.2.5-r2";
+  version = "2.2.6-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/lyrical/rviz_imu_plugin/2.2.5-2.tar.gz";
-    name = "2.2.5-2.tar.gz";
-    sha256 = "6285952003cad97f7b4b204d0ceae5c05c7d5a783ad4c12c1f0ba5797989cd45";
+    url = "https://github.com/ros2-gbp/imu_tools-release/archive/release/lyrical/rviz_imu_plugin/2.2.6-1.tar.gz";
+    name = "2.2.6-1.tar.gz";
+    sha256 = "eee12d0423027f631289894f4cf36c7859da6f2053cc31c00a51b90f3041250a";
   };
 
   buildType = "ament_cmake";

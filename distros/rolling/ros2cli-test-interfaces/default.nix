@@ -5,12 +5,12 @@
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-common, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-rolling-ros2cli-test-interfaces";
-  version = "0.42.2-r1";
+  version = "0.44.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/rolling/ros2cli_test_interfaces/0.42.2-1.tar.gz";
-    name = "0.42.2-1.tar.gz";
-    sha256 = "4f760d752f19ec98c77652b9064a0aed545f77a80ba7e7367e189b4336d6a3ed";
+    url = "https://github.com/ros2-gbp/ros2cli-release/archive/release/rolling/ros2cli_test_interfaces/0.44.0-1.tar.gz";
+    name = "0.44.0-1.tar.gz";
+    sha256 = "0365b6c0956146a3559fea44f7d66a76186f205c3ecd37d33e305986733e271c";
   };
 
   buildType = "ament_cmake";
