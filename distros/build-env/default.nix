@@ -165,7 +165,7 @@ lib.extendMkDerivation {
           . $NIX_ATTRS_SH_FILE
           runHook preBuild
           eval "$oldBuildCommand"
-          runHook postBuild
+          # postBuild is run in oldBuildCommand
         '';
         phases = [
           "buildPhase"
