@@ -1,0 +1,7 @@
+{
+  "grippers_sdk": {
+    "url": "https://github.com/robotiq/robotiq-sdk.git",
+    "rev": "v3.2.0",
+    "hash": "sha256-crrBJcXc9hNBj862ML6FrcXos7WxXX+1zOsAqCxw9TE="
+  }
+}
