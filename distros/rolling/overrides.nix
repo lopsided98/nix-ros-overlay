@@ -461,6 +461,16 @@ in {
     cmakeFlags = cmakeFlags ++ [ "-DCMAKE_INSTALL_INCLUDEDIR=include" ];
   });
 
+  mapviz-plugins = rosSuper.mapviz-plugins.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # urdf no longer ships the deprecated model.h header.
+    postPatch = postPatch + ''
+      substituteInPlace src/robot_model_plugin.cpp \
+        --replace-fail 'urdf/model.h"' 'urdf/model.hpp"'
+    '';
+  });
+
   mcap-vendor = lib.patchVendorUrl rosSuper.mcap-vendor {
     url = "https://github.com/foxglove/mcap/archive/refs/tags/releases/cpp/v2.2.0.tar.gz";
     hash = "sha256-aNm4GxwEVLE50eetqlctQVUl7cbunFfHuuLdTqpKQrA=";
@@ -638,6 +648,28 @@ in {
     postPatch = postPatch + ''
       substituteInPlace src/ntrip_client_node.cpp \
         --replace-fail '#include <atomic>' $'#include <atomic>\n#include <iomanip>'
+    '';
+  });
+
+  om-joint-trajectory-command-broadcaster = rosSuper.om-joint-trajectory-command-broadcaster.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # urdf no longer ships the deprecated model.h header. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace include/joint_trajectory_command_broadcaster/joint_trajectory_command_broadcaster.hpp \
+        --replace-fail 'urdf/model.h"' 'urdf/model.hpp"'
+      substituteInPlace src/joint_trajectory_command_broadcaster.cpp \
+        --replace-fail 'urdf/model.h"' 'urdf/model.hpp"'
+    '';
+  });
+
+  open-manipulator-collision = rosSuper.open-manipulator-collision.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # urdf no longer ships the deprecated model.h header. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace include/open_manipulator_collision/self_collision_node.hpp \
+        --replace-fail 'urdf/model.h>' 'urdf/model.hpp>'
     '';
   });
 
