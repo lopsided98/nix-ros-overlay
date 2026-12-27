@@ -207,6 +207,25 @@ in with lib; {
     env.NIX_CFLAGS_COMPILE = toString [ "-Wno-error=array-bounds" ];
   });
 
+  autoware-planning-rviz-plugin = rosSuper.autoware-planning-rviz-plugin.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # - find PCL first to fix "visualization is required but vtk was not
+    #   found" from PCLConfig.cmake when wrong order
+    # - find tinyxml2 first to fix "Unable to extract the library file path"
+    #   from tinyxml2_vendor (see autoware-perception-rviz-plugin)
+    postPatch = postPatch + ''
+      substituteInPlace CMakeLists.txt --replace-fail \
+        "find_package(autoware_cmake REQUIRED)" \
+        "find_package(PCL REQUIRED)
+      find_package(tinyxml2 REQUIRED)
+      find_package(autoware_cmake REQUIRED)"
+    '';
+    # Fix false-positive "error: array subscript ... is partly outside
+    # array bounds" in lanelet2_io/io_handlers/Serialize.h with gcc16
+    env.NIX_CFLAGS_COMPILE = toString [ "-Wno-error=array-bounds" ];
+  });
+
   autoware-pose-initializer = rosSuper.autoware-pose-initializer.overrideAttrs ({
     postPatch ? "", ...
   }: {
