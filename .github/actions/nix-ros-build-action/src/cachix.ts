@@ -12,5 +12,5 @@ export async function query(name: string, path: string): Promise<boolean> {
 }
 
 export async function push(name: string, paths: string[]) {
-    await execFile('cachix', ['push', name].concat(paths))
+    await execFile('cachix', ['push', '--compression-level=16', name].concat(paths))
 }

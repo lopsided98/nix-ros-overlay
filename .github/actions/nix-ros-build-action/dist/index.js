@@ -91213,7 +91213,7 @@ async function query(name, path) {
     return nix.isValidBinaryCachePath(path, `https://${name}.cachix.org`);
 }
 async function push(name, paths) {
-    await cachix_execFile('cachix', ['push', name].concat(paths));
+    await cachix_execFile('cachix', ['push', '--compression-level=16', name].concat(paths));
 }
 
 ;// CONCATENATED MODULE: ./lib/main.js
