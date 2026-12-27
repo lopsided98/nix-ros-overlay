@@ -11,6 +11,7 @@
 , dontWrapQtApps ? true
 , nativeBuildInputs ? [ ]
 , CXXFLAGS ? ""
+, NIX_LDFLAGS_BEFORE ? ""
 , postFixup ? ""
 , passthru ? { }
 , separateDebugInfo ? true
@@ -24,6 +25,11 @@ else stdenv.mkDerivation) (args // {
   # Disable warnings that cause "Log limit exceeded" errors on Hydra in lots of
   # packages that use Eigen
   CXXFLAGS = CXXFLAGS + "-Wno-deprecated-declarations -Wno-deprecated-copy";
+
+  # Debian/Ubuntu use --as-needed by default:
+  # https://salsa.debian.org/toolchain-team/gcc/-/blob/master/debian/patches/gcc-as-needed.diff
+  # Not using it causes various failures with ROS pluginlib and class_loader.
+  NIX_LDFLAGS_BEFORE = NIX_LDFLAGS_BEFORE + lib.optionalString stdenv.hostPlatform.isLinux " --as-needed";
 
   passthru = passthru // {
     rosPackage = true;
