@@ -417,8 +417,8 @@ in {
   });
 
   mcap-vendor = lib.patchVendorUrl rosSuper.mcap-vendor {
-    url = "https://github.com/foxglove/mcap/archive/refs/tags/releases/cpp/v2.1.3.tar.gz";
-    hash = "sha256-GBp8UsyYJETN71Mwh7MhU4sCX8xe7CWOBInWi5zlPe0=";
+    url = "https://github.com/foxglove/mcap/archive/refs/tags/releases/cpp/v2.2.0.tar.gz";
+    hash = "sha256-aNm4GxwEVLE50eetqlctQVUl7cbunFfHuuLdTqpKQrA=";
   };
 
   mimick-vendor = (lib.patchAmentVendorGit rosSuper.mimick-vendor { }).overrideAttrs({ ... }: {
