@@ -237,19 +237,32 @@ let
       '';
     });
 
-    mujoco-ros2-control = (patchExternalProjectGit rosSuper.mujoco-ros2-control {
-      url = "https://github.com/lvandeve/lodepng.git";
-      originalRev = "\${MUJOCO_DEP_VERSION_lodepng}";
-      rev = self.mujoco.pin.lodepng.rev;
-      # Same source as mujoco's pin, so reuse its hash to stay in sync
-      fetchgitArgs.hash = self.mujoco.pin.lodepng.outputHash;
-    }).overrideAttrs ({
-      postPatch ? "", ...
+    mujoco-ros2-control = rosSuper.mujoco-ros2-control.overrideAttrs ({
+      cmakeFlags ? [], postPatch ? "", ...
     }: {
+      # Fail the build rather than plugin loading if symbols from mujoco's
+      # static libsimulate.a are not found.
+      cmakeFlags = cmakeFlags ++ [ "-DCMAKE_SHARED_LINKER_FLAGS=-Wl,--no-undefined" ];
+      # nixpkgs' mujoco doesn't export a lodepng target nor install its header,
+      # but libsimulate.a contains the compiled lodepng. Provide just the
+      # header, from the same lodepng revision as used by mujoco.
       postPatch = postPatch + ''
         substituteInPlace CMakeLists.txt --replace-fail \
-            'set(MUJOCO_ROOT "''${MUJOCO_PREFIX}")' \
-            'set(MUJOCO_ROOT "${self.mujoco}")'
+          'find_package(lodepng REQUIRED)' \
+          'add_library(lodepng INTERFACE)
+          target_include_directories(lodepng INTERFACE "${self.mujoco.pin.lodepng}")'
+
+        # nixpkgs' mujoco is built with LTO, but stripping libsimulate.a
+        # regenerates its index without the LTO symbols, so the linker doesn't
+        # find them. Link with a copy having the correct index.
+        # TODO: Remove after https://github.com/NixOS/nixpkgs/pull/608006 is available here
+        cp --no-preserve=mode ${self.mujoco}/lib/libsimulate.a .
+        ${self.stdenv.cc.cc}/bin/gcc-ranlib libsimulate.a
+        substituteInPlace CMakeLists.txt --replace-fail \
+          'find_package(mujoco_vendor REQUIRED)' \
+          'find_package(mujoco_vendor REQUIRED)
+          set_target_properties(mujoco::libmujoco_simulate PROPERTIES
+            IMPORTED_LOCATION_RELEASE "''${CMAKE_CURRENT_SOURCE_DIR}/libsimulate.a")'
       '';
     });
 
