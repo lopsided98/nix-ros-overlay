@@ -1346,6 +1346,8 @@ in with lib; {
     ];
   });
 
+  robotiq-grippers-sdk-vendor = lib.patchAmentVendorGit rosSuper.robotiq-grippers-sdk-vendor {};
+
   robotont-driver = rosSuper.robotont-driver.overrideAttrs ({
     postPatch ? "",
     patches ? [], ...
