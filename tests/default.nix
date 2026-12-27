@@ -16,6 +16,7 @@ let
   inherit (pkgs) lib;
 
   testFiles = [
+    ./build-env.nix
     ./distros.nix
   ];
 
