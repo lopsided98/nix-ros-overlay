@@ -5,6 +5,18 @@ rosSelf: rosSuper: let
   inherit (rosSelf) lib;
   inherit (lib) pipe patchExternalProjectGit patchVendorUrl;
 in {
+  aruco-opencv = rosSuper.aruco-opencv.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # tf2_ros no longer ships the deprecated .h headers. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace src/aruco_tracker.cpp \
+        --replace-fail 'tf2_ros/buffer.h"' 'tf2_ros/buffer.hpp"' \
+        --replace-fail 'tf2_ros/transform_listener.h"' 'tf2_ros/transform_listener.hpp"' \
+        --replace-fail 'tf2_ros/transform_broadcaster.h"' 'tf2_ros/transform_broadcaster.hpp"'
+    '';
+  });
+
   boost-geometry-util = rosSuper.boost-geometry-util.overrideAttrs ({
     postPatch ? "", ...
   }: {
@@ -44,6 +56,18 @@ in {
         relative = "cras_cpp_common";
       })
     ];
+  });
+
+  crazyflie-server-cpp = rosSuper.crazyflie-server-cpp.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # tf2_ros no longer ships the deprecated .h headers. Fixed upstream in
+    # https://github.com/IMRCLab/crazyswarm2/commit/43e50a3316bafe7332e9e714e0ba7657f1ae8f00,
+    # which also contains unrelated changes.
+    postPatch = postPatch + ''
+      substituteInPlace src/crazyflie_server.cpp \
+        --replace-fail 'tf2_ros/transform_broadcaster.h"' 'tf2_ros/transform_broadcaster.hpp"'
+    '';
   });
 
   cv-bridge = rosSuper.cv-bridge.overrideAttrs ({
@@ -363,6 +387,16 @@ in {
         hash = "sha256-Sx9H06E1aOYPzcLNJcyb9y+FxcNbTgSkS5hxDny1IeA=";
       })
     ];
+  });
+
+  leo-filters = rosSuper.leo-filters.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # tf2_ros no longer ships the deprecated .h headers. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace include/odom_filter.hpp \
+        --replace-fail 'tf2_ros/transform_broadcaster.h"' 'tf2_ros/transform_broadcaster.hpp"'
+    '';
   });
 
   libphidget22 = lib.patchVendorUrl rosSuper.libphidget22 {
@@ -692,6 +726,19 @@ in {
     '';
   });
 
+  pointcloud-to-laserscan = rosSuper.pointcloud-to-laserscan.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # tf2_ros no longer ships the deprecated .h headers.
+      # https://github.com/ros-perception/pointcloud_to_laserscan/pull/124
+      (self.fetchpatch2 {
+        url = "https://github.com/ros-perception/pointcloud_to_laserscan/commit/8bfdd4e24d0e6b06ed42276d7a95ec69ebb874f4.patch?full_index=1";
+        hash = "sha256-LsGxAO3fpFtyG+hipEF79Sa7e4IByvGnFsAaIqu9E5Q=";
+      })
+    ];
+  });
+
   pybind11-json-vendor = lib.patchAmentVendorGit rosSuper.pybind11-json-vendor { };
 
   # This meta-package is referenced by the rosdep key python3-qt-bindings,
@@ -732,6 +779,17 @@ in {
       substituteInPlace src/testing/fault_injection.c --replace-fail \
         'atomic_int_least64_t g_rcutils_fault_injection_count = {-1};' \
         'atomic_int_least64_t g_rcutils_fault_injection_count = -1;'
+    '';
+  });
+
+  realsense2-camera = rosSuper.realsense2-camera.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # tf2_ros no longer ships the deprecated .h headers. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace include/base_realsense_node.h \
+        --replace-fail 'tf2_ros/transform_broadcaster.h>' 'tf2_ros/transform_broadcaster.hpp>' \
+        --replace-fail 'tf2_ros/static_transform_broadcaster.h>' 'tf2_ros/static_transform_broadcaster.hpp>'
     '';
   });
 
@@ -855,6 +913,16 @@ in {
     '';
   });
 
+  rviz-visual-tools = rosSuper.rviz-visual-tools.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # tf2_ros no longer ships the deprecated .h headers. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace include/rviz_visual_tools/tf_visual_tools.hpp \
+        --replace-fail 'tf2_ros/transform_broadcaster.h>' 'tf2_ros/transform_broadcaster.hpp>'
+    '';
+  });
+
   # See also overrides in ros2-overlay.nix.
   rviz2 = rosSuper.rviz2.overrideAttrs ({
     nativeBuildInputs ? [], ...
@@ -883,6 +951,20 @@ in {
     postPatch = postPatch + ''
       substituteInPlace include/swri_route_util/route_point.h \
         --replace-fail '#include <string>' $'#include <vector>\n#include <string>'
+    '';
+  });
+
+  tf2-web-republisher = rosSuper.tf2-web-republisher.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # tf2_ros no longer ships the deprecated .h headers. Not fixed upstream yet.
+    postPatch = postPatch + ''
+      substituteInPlace include/tf2_web_republisher/tf2_web_republisher.hpp \
+        --replace-fail 'tf2_ros/buffer.h"' 'tf2_ros/buffer.hpp"' \
+        --replace-fail 'tf2_ros/transform_listener.h"' 'tf2_ros/transform_listener.hpp"'
+      substituteInPlace src/tf2_web_republisher.cpp \
+        --replace-fail 'tf2_ros/buffer.h"' 'tf2_ros/buffer.hpp"' \
+        --replace-fail 'tf2_ros/transform_listener.h"' 'tf2_ros/transform_listener.hpp"'
     '';
   });
 
@@ -958,6 +1040,20 @@ in {
       (self.fetchpatch2 {
         url = "https://github.com/ros-drivers/usb_cam/commit/41805f7eb50f31e16839bb302df1bb5c6f30cb50.patch?full_index=1";
         hash = "sha256-JVoZgReNfYsh30qMFbIM25AALyq1KTdEGh63u1/B2e4=";
+      })
+    ];
+  });
+
+  velodyne-driver = rosSuper.velodyne-driver.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # tf2_ros no longer ships the deprecated .h headers.
+      # https://github.com/ros-drivers/velodyne/pull/574
+      (self.fetchpatch2 {
+        url = "https://github.com/ros-drivers/velodyne/commit/3b2a507e9dcd3513e3cbf81255a6294074b5079b.patch?full_index=1";
+        hash = "sha256-Hn7FYMTBA9GriQB4zxlXYYOe9fqMTdF1ETiPtuL4Cys=";
+        relative = "velodyne_driver";
       })
     ];
   });
