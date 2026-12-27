@@ -961,7 +961,7 @@ in {
   }: {
     NIX_CFLAGS_COMPILE = toString [
       "-Wno-error=array-bounds"
-      "-Wno-error=maybe-uninitialized"
+      "-Wno-error=uninitialized"
       "-Wno-error=free-nonheap-object"
       "-Wno-error=null-dereference"
     ];
@@ -970,7 +970,7 @@ in {
   nav2-collision-monitor = rosSuper.nav2-collision-monitor.overrideAttrs({
     CXXFLAGS ? "", ...
   }: {
-    CXXFLAGS = "${CXXFLAGS} -Wno-error=overloaded-virtual=";
+    CXXFLAGS = "${CXXFLAGS} -Wno-error=overloaded-virtual";
   });
 
   nav2-costmap-2d = rosSuper.nav2-costmap-2d.overrideAttrs({
