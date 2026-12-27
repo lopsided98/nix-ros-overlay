@@ -5,6 +5,17 @@ rosSelf: rosSuper: let
   inherit (rosSelf) lib;
   inherit (lib) pipe patchExternalProjectGit patchVendorUrl;
 in {
+  boost-geometry-util = rosSuper.boost-geometry-util.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'for_each' is not a member of 'std'" caused by missing
+    # #include <algorithm>.
+    postPatch = postPatch + ''
+      substituteInPlace include/boost_geometry_util/geometries/polygon.hpp \
+        --replace-fail '#include <boost/geometry/geometries/polygon.hpp>' $'#include <algorithm>\n#include <boost/geometry/geometries/polygon.hpp>'
+    '';
+  });
+
   cartographer = rosSuper.cartographer.overrideAttrs ({
     postPatch ? "", ...
   }: {
@@ -772,6 +783,21 @@ in {
 
   robotiq-grippers-sdk-vendor = lib.patchAmentVendorGit rosSuper.robotiq-grippers-sdk-vendor {};
 
+  rosgraph-monitor = rosSuper.rosgraph-monitor.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Fix "'memcpy' is not a member of 'std'" caused by missing
+      # #include <cstring>.
+      # https://github.com/ros-tooling/graph-monitor/pull/51
+      (self.fetchpatch2 {
+        url = "https://github.com/ros-tooling/graph-monitor/commit/c0c34f3c8fe04c4e10e3d5d8cb440548cc1cb9bd.patch?full_index=1";
+        hash = "sha256-rP/W4FGjk4c88h9nRUJiJ+2yf11NMjCaWKq9ZWDqtr0=";
+        relative = "rosgraph_monitor";
+      })
+    ];
+  });
+
   rosidlcpp-generator-core = rosSuper.rosidlcpp-generator-core.override { fmt = self.fmt_9; };
   rosidlcpp-generator-cpp = rosSuper.rosidlcpp-generator-cpp.override { fmt = self.fmt_9; };
   rosidlcpp-generator-py = rosSuper.rosidlcpp-generator-py.override { fmt = self.fmt_9; };
@@ -845,6 +871,18 @@ in {
       substituteInPlace CMakeLists.txt --replace-fail \
         "cmake_minimum_required(VERSION 3.0.2)" \
         "cmake_minimum_required(VERSION 3.10)"\
+    '';
+  });
+
+  swri-route-util = rosSuper.swri-route-util.overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # Fix "'vector' in namespace 'std' does not name a template type"
+    # caused by missing #include <vector>. Fixed upstream as a part of a
+    # bigger header refactoring.
+    postPatch = postPatch + ''
+      substituteInPlace include/swri_route_util/route_point.h \
+        --replace-fail '#include <string>' $'#include <vector>\n#include <string>'
     '';
   });
 
