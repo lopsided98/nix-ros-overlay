@@ -358,7 +358,7 @@ in with lib; {
       # https://github.com/foxglove/foxglove-sdk/blob/main/ros/src/foxglove_bridge/CMakeLists.txt.
       # If the version doesn't match, cmake fails with "Hash mismatch"
       # and we can fix it here.
-      FOXGLOVE_SDK_VERSION = "0.32.0";
+      FOXGLOVE_SDK_VERSION = "0.33.0";
       systemToPlatform = {
         "x86_64-linux" = "x86_64-unknown-linux-gnu";
         "aarch64-linux" = "aarch64-unknown-linux-gnu";
@@ -366,10 +366,10 @@ in with lib; {
         "aarch64-darwin" = "aarch64-apple-darwin";
       };
       systemToHash = {
-        "x86_64-linux" = "sha256-oquK2CaLsIwjazXhc1L8L+8sFtcaOKg4AWtTwzWQjTc=";
-        "aarch64-linux" = "sha256-Awzpp8E2vy35nS9mwNu/i8mvAJimxMqzcLHMaeN2Xlo=";
-        "x86_64-darwin" = "sha256-04MkYzwafBa52FGXroXuDXtHi55bQrRkvLLtY50pEYI=";
-        "aarch64-darwin" = "sha256-U7Ml8eSaCR5v3/OtB2S9MQ2CzUr7lt26uCl8B93aR1I=";
+        "x86_64-linux" = "sha256-U+8f876HmoY6r0H4h613e7JjKClL1y4r+DNNRFjUatQ=";
+        "aarch64-linux" = "sha256-tEm36BaIf3/5uE7FLqo3mLJFuTaiFxOt9Fa2qCAZawI=";
+        "x86_64-darwin" = "sha256-iyOtJ/FCdzYTxUP8cSL63s0q1Ai4HuFpsfU0nmDwQnw=";
+        "aarch64-darwin" = "sha256-YOv/kEBJ3GwW2JNZge4Rb0kOHH0ZPlyLukMGXxflyuo=";
       };
       FOXGLOVE_SDK_PLATFORM = systemToPlatform.${self.stdenv.hostPlatform.system};
       sdk = self.fetchurl {
