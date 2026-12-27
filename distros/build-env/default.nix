@@ -16,7 +16,15 @@
 # mkShell, it is often desirable for packages in the local ROS workspace to
 # take precedence over Nix-built packages. This can be achieved by setting
 # underlay to true.
-{ lib, stdenv, buildPackages, writeText, buildEnv, makeWrapper, python3, ros-environment }:
+{
+  lib,
+  stdenv,
+  buildPackages,
+  buildEnv,
+  makeWrapper,
+  python3,
+  ros-environment,
+}:
 lib.extendMkDerivation {
   constructDrv = buildEnv;
   excludeDrvArgNames = [
@@ -24,119 +32,145 @@ lib.extendMkDerivation {
     "wrapPrograms"
   ];
   extendDrvArgs =
-    finalAttrs: { paths ? [], wrapPrograms ? true, underlay ? false, postBuild ? "", passthru ? { }, ... }@args:
-with lib;
-let
-  propagatePackages = packages: let
-    validPackages = filter (d: d != null) packages;
-    partitionedPackages = partition (d: (d.rosPackage or false) || (hasAttr "pythonModule" d)) validPackages;
-    rosPackages = partitionedPackages.right;
-    otherPackages = partitionedPackages.wrong;
-    rosPropagatedPackages = unique (concatLists (catAttrs "propagatedBuildInputs" rosPackages));
-    recurse = propagatePackages rosPropagatedPackages;
-  in if length validPackages == 0 then {
-      rosPackages = [];
-      otherPackages = [];
-    } else {
-      rosPackages = unique (rosPackages ++ recurse.rosPackages);
-      otherPackages = unique (otherPackages ++ recurse.otherPackages);
-    };
+    finalAttrs:
+    {
+      paths ? [ ],
+      wrapPrograms ? true,
+      underlay ? false,
+      postBuild ? "",
+      passthru ? { },
+      ...
+    }@args:
+    with lib;
+    let
+      propagatePackages =
+        packages:
+        let
+          validPackages = filter (d: d != null) packages;
+          partitionedPackages = partition (
+            d: (d.rosPackage or false) || (hasAttr "pythonModule" d)
+          ) validPackages;
+          rosPackages = partitionedPackages.right;
+          otherPackages = partitionedPackages.wrong;
+          rosPropagatedPackages = unique (concatLists (catAttrs "propagatedBuildInputs" rosPackages));
+          recurse = propagatePackages rosPropagatedPackages;
+        in
+        if length validPackages == 0 then
+          {
+            rosPackages = [ ];
+            otherPackages = [ ];
+          }
+        else
+          {
+            rosPackages = unique (rosPackages ++ recurse.rosPackages);
+            otherPackages = unique (otherPackages ++ recurse.otherPackages);
+          };
 
-  propagatedPaths = propagatePackages paths;
+      propagatedPaths = propagatePackages paths;
 
-  xfix = if finalAttrs.underlay then "suffix" else "prefix";
+      xfix = if finalAttrs.underlay then "suffix" else "prefix";
 
-in
-  {
-    name = "ros-env";
-    # Only add ROS packages to environment. The rest are propagated like normal.
-    # ROS packages propagate a huge number of dependencies, which are all
-    # added to the environment with nix-shell -p, but would not normally not be
-    # added with buildEnv. This file adds all specified ROS packages and their
-    # ROS dependencies to the environment, while propagating other packages like
-    # nix-shell -p does.
-    paths = propagatedPaths.rosPackages;
+    in
+    {
+      name = "ros-env";
+      # Only add ROS packages to environment. The rest are propagated like normal.
+      # ROS packages propagate a huge number of dependencies, which are all
+      # added to the environment with nix-shell -p, but would not normally not be
+      # added with buildEnv. This file adds all specified ROS packages and their
+      # ROS dependencies to the environment, while propagating other packages like
+      # nix-shell -p does.
+      paths = propagatedPaths.rosPackages;
 
-    derivationArgs = {
-      # Read back via finalAttrs, so that overrideAttrs can change them.
-      inherit underlay wrapPrograms;
+      derivationArgs = {
+        # Read back via finalAttrs, so that overrideAttrs can change them.
+        inherit underlay wrapPrograms;
 
-      nativeBuildInputs = optional finalAttrs.wrapPrograms makeWrapper;
-      propagatedBuildInputs = propagatedPaths.otherPackages;
+        nativeBuildInputs = optional finalAttrs.wrapPrograms makeWrapper;
+        propagatedBuildInputs = propagatedPaths.otherPackages;
 
-      # Disable redundant fixup operations.
-      # The fixupPhase is needed for shell hooks and input propagation, but other
-      # things like RPATH shrinking and shebang patching are not needed, as the
-      # original packages should have already been fixed up.
-      dontPatchELF = true;
-      noAuditTmpdir = true;
-      dontGzipMan = true;
-      dontPatchShebangs = true;
-      dontMoveLib64 = true;
+        # Disable redundant fixup operations.
+        # The fixupPhase is needed for shell hooks and input propagation, but other
+        # things like RPATH shrinking and shebang patching are not needed, as the
+        # original packages should have already been fixed up.
+        dontPatchELF = true;
+        noAuditTmpdir = true;
+        dontGzipMan = true;
+        dontPatchShebangs = true;
+        dontMoveLib64 = true;
 
-      # nixpkgs's buildEnv disables substitutes, which can lead to
-      # unnecessarily long build times for development environments.
-      allowSubstitutes = true;
-    };
+        # nixpkgs's buildEnv disables substitutes, which can lead to
+        # unnecessarily long build times for development environments.
+        allowSubstitutes = true;
+      };
 
-    postBuild =
-      assert assertMsg (finalAttrs.underlay -> finalAttrs.wrapPrograms)
-        "Setting underlay without wrapPrograms has no effect.";
-      postBuild + ''
-      "${buildPackages.perl}/bin/perl" "${./setup-hook-builder.pl}"
-    '' + optionalString finalAttrs.wrapPrograms ''
-      if [ -d "$out/bin" ]; then
-        find -L "$out/bin" -executable -type f -xtype l -print0 | \
-        while IFS= read -r -d "" link; do
-          file="$(readlink "$link")"
-          rm "$link"
-          # Remove unwrapped versions of binaries
-          if [[ "$(basename "$link")" == .*-wrapped ]]; then continue; fi
+      postBuild =
+        assert assertMsg (
+          finalAttrs.underlay -> finalAttrs.wrapPrograms
+        ) "Setting underlay without wrapPrograms has no effect.";
+        postBuild
+        + ''
+          "${buildPackages.perl}/bin/perl" "${./setup-hook-builder.pl}"
+        ''
+        + optionalString finalAttrs.wrapPrograms ''
+          if [ -d "$out/bin" ]; then
+            find -L "$out/bin" -executable -type f -xtype l -print0 | \
+            while IFS= read -r -d "" link; do
+              file="$(readlink "$link")"
+              rm "$link"
+              # Remove unwrapped versions of binaries
+              if [[ "$(basename "$link")" == .*-wrapped ]]; then continue; fi
 
-          makeWrapper "$file" "$link" \
-            --${xfix} PATH : "$out/bin" \
-            --${xfix} LD_LIBRARY_PATH : "$out/lib" \
-            --${xfix} PYTHONPATH : "$out/${python3.sitePackages}" \
-            --${xfix} CMAKE_PREFIX_PATH : "$out" \
-            --${xfix} AMENT_PREFIX_PATH : "$out" \
-            --${xfix} ROS_PACKAGE_PATH : "$out/share" \
-            --${xfix} GZ_CONFIG_PATH : "$out/share/gz" \
-            --set ROS_DISTRO '${ros-environment.rosDistro}' \
-            --set ROS_VERSION '${toString ros-environment.rosVersion}' \
-            --set ROS_PYTHON_VERSION '${lib.versions.major python3.version}' \
-            ''${rosWrapperArgs[@]}
-        done
-      fi
-    '';
-
-    passthru = passthru // {
-      env = stdenv.mkDerivation {
-        name = "interactive-ros-env";
-
-        buildInputs = [ finalAttrs.finalPackage ];
-
-        buildCommand = ''
-          echo >&2 ""
-          echo >&2 "*** ROS 'env' attributes are intended for interactive nix-shell sessions, not for building! ***"
-          echo >&2 ""
-          exit 1
+              makeWrapper "$file" "$link" \
+                --${xfix} PATH : "$out/bin" \
+                --${xfix} LD_LIBRARY_PATH : "$out/lib" \
+                --${xfix} PYTHONPATH : "$out/${python3.sitePackages}" \
+                --${xfix} CMAKE_PREFIX_PATH : "$out" \
+                --${xfix} AMENT_PREFIX_PATH : "$out" \
+                --${xfix} ROS_PACKAGE_PATH : "$out/share" \
+                --${xfix} GZ_CONFIG_PATH : "$out/share/gz" \
+                --set ROS_DISTRO '${ros-environment.rosDistro}' \
+                --set ROS_VERSION '${toString ros-environment.rosVersion}' \
+                --set ROS_PYTHON_VERSION '${lib.versions.major python3.version}' \
+                ''${rosWrapperArgs[@]}
+            done
+          fi
         '';
+
+      passthru = passthru // {
+        env = stdenv.mkDerivation {
+          name = "interactive-ros-env";
+
+          buildInputs = [ finalAttrs.finalPackage ];
+
+          buildCommand = ''
+            echo >&2 ""
+            echo >&2 "*** ROS 'env' attributes are intended for interactive nix-shell sessions, not for building! ***"
+            echo >&2 ""
+            exit 1
+          '';
+        };
       };
     };
-  };
-  transformDrv = drv: drv.overrideAttrs ({ buildCommand, ...}: {
-    # Hack to execute buildPhase and fixupPhase instead of just
-    # buildCommand provided by nixpkgs buildEnv. We need fixupPhase
-    # for shell hooks to set ROS env. variables and for input
-    # propagation.
-    buildCommand = null;
-    oldBuildCommand = buildCommand;
-    buildPhase = ''
-      . $NIX_ATTRS_SH_FILE
-      runHook preBuild
-      eval "$oldBuildCommand"
-      runHook postBuild
-    '';
-    phases = [ "buildPhase" "fixupPhase" ];
-  });
+  transformDrv =
+    drv:
+    drv.overrideAttrs (
+      { buildCommand, ... }: {
+        # Hack to execute buildPhase and fixupPhase instead of just
+        # buildCommand provided by nixpkgs buildEnv. We need fixupPhase
+        # for shell hooks to set ROS env. variables and for input
+        # propagation.
+        buildCommand = null;
+        oldBuildCommand = buildCommand;
+        buildPhase = ''
+          . $NIX_ATTRS_SH_FILE
+          runHook preBuild
+          eval "$oldBuildCommand"
+          runHook postBuild
+        '';
+        phases = [
+          "buildPhase"
+          "fixupPhase"
+        ];
+      }
+    );
 }
