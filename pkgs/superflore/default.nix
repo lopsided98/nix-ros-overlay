@@ -11,9 +11,9 @@ buildPythonPackage rec {
     owner = "wentasah";
     repo = "superflore";
     # ref = "refs/heads/nixos";
-    rev = "f93f73c37f07d9709a276df83c16a8926d5e11d0";
-    hash = "sha256-ODiccSfyQ1476ip9T/LT3whji6ywNuQYOJAB9aEFHAQ=";
-    # date = "2026-10-03T19:48:35+02:00";
+    rev = "2eaa0af326622f31011cd03f99eafc21acf584ac";
+    hash = "sha256-aU9vyO/GTisNIMjmu7ENnftH+HH/CLf7lQvDQR4Vtzs=";
+    # date = "2026-12-27T13:10:26+01:00";
   };
 
   pyproject = true;
