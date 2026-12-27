@@ -45,7 +45,7 @@ let
   env = (buildEnv ((removeAttrs args [ "underlay" "wrapPrograms" ]) // {
     name = "ros-env";
     # Only add ROS packages to environment. The rest are propagated like normal.
-    # ROS packages propagate a huge number of dependencies, which are added all
+    # ROS packages propagate a huge number of dependencies, which are all
     # added to the environment with nix-shell -p, but would not normally not be
     # added with buildEnv. This file adds all specified ROS packages and their
     # ROS dependencies to the environment, while propagating other packages like
