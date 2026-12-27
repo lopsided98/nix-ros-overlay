@@ -9,7 +9,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     - uses: cachix/install-nix-action@v31.8.1
-    # The tests only evaluate expressions, so nothing but a trivial derivation
-    # is built; on failure, its log lists the failed tests.
+    # Most tests only evaluate expressions and the rest build trivial
+    # derivations; on failure, the build log lists the failed tests.
     - name: "Run tests"
       run: nix-build --no-out-link tests
