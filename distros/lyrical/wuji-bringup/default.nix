@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-pytest ament-index-python ament-lint-auto ament-lint-common launch-testing launch-testing-ament-cmake launch-testing-ros rclpy ros2launch sensor-msgs tf2-msgs ];
-  propagatedBuildInputs = [ launch launch-ros rclpy robot-state-publisher rviz2 sensor-msgs wuji-glove-driver wuji-hand2-1-description wuji-hand2-2-description wuji-hand2-driver wuji-msgs wuji-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch launch-ros rclpy robot-state-publisher rviz2 sensor-msgs wuji-glove-driver wuji-hand2-1-description wuji-hand2-2-description wuji-hand2-driver wuji-msgs wuji-tools ];
 
   meta = {
     description = "Launch integration for Wuji ROS 2 drivers and robot descriptions.";

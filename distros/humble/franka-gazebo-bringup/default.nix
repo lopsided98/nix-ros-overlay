@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ];
-  propagatedBuildInputs = [ franka-description franka-ign-ros2-control joint-state-publisher-gui ros-gz ros2controlcli sdformat-urdf ];
+  propagatedBuildInputs = [ franka-description franka-ign-ros2-control joint-state-publisher-gui ros-gz sdformat-urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ franka-description franka-ign-ros2-control joint-state-publisher-gui ros-gz ros2controlcli sdformat-urdf ];
 
   meta = {
     description = "Contains launch files for the franka_gazebo project";

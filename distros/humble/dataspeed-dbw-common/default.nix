@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-ros ];
   checkInputs = [ ament-cmake-gtest ];
-  propagatedBuildInputs = [ rclcpp ros2-socketcan ];
+  propagatedBuildInputs = [ rclcpp ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ rclcpp ros2-socketcan ];
 
   meta = {
     description = "Common interfaces for drive-by-wire.";

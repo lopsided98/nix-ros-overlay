@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ action-msgs rosidl-default-generators rosidl-default-runtime ];
+  propagatedBuildInputs = [ action-msgs rosidl-default-generators ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ action-msgs rosidl-default-generators rosidl-default-runtime ];
 
   meta = {
     description = "Msgs of (Yet Another State MachINe)";

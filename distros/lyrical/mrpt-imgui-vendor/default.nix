@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ glfw3 libGL libGLU mrpt-common ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common ];
 
   meta = {
     description = "Vendored Dear ImGui (docking branch), ImPlot, portable-file-dialogs and an embedded icon font, built as one library for use by MRPT packages";

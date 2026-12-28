@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ launch launch-ros mavros-msgs rclcpp rclcpp-components std-msgs tobas-math tobas-msgs-adapter ];
+  propagatedBuildInputs = [ mavros-msgs rclcpp rclcpp-components std-msgs tobas-math tobas-msgs-adapter ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch launch-ros mavros-msgs rclcpp rclcpp-components std-msgs tobas-math tobas-msgs-adapter ];
 
   meta = {
     description = "Package covering the contents described in `CPP_CODE_STYLE.md`.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-drone-msgs-adapter tobas-dsp tobas-mission-items tobas-mission-msgs tobas-msgs-adapter tobas-node tobas-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-drone-msgs-adapter tobas-dsp tobas-mission-items tobas-mission-msgs tobas-msgs-adapter tobas-node tobas-tools ];
 
   meta = {
     description = "Vehicle health monitoring and failsafe execution nodes.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ boost lttng-ust rcl rclcpp rclcpp-action smacc2-msgs tracetools tracetools-launch tracetools-trace ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rcl rclcpp rclcpp-action smacc2-msgs tracetools tracetools-launch tracetools-trace ];
 
   meta = {
     description = "An Event-Driven, Asynchronous, Behavioral State Machine Library for ROS2 (Robotic Operating System) applications written in C++.";

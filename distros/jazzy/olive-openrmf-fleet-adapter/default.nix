@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_python";
   buildInputs = [ python3Packages.setuptools ];
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python launch launch-ros python3Packages.numpy python3Packages.pyyaml python3Packages.requests rclpy rmf-fleet-adapter-python rmf-fleet-msgs rmf-task-msgs ];
+  propagatedBuildInputs = [ python3Packages.numpy python3Packages.pyyaml python3Packages.requests ];
   nativeBuildInputs = [ python3Packages.setuptools ];
+  passthru.rosExecDepends = [ ament-index-python launch launch-ros rclpy rmf-fleet-adapter-python rmf-fleet-msgs rmf-task-msgs ];
 
   meta = {
     description = "Olive OpenRMF fleet adapter";

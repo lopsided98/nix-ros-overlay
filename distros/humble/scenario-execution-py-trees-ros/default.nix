@@ -14,7 +14,7 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ py-trees-ros ];
+  passthru.rosExecDepends = [ py-trees-ros ];
 
   meta = {
     description = "Fixes in py-trees-ros not yet release";

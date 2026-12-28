@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ moveit-resources-panda-moveit-config ];
   propagatedBuildInputs = [ fmt generate-parameter-library moveit-core pluginlib range-v3 rclcpp rsl tf2-geometry-msgs tf2-kdl tl-expected ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ generate-parameter-library moveit-core pluginlib rclcpp rsl tf2-geometry-msgs tf2-kdl tl-expected ];
 
   meta = {
     description = "Inverse Kinematics solver for MoveIt";

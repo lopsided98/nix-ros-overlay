@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-cppcheck ament-cmake-cpplint ament-cmake-gmock ament-cmake-lint-cmake ament-cmake-uncrustify ament-cmake-xmllint ament-lint-auto ];
   propagatedBuildInputs = [ ament-cmake-gtest rcutils rviz-common ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake-gtest rcutils rviz-common ];
 
   meta = {
     description = "3D testing framework for RViz.";

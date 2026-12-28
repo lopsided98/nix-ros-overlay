@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ diagnostic-updater geographiclib geometry-msgs libmavconn mavlink mavros mavros-msgs pluginlib rcl-interfaces rclcpp rcpputils sensor-msgs tf2-eigen tf2-ros xz ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ diagnostic-updater geometry-msgs libmavconn mavlink mavros mavros-msgs pluginlib rcl-interfaces rclcpp rcpputils sensor-msgs tf2-eigen tf2-ros ];
 
   meta = {
     description = "Optional PX4 event decoding plugin for MAVROS.";

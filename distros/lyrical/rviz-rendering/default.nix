@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-cmake-gtest ament-lint-auto ament-lint-common assimp ];
   propagatedBuildInputs = [ ament-index-cpp assimp eigen eigen3-cmake-module qt5or6.qtbase qt5or6.qtsvg resource-retriever rviz-ogre-vendor ];
   nativeBuildInputs = [ ament-cmake-ros eigen3-cmake-module ];
+  passthru.rosExecDepends = [ ament-index-cpp resource-retriever rviz-ogre-vendor ];
 
   meta = {
     description = "Library which provides the 3D rendering functionality in rviz.";

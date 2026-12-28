@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ python3Packages.pyserial ];
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ grbl-msgs rclpy std-msgs ];
+  passthru.rosExecDepends = [ grbl-msgs rclpy std-msgs ];
 
   meta = {
     description = "ROS2 package to interface with a GRBL serial device";

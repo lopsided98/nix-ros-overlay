@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rmw-connextdds-common ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rmw-connextdds-common ];
 
   meta = {
     description = "A ROS 2 RMW implementation built with RTI Connext DDS Professional.";

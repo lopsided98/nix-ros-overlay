@@ -17,6 +17,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake ament-cmake-ros as2-behavior as2-core as2-motion-reference-handlers as2-msgs eigen geometry-msgs rclcpp rclcpp-action rclcpp-components tf2 tf2-ros trajectory-msgs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake ament-cmake-ros as2-behavior as2-core as2-motion-reference-handlers as2-msgs geometry-msgs rclcpp rclcpp-action rclcpp-components tf2 tf2-ros trajectory-msgs visualization-msgs ];
 
   meta = {
     description = "AS2 behavior swarm flocking";

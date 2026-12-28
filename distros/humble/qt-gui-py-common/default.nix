@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python python-qt-binding ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-python python-qt-binding ];
 
   meta = {
     description = "qt_gui_py_common provides common functionality for GUI plugins written in Python.";

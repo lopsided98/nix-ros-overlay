@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake git ];
   propagatedBuildInputs = [ ament-index-cpp glfw3 rclcpp ];
   nativeBuildInputs = [ ament-cmake git ];
+  passthru.rosExecDepends = [ ament-index-cpp rclcpp ];
 
   meta = {
     description = "Standalone GUI tool for editing node parameters at runtime.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ros-environment ];
   propagatedBuildInputs = [ cv-bridge geometry-msgs nav-msgs rclcpp rtabmap-msgs rtabmap-sync std-msgs std-srvs tf2 ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ cv-bridge geometry-msgs nav-msgs rclcpp rtabmap-msgs rtabmap-sync std-msgs std-srvs tf2 ];
 
   meta = {
     description = "RTAB-Map's visualization package.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rosidl-buffer ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ rosidl-buffer ];
 
   meta = {
     description = "Python bindings for rosidl::Buffer, providing a Buffer class that

@@ -14,7 +14,7 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ rclpy rqt-gui rqt-gui-py rqt-msg ];
+  passthru.rosExecDepends = [ rclpy rqt-gui rqt-gui-py rqt-msg ];
 
   meta = {
     description = "A Python GUI plugin for introspecting available ROS message types.

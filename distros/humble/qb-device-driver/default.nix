@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ qb-device-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ qb-device-msgs rclcpp ];
 
   meta = {
     description = "This package contains a device-independent API wrapper for qbrobotics® devices.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ];
   propagatedBuildInputs = [ opencv opencv.cxxdev python3Packages.deprecated sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-python ament-cmake-ros ];
+  passthru.rosExecDepends = [ sensor-msgs ];
 
   meta = {
     description = "`image_geometry` contains C++ and Python libraries for interpreting images

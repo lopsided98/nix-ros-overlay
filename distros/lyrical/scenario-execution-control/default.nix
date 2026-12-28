@@ -14,7 +14,8 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ python3Packages.pexpect rclpy scenario-execution scenario-execution-interfaces std-srvs ];
+  propagatedBuildInputs = [ python3Packages.pexpect rclpy ];
+  passthru.rosExecDepends = [ rclpy scenario-execution scenario-execution-interfaces std-srvs ];
 
   meta = {
     description = "Scenario Execution Control";

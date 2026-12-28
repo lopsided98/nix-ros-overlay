@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common launch launch-ros launch-testing launch-testing-ament-cmake launch-testing-ros rmw-implementation-cmake ];
   propagatedBuildInputs = [ opencv rclcpp rclcpp-components sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rclcpp-components sensor-msgs std-msgs ];
 
   meta = {
     description = "Tools to capture and play back images to and from DDS subscriptions and publications.";

@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ ackermann-msgs ackermann-nlmpc-msgs geometry-msgs nav-msgs std-msgs ];
+  passthru.rosExecDepends = [ ackermann-msgs ackermann-nlmpc-msgs geometry-msgs nav-msgs std-msgs ];
 
   meta = {
     description = "Lightweight non-linear MPC controller for autonomous driving in 2D environments";

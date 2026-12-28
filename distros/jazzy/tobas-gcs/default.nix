@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ launch launch-ros rmw-cyclonedds-cpp tobas-actuator-test tobas-connection-monitor tobas-control-system tobas-cyclonedds-config tobas-flight-log-gui tobas-gazebo-sim tobas-parameter-tuning tobas-property-server tobas-sensor-calibration tobas-simulation-gui tobas-ssh-server tobas-tile-proxy ];
+  propagatedBuildInputs = [ tobas-actuator-test tobas-control-system tobas-cyclonedds-config tobas-flight-log-gui tobas-parameter-tuning tobas-sensor-calibration tobas-simulation-gui ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch launch-ros rmw-cyclonedds-cpp tobas-actuator-test tobas-connection-monitor tobas-control-system tobas-cyclonedds-config tobas-flight-log-gui tobas-gazebo-sim tobas-parameter-tuning tobas-property-server tobas-sensor-calibration tobas-simulation-gui tobas-ssh-server tobas-tile-proxy ];
 
   meta = {
     description = "Qt ground-control station for managing Tobas projects and flight operations.";

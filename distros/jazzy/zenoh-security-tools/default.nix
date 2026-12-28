@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ nlohmann_json ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rcpputils rcutils rmw-dds-common tinyxml2-vendor zenoh-cpp-vendor ];
+  passthru.rosExecDepends = [ rcpputils rcutils rmw-dds-common tinyxml2-vendor zenoh-cpp-vendor ];
 
   meta = {
     description = "This package generates config files to enforce security with Zenoh";

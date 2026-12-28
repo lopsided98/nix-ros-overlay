@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ fss-time geographic-msgs geometry-msgs launch launch-ros mavros mavros-msgs nav-msgs python3 rclcpp rclcpp-components rclpy robot-state-publisher rviz2 sensor-msgs std-msgs tf2 tf2-eigen tf2-geometry-msgs tf2-ros visualization-msgs ];
+  propagatedBuildInputs = [ fss-time geographic-msgs geometry-msgs mavros mavros-msgs nav-msgs python3 rclcpp rclcpp-components sensor-msgs std-msgs tf2 tf2-eigen tf2-geometry-msgs tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ fss-time geographic-msgs geometry-msgs launch launch-ros mavros mavros-msgs nav-msgs rclcpp rclcpp-components rclpy robot-state-publisher rviz2 sensor-msgs std-msgs tf2 tf2-eigen tf2-geometry-msgs tf2-ros visualization-msgs ];
 
   meta = {
     description = "ROS 2 PX4/MAVROS-compatible drone simulators for FastSwarmSim.";

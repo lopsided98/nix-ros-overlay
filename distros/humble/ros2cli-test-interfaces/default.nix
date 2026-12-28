@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-common ];
-  propagatedBuildInputs = [ action-msgs rosidl-default-runtime ];
+  propagatedBuildInputs = [ action-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs rosidl-default-runtime ];
 
   meta = {
     description = "A package containing interface definitions for testing ros2cli.";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-common ];
-  propagatedBuildInputs = [ geometry-msgs rosidl-default-runtime ];
+  propagatedBuildInputs = [ geometry-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ geometry-msgs rosidl-default-runtime ];
 
   meta = {
     description = "A package containing some message definitions which describe geometric shapes.";

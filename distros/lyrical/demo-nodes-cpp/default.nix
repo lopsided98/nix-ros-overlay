@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common launch launch-testing launch-testing-ament-cmake launch-testing-ros ];
-  propagatedBuildInputs = [ example-interfaces launch-ros launch-xml rcl rcl-interfaces rclcpp rclcpp-components rcpputils rcutils rmw ];
+  propagatedBuildInputs = [ example-interfaces rcl rcl-interfaces rclcpp rclcpp-components rcpputils rcutils rmw ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ example-interfaces launch-ros launch-xml rcl rcl-interfaces rclcpp rclcpp-components rcpputils rcutils rmw ];
 
   meta = {
     description = "C++ nodes which were previously in the ros2/examples repository but are now just used for demo purposes.";

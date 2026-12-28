@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ pluginlib qt-gui-cpp rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pluginlib qt-gui-cpp rclcpp ];
 
   meta = {
     description = "rqt_gui_cpp enables GUI plugins to use the C++ client library for ROS.";

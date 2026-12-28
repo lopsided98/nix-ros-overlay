@@ -15,6 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   propagatedBuildInputs = [ rclpy sensor-msgs std-msgs ];
+  passthru.rosExecDepends = [ rclpy sensor-msgs std-msgs ];
 
   meta = {
     description = "ROS 2 packages for turtlebot3_autorace_mission";

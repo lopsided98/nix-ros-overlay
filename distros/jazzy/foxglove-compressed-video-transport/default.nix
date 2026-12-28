@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ffmpeg-encoder-decoder foxglove-msgs image-transport pluginlib rclcpp rcutils sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros ros-environment ];
+  passthru.rosExecDepends = [ ffmpeg-encoder-decoder foxglove-msgs image-transport pluginlib rclcpp rcutils sensor-msgs std-msgs ];
 
   meta = {
     description = "foxglove_compressed_video_transport provides a plugin to image_transport for

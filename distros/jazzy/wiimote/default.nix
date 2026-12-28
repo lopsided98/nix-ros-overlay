@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ bluez cwiid geometry-msgs rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs std-msgs std-srvs wiimote-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs std-msgs std-srvs wiimote-msgs ];
 
   meta = {
     description = "The wiimote package allows ROS nodes to communicate with a Nintendo Wiimote

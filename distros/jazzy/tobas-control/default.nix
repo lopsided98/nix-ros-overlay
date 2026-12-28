@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-quadprog ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-quadprog ];
 
   meta = {
     description = "Control-system algorithms including state-space models, optimal control, Kalman filtering, MPC, and PID.";

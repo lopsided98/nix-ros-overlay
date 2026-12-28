@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ros-testing ];
   propagatedBuildInputs = [ lifecycle-msgs rclcpp-lifecycle std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ lifecycle-msgs rclcpp-lifecycle std-msgs ];
 
   meta = {
     description = "Package containing demos for lifecycle implementation";

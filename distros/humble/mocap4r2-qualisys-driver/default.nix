@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-copyright ament-cmake-cppcheck ament-cmake-cpplint ament-cmake-gtest ament-cmake-lint-cmake ament-cmake-uncrustify ament-cmake-xmllint ];
-  propagatedBuildInputs = [ launch launch-ros launch-yaml mocap4r2-control mocap4r2-interfaces mocap4r2-marker-viz rclcpp rclcpp-components ];
+  propagatedBuildInputs = [ mocap4r2-control mocap4r2-interfaces rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch launch-ros launch-yaml mocap4r2-control mocap4r2-interfaces mocap4r2-marker-viz rclcpp rclcpp-components ];
 
   meta = {
     description = "MOCAP4ROS2 driver for Qualisys systems (Qualisys Track Manager), built on the Qualisys C++ SDK (RT protocol 1.28)";

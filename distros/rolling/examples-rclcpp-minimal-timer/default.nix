@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ rclcpp ];
 
   meta = {
     description = "Examples of minimal nodes which have timers";

@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 launch-ros launch-testing python3Packages.pytest ];
   propagatedBuildInputs = [ flexbe-msgs rclpy std-msgs std-srvs tf2-ros-py ];
+  passthru.rosExecDepends = [ flexbe-msgs rclpy std-msgs std-srvs tf2-ros-py ];
 
   meta = {
     description = "flexbe_core provides the core components for the FlexBE behavior engine.";

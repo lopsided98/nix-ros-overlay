@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ backward-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros ];
 
   meta = {
     description = "Common support functionality used throughout MoveIt";

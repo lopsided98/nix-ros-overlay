@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ros-environment ];
-  propagatedBuildInputs = [ jsk-ros1-ros2-compat rclpy std-msgs ];
+  buildInputs = [ ament-cmake jsk-ros1-ros2-compat ros-environment ];
+  propagatedBuildInputs = [ std-msgs ];
   nativeBuildInputs = [ ament-cmake jsk-ros1-ros2-compat ros-environment ];
+  passthru.rosExecDepends = [ jsk-ros1-ros2-compat rclpy std-msgs ];
 
   meta = {
     description = "rospatlite";

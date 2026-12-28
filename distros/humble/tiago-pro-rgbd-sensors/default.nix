@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-updater rclcpp-components realsense2-camera ros2launch ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-updater rclcpp-components realsense2-camera ros2launch ];
 
   meta = {
     description = "tiago_pro-specific rgbd sensors launch and config files.";

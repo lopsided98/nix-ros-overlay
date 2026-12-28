@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ dolly-follow ros-ign-bridge ros-ign-gazebo ros2launch rviz2 ];
+  propagatedBuildInputs = [ ros-ign-gazebo ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ dolly-follow ros-ign-bridge ros-ign-gazebo ros2launch rviz2 ];
 
   meta = {
     description = "Launch Ignition simulation with Dolly robot.";

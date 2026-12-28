@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ moveit robot-state-publisher rviz2 tf2-ros xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ moveit robot-state-publisher rviz2 tf2-ros xacro ];
 
   meta = {
     description = "CRANE+ V2 move_group config package";

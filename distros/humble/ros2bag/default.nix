@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 launch-testing launch-testing-ros python3Packages.pytest rosbag2-storage-default-plugins ];
-  propagatedBuildInputs = [ ament-index-python rclpy ros2cli rosbag2-py rosbag2-storage-default-plugins ];
+  passthru.rosExecDepends = [ ament-index-python rclpy ros2cli rosbag2-py rosbag2-storage-default-plugins ];
 
   meta = {
     description = "Entry point for rosbag in ROS 2";

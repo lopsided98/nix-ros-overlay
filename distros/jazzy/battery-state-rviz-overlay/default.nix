@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ fmt rclcpp rviz-2d-overlay-msgs sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rviz-2d-overlay-msgs sensor-msgs ];
 
   meta = {
     description = "Converts BatteryState messages to RViz OverlayText messages.";

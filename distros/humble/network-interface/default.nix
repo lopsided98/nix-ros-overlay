@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-auto ];
   propagatedBuildInputs = [ std-msgs ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ std-msgs ];
 
   meta = {
     description = "Network interfaces and messages.";

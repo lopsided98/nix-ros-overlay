@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python ros-environment rosidl-default-generators ];
-  propagatedBuildInputs = [ action-msgs jsk-ros1-ros2-compat python3Packages.requests rclpy rosidl-default-runtime std-msgs ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment rosidl-default-generators ];
+  propagatedBuildInputs = [ action-msgs python3Packages.requests std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs jsk-ros1-ros2-compat rclpy rosidl-default-runtime std-msgs ];
 
   meta = {
     description = "use switchbot with ros";

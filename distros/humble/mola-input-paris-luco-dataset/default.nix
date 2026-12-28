@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake eigen ];
   propagatedBuildInputs = [ mola-common mola-kernel mrpt-maps mrpt-math ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-common mola-kernel mrpt-maps mrpt-math ];
 
   meta = {
     description = "Offline RawDataSource from Paris LUCO (CT-ICP) odometry/SLAM datasets";

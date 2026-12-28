@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rosidl-core-runtime ];
   nativeBuildInputs = [ ament-cmake rosidl-core-generators ];
+  passthru.rosExecDepends = [ rosidl-core-runtime ];
 
   meta = {
     description = "ROS messages for universally unique identifiers.";

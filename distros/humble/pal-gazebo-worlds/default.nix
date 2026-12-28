@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ launch-pal ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch-pal ];
 
   meta = {
     description = "Simulation worlds for PAL robots.";

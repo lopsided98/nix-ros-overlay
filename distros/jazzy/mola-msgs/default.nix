@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ action-msgs mrpt-msgs nav-msgs rosidl-default-runtime ];
+  propagatedBuildInputs = [ action-msgs mrpt-msgs nav-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs mrpt-msgs nav-msgs rosidl-default-runtime ];
 
   meta = {
     description = "ROS message, services, and actions used in other MOLA packages.";

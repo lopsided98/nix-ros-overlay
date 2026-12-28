@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake boost eigen ros-environment rosidl-default-generators ];
   checkInputs = [ launch-testing launch-testing-ament-cmake libGL libGLU python3Packages.pytest xorg.xorgserver ];
-  propagatedBuildInputs = [ action-msgs ament-index-cpp ament-index-python cv-bridge diagnostic-msgs geometry-msgs image-publisher image-transport jsk-footstep-msgs jsk-gui-msgs jsk-hark-msgs jsk-recognition-msgs jsk-recognition-utils jsk-ros1-ros2-compat launch launch-ros opencv opencv.cxxdev pluginlib python3Packages.numpy python3Packages.scipy qt5.qtbase rclcpp resource-retriever rosidl-default-runtime rviz-common rviz-default-plugins rviz-ogre-vendor rviz-rendering rviz2 sensor-msgs std-msgs std-srvs visualization-msgs ];
+  propagatedBuildInputs = [ action-msgs ament-index-cpp cv-bridge diagnostic-msgs geometry-msgs image-transport jsk-footstep-msgs jsk-gui-msgs jsk-hark-msgs jsk-recognition-msgs jsk-recognition-utils jsk-ros1-ros2-compat opencv opencv.cxxdev pluginlib python3Packages.numpy python3Packages.scipy qt5.qtbase rclcpp resource-retriever rviz-common rviz-default-plugins rviz-ogre-vendor rviz-rendering sensor-msgs std-msgs std-srvs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs ament-index-cpp ament-index-python cv-bridge diagnostic-msgs geometry-msgs image-publisher image-transport jsk-footstep-msgs jsk-gui-msgs jsk-hark-msgs jsk-recognition-msgs jsk-recognition-utils jsk-ros1-ros2-compat launch launch-ros pluginlib rclcpp resource-retriever rosidl-default-runtime rviz-common rviz-default-plugins rviz-ogre-vendor rviz-rendering rviz2 sensor-msgs std-msgs std-srvs visualization-msgs ];
 
   meta = {
     description = "The jsk_rviz_plugins package";

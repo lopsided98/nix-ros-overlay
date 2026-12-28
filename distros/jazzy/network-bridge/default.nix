@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake pkg-config ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common launch-testing launch-testing-ament-cmake launch-testing-ros rclpy ];
-  propagatedBuildInputs = [ ament-index-python boost cppzmq demo-nodes-cpp launch-ros pluginlib rclcpp std-msgs tf2-msgs tf2-ros zstd ];
+  propagatedBuildInputs = [ boost cppzmq pluginlib rclcpp std-msgs tf2-msgs tf2-ros zstd ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ ament-index-python demo-nodes-cpp launch-ros pluginlib rclcpp std-msgs tf2-msgs tf2-ros ];
 
   meta = {
     description = "Allows for arbitrary network links (UDP, TCP, etc) to bridge ROS2 messages";

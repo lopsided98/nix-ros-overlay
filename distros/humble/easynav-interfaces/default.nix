@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ builtin-interfaces geometry-msgs nav-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs nav-msgs std-msgs ];
 
   meta = {
     description = "Easy Navigation: Message, Service, and Action definitions.";

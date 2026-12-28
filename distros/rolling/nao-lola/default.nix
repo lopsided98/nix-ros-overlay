@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ boost nao-command-msgs nao-sensor-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ nao-command-msgs nao-sensor-msgs rclcpp ];
 
   meta = {
     description = "Packages that allow communicating with the NAO's Lola middle-ware.";

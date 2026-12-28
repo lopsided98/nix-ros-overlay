@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ gz-sim-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gz-sim-vendor ];
 
   meta = {
     description = "Utility nodes and tools for controlling and inspecting Tobas Gazebo simulations.";

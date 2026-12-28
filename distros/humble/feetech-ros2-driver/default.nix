@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ _unresolved_libserial-dev fmt hardware-interface pkg-config pluginlib range-v3 rclcpp spdlog tl-expected ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface pluginlib rclcpp tl-expected ];
 
   meta = {
     description = "ros2_control hardware interface for Feetech Servos";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ geometry-msgs qt5.qtbase rclcpp roadmap-explorer-msgs rviz-common rviz-rendering sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp roadmap-explorer-msgs rviz-common rviz-rendering sensor-msgs ];
 
   meta = {
     description = "A package that contains an RViz plugins for roadmap_explorer";

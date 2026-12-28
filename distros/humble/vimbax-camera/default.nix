@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common launch-pytest ];
   propagatedBuildInputs = [ camera-info-manager image-transport rclcpp rclcpp-components vimbax-camera-events vimbax-camera-msgs vmbc-interface ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ camera-info-manager image-transport rclcpp rclcpp-components vimbax-camera-events vimbax-camera-msgs vmbc-interface ];
 
   meta = {
     description = "ROS 2 node package for Vimba X cameras";

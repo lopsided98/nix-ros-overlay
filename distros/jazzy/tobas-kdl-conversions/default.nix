@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ geometry-msgs tobas-kdl urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs tobas-kdl urdf ];
 
   meta = {
     description = "Conversions among KDL, Eigen, URDF, and Tobas ROS 2 message types.";

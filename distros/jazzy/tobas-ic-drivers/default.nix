@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-linux tobas-time-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-linux tobas-time-tools ];
 
   meta = {
     description = "C++ drivers for sensors, converters, GNSS receivers, and other integrated circuits used by Tobas.";

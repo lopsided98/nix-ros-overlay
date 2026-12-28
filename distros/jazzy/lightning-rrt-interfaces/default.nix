@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ geometry-msgs nav-msgs rosidl-default-runtime std-msgs ];
+  propagatedBuildInputs = [ geometry-msgs nav-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs rosidl-default-runtime std-msgs ];
 
   meta = {
     description = "Lightning fast RRT path planner interfaces";

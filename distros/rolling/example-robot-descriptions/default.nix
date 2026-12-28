@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "cmake";
   buildInputs = [ cmake git jrl-cmakemodules ];
-  propagatedBuildInputs = [ ament-cmake coal pinocchio python3 python3Packages.numpy ];
+  propagatedBuildInputs = [ coal pinocchio python3 python3Packages.numpy ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ ament-cmake coal pinocchio ];
 
   meta = {
     description = "Set of robot URDFs for benchmarking and developed examples.";

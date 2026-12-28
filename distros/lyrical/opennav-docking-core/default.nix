@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ backward-ros geometry-msgs nav2-ros-common tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros geometry-msgs nav2-ros-common tf2-ros ];
 
   meta = {
     description = "A set of headers for plugins core to the opennav docking framework";

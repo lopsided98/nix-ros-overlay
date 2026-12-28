@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-ros rosidl-default-generators ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common performance-test-fixture ];
-  propagatedBuildInputs = [ builtin-interfaces rcl rcpputils rosidl-default-runtime statistics-msgs std-msgs ];
+  propagatedBuildInputs = [ builtin-interfaces rcl rcpputils statistics-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros ];
+  passthru.rosExecDepends = [ builtin-interfaces rcl rcpputils rosidl-default-runtime statistics-msgs std-msgs ];
 
   meta = {
     description = "Lightweight aggregation utilities to collect statistics and measure message metrics.";

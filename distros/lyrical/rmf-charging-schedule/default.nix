@@ -15,6 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   propagatedBuildInputs = [ rclpy rmf-fleet-msgs ];
+  passthru.rosExecDepends = [ rclpy rmf-fleet-msgs ];
 
   meta = {
     description = "Node for a fixed 24-hour rotating charger usage schedule";

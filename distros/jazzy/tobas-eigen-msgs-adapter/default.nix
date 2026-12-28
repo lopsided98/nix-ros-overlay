@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ eigen rosidl-default-runtime tobas-eigen-msgs ];
+  propagatedBuildInputs = [ eigen tobas-eigen-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidl-default-runtime tobas-eigen-msgs ];
 
   meta = {
     description = "ROS 2 type adapters for Eigen-compatible Tobas messages.";

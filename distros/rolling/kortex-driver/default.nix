@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ hardware-interface kortex-api pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface kortex-api pluginlib rclcpp ];
 
   meta = {
     description = "ROS2 driver package for the Kinova Robot Hardware.";

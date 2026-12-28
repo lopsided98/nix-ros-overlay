@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ crazyflie-interfaces python3Packages.transforms3d rclpy ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ crazyflie-interfaces rclpy ];
 
   meta = {
     description = "Simulator for the Crazyswarm2 ROS stack";

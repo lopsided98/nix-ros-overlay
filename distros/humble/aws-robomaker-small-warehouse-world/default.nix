@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ gazebo gazebo-plugins gazebo-ros ];
+  propagatedBuildInputs = [ gazebo gazebo-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-plugins gazebo-ros ];
 
   meta = {
     description = "AWS RoboMaker package for a warehouse world to use in manufacturing and logistics robot applications.";

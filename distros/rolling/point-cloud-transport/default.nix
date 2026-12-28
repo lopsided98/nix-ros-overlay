@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake-ros-core message-filters pluginlib rcl-interfaces rclcpp rclcpp-components rcpputils sensor-msgs tinyxml-2 ];
   nativeBuildInputs = [ ament-cmake-gen-version-h ament-cmake-ros ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ message-filters pluginlib rcl-interfaces rclcpp rclcpp-components rcpputils sensor-msgs ];
 
   meta = {
     description = "Support for transporting PointCloud2 messages in compressed format and plugin interface for implementing additional PointCloud2 transports.";

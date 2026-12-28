@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-common ];
-  propagatedBuildInputs = [ action-msgs builtin-interfaces rosidl-default-runtime ];
+  propagatedBuildInputs = [ action-msgs builtin-interfaces ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ action-msgs builtin-interfaces rosidl-default-runtime ];
 
   meta = {
     description = "The play_motion_builder_msgs package";

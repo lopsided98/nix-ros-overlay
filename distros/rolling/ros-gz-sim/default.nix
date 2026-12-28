@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python cli11 pkg-config ];
   checkInputs = [ ament-lint-auto ament-lint-common launch-testing launch-testing-ament-cmake rclpy ];
-  propagatedBuildInputs = [ ament-index-python builtin-interfaces geometry-msgs gflags gz-math-vendor gz-msgs-vendor gz-sim-vendor gz-transport-vendor launch launch-ros python3Packages.catkin-pkg rclcpp rclcpp-action rclcpp-components rcpputils ros-gz-bridge ros-gz-interfaces ros2pkg simulation-interfaces std-msgs tf2 tf2-ros ];
+  propagatedBuildInputs = [ builtin-interfaces geometry-msgs gflags gz-math-vendor gz-msgs-vendor gz-sim-vendor gz-transport-vendor python3Packages.catkin-pkg rclcpp rclcpp-action rclcpp-components rcpputils ros-gz-interfaces simulation-interfaces std-msgs tf2 tf2-ros ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python pkg-config ];
+  passthru.rosExecDepends = [ ament-index-python builtin-interfaces geometry-msgs gz-math-vendor gz-msgs-vendor gz-sim-vendor gz-transport-vendor launch launch-ros rclcpp rclcpp-action rclcpp-components rcpputils ros-gz-bridge ros-gz-interfaces ros2pkg simulation-interfaces std-msgs tf2 tf2-ros ];
 
   meta = {
     description = "Tools for using Gazebo Sim simulation with ROS.";

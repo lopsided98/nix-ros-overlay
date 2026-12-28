@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-cppcheck ament-cmake-cpplint ament-cmake-flake8 ament-cmake-lint-cmake ament-cmake-pep257 ament-cmake-xmllint ament-lint-auto ];
   propagatedBuildInputs = [ gz-gui-vendor ros-gz ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gz-gui-vendor ros-gz ];
 
   meta = {
     description = "Ignition plugins for simulated iRobot(R) Create(R) 3 Educational Robot.";

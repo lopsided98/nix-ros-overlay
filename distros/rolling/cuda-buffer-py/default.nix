@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python python3 python3Packages.pybind11 ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common rclpy sensor-msgs ];
-  propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer cuda-buffer-backend rosidl-buffer rosidl-buffer-py ];
+  propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer rosidl-buffer rosidl-buffer-py ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ cuda-buffer cuda-buffer-backend rosidl-buffer rosidl-buffer-py ];
 
   meta = {
     description = "Python bindings for creating CUDA-backed rosidl buffers for rclpy.";

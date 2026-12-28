@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common cv-bridge geometry-msgs hri-msgs python3Packages.numpy python3Packages.opencv4 sensor-msgs std-msgs tf2-ros-py ];
   propagatedBuildInputs = [ builtin-interfaces geometry-msgs hri opencv opencv.cxxdev python3Packages.numpy python3Packages.opencv4 rclcpp rclpy ];
   nativeBuildInputs = [ ament-cmake-auto ament-cmake-python ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs hri rclcpp rclpy ];
 
   meta = {
     description = "A python wrapper around hri package";

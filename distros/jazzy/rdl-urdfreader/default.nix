@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-cppcheck ament-cmake-gtest ament-cmake-lint-cmake ament-cmake-xmllint ament-index-cpp ament-lint ];
   propagatedBuildInputs = [ rclcpp rdl-dynamics tinyxml tinyxml-vendor urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rdl-dynamics tinyxml-vendor urdf ];
 
   meta = {
     description = "The rdl_urdfreader package";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ control-msgs controller-interface hardware-interface rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ control-msgs controller-interface hardware-interface rclcpp ];
 
   meta = {
     description = "RCF extensions to ros2_control hardware interfaces: control mode definitions and lightweight joint command/state handle types.";

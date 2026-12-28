@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python boost urdfdom-headers ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-cmake ];
-  propagatedBuildInputs = [ console-bridge console-bridge-vendor tinyxml-2 urdf urdfdom-py ];
+  propagatedBuildInputs = [ console-bridge console-bridge-vendor tinyxml-2 urdf ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ console-bridge-vendor urdf urdfdom-py ];
 
   meta = {
     description = "Parser for Semantic Robot Description Format (SRDF).";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ ament-index-cpp pluginlib rcf-hardware-interface rcf-standard-driver-interface rclcpp yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp pluginlib rcf-hardware-interface rcf-standard-driver-interface rclcpp ];
 
   meta = {
     description = "Fake servo driver plugin for testing rcf_standard_hardware without real hardware.";

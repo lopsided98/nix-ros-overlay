@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ ewellix-description robot-state-publisher robotiq-description ur-description urdf xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ewellix-description robot-state-publisher robotiq-description ur-description urdf xacro ];
 
   meta = {
     description = "Clearpath manipulator URDF descriptions";

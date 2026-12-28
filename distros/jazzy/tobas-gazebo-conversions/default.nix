@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ geometry-msgs gz-math-vendor gz-msgs-vendor tobas-kdl ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs gz-math-vendor gz-msgs-vendor tobas-kdl ];
 
   meta = {
     description = "Conversions between Gazebo math types and Tobas ROS 2 message types.";

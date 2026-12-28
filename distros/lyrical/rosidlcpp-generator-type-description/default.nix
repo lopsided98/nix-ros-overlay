@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ ament-cmake-core fmt nlohmann_json rcutils rosidl-runtime-c rosidlcpp-generator-core rosidlcpp-parser ];
   nativeBuildInputs = [ ament-cmake ament-cmake-core ];
+  passthru.rosExecDepends = [ rcutils rosidl-runtime-c rosidlcpp-generator-core rosidlcpp-parser ];
 
   meta = {
     description = "Generate hashes and descriptions of ROS 2 interface types, per REP-2011.";

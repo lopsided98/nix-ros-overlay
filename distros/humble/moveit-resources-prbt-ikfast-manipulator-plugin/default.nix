@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake tf2-eigen tf2-eigen-kdl ];
   propagatedBuildInputs = [ moveit-core pluginlib rclcpp tf2-geometry-msgs tf2-kdl ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ moveit-core pluginlib rclcpp tf2-geometry-msgs tf2-kdl ];
 
   meta = {
     description = "The prbt_ikfast_manipulator_plugin package";

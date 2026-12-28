@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common robotiq-test-support ];
   propagatedBuildInputs = [ controller-interface hardware-interface parallel-gripper-controller rclcpp-action realtime-tools robotiq-driver robotiq-msgs sensor-msgs std-srvs tinyxml2-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-interface hardware-interface parallel-gripper-controller rclcpp-action realtime-tools robotiq-driver robotiq-msgs sensor-msgs std-srvs tinyxml2-vendor ];
 
   meta = {
     description = "Controllers for the Robotiq gripper.";

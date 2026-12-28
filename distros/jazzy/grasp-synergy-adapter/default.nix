@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ action-msgs ament-cmake-clang-format ament-cmake-flake8 ament-cmake-gtest ament-cmake-lint-cmake ament-cmake-pytest ament-cmake-xmllint ament-index-python ament-lint-auto rclpy ];
   propagatedBuildInputs = [ control-msgs rcl-interfaces rclcpp rclcpp-action trajectory-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ control-msgs rcl-interfaces rclcpp rclcpp-action trajectory-msgs ];
 
   meta = {
     description = "Map low-dimensional grasp synergies to configurable multi-joint hand trajectories.";

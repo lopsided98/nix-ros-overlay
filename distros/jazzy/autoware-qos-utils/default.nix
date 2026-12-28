@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-auto autoware-cmake ];
   propagatedBuildInputs = [ rclcpp ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ rclcpp ];
 
   meta = {
     description = "Autoware QoS Utils provides QoS compatibility utilities for different ROS 2 distributions.";

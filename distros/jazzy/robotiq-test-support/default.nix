@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake-gtest rclcpp rcpputils ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gtest ];
+  passthru.rosExecDepends = [ rclcpp rcpputils ];
 
   meta = {
     description = "Shared gtest main for the test suites that create nodes.";

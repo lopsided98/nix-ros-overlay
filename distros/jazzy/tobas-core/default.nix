@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-camera tobas-command-msgs tobas-command-msgs-adapter tobas-common tobas-components-rt tobas-config-servers tobas-connection-monitor tobas-constants tobas-controllers tobas-cui tobas-debug-msgs tobas-debug-msgs-adapter tobas-debug-tools tobas-description tobas-disturbance-observer tobas-dparam tobas-drone tobas-dummy-pkg tobas-eskf tobas-failsafe tobas-fake-publishers tobas-hardware tobas-joint-states-bridge tobas-landing-detection tobas-manipulation tobas-mission tobas-msgs tobas-msgs-adapter tobas-node tobas-pose-pid tobas-property tobas-rc-teleop tobas-real tobas-ros-interface tobas-rosbag-recorder tobas-rotor-anomaly-detection tobas-rotor-controller tobas-tools tobas-topic-throttle tobas-tree-server tobas-version tobas-vibration-filter tobas-wind-model ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-camera tobas-command-msgs tobas-command-msgs-adapter tobas-common tobas-components-rt tobas-config-servers tobas-connection-monitor tobas-constants tobas-controllers tobas-cui tobas-debug-msgs tobas-debug-msgs-adapter tobas-debug-tools tobas-description tobas-disturbance-observer tobas-dparam tobas-drone tobas-dummy-pkg tobas-eskf tobas-failsafe tobas-fake-publishers tobas-hardware tobas-joint-states-bridge tobas-landing-detection tobas-manipulation tobas-mission tobas-msgs tobas-msgs-adapter tobas-node tobas-pose-pid tobas-property tobas-rc-teleop tobas-real tobas-ros-interface tobas-rosbag-recorder tobas-rotor-anomaly-detection tobas-rotor-controller tobas-tools tobas-topic-throttle tobas-tree-server tobas-version tobas-vibration-filter tobas-wind-model ];
 
   meta = {
     description = "Aggregation package for the Tobas core flight-control stack.";

@@ -17,6 +17,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake ament-index-cpp as2-core as2-msgs psdk-interfaces rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake ament-index-cpp as2-core as2-msgs psdk-interfaces rclcpp std-msgs ];
 
   meta = {
     description = "AS2 DJI PSDK aerial platform";

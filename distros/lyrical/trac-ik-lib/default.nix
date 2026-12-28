@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ eigen eigen3-cmake-module geometry-msgs kdl-parser nlopt pkg-config rclcpp urdf ];
   nativeBuildInputs = [ ament-cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ geometry-msgs kdl-parser rclcpp urdf ];
 
   meta = {
     description = "TRAC-IK is a faster, significantly more reliable drop-in replacement for

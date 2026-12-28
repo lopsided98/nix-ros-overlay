@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ joint-state-publisher joint-state-publisher-gui leo-description rviz2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ joint-state-publisher joint-state-publisher-gui leo-description rviz2 ];
 
   meta = {
     description = "Visualization launch files and RViz configurations for Leo Rover";

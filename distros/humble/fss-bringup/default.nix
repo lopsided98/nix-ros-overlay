@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ fss-px4-sim fss-sensing fss-time launch launch-ros rviz2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ fss-px4-sim fss-sensing fss-time launch launch-ros rviz2 ];
 
   meta = {
     description = "Integrated launch files for FastSwarmSim.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake nav2-common ];
   propagatedBuildInputs = [ action-msgs builtin-interfaces geometry-msgs nav-msgs rclcpp rosidl-default-generators std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ action-msgs builtin-interfaces geometry-msgs nav-msgs rclcpp rosidl-default-generators std-msgs ];
 
   meta = {
     description = "Messages and service files for the Nav2 stack";

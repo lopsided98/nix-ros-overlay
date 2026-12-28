@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common class-loader launch-testing launch-testing-ament-cmake std-msgs ];
-  propagatedBuildInputs = [ geographiclib gps-msgs launch launch-ros nav-msgs rclcpp rclcpp-components rclpy rosbag2-py rosbag2-storage-default-plugins sensor-msgs ];
+  propagatedBuildInputs = [ geographiclib nav-msgs rclcpp rclcpp-components sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ gps-msgs launch launch-ros nav-msgs rclcpp rclcpp-components rclpy rosbag2-py rosbag2-storage-default-plugins sensor-msgs ];
 
   meta = {
     description = "GPS routines for use in GPS drivers";

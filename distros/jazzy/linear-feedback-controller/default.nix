@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto gmock-vendor gtest-vendor ];
   propagatedBuildInputs = [ control-toolbox controller-interface eigen generate-parameter-library hardware-interface linear-feedback-controller-msgs message-filters nav-msgs pal-statistics pinocchio pluginlib rcl rclcpp rclcpp-lifecycle realtime-tools rosidl-dynamic-typesupport sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake-auto ament-cmake-python ];
+  passthru.rosExecDepends = [ control-toolbox controller-interface generate-parameter-library hardware-interface linear-feedback-controller-msgs message-filters nav-msgs pal-statistics pinocchio pluginlib rcl rclcpp rclcpp-lifecycle realtime-tools rosidl-dynamic-typesupport sensor-msgs std-msgs ];
 
   meta = {
     description = "roscontrol controller package conputing a linear feedback. The user needs

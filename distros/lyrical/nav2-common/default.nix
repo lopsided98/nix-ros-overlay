@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-cmake-ros ament-cmake-test ament-lint-auto ament-lint-common python3Packages.pytest ];
   propagatedBuildInputs = [ ament-cmake-core backward-ros launch launch-ros python3Packages.osrf-pycommon python3Packages.pyyaml python3Packages.types-pyyaml rclpy ];
   nativeBuildInputs = [ ament-cmake-core ];
+  passthru.rosExecDepends = [ backward-ros launch launch-ros rclpy ];
 
   meta = {
     description = "Common support functionality used throughout the navigation 2 stack";

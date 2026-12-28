@@ -14,7 +14,7 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ ros2launch ];
+  passthru.rosExecDepends = [ ros2launch ];
 
   meta = {
     description = "Simple package for simulating the KUKA RSI interface";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common prox-mpc-test-models rcutils ];
   propagatedBuildInputs = [ eigen geometry-msgs nav-msgs nav2-core nav2-costmap-2d nav2-util pluginlib prox-mpc-core prox-mpc-msgs proxsuite rclcpp rclcpp-lifecycle rcpputils tf2 tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs nav2-core nav2-costmap-2d nav2-util pluginlib prox-mpc-core prox-mpc-msgs proxsuite rclcpp rclcpp-lifecycle rcpputils tf2 tf2-ros visualization-msgs ];
 
   meta = {
     description = "Nav2 nav2_core::Controller plugin built on the ProxMPC core: it

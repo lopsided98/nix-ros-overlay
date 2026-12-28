@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ rviz-common ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rviz-common ];
 
   meta = {
     description = "Reusable Qt wrapper for embedding and configuring RViz in Tobas applications.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ gazebo-ros-pkgs geometry-msgs nav-msgs rclcpp sensor-msgs tf2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-ros-pkgs geometry-msgs nav-msgs rclcpp sensor-msgs tf2 ];
 
   meta = {
     description = "Gazebo simulation package for the TurtleBot3";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-ros-core ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common rcl-logging-noop ];
-  propagatedBuildInputs = [ rcl-logging-interface rcl-logging-spdlog rcpputils rcutils ];
+  propagatedBuildInputs = [ rcl-logging-interface rcpputils rcutils ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ rcl-logging-interface rcl-logging-spdlog rcpputils rcutils ];
 
   meta = {
     description = "Provides the ability to load logging implementations at runtime.

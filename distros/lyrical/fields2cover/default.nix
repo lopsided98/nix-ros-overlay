@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ gtest lcov ];
   propagatedBuildInputs = [ boost eigen gdal geos git gtest onetbb ortools-vendor python3 python3Packages.matplotlib python3Packages.tkinter swig tinyxml-2 ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ ortools-vendor ];
 
   meta = {
     description = "Robust and efficient coverage paths for autonomous agricultural vehicles.

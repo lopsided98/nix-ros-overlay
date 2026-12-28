@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ cv-bridge qt5.qtbase sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cv-bridge sensor-msgs ];
 
   meta = {
     description = "A package that converts a ros image msg to a qimage object";

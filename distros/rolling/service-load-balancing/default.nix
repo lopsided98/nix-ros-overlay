@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest example-interfaces rclcpp std-srvs ];
-  propagatedBuildInputs = [ rclcpp rosidl-default-runtime rosidl-typesupport-introspection-cpp std-msgs ];
+  propagatedBuildInputs = [ rclcpp rosidl-typesupport-introspection-cpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rosidl-default-runtime rosidl-typesupport-introspection-cpp std-msgs ];
 
   meta = {
     description = "This package helps ROS2 services implement load balancing functionality.";

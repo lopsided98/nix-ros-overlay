@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ rclcpp ros2launch rosbag2-cpp tf2-ros ];
+  propagatedBuildInputs = [ rclcpp rosbag2-cpp tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp ros2launch rosbag2-cpp tf2-ros ];
 
   meta = {
     description = "Reusable ROS 2 utilities for nodes, QoS, timing, actions, services, parameters, TF, and rosbag.";

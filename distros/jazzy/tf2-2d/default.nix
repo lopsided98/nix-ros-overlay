@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ boost eigen rclcpp tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "A set of 2D geometry classes modeled after the 3D geometry classes in tf2.";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
   checkInputs = [ launch-testing launch-testing-ament-cmake rclpy ];
-  propagatedBuildInputs = [ boost builtin-interfaces geometry-msgs interactive-markers jsk-recognition-msgs jsk-recognition-utils jsk-ros1-ros2-compat jsk-rviz-plugins launch launch-ros rclcpp rosidl-default-runtime rviz2 sensor-msgs std-msgs std-srvs tf2 tf2-eigen tf2-geometry-msgs tf2-ros tinyxml visualization-msgs yaml-cpp ];
+  propagatedBuildInputs = [ boost builtin-interfaces geometry-msgs interactive-markers jsk-recognition-msgs jsk-recognition-utils jsk-ros1-ros2-compat jsk-rviz-plugins rclcpp sensor-msgs std-msgs std-srvs tf2 tf2-eigen tf2-geometry-msgs tf2-ros tinyxml visualization-msgs yaml-cpp ];
   nativeBuildInputs = [ ament-cmake jsk-ros1-ros2-compat ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs interactive-markers jsk-recognition-msgs jsk-recognition-utils jsk-ros1-ros2-compat jsk-rviz-plugins launch launch-ros rclcpp rosidl-default-runtime rviz2 sensor-msgs std-msgs std-srvs tf2 tf2-eigen tf2-geometry-msgs tf2-ros visualization-msgs ];
 
   meta = {
     description = "jsk interactive markers";

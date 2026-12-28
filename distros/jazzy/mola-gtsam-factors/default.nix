@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ gtsam mola-common mrpt-poses ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ gtsam mola-common mrpt-poses ];
 
   meta = {
     description = "C++ library with reusable GTSAM Factors useful in georeferencing and state-estimation MOLA modules";

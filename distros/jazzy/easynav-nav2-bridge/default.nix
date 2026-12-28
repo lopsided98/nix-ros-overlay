@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ action-msgs ament-cmake-gtest ament-lint-auto ament-lint-common easynav-common nav-msgs rclcpp-lifecycle ];
   propagatedBuildInputs = [ easynav-interfaces easynav-system geometry-msgs nav2-msgs rclcpp rclcpp-action ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ easynav-interfaces easynav-system geometry-msgs nav2-msgs rclcpp rclcpp-action ];
 
   meta = {
     description = "Easy Navigation: Nav2 bridge exposing a nav2_msgs/action/NavigateToPose action server backed by EasyNav.";

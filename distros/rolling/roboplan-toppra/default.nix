@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest roboplan-example-models ];
   propagatedBuildInputs = [ roboplan-common roboplan-core toppra ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ roboplan-common roboplan-core toppra ];
 
   meta = {
     description = "Time Optimal Path Parameterization based on Reachability Analysis (TOPP-RA) wrapper for RoboPlan.";

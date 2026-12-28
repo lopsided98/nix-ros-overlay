@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ message-filters pluginlib rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-gen-version-h ament-cmake-ros ];
+  passthru.rosExecDepends = [ message-filters pluginlib rclcpp sensor-msgs ];
 
   meta = {
     description = "image_transport should always be used to subscribe to and publish images. It provides transparent

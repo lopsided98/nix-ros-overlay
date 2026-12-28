@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint launch launch-ros launch-testing launch-testing-ros python3Packages.pytest python3Packages.pytest-timeout ros2lifecycle-test-fixtures ];
-  propagatedBuildInputs = [ lifecycle-msgs rclpy ros2cli ros2node ros2service ];
+  propagatedBuildInputs = [ rclpy ros2cli ];
+  passthru.rosExecDepends = [ lifecycle-msgs rclpy ros2cli ros2node ros2service ];
 
   meta = {
     description = "The lifecycle command for ROS 2 command line tools.";

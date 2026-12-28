@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ eigen moveit-core pluginlib tf2-eigen ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ moveit-core pluginlib tf2-eigen ];
 
   meta = {
     description = "C++ implementation of FK/IK for Fanuc CRX series cobots";

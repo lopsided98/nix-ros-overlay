@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros rclcpp-lifecycle std-msgs ];
   propagatedBuildInputs = [ image-transport rclcpp sensor-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ image-transport rclcpp sensor-msgs tf2-ros ];
 
   meta = {
     description = "Improved ROS message filters";

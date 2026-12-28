@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ geometry-msgs rclcpp std-msgs tf2 vrpn ];
   nativeBuildInputs = [ ament-cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp std-msgs tf2 vrpn ];
 
   meta = {
     description = "ROS2 <a href=\"https://github.com/vrpn/vrpn\">VRPN</a>

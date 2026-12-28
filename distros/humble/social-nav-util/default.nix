@@ -15,6 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   propagatedBuildInputs = [ geometry-msgs rclpy social-nav-msgs visualization-msgs ];
+  passthru.rosExecDepends = [ geometry-msgs rclpy social-nav-msgs visualization-msgs ];
 
   meta = {
     description = "Utilities for social navigation work";

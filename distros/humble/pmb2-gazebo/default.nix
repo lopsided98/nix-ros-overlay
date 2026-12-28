@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ _unresolved_gz-sensors6 gazebo-plugins gazebo-ros gazebo-ros2-control gz-ros2-control launch-pal nav2-bringup pal-gazebo-plugins pal-gazebo-worlds pal-maps pal-urdf-utils pmb2-2dnav pmb2-bringup pmb2-description pmb2-laser-sensors pmb2-rgbd-sensors ros-gz-bridge ros-gz-sim ros2launch ];
+  propagatedBuildInputs = [ _unresolved_gz-sensors6 ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ gazebo-plugins gazebo-ros gazebo-ros2-control gz-ros2-control launch-pal nav2-bringup pal-gazebo-plugins pal-gazebo-worlds pal-maps pal-urdf-utils pmb2-2dnav pmb2-bringup pmb2-description pmb2-laser-sensors pmb2-rgbd-sensors ros-gz-bridge ros-gz-sim ros2launch ];
 
   meta = {
     description = "Simulation files for the PMB2 robot.";

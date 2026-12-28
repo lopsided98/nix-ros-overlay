@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint mocap4r2-sim-driver python3Packages.pytest ];
-  propagatedBuildInputs = [ diagnostic-msgs lifecycle-msgs mocap4r2-interfaces mocap4r2-motion-tools python3Packages.platformdirs python3Packages.pyyaml python3Packages.rich python3Packages.typing-extensions rclpy ros2bag ros2cli ros2param rosbag2-storage-default-plugins ];
+  propagatedBuildInputs = [ python3Packages.platformdirs python3Packages.pyyaml python3Packages.rich python3Packages.typing-extensions ];
+  passthru.rosExecDepends = [ diagnostic-msgs lifecycle-msgs mocap4r2-interfaces mocap4r2-motion-tools rclpy ros2bag ros2cli ros2param rosbag2-storage-default-plugins ];
 
   meta = {
     description = "Command line (ros2 mocap4r2) and terminal tools to monitor and control MOCAP4ROS2 systems";

@@ -14,10 +14,11 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python ros-environment ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
   checkInputs = [ launch-ros launch-testing launch-testing-ament-cmake ];
-  propagatedBuildInputs = [ diagnostic-msgs jsk-ros1-ros2-compat python3Packages.colorama python3Packages.progressbar python3Packages.pygithub python3Packages.requests python3Packages.rosdep python3Packages.tabulate python3Packages.texttable rclpy ];
+  propagatedBuildInputs = [ python3Packages.colorama python3Packages.progressbar python3Packages.pygithub python3Packages.requests python3Packages.rosdep python3Packages.tabulate python3Packages.texttable rclpy ];
   nativeBuildInputs = [ ament-cmake jsk-ros1-ros2-compat ros-environment ];
+  passthru.rosExecDepends = [ diagnostic-msgs jsk-ros1-ros2-compat rclpy ];
 
   meta = {
     description = "Includes emacs scripts, ros tool alias generator, and launch doc generator.";

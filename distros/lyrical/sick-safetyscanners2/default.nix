@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common launch-testing-ament-cmake launch-testing-ros urdfdom xacro ];
-  propagatedBuildInputs = [ boost diagnostic-updater lifecycle-msgs rclcpp rclcpp-lifecycle robot-state-publisher rviz2 sensor-msgs sick-safetyscanners-base sick-safetyscanners2-interfaces xacro ];
+  propagatedBuildInputs = [ boost diagnostic-updater lifecycle-msgs rclcpp rclcpp-lifecycle sensor-msgs sick-safetyscanners-base sick-safetyscanners2-interfaces ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ diagnostic-updater lifecycle-msgs rclcpp rclcpp-lifecycle robot-state-publisher rviz2 sensor-msgs sick-safetyscanners-base sick-safetyscanners2-interfaces xacro ];
 
   meta = {
     description = "ROS2 Driver for the SICK safetyscanners";

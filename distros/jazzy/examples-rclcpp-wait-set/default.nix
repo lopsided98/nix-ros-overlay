@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ example-interfaces rclcpp rclcpp-components std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ example-interfaces rclcpp rclcpp-components std-msgs ];
 
   meta = {
     description = "Example of how to use the rclcpp::WaitSet directly.";

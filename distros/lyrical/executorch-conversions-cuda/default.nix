@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-cppcheck ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common launch-ros launch-testing launch-testing-ament-cmake python3Packages.pytest rmw-fastrtps-cpp ];
-  propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer cuda-buffer-backend executorch-conversions executorch-conversions-cpu executorch-cuda-vendor pluginlib ];
+  propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer executorch-conversions executorch-cuda-vendor pluginlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cuda-buffer cuda-buffer-backend executorch-conversions executorch-conversions-cpu executorch-cuda-vendor pluginlib ];
 
   meta = {
     description = "CUDA plugin for the ExecuTorch conversion registry.";

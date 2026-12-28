@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   buildInputs = [ geometry-msgs nav-msgs sensor-msgs std-msgs ];
   propagatedBuildInputs = [ rclpy ];
+  passthru.rosExecDepends = [ rclpy ];
 
   meta = {
     description = "Package for turtlebot3 automatic_parking.";

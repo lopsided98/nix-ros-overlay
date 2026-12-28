@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ pybind11-vendor yaml-cpp-vendor ];
   nativeBuildInputs = [ ament-cmake python-cmake-module ];
+  passthru.rosExecDepends = [ pybind11-vendor yaml-cpp-vendor ];
 
   meta = {
     description = "c++ implementation of caret_analyze";

@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-aggregator geometry-msgs joy joy-teleop launch-pal play-motion2 play-motion2-cli teleop-tools-msgs tiago-dual-controller-configuration tiago-dual-description twist-mux twist-mux-msgs ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-aggregator geometry-msgs joy joy-teleop launch-pal play-motion2 play-motion2-cli teleop-tools-msgs tiago-dual-controller-configuration tiago-dual-description twist-mux twist-mux-msgs ];
 
   meta = {
     description = "Launch files to upload the TIAGo Dual robot description and start the controllers";

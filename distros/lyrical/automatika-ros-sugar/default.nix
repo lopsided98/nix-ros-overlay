@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python rosidl-default-generators ];
   checkInputs = [ ament-cmake-pytest ament-index-python ament-lint-auto launch launch-testing python3Packages.pytest ];
-  propagatedBuildInputs = [ action-msgs builtin-interfaces geometry-msgs lifecycle-msgs nav-msgs python3Packages.attrs python3Packages.cryptography python3Packages.jinja2 python3Packages.msgpack python3Packages.msgpack-numpy python3Packages.numpy python3Packages.opencv4 python3Packages.pyyaml python3Packages.setproctitle python3Packages.toml rclcpp rclpy rosidl-default-runtime rosidl-runtime-py sensor-msgs std-msgs std-srvs tf2-ros ];
+  propagatedBuildInputs = [ action-msgs builtin-interfaces geometry-msgs lifecycle-msgs nav-msgs python3Packages.attrs python3Packages.cryptography python3Packages.jinja2 python3Packages.msgpack python3Packages.msgpack-numpy python3Packages.numpy python3Packages.opencv4 python3Packages.pyyaml python3Packages.setproctitle python3Packages.toml rclcpp rclpy rosidl-runtime-py sensor-msgs std-msgs std-srvs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs builtin-interfaces geometry-msgs lifecycle-msgs nav-msgs rclcpp rclpy rosidl-default-runtime rosidl-runtime-py sensor-msgs std-msgs std-srvs tf2-ros ];
 
   meta = {
     description = "Syntactic sugar for ROS2 nodes creation and management";

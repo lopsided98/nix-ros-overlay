@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ];
   propagatedBuildInputs = [ nlohmann_json ros2-medkit-gateway systemd ];
   nativeBuildInputs = [ ament-cmake pkg-config ros2-medkit-cmake ];
+  passthru.rosExecDepends = [ ros2-medkit-gateway ];
 
   meta = {
     description = "Linux introspection plugins for ros2_medkit gateway - procfs, systemd, and container";

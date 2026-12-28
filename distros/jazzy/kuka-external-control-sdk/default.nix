@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ cmake ];
   checkInputs = [ gtest ];
-  propagatedBuildInputs = [ ament-cmake grpc openssl pkg-config tinyxml2-vendor ];
+  propagatedBuildInputs = [ grpc openssl pkg-config tinyxml2-vendor ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ ament-cmake tinyxml2-vendor ];
 
   meta = {
     description = "Client libraries for external control interfaces of KUKA";

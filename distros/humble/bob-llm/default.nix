@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ python3Packages.pyyaml python3Packages.requests rclpy std-msgs ];
+  propagatedBuildInputs = [ python3Packages.pyyaml python3Packages.requests std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclpy std-msgs ];
 
   meta = {
     description = "ROS package for interfacing with LLM's and VLM's using OpenAI compatible API.";

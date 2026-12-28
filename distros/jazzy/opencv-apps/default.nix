@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
   checkInputs = [ ament-index-python compressed-image-transport image-proc image-publisher launch-ros launch-testing-ament-cmake python3Packages.numpy python3Packages.opencv4 rosidl-runtime-py tf2-msgs topic-tools ];
-  propagatedBuildInputs = [ class-loader curl cv-bridge geometry-msgs image-transport image-view message-filters nav-msgs rclcpp rclcpp-components rosidl-default-runtime sensor-msgs std-msgs std-srvs tf2-ros vision-msgs visualization-msgs ];
+  propagatedBuildInputs = [ class-loader curl cv-bridge geometry-msgs image-transport message-filters nav-msgs rclcpp rclcpp-components sensor-msgs std-msgs std-srvs tf2-ros vision-msgs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ class-loader cv-bridge geometry-msgs image-transport image-view message-filters nav-msgs rclcpp rclcpp-components rosidl-default-runtime sensor-msgs std-msgs std-srvs tf2-ros vision-msgs visualization-msgs ];
 
   meta = {
     description = "<p>opencv_apps provides various nodes that run internally OpenCV's functionalities and publish the result as ROS topics. With opencv_apps, you can skip writing OpenCV application codes for a lot of its functionalities by simply running a launch file that corresponds to OpenCV's functionality you want.</p>

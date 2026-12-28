@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-ros-core ];
   checkInputs = [ ament-cmake-mypy ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ launch launch-ros launch-xml launch-yaml rclcpp std-msgs tracetools-launch ];
+  propagatedBuildInputs = [ rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ launch launch-ros launch-xml launch-yaml rclcpp std-msgs tracetools-launch ];
 
   meta = {
     description = "Example launch files for the tracetools_launch package.";

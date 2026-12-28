@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-python ament-cmake-ros python3 ];
-  propagatedBuildInputs = [ pluginlib point-cloud-transport python3Packages.pybind11 rclcpp rpyutils sensor-msgs ];
+  propagatedBuildInputs = [ pluginlib point-cloud-transport python3Packages.pybind11 rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-python ament-cmake-ros ];
+  passthru.rosExecDepends = [ pluginlib point-cloud-transport rclcpp rpyutils sensor-msgs ];
 
   meta = {
     description = "Python API for point_cloud_transport";

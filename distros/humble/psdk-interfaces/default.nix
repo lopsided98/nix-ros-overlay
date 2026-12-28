@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ action-msgs geometry-msgs std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs geometry-msgs std-msgs std-srvs ];
 
   meta = {
     description = "Provides custom message, srv and action types for psdk ros2 wrapper";

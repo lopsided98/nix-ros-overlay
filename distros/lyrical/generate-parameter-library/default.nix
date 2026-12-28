@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
-  propagatedBuildInputs = [ generate-parameter-library-py generate-parameter-library-runtime-cpp generate-parameter-library-runtime-py ];
+  propagatedBuildInputs = [ generate-parameter-library-py generate-parameter-library-runtime-cpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python generate-parameter-library-py ];
+  passthru.rosExecDepends = [ generate-parameter-library-runtime-cpp generate-parameter-library-runtime-py ];
 
   meta = {
     description = "CMake to generate ROS parameter library.";

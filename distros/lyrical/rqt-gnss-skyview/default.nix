@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common class-loader ];
-  propagatedBuildInputs = [ gps-msgs launch launch-ros pluginlib qt-gui-cpp qt5or6.qtbase rclcpp rqt-gui rqt-gui-cpp ];
+  propagatedBuildInputs = [ gps-msgs pluginlib qt-gui-cpp qt5or6.qtbase rclcpp rqt-gui rqt-gui-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gps-msgs launch launch-ros pluginlib qt-gui-cpp rclcpp rqt-gui rqt-gui-cpp ];
 
   meta = {
     description = "C++ rqt GUI plugin visualizing GNSS satellite skyview, SNR, and status from

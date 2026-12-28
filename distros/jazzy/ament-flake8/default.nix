@@ -14,7 +14,8 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ ament-lint python3Packages.flake8 python3Packages.flake8-docstrings python3Packages.flake8-import-order ];
+  propagatedBuildInputs = [ python3Packages.flake8 python3Packages.flake8-docstrings python3Packages.flake8-import-order ];
+  passthru.rosExecDepends = [ ament-lint ];
 
   meta = {
     description = "The ability to check code for style and syntax conventions with flake8.";

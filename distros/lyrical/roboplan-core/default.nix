@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-cmake-pytest gtest roboplan-example-models ];
   propagatedBuildInputs = [ eigen pinocchio roboplan-common tinyxml-2 tl-expected-nixpkgs yaml-cpp-vendor ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ pinocchio roboplan-common yaml-cpp-vendor ];
 
   meta = {
     description = "Core types, scene representation, and utilities for RoboPlan.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ ecl-license ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ecl-license ];
 
   meta = {
     description = "Collection of cmake/make build tools primarily for ecl development itself, but also

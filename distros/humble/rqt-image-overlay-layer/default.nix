@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ message-filters pluginlib qt5.qtbase rclcpp rcpputils rosidl-runtime-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ message-filters pluginlib rclcpp rcpputils rosidl-runtime-cpp ];
 
   meta = {
     description = "Provides an rqt_image_overlay_layer plugin interface, and a template impelementation class";

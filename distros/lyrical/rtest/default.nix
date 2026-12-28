@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-clang-tidy ament-cmake-copyright ament-cmake-gmock ament-lint-auto ament-lint-common example-interfaces std-msgs std-srvs ];
   propagatedBuildInputs = [ action-msgs rcl rcl-action rclcpp rclcpp-action ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros ];
+  passthru.rosExecDepends = [ action-msgs rcl rcl-action rclcpp rclcpp-action ];
 
   meta = {
     description = "This framework enables writing reliable, fully repeatable tests for C++ ROS 2 implementations.";

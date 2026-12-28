@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ autoware-agnocast-wrapper autoware-utils-geometry autoware-vehicle-msgs geometry-msgs rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-agnocast-wrapper autoware-utils-geometry autoware-vehicle-msgs geometry-msgs rclcpp rclcpp-components ];
 
   meta = {
     description = "The autoware_vehicle_velocity_converter package";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ as2-behavior as2-core as2-msgs rclcpp rclcpp-action ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ as2-behavior as2-core as2-msgs rclcpp rclcpp-action ];
 
   meta = {
     description = "Aerostack2 core package which contains launchers for the basic behaviors";

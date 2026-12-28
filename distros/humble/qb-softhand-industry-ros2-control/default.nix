@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ];
-  propagatedBuildInputs = [ controller-manager forward-command-controller hardware-interface joint-state-broadcaster joint-state-publisher-gui joint-trajectory-controller pluginlib qb-softhand-industry-msgs qb-softhand-industry-srvs rclcpp rclcpp-lifecycle robot-state-publisher ros2-controllers-test-nodes ros2controlcli ros2launch rviz2 transmission-interface xacro ];
+  propagatedBuildInputs = [ hardware-interface pluginlib qb-softhand-industry-msgs qb-softhand-industry-srvs rclcpp rclcpp-lifecycle transmission-interface ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-manager forward-command-controller hardware-interface joint-state-broadcaster joint-state-publisher-gui joint-trajectory-controller pluginlib qb-softhand-industry-msgs qb-softhand-industry-srvs rclcpp rclcpp-lifecycle robot-state-publisher ros2-controllers-test-nodes ros2controlcli ros2launch rviz2 transmission-interface xacro ];
 
   meta = {
     description = "Package of `ros2_control` hardware for qbSoftHand Industry with transmission interface.";

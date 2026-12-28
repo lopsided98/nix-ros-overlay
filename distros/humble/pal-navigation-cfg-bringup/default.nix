@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ launch-pal nav2-bringup pal-navigation-cfg-params ros2launch ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ launch-pal nav2-bringup pal-navigation-cfg-params ros2launch ];
 
   meta = {
     description = "Central storage of PAL Navigation launch files";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-lint-auto ament-lint-common performance-test-fixture ];
   propagatedBuildInputs = [ rcl-logging-interface rcpputils rcutils spdlog ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ rcl-logging-interface rcpputils rcutils ];
 
   meta = {
     description = "Implementation of rcl_logging API for an spdlog backend.";

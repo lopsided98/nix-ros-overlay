@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ opencv opencv.cxxdev swri-math-util ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ swri-math-util ];
 
   meta = {
     description = "A package with commonly used OpenCV functionality.";

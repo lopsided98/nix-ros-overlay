@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ controller-manager ros2-control-test-assets ];
   propagatedBuildInputs = [ controller-interface kuka-driver-interfaces kuka-drivers-core pluginlib std-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ controller-interface kuka-driver-interfaces kuka-drivers-core pluginlib std-msgs ];
 
   meta = {
     description = "Non-real time message handler for KSS KUKA robots";

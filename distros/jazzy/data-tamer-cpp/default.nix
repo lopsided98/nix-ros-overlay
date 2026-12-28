@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ data-tamer-msgs mcap-vendor rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ data-tamer-msgs mcap-vendor rclcpp ];
 
   meta = {
     description = "DataTamer data logging library";

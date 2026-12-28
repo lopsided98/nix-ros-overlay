@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake pkg-config ];
-  propagatedBuildInputs = [ cv-bridge ffmpeg ffmpeg-encoder-decoder ffmpeg-image-transport-msgs launch launch-ros opencv opencv.cxxdev sensor-msgs tobas-camera-msgs tobas-camera-ros-interface tobas-ic-drivers tobas-msgs-adapter tobas-node ];
+  propagatedBuildInputs = [ cv-bridge ffmpeg ffmpeg-encoder-decoder ffmpeg-image-transport-msgs opencv opencv.cxxdev sensor-msgs tobas-camera-msgs tobas-camera-ros-interface tobas-ic-drivers tobas-msgs-adapter tobas-node ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ cv-bridge ffmpeg-encoder-decoder ffmpeg-image-transport-msgs launch launch-ros sensor-msgs tobas-camera-msgs tobas-camera-ros-interface tobas-ic-drivers tobas-msgs-adapter tobas-node ];
 
   meta = {
     description = "ROS 2 nodes for video capture, image compression, decompression, conversion, and display.";

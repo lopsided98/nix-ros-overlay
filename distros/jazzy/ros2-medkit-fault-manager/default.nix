@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros2-medkit-cmake ];
   checkInputs = [ _unresolved_python3-psycopg2 ament-cmake-clang-format ament-cmake-clang-tidy ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common launch-ros launch-testing-ament-cmake launch-testing-ros python3Packages.pytest rosbag2-py rosbag2-storage-default-plugins rosbag2-storage-mcap sensor-msgs std-msgs ];
-  propagatedBuildInputs = [ ament-index-python launch launch-ros nlohmann_json openssl rcl-yaml-param-parser rclcpp ros2-medkit-fault-detection ros2-medkit-msgs ros2-medkit-serialization rosbag2-cpp rosbag2-storage rosbag2-storage-default-plugins rosbag2-storage-mcap sqlite yaml-cpp-vendor ];
+  propagatedBuildInputs = [ nlohmann_json openssl rcl-yaml-param-parser rclcpp ros2-medkit-fault-detection ros2-medkit-msgs ros2-medkit-serialization rosbag2-cpp rosbag2-storage sqlite yaml-cpp-vendor ];
   nativeBuildInputs = [ ament-cmake ros2-medkit-cmake ];
+  passthru.rosExecDepends = [ ament-index-python launch launch-ros rcl-yaml-param-parser rclcpp ros2-medkit-fault-detection ros2-medkit-msgs ros2-medkit-serialization rosbag2-cpp rosbag2-storage rosbag2-storage-default-plugins rosbag2-storage-mcap yaml-cpp-vendor ];
 
   meta = {
     description = "Central fault manager node for ros2_medkit fault management system";

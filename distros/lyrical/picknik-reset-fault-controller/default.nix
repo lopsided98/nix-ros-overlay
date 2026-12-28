@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ];
   propagatedBuildInputs = [ controller-interface example-interfaces geometry-msgs hardware-interface rclcpp realtime-tools ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ controller-interface example-interfaces geometry-msgs hardware-interface rclcpp realtime-tools ];
 
   meta = {
     description = "ROS 2 controller that offers a service to clear faults in a hardware interface";

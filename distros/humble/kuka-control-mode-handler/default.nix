@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ controller-interface kuka-drivers-core pluginlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-interface kuka-drivers-core pluginlib ];
 
   meta = {
     description = "Controller for setting the control mode of KUKA robots in runtime";

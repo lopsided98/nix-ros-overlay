@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-clang-format ament-cmake-gtest builtin-interfaces clang diagnostic-msgs geometry-msgs rmw-cyclonedds-cpp rmw-fastrtps-cpp rmw-zenoh-cpp rosbag2-storage-mcap sensor-msgs std-msgs test-msgs ];
-  propagatedBuildInputs = [ ament-index-cpp boost diagnostic-msgs fastcdr geometry-msgs pluginlib qt-gui-cpp qt6.qtbase qt6.qtsvg rcl rclcpp rclpy ros-babel-fish rosbag2-cpp rosbag2-storage rosbag2-storage-default-plugins rosbag2-storage-mcap rosidl-buffer rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-fastrtps-cpp rosidl-typesupport-introspection-cpp rqt-gui rqt-gui-cpp sensor-msgs std-msgs type-description-interfaces ];
+  propagatedBuildInputs = [ ament-index-cpp boost fastcdr pluginlib qt-gui-cpp qt6.qtbase qt6.qtsvg rcl rclcpp ros-babel-fish rosbag2-cpp rosbag2-storage rosbag2-storage-default-plugins rosbag2-storage-mcap rosidl-buffer rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-fastrtps-cpp rosidl-typesupport-introspection-cpp rqt-gui rqt-gui-cpp type-description-interfaces ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp diagnostic-msgs fastcdr geometry-msgs pluginlib qt-gui-cpp rcl rclcpp rclpy ros-babel-fish rosbag2-cpp rosbag2-storage rosbag2-storage-default-plugins rosbag2-storage-mcap rosidl-buffer rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-fastrtps-cpp rosidl-typesupport-introspection-cpp rqt-gui rqt-gui-cpp sensor-msgs std-msgs type-description-interfaces ];
 
   meta = {
     description = "rqt_multiplot provides a GUI plugin for visualizing numeric values in multiple 2D plots using the Qwt plotting backend.";

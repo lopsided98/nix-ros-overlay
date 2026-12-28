@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest example-interfaces ];
   propagatedBuildInputs = [ action-msgs rclcpp rclcpp-action rclpy ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ action-msgs rclcpp rclcpp-action rclpy ];
 
   meta = {
     description = "Simple library for using the `rclpy/rclcpp` action libraries";

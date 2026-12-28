@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest roboplan-example-models ];
   propagatedBuildInputs = [ nanoflann-vendor roboplan-common roboplan-core ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ nanoflann-vendor roboplan-common roboplan-core ];
 
   meta = {
     description = "Rapidly-Exploring Random Tree (RRT) implementation for RoboPlan.";

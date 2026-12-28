@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ std-srvs tobas-property-common tobas-property-msgs tobas-ros2-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ std-srvs tobas-property-common tobas-property-msgs tobas-ros2-tools ];
 
   meta = {
     description = "Client library for accessing typed Tobas properties over ROS 2 services.";

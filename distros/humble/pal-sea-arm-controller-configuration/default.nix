@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ controller-manager joint-trajectory-controller launch launch-pal pal-pro-gripper-controller-configuration ros2controlcli ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ controller-manager joint-trajectory-controller launch launch-pal pal-pro-gripper-controller-configuration ros2controlcli ];
 
   meta = {
     description = "The pal_sea_arm_controller_configuration package";

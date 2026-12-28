@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-gen-version-h ros2-control-cmake ];
   checkInputs = [ ament-cmake-gmock ros2-control-test-assets ];
-  propagatedBuildInputs = [ backward-ros control-msgs fmt joint-limits lifecycle-msgs pal-statistics pluginlib rclcpp rclcpp-lifecycle rcpputils rcutils realtime-tools sdformat-urdf tinyxml-2 urdf ];
+  propagatedBuildInputs = [ backward-ros control-msgs fmt joint-limits lifecycle-msgs pal-statistics pluginlib rclcpp rclcpp-lifecycle rcpputils rcutils realtime-tools tinyxml-2 urdf ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ];
+  passthru.rosExecDepends = [ backward-ros control-msgs joint-limits lifecycle-msgs pal-statistics pluginlib rclcpp rclcpp-lifecycle rcpputils rcutils realtime-tools sdformat-urdf urdf ];
 
   meta = {
     description = "Base classes for hardware abstraction and tooling for them";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ joint-state-publisher robot-state-publisher urdf xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ joint-state-publisher robot-state-publisher urdf xacro ];
 
   meta = {
     description = "Nav2's minimum Turtlebot4 Description package";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ launch-testing-ament-cmake rviz2 ];
-  propagatedBuildInputs = [ joint-state-publisher-gui kuka-resources launch-ros robot-state-publisher urdf xacro ];
+  propagatedBuildInputs = [ urdf xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ joint-state-publisher-gui kuka-resources launch-ros robot-state-publisher urdf xacro ];
 
   meta = {
     description = "Robot models for the KUKA cybertech family.";

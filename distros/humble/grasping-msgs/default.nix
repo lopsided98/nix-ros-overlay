@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ geometry-msgs moveit-msgs rosidl-default-runtime sensor-msgs shape-msgs ];
+  propagatedBuildInputs = [ geometry-msgs moveit-msgs sensor-msgs shape-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs moveit-msgs rosidl-default-runtime sensor-msgs shape-msgs ];
 
   meta = {
     description = "Messages for describing objects and how to grasp them.";

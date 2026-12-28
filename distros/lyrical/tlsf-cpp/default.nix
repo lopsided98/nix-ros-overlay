@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto ament-lint-common rcpputils rmw-implementation-cmake ];
   propagatedBuildInputs = [ rcl rclcpp rmw std-msgs tlsf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rcl rclcpp rmw std-msgs tlsf ];
 
   meta = {
     description = "C++ stdlib-compatible wrapper around tlsf allocator and ROS2 examples";

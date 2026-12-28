@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ backward-ros nav2-costmap-2d ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros nav2-costmap-2d ];
 
   meta = {
     description = "The costmap_queue package";

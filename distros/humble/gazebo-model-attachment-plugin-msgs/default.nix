@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python rosidl-default-generators ];
   checkInputs = [ ament-cmake-cpplint launch-testing-ament-cmake ros2launch ];
-  propagatedBuildInputs = [ ament-cmake-cppcheck ament-cmake-cpplint rclcpp rclpy rosidl-default-runtime std-msgs ];
+  propagatedBuildInputs = [ ament-cmake-cppcheck ament-cmake-cpplint rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-cppcheck ament-cmake-python ];
+  passthru.rosExecDepends = [ ament-cmake-cpplint rclcpp rclpy rosidl-default-runtime std-msgs ];
 
   meta = {
     description = "Model Attachment Plugin";

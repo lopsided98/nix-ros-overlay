@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python python3Packages.setuptools ros-environment rosidl-default-generators ];
-  propagatedBuildInputs = [ action-msgs gdrive-ros jsk-ros1-ros2-compat rclpy rosidl-default-runtime sound-play-msgs std-msgs ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat python3Packages.setuptools ros-environment rosidl-default-generators ];
+  propagatedBuildInputs = [ action-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat python3Packages.setuptools ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs gdrive-ros jsk-ros1-ros2-compat rclpy rosidl-default-runtime sound-play-msgs std-msgs ];
 
   meta = {
     description = "Use Google Chat API clients via ROS";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mola-kernel mrpt-gui mrpt-maps mrpt-opengl mrpt-viz ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-kernel mrpt-gui mrpt-maps mrpt-opengl mrpt-viz ];
 
   meta = {
     description = "GUI for MOLA";

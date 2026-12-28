@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ rclcpp tobas-std-msgs tobas-std-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp tobas-std-msgs tobas-std-tools ];
 
   meta = {
     description = "ROS 2 type adapters for extended standard scalar and pair messages.";

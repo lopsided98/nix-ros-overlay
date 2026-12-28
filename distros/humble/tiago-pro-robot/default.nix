@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tiago-pro-bringup tiago-pro-controller-configuration tiago-pro-description ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tiago-pro-bringup tiago-pro-controller-configuration tiago-pro-description ];
 
   meta = {
     description = "The tiago_pro_robot package";

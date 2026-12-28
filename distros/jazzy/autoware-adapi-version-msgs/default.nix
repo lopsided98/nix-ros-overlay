@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto rosidl-default-generators ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ rosidl-default-runtime ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ rosidl-default-runtime ];
 
   meta = {
     description = "The Autoware AD API version interfaces";

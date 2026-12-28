@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ play-motion2 play-motion2-cli tiago-pro-head-controller-configuration tiago-pro-head-description ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ play-motion2 play-motion2-cli tiago-pro-head-controller-configuration tiago-pro-head-description ];
 
   meta = {
     description = "The tiago_pro_head_bringup package";

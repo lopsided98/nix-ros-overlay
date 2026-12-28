@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ rcf-hardware-interface rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rcf-hardware-interface rclcpp ];
 
   meta = {
     description = "Abstract driver plugin interface for RCF robots, covering servo enable/disable,

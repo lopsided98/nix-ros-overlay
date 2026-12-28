@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ omni-base-2dnav ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ omni-base-2dnav ];
 
   meta = {
     description = "tiago pro-specific launch files needed to run navigation on the tiago_pro robot.";

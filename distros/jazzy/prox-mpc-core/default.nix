@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ eigen geometry-msgs nav-msgs pluginlib proxsuite rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs pluginlib proxsuite rclcpp ];
 
   meta = {
     description = "ProxMPC core: a nonlinear Model Predictive Control solved by a

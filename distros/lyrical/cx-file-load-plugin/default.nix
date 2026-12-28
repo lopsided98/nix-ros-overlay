@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ clips-vendor cx-plugin cx-utils pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ clips-vendor cx-plugin cx-utils pluginlib rclcpp ];
 
   meta = {
     description = "CLIPS plugin that can load CLIPS code via load* and batch*";

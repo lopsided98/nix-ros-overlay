@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_cmake";
   propagatedBuildInputs = [ ament-cmake-ros-core fastcdr fastdds rcpputils rcutils rosidl-dynamic-typesupport ];
   nativeBuildInputs = [ ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ fastcdr fastdds rcpputils rcutils rosidl-dynamic-typesupport ];
 
   meta = {
     description = "FastDDS serialization support implementation for use with C/C++.";

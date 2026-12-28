@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-cmake-gtest rclcpp-lifecycle ];
   propagatedBuildInputs = [ control-msgs eigen filters generate-parameter-library geometry-msgs pluginlib rclcpp rcutils realtime-tools rsl tl-expected-nixpkgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ control-msgs filters generate-parameter-library geometry-msgs pluginlib rclcpp rcutils realtime-tools rsl ];
 
   meta = {
     description = "The control toolbox contains modules that are useful across all controllers.";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-common ];
-  propagatedBuildInputs = [ geometry-msgs rc-common-msgs rosidl-default-runtime shape-msgs std-msgs ];
+  propagatedBuildInputs = [ geometry-msgs rc-common-msgs shape-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ geometry-msgs rc-common-msgs rosidl-default-runtime shape-msgs std-msgs ];
 
   meta = {
     description = "Msg and srv definitions for rc_reason_clients";

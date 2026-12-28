@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rosidl-default-generators ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidl-default-generators ];
 
   meta = {
     description = "ROS interfaces for ROS2 CLIPS-Executive";

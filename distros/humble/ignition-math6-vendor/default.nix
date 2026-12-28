@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-copyright ament-cmake-lint-cmake ament-cmake-xmllint ];
   propagatedBuildInputs = [ ignition-cmake2-vendor ignition.math6 ];
   nativeBuildInputs = [ ament-cmake-test cmake git ];
+  passthru.rosExecDepends = [ ignition-cmake2-vendor ];
 
   meta = {
     description = "This package provides the Ignition Math 6.x library.";

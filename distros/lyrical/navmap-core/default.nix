@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common gtest ];
   propagatedBuildInputs = [ eigen eigen3-cmake-module ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ eigen3-cmake-module ];
 
   meta = {
     description = "Core C++ library for NavMap.";

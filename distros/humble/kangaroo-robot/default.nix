@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ kangaroo-bringup kangaroo-controller-configuration kangaroo-description ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ kangaroo-bringup kangaroo-controller-configuration kangaroo-description ];
 
   meta = {
     description = "The kangaroo_robot package";

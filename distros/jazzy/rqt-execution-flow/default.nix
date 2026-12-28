@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ python3Packages.pytest ];
-  propagatedBuildInputs = [ action-msgs action-tutorials-interfaces python-qt-binding rclpy rosidl-runtime-py rqt-gui rqt-gui-py service-msgs std-srvs ];
+  passthru.rosExecDepends = [ action-msgs action-tutorials-interfaces python-qt-binding rclpy rosidl-runtime-py rqt-gui rqt-gui-py service-msgs std-srvs ];
 
   meta = {
     description = "rqt plugin that shows ROS 2 action goals and service calls live: a nested call

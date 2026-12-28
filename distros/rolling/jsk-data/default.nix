@@ -14,10 +14,11 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python ros-environment ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
   checkInputs = [ launch-ros launch-testing launch-testing-ament-cmake python3Packages.freezegun python3Packages.imageio python3Packages.nose ];
-  propagatedBuildInputs = [ _unresolved_python3-gdown-pip ament-index-python cv-bridge geometry-msgs image-transport jsk-ros1-ros2-compat message-filters python3Packages.click python3Packages.paramiko python3Packages.pyyaml rclpy ros2bag std-srvs tf2-ros wget ];
+  propagatedBuildInputs = [ _unresolved_python3-gdown-pip python3Packages.click python3Packages.paramiko python3Packages.pyyaml rclpy wget ];
   nativeBuildInputs = [ ament-cmake jsk-ros1-ros2-compat ros-environment ];
+  passthru.rosExecDepends = [ ament-index-python cv-bridge geometry-msgs image-transport jsk-ros1-ros2-compat message-filters rclpy ros2bag std-srvs tf2-ros ];
 
   meta = {
     description = "The jsk_data package";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ std-srvs tobas-drone-msgs tobas-mission-msgs tobas-msgs tobas-node tobas-real-common tobas-real-msgs tobas-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ std-srvs tobas-drone-msgs tobas-mission-msgs tobas-msgs tobas-node tobas-real-common tobas-real-msgs tobas-tools ];
 
   meta = {
     description = "ROS 2 boundary node that routes Tobas logic topics, services, and actions to external interfaces.";

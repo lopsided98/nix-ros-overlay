@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ mrpt-poses ];
   propagatedBuildInputs = [ libftdi1 mrpt-common mrpt-io ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common mrpt-io ];
 
   meta = {
     description = "The MRPT C++ library mrpt_comms";

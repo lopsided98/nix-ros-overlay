@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-ros ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-cmake ament-index-python python3 rosidl-cli rosidl-cmake rosidl-parser rosidl-runtime-c ];
+  propagatedBuildInputs = [ ament-cmake python3 rosidl-cmake rosidl-runtime-c ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros python3 rosidl-cmake ];
+  passthru.rosExecDepends = [ ament-index-python rosidl-cli rosidl-cmake rosidl-parser ];
 
   meta = {
     description = "Generate the message type support for dynamic message construction in C.";

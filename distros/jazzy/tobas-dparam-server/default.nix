@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-dparam-common tobas-dparam-msgs tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-dparam-common tobas-dparam-msgs tobas-node ];
 
   meta = {
     description = "ROS 2 server node for storing and updating dynamic parameters.";

@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ cascade-lifecycle-msgs lifecycle-msgs rclpy ];
+  passthru.rosExecDepends = [ cascade-lifecycle-msgs lifecycle-msgs rclpy ];
 
   meta = {
     description = "Provides a mechanism to make trees of lifecycle nodes to propagate state changes in python";

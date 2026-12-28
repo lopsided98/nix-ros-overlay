@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mp2p-icp-core mp2p-icp-viz ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mp2p-icp-core mp2p-icp-viz ];
 
   meta = {
     description = "Metapackage for mp2p_icp: depends on mp2p_icp_core (headless libraries and CLI applications) and mp2p_icp_viz (GUI applications).";

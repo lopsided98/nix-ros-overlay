@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ qt5.qtbase rviz-common rviz-default-plugins rviz-rendering tobas-constants tobas-property-client tobas-qt-tools tobas-ros2-tools tobas-std-tools tobas-urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rviz-common rviz-default-plugins rviz-rendering tobas-constants tobas-property-client tobas-qt-tools tobas-ros2-tools tobas-std-tools tobas-urdf ];
 
   meta = {
     description = "RViz panel plugin for interactively building and editing URDF robot models.";

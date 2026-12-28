@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-std-tools tobas-yaml-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-std-tools tobas-yaml-tools ];
 
   meta = {
     description = "C++ mission, mission-item, priority, and altitude-frame data models.";

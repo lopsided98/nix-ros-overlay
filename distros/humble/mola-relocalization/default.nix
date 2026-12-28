@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ mola-test-datasets ];
   propagatedBuildInputs = [ mola-common mola-pose-list mp2p-icp mrpt-maps mrpt-obs ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-common mola-pose-list mp2p-icp mrpt-maps mrpt-obs ];
 
   meta = {
     description = "C++ library with algorithms for relocalization, global localization, or pose estimation given a large initial uncertainty";

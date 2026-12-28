@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_cuda-toolkit executorch-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ executorch-vendor ];
 
   meta = {
     description = "ExecuTorch 1.6 C++ runtime with its CUDA backend, reused from an installed wheel or taken from the pinned PyPI wheel.";

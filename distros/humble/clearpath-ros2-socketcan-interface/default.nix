@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ can-msgs iproute2 rclcpp ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ can-msgs rclcpp ];
 
   meta = {
     description = "A ROS 2 socketcan interface.";

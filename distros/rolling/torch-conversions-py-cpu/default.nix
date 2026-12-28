@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-pytest ament-cmake-ros ament-lint-auto ament-lint-common launch-ros launch-testing launch-testing-ament-cmake python3Packages.pytest rclpy rmw-fastrtps-cpp ];
-  propagatedBuildInputs = [ torch-conversions-py ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ torch-conversions-py ];
 
   meta = {
     description = "CPU conversion plugin for Python Torch tensor messages.";

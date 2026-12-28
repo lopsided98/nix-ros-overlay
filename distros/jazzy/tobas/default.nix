@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-core tobas-examples tobas-external tobas-gui ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-core tobas-examples tobas-external tobas-gui ];
 
   meta = {
     description = "Aggregation package for the complete Tobas flight-control software stack.";

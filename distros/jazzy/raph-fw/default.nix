@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-copyright ament-cmake-lint-cmake ament-cmake-mypy ament-lint-auto python3Packages.types-pyyaml ];
-  propagatedBuildInputs = [ ament-index-python python3Packages.pyyaml python3Packages.rich python3Packages.zeroconf raph-interfaces rcl-interfaces rclpy sensor-msgs std-msgs std-srvs ];
+  propagatedBuildInputs = [ python3Packages.pyyaml python3Packages.rich python3Packages.zeroconf raph-interfaces ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-python raph-interfaces rcl-interfaces rclpy sensor-msgs std-msgs std-srvs ];
 
   meta = {
     description = "Binary releases of the RaphCore firmware and related utilities";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ fmt rclcpp rsl tcb-span tl-expected ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rsl tcb-span tl-expected ];
 
   meta = {
     description = "Functions and types for rclcpp::Parameter";

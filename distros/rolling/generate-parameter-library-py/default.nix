@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-index-python generate-parameter-library-runtime-py python3Packages.packaging python3Packages.pytest ];
-  propagatedBuildInputs = [ generate-parameter-library-runtime-py python3 python3Packages.jinja2 python3Packages.pyyaml python3Packages.typeguard ];
+  propagatedBuildInputs = [ python3 python3Packages.jinja2 python3Packages.pyyaml python3Packages.typeguard ];
+  passthru.rosExecDepends = [ generate-parameter-library-runtime-py ];
 
   meta = {
     description = "Python to generate ROS parameter library.";

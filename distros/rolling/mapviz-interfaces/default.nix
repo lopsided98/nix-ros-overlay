@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ marti-common-msgs rosidl-default-runtime ];
+  propagatedBuildInputs = [ marti-common-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ marti-common-msgs rosidl-default-runtime ];
 
   meta = {
     description = "ROS interfaces used by Mapviz";

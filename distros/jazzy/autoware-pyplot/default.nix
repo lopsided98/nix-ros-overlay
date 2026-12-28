@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ pybind11-vendor python3 python3Packages.matplotlib ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake python-cmake-module ];
+  passthru.rosExecDepends = [ pybind11-vendor ];
 
   meta = {
     description = "C++ interface for matplotlib based on pybind11";

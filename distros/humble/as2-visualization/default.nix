@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ as2-gazebo-assets robot-state-publisher ros-gz rviz2 sdformat-urdf ];
+  passthru.rosExecDepends = [ as2-gazebo-assets robot-state-publisher ros-gz rviz2 sdformat-urdf ];
 
   meta = {
     description = "Aerostack2 Visualization Tools";

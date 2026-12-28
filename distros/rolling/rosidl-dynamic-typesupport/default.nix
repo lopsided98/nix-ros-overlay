@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ament-cmake-ros-core ];
   propagatedBuildInputs = [ rcutils rosidl-runtime-c ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ rcutils rosidl-runtime-c ];
 
   meta = {
     description = "Unified serialization support interface for dynamic typesupport in C.";

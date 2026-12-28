@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto rosidl-default-generators ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ autoware-perception-msgs geometry-msgs rosidl-default-runtime std-msgs unique-identifier-msgs ];
+  propagatedBuildInputs = [ autoware-perception-msgs geometry-msgs std-msgs unique-identifier-msgs ];
   nativeBuildInputs = [ ament-cmake-auto rosidl-default-generators ];
+  passthru.rosExecDepends = [ autoware-perception-msgs geometry-msgs rosidl-default-runtime std-msgs unique-identifier-msgs ];
 
   meta = {
     description = "Autoware simulation messages package.";

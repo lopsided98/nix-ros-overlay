@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ gz-plugin-vendor gz-sim-vendor tobas-gazebo-common tobas-gazebo-conversions tobas-gazebo-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gz-plugin-vendor gz-sim-vendor tobas-gazebo-common tobas-gazebo-conversions tobas-gazebo-tools ];
 
   meta = {
     description = "Gazebo GUI plugins for Tobas simulation control and visualization.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common picknik-ament-copyright ros2-control-test-assets ];
   propagatedBuildInputs = [ angles hardware-interface rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ angles hardware-interface rclcpp sensor-msgs ];
 
   meta = {
     description = "ros2 control hardware interface for topic_based sim";

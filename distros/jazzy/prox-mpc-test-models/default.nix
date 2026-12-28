@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ eigen geometry-msgs pluginlib prox-mpc-core proxsuite rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs pluginlib prox-mpc-core proxsuite rclcpp ];
 
   meta = {
     description = "Test-fixture prox_mpc::Model plugins for the ProxMPC stack. These

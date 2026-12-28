@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ agnocast-cie-config-msgs agnocast-cie-thread-configurator agnocastlib class-loader glog rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ agnocast-cie-config-msgs agnocast-cie-thread-configurator agnocastlib class-loader rclcpp rclcpp-components ];
 
   meta = {
     description = "CMake tools for registering ROS 2 component nodes with Agnocast executor support.

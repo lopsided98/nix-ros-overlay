@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common gbenchmark ];
   propagatedBuildInputs = [ ceres-solver fuse-core pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ fuse-core pluginlib rclcpp ];
 
   meta = {
     description = "The fuse_graphs package provides some concrete implementations of the fuse_core::Graph interface.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ agnocast-cie-config-msgs launch-testing-ament-cmake ];
   propagatedBuildInputs = [ agnocast-cie-thread-configurator agnocast-components agnocastlib rclcpp rclcpp-components std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ agnocast-cie-thread-configurator agnocast-components agnocastlib rclcpp rclcpp-components std-msgs ];
 
   meta = {
     description = "E2E test for Agnocast.";

@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python python-qt-binding rqt-gui rqt-gui-py rqt-py-common ];
+  passthru.rosExecDepends = [ ament-index-python python-qt-binding rqt-gui rqt-gui-py rqt-py-common ];
 
   meta = {
     description = "rqt_service_caller provides a GUI plugin for calling arbitrary services.";

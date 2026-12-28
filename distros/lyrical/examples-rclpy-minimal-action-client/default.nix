@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ action-msgs example-interfaces rclpy ];
+  passthru.rosExecDepends = [ action-msgs example-interfaces rclpy ];
 
   meta = {
     description = "Examples of minimal action clients using rclpy.";

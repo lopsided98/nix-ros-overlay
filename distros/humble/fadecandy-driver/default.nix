@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ rclpy ];
   propagatedBuildInputs = [ diagnostic-updater fadecandy-msgs libusb1 rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ diagnostic-updater fadecandy-msgs rclcpp ];
 
   meta = {
     description = "ROS driver for fadecandy LED controllers";

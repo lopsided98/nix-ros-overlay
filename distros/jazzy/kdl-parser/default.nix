@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ orocos-kdl-vendor rcutils urdf urdfdom-headers ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ orocos-kdl-vendor rcutils urdf ];
 
   meta = {
     description = "The Kinematics and Dynamics Library (KDL) defines a tree structure

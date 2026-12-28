@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ backward-ros control-msgs hardware-interface pluginlib rcf-common rcf-fake-driver rcf-hardware-interface rcf-joint-limits-interface rcf-standard-driver-interface rcf-transmission-interface rclcpp rclcpp-lifecycle realtime-tools sensor-msgs std-srvs transmission-interface yaml-cpp ];
+  propagatedBuildInputs = [ backward-ros control-msgs hardware-interface pluginlib rcf-common rcf-hardware-interface rcf-joint-limits-interface rcf-standard-driver-interface rcf-transmission-interface rclcpp rclcpp-lifecycle realtime-tools sensor-msgs std-srvs transmission-interface yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros control-msgs hardware-interface pluginlib rcf-common rcf-fake-driver rcf-hardware-interface rcf-joint-limits-interface rcf-standard-driver-interface rcf-transmission-interface rclcpp rclcpp-lifecycle realtime-tools sensor-msgs std-srvs transmission-interface ];
 
   meta = {
     description = "ros2_control system hardware interface for RCF servo-based robots, including a topic based IMU hardware component.";

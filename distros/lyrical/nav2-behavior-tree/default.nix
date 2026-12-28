@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common lifecycle-msgs test-msgs ];
   propagatedBuildInputs = [ action-msgs backward-ros behaviortree-cpp geometry-msgs nav-msgs nav2-msgs nav2-ros-common nav2-util rclcpp rclcpp-action sensor-msgs std-msgs std-srvs tf2 tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ action-msgs backward-ros behaviortree-cpp geometry-msgs nav-msgs nav2-msgs nav2-ros-common nav2-util rclcpp rclcpp-action sensor-msgs std-msgs std-srvs tf2 tf2-ros ];
 
   meta = {
     description = "Nav2 behavior tree wrappers, nodes, and utilities";

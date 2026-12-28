@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp ];
   nativeBuildInputs = [ ament-cmake-python ament-cmake-ros vimbax-camera-msgs ];
+  passthru.rosExecDepends = [ rclcpp ];
 
   meta = {
     description = "Vimba X event support library";

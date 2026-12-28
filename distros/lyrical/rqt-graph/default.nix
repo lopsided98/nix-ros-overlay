@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python python-qt-binding python-qt-bindings-deps qt-dotgraph rclpy rqt-gui rqt-gui-py ];
+  propagatedBuildInputs = [ python-qt-bindings-deps ];
+  passthru.rosExecDepends = [ ament-index-python python-qt-binding qt-dotgraph rclpy rqt-gui rqt-gui-py ];
 
   meta = {
     description = "rqt_graph provides a GUI plugin for visualizing the ROS

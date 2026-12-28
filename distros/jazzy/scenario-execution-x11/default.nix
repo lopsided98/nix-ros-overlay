@@ -15,6 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   propagatedBuildInputs = [ ffmpeg scenario-execution ];
+  passthru.rosExecDepends = [ scenario-execution ];
 
   meta = {
     description = "Scenario Execution library for X11";

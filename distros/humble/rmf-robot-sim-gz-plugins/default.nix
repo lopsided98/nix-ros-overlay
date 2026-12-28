@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ _unresolved_ignition-fortress eigen qt5.qtbase qt5.qtdeclarative rclcpp rmf-building-map-msgs rmf-fleet-msgs rmf-robot-sim-common ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rmf-building-map-msgs rmf-fleet-msgs rmf-robot-sim-common ];
 
   meta = {
     description = "ROS 2 Gazebo plugins for TeleportIngestors and TeleportDispensers";

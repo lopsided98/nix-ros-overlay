@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ autoware-cmake ros-environment ];
   propagatedBuildInputs = [ angles boost nebula-core-common nebula-core-decoders nebula-velodyne-common velodyne-msgs ];
   nativeBuildInputs = [ autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ angles nebula-core-common nebula-core-decoders nebula-velodyne-common velodyne-msgs ];
 
   meta = {
     description = "Nebula Velodyne Decoders Library";

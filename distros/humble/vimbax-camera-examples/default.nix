@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common launch-pytest ];
   propagatedBuildInputs = [ cv-bridge image-transport rclcpp rclcpp-components rclpy vimbax-camera-events vimbax-camera-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ cv-bridge image-transport rclcpp rclcpp-components rclpy vimbax-camera-events vimbax-camera-msgs ];
 
   meta = {
     description = "VimbaX camera examples";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-cpp geometry-msgs launch launch-ros qt6.qtbase rcl-interfaces rclcpp rclcpp-action std-srvs turtlesim-msgs ];
+  propagatedBuildInputs = [ ament-index-cpp geometry-msgs qt6.qtbase rcl-interfaces rclcpp rclcpp-action std-srvs turtlesim-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp geometry-msgs launch launch-ros rcl-interfaces rclcpp rclcpp-action std-srvs turtlesim-msgs ];
 
   meta = {
     description = "turtlesim is a tool made for teaching ROS and ROS packages.";

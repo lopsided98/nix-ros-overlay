@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ autoware-agnocast-wrapper autoware-signal-processing autoware-utils-geometry geometry-msgs nav-msgs rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-agnocast-wrapper autoware-signal-processing autoware-utils-geometry geometry-msgs nav-msgs rclcpp rclcpp-components ];
 
   meta = {
     description = "The acceleration estimation package";

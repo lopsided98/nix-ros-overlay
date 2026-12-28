@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ assimp cmake ffmpeg freeglut freenect glfw3 libGL libGLU libjpeg libpcap libusb1 libxrandr libxxf86vm opencv opencv.cxxdev openni2 pkg-config python3Packages.pip python3Packages.pybind11 tinyxml-2 udev wxwidgets_3_2 zlib ];
   propagatedBuildInputs = [ mrpt-libgui mrpt-libhwdrivers mrpt-libmaps mrpt-libslam mrpt-libtclap ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-libgui mrpt-libhwdrivers mrpt-libmaps mrpt-libslam mrpt-libtclap ];
 
   meta = {
     description = "Mobile Robot Programming Toolkit (MRPT) libraries (apps C++ libraries).

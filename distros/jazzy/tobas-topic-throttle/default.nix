@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-msgs-adapter tobas-node tobas-real-common tobas-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-msgs-adapter tobas-node tobas-real-common tobas-tools ];
 
   meta = {
     description = "ROS 2 node that republishes topics at a limited rate.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ament-index-cpp ];
   propagatedBuildInputs = [ ros-gz-sim ];
   nativeBuildInputs = [ ament-cmake ament-index-cpp ];
+  passthru.rosExecDepends = [ ros-gz-sim ];
 
   meta = {
     description = "Shim package to redirect to ros_gz_sim.";

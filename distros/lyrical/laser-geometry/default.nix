@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ eigen eigen3-cmake-module python3Packages.numpy rclcpp rclpy sensor-msgs sensor-msgs-py tf2 ];
+  propagatedBuildInputs = [ eigen eigen3-cmake-module python3Packages.numpy rclcpp sensor-msgs tf2 ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python eigen3-cmake-module ];
+  passthru.rosExecDepends = [ rclcpp rclpy sensor-msgs sensor-msgs-py tf2 ];
 
   meta = {
     description = "This package contains a class for converting from a 2D laser scan as defined by

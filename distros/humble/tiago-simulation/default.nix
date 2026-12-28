@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tiago-gazebo ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tiago-gazebo ];
 
   meta = {
     description = "The tiago_simulation package";

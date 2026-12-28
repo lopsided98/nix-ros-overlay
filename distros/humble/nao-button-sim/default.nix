@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ nao-sensor-msgs ];
+  passthru.rosExecDepends = [ nao-sensor-msgs ];
 
   meta = {
     description = "Allows simulating button presses through command line interface";

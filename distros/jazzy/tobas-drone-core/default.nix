@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-constants tobas-kdl tobas-nlp tobas-yaml-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-constants tobas-kdl tobas-nlp tobas-yaml-tools ];
 
   meta = {
     description = "Defines the drone structure. Defines only the minimum required information.";

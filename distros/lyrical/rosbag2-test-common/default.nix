@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp rclcpp-action rcpputils rcutils test-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ rclcpp rclcpp-action rcpputils rcutils test-msgs ];
 
   meta = {
     description = "Commonly used test helper classes and fixtures for rosbag2";

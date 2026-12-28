@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ py-trees python3Packages.antlr4-python3-runtime python3Packages.pyyaml ];
+  propagatedBuildInputs = [ python3Packages.antlr4-python3-runtime python3Packages.pyyaml ];
+  passthru.rosExecDepends = [ py-trees ];
 
   meta = {
     description = "Scenario Execution";

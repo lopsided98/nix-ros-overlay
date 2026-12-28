@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_python3-open3d rclpy sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclpy sensor-msgs ];
 
   meta = {
     description = "Subscribe to a PointCloud2 topic, reconstruct a mesh, and save to OBJ/PLY.";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-ros-core qt6.qtbase ];
   checkInputs = [ ament-cmake-lint-cmake ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ rviz-common rviz-default-plugins rviz-ogre-vendor ];
+  propagatedBuildInputs = [ rviz-common rviz-ogre-vendor ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ rviz-common rviz-default-plugins rviz-ogre-vendor ];
 
   meta = {
     description = "3D visualization tool for ROS.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ cv-bridge ffmpeg image-transport live555-vendor pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cv-bridge image-transport live555-vendor pluginlib rclcpp ];
 
   meta = {
     description = "Transmit video streams with the Real-Time Streaming Protocol";

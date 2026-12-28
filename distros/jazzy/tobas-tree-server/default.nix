@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-kdl-msgs-adapter tobas-kdl-parser tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-kdl-msgs-adapter tobas-kdl-parser tobas-node ];
 
   meta = {
     description = "ROS 2 node that publishes and serves the vehicle KDL tree model.";

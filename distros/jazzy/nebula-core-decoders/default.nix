@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ];
   propagatedBuildInputs = [ boost eigen libpng nebula-core-common zlib ];
   nativeBuildInputs = [ autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ nebula-core-common ];
 
   meta = {
     description = "Nebula Decoders Base Library";

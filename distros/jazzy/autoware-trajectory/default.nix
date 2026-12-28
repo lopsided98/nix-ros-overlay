@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-index-cpp autoware-lint-common autoware-motion-utils autoware-pyplot autoware-test-utils autoware-utils-geometry pybind11-vendor python3 python3Packages.matplotlib range-v3 yaml-cpp ];
   propagatedBuildInputs = [ autoware-internal-planning-msgs autoware-lanelet2-utils autoware-planning-msgs autoware-utils-geometry fmt geometry-msgs lanelet2-core rclcpp tf2 tf2-geometry-msgs tl-expected ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake python-cmake-module ];
+  passthru.rosExecDepends = [ autoware-internal-planning-msgs autoware-lanelet2-utils autoware-planning-msgs autoware-utils-geometry geometry-msgs lanelet2-core rclcpp tf2 tf2-geometry-msgs tl-expected ];
 
   meta = {
     description = "The autoware_trajectory package";

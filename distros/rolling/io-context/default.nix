@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ asio rclcpp std-msgs udp-msgs ];
   nativeBuildInputs = [ ament-cmake-auto asio-cmake-module ];
+  passthru.rosExecDepends = [ rclcpp std-msgs udp-msgs ];
 
   meta = {
     description = "A library to write Synchronous and Asynchronous networking applications";

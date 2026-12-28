@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp resource-retriever-interfaces ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ rclcpp resource-retriever-interfaces ];
 
   meta = {
     description = "An in memory implementation of the resource_retriever_interfaces service.";

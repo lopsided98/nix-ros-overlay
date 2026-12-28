@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake pkg-config ];
   propagatedBuildInputs = [ ament-index-cpp geographiclib tobas-std-tools ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ ament-index-cpp tobas-std-tools ];
 
   meta = {
     description = "Geographic coordinate and geomagnetic field calculations backed by GeographicLib.";

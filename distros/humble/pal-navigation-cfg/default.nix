@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ pal-navigation-cfg-bringup pal-navigation-cfg-params ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ pal-navigation-cfg-bringup pal-navigation-cfg-params ];
 
   meta = {
     description = "PAL Navigation Configuration metapackage";

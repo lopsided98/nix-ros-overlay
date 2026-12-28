@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake eigen eigen3-cmake-module ];
   checkInputs = [ ament-cmake-gtest ament-cmake-ros-core rclcpp ];
-  propagatedBuildInputs = [ builtin-interfaces geometry-msgs orocos-kdl tf2 tf2-kdl-py tf2-ros ];
+  propagatedBuildInputs = [ builtin-interfaces geometry-msgs orocos-kdl tf2 tf2-ros ];
   nativeBuildInputs = [ ament-cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs tf2 tf2-kdl-py tf2-ros ];
 
   meta = {
     description = "KDL binding for tf2";

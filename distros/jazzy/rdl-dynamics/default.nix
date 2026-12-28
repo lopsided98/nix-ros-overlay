@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-cppcheck ament-cmake-gtest ament-cmake-lint-cmake ament-cmake-xmllint ament-lint ];
   propagatedBuildInputs = [ boost doxygen eigen eigen3-cmake-module graphviz rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ eigen3-cmake-module rclcpp ];
 
   meta = {
     description = "The rdl_dynamics package";

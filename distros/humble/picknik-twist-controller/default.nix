@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ];
   propagatedBuildInputs = [ controller-interface example-interfaces geometry-msgs rclcpp realtime-tools ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ controller-interface example-interfaces geometry-msgs rclcpp realtime-tools ];
 
   meta = {
     description = "Subscribes to twist msg and forwards to hardware";

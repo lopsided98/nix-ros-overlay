@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ gazebo-ros gripper-controllers robot-state-publisher ros2-control ros2-controllers rviz2 xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-ros gripper-controllers robot-state-publisher ros2-control ros2-controllers rviz2 xacro ];
 
   meta = {
     description = "Gazebo simulation package for the TurtleBot3 manipulation";

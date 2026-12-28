@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ geos opencv opencv.cxxdev tf2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tf2 ];
 
   meta = {
     description = "Commonly used geometry routines, implemented in a ROS friendly package.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ ament-cmake-auto geometry-msgs mapoi-interfaces rviz-common rviz-default-plugins std-srvs tf2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake-auto geometry-msgs mapoi-interfaces rviz-common rviz-default-plugins std-srvs tf2 ];
 
   meta = {
     description = "Rviz2 plugins for mapoi";

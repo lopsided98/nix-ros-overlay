@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ cv-bridge image-transport opencv opencv.cxxdev pluginlib rcl-interfaces rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cv-bridge image-transport pluginlib rcl-interfaces rclcpp sensor-msgs ];
 
   meta = {
     description = "Compressed_depth_image_transport provides a plugin to image_transport for transparently sending

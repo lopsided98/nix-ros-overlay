@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ];
   propagatedBuildInputs = [ geometry-msgs polygon-msgs python3Packages.shapely ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ geometry-msgs polygon-msgs ];
 
   meta = {
     description = "Utilities for working with polygons, including triangulation";

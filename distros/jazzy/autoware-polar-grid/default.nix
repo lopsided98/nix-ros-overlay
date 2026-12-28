@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ pluginlib qt5.qtbase rclcpp rviz-common rviz-ogre-vendor ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ pluginlib rclcpp rviz-common rviz-ogre-vendor ];
 
   meta = {
     description = "The autoware_polar_grid package";

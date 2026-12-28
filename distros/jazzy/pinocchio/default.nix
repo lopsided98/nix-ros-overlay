@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ clang cmake doxygen git jrl-cmakemodules ];
   propagatedBuildInputs = [ boost coal eigen eigenpy python3 python3Packages.numpy ros-environment urdfdom ];
   nativeBuildInputs = [ clang cmake ];
+  passthru.rosExecDepends = [ coal eigenpy ros-environment urdfdom ];
 
   meta = {
     description = "A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives.";

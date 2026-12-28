@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-algorithm tobas-linux tobas-std-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-algorithm tobas-linux tobas-std-tools ];
 
   meta = {
     description = "Low-level PWM, DShot, GPIO, and battery drivers for FC2xx hardware.";

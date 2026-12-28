@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ tlsf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tlsf ];
 
   meta = {
     description = "Replace all the dynamic heap allocation functions by LD_PRELOAD";

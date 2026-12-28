@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common rclpy std-msgs ];
   propagatedBuildInputs = [ geometry-msgs pybind11-vendor rclcpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ geometry-msgs pybind11-vendor rclcpp ];
 
   meta = {
     description = "Python binding tools for C++";

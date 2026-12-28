@@ -15,6 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   propagatedBuildInputs = [ automatika-ros-sugar kompass-interfaces python3Packages.pykdl tf2-geometry-msgs ];
+  passthru.rosExecDepends = [ automatika-ros-sugar kompass-interfaces tf2-geometry-msgs ];
 
   meta = {
     description = "Kompass: Event-driven navigation system";

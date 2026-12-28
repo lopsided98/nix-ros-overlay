@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ omni-base-gazebo ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ omni-base-gazebo ];
 
   meta = {
     description = "The omni_base_simulation package";

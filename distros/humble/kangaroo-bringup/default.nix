@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-aggregator joy-linux joy-teleop kangaroo-controller-configuration kangaroo-description play-motion2 play-motion2-cli twist-mux ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-aggregator joy-linux joy-teleop kangaroo-controller-configuration kangaroo-description play-motion2 play-motion2-cli twist-mux ];
 
   meta = {
     description = "The kangaroo_bringup package";

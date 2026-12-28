@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python qt-gui ];
+  passthru.rosExecDepends = [ ament-index-python qt-gui ];
 
   meta = {
     description = "qt_gui_app provides the main to start an instance of the integrated graphical user interface provided by qt_gui.";

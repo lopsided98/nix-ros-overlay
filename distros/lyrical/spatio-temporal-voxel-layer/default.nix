@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-auto ];
-  propagatedBuildInputs = [ builtin-interfaces geometry-msgs laser-geometry message-filters nav2-costmap-2d nav2-ros-common openexr openvdb-vendor pcl pcl-conversions pluginlib point-cloud-transport point-cloud-transport-plugins rclcpp rosidl-default-runtime sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros tf2-sensor-msgs visualization-msgs ];
+  propagatedBuildInputs = [ builtin-interfaces geometry-msgs laser-geometry message-filters nav2-costmap-2d nav2-ros-common openexr openvdb-vendor pcl pcl-conversions pluginlib point-cloud-transport point-cloud-transport-plugins rclcpp sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros tf2-sensor-msgs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs laser-geometry message-filters nav2-costmap-2d nav2-ros-common openvdb-vendor pcl-conversions pluginlib point-cloud-transport point-cloud-transport-plugins rclcpp rosidl-default-runtime sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros tf2-sensor-msgs visualization-msgs ];
 
   meta = {
     description = "The spatio-temporal 3D obstacle costmap package";

@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ velodyne-description velodyne-gazebo-plugins ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ velodyne-description velodyne-gazebo-plugins ];
 
   meta = {
     description = "Metapackage allowing easy installation of Velodyne simulation components.";

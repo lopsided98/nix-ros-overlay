@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ autoware-cmake ];
   propagatedBuildInputs = [ boost nebula-core-common nebula-core-hw-interfaces nebula-velodyne-common ];
   nativeBuildInputs = [ autoware-cmake ];
+  passthru.rosExecDepends = [ nebula-core-common nebula-core-hw-interfaces nebula-velodyne-common ];
 
   meta = {
     description = "Nebula HW Interfaces Velodyne";

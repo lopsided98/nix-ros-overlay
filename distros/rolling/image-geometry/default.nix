@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake-ros-core opencv opencv.cxxdev python3Packages.numpy python3Packages.opencv4 sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-python ament-cmake-ros ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ sensor-msgs ];
 
   meta = {
     description = "`image_geometry` contains C++ and Python libraries for interpreting images geometrically. It interfaces the calibration parameters in sensor_msgs/CameraInfo messages with OpenCV functions such as image rectification, much as cv_bridge interfaces ROS sensor_msgs/Image with OpenCV data types.";

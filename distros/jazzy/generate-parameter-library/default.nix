@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ament-cmake-python ];
   propagatedBuildInputs = [ fmt generate-parameter-library-py parameter-traits rclcpp rclcpp-lifecycle rclpy rsl tcb-span tl-expected tl-expected-nixpkgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python generate-parameter-library-py ];
+  passthru.rosExecDepends = [ parameter-traits rclcpp rclcpp-lifecycle rclpy rsl tcb-span tl-expected ];
 
   meta = {
     description = "CMake to generate ROS parameter library.";

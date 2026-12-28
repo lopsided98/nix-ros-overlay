@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-lint-cmake ament-lint-auto ];
-  propagatedBuildInputs = [ urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ urdf ];
 
   meta = {
     description = "Provides the model description for the iRobot(R) Create(R) 3 Educational Robot.";

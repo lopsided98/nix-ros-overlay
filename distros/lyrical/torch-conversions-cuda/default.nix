@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-cppcheck ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common launch-ros launch-testing launch-testing-ament-cmake python3Packages.pytest rmw-fastrtps-cpp torch-conversions-cpu ];
-  propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer cuda-buffer-backend libtorch-cuda-vendor pluginlib torch-conversions ];
+  propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer libtorch-cuda-vendor pluginlib torch-conversions ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cuda-buffer cuda-buffer-backend libtorch-cuda-vendor pluginlib torch-conversions ];
 
   meta = {
     description = "CUDA plugin for the Torch conversion registry.";

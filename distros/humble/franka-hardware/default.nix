@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-clang-tidy ament-cmake-copyright ament-cmake-cppcheck ament-cmake-flake8 ament-cmake-gmock ament-cmake-lint-cmake ament-cmake-pep257 ament-cmake-xmllint ];
   propagatedBuildInputs = [ franka-msgs hardware-interface libfranka pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ franka-msgs hardware-interface libfranka pluginlib rclcpp ];
 
   meta = {
     description = "franka_hardware provides hardware interfaces for using Franka Robotics research robots with ros2_control";

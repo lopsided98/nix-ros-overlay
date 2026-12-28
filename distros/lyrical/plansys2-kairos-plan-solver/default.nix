@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros ament-index-cpp ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ kairos plansys2-core plansys2-msgs pluginlib rclcpp rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ kairos plansys2-core plansys2-msgs pluginlib rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "PlanSys2 plan solver plugin that runs the Kairos PDDL planner in-process";

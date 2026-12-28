@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ];
   propagatedBuildInputs = [ boost nebula-core-common nebula-core-decoders nebula-hesai-common ];
   nativeBuildInputs = [ autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ nebula-core-common nebula-core-decoders nebula-hesai-common ];
 
   meta = {
     description = "Nebula Hesai Decoders Library";

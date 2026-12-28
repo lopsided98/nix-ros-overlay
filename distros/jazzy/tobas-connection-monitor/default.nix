@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-constants tobas-msgs tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-constants tobas-msgs tobas-node ];
 
   meta = {
     description = "Heartbeat sender and receiver nodes for monitoring ROS 2 connection health.";

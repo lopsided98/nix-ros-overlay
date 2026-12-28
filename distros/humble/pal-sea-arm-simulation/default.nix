@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ pal-sea-arm-gazebo pal-sea-arm-mujoco ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pal-sea-arm-gazebo pal-sea-arm-mujoco ];
 
   meta = {
     description = "The pal_sea_arm_simulation package";

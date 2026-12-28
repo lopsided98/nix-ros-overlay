@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ boost bzip2 cli11 geometry-msgs lz4 mola-common mola-kernel mrpt-libros-bridge mrpt-maps mrpt-obs sensor-msgs tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ geometry-msgs mola-common mola-kernel mrpt-libros-bridge mrpt-maps mrpt-obs sensor-msgs tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "MOLA DataSource from ROS1 bag files that does not need a ROS1 installation";

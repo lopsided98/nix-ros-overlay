@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ gtest ];
   propagatedBuildInputs = [ geographiclib lanelet2-io mrt-cmake-modules ];
   nativeBuildInputs = [ ament-cmake-core mrt-cmake-modules ];
+  passthru.rosExecDepends = [ lanelet2-io ];
 
   meta = {
     description = "Lanelet2 projection library for lat/lon to local x/y conversion";

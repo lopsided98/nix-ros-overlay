@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ eigen tobas-std-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-std-tools ];
 
   meta = {
     description = "Eigen utilities for geometry, kinematics, interpolation, tensors, hashing, and linear algebra.";

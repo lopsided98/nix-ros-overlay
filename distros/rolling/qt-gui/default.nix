@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python python-qt-binding python3Packages.catkin-pkg tango-icons-vendor ];
+  propagatedBuildInputs = [ python3Packages.catkin-pkg ];
+  passthru.rosExecDepends = [ ament-index-python python-qt-binding tango-icons-vendor ];
 
   meta = {
     description = "qt_gui provides the infrastructure for an integrated graphical user interface based on Qt.

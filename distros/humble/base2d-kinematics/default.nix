@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ base2d-kinematics-msgs geometry-msgs nav-2d-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ base2d-kinematics-msgs geometry-msgs nav-2d-msgs rclcpp ];
 
   meta = {
     description = "Implementation of simple kinematics in two and half dimensions";

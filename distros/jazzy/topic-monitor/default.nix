@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ launch launch-ros rclpy std-msgs ];
+  propagatedBuildInputs = [ rclpy ];
+  passthru.rosExecDepends = [ launch launch-ros rclpy std-msgs ];
 
   meta = {
     description = "Package containing tools for monitoring ROS 2 topics.";

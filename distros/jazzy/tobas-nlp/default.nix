@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-quadprog ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-quadprog ];
 
   meta = {
     description = "Nonlinear optimization algorithms including Newton and sequential quadratic programming solvers.";

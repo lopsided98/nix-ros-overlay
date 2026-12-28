@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ pmb2-2dnav pmb2-laser-sensors ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ pmb2-2dnav pmb2-laser-sensors ];
 
   meta = {
     description = "PMB2 navigation metapackage";

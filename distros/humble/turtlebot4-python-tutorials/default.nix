@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ irobot-create-msgs rclpy turtlebot4-navigation ];
+  passthru.rosExecDepends = [ irobot-create-msgs rclpy turtlebot4-navigation ];
 
   meta = {
     description = "TurtleBot 4 Python Tutorials";

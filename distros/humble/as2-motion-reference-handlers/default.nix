@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake as2-core as2-msgs eigen geometry-msgs rclcpp rclcpp-action rclpy std-msgs std-srvs trajectory-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ ament-cmake as2-core as2-msgs geometry-msgs rclcpp rclcpp-action rclpy std-msgs std-srvs trajectory-msgs ];
 
   meta = {
     description = "Motion handlers to ease the control of the UAVs inside the Aerostack2 framework";

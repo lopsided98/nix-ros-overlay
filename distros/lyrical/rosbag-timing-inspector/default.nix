@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake glfw3 libGL libGLU ];
   propagatedBuildInputs = [ rosbag2-cpp rosbag2-storage rosbag2-storage-mcap rosbag2-storage-sqlite3 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosbag2-cpp rosbag2-storage rosbag2-storage-mcap rosbag2-storage-sqlite3 ];
 
   meta = {
     description = "GUI tool to visualize and analyze message timing from ROS2 bags (mcap or db3).";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ fmt rosidlcpp-parser ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidlcpp-parser ];
 
   meta = {
     description = "This package provides the basis for all rosidlcpp generators";

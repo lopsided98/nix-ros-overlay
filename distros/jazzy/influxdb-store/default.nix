@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python python3Packages.setuptools ros-environment ];
-  propagatedBuildInputs = [ jsk-ros1-ros2-compat python3Packages.influxdb python3Packages.pytz rclpy sensor-msgs std-msgs ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat python3Packages.setuptools ros-environment ];
+  propagatedBuildInputs = [ python3Packages.influxdb python3Packages.pytz ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat python3Packages.setuptools ros-environment ];
+  passthru.rosExecDepends = [ jsk-ros1-ros2-compat rclpy sensor-msgs std-msgs ];
 
   meta = {
     description = "The influxdb_store package";

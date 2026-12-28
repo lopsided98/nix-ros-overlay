@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ launch-ros tf2-ros-py ];
+  passthru.rosExecDepends = [ launch-ros tf2-ros-py ];
 
   meta = {
     description = "Has examples of using the tf2 Python API.";

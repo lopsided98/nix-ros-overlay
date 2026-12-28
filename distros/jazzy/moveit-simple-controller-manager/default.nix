@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ control-msgs moveit-common moveit-core pluginlib rclcpp rclcpp-action ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ control-msgs moveit-common moveit-core pluginlib rclcpp rclcpp-action ];
 
   meta = {
     description = "A generic, simple controller manager plugin for MoveIt.";

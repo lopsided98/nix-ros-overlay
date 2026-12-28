@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ ament-index-cpp cppzmq rclcpp sqlite tinyxml-2 ];
   nativeBuildInputs = [ ament-cmake git ];
+  passthru.rosExecDepends = [ ament-index-cpp rclcpp ];
 
   meta = {
     description = "This package provides the Behavior Trees core library.";

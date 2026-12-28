@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ gz-ros2-control ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gz-ros2-control ];
 
   meta = {
     description = "Ignition ros2_control package allows to control simulated robots using ros2_control framework.";

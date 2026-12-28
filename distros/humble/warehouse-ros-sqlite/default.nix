@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-copyright ament-cmake-gtest ament-lint-auto ament-lint-common geometry-msgs ];
   propagatedBuildInputs = [ class-loader rclcpp sqlite warehouse-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ class-loader rclcpp warehouse-ros ];
 
   meta = {
     description = "Implementation of warehouse_ros for sqlite";

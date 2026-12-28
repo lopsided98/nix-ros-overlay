@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ launch launch-pal ros2controlcli tiago-controller-configuration ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ launch launch-pal ros2controlcli tiago-controller-configuration ];
 
   meta = {
     description = "Configuration and launch files of TIAGo Dual 's controllers";

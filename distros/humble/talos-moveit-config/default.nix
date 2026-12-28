@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ launch-pal moveit-configs-utils moveit-kinematics moveit-planners-ompl moveit-ros-move-group moveit-ros-perception moveit-ros-visualization moveit-simple-controller-manager talos-description ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ launch-pal moveit-configs-utils moveit-kinematics moveit-planners-ompl moveit-ros-move-group moveit-ros-perception moveit-ros-visualization moveit-simple-controller-manager talos-description ];
 
   meta = {
     description = "An automatically generated package with all the configuration and launch files for using the talos with the MoveIt! Motion Planning Framework";

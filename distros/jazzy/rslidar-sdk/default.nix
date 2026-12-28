@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ libpcap rclcpp rslidar-msg sensor-msgs std-msgs yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rslidar-msg sensor-msgs std-msgs ];
 
   meta = {
     description = "The rslidar_sdk package";

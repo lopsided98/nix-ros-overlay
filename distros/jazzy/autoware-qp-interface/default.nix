@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto autoware-lint-common eigen ];
   propagatedBuildInputs = [ eigen osqp-vendor proxsuite rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ osqp-vendor proxsuite rclcpp rclcpp-components ];
 
   meta = {
     description = "Interface for the QP solvers";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rmw ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rmw ];
 
   meta = {
     description = "Buffer backend interface for ROS2 buffer types";

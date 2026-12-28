@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-math ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-math ];
 
   meta = {
     description = "General-purpose C++ algorithms for binary data, CRC calculation, stable summation, and range handling.";

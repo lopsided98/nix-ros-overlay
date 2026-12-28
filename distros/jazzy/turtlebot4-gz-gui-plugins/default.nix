@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ gz-gui-vendor qt5.qtquickcontrols ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gz-gui-vendor ];
 
   meta = {
     description = "Turtlebot4 Gazebo Simulator GUI Plugins";

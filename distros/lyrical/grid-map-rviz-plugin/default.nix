@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ grid-map-msgs grid-map-ros qt5or6.qtbase rclcpp rviz-common rviz-ogre-vendor rviz-rendering ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ grid-map-msgs grid-map-ros rclcpp rviz-common rviz-ogre-vendor rviz-rendering ];
 
   meta = {
     description = "RViz plugin for displaying grid map messages.";

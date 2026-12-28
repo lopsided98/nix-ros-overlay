@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ xacro ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ xacro ];
 
   meta = {
     description = "This package contains the description (mechanical, kinematic, visual,

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pep257 ament-cmake-xmllint ament-lint-auto ];
   propagatedBuildInputs = [ cli11 mola-kernel mrpt-core onetbb ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gtest cmake ];
+  passthru.rosExecDepends = [ mola-kernel mrpt-core ];
 
   meta = {
     description = "Launcher app for MOLA systems";

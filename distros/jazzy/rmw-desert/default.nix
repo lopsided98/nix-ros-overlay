@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ];
   propagatedBuildInputs = [ ament-cmake rcpputils rcutils rmw rmw-dds-common rosidl-cmake rosidl-runtime-c rosidl-typesupport-introspection-c rosidl-typesupport-introspection-cpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros rosidl-cmake ];
+  passthru.rosExecDepends = [ rcpputils rcutils rmw rosidl-typesupport-introspection-c rosidl-typesupport-introspection-cpp ];
 
   meta = {
     description = "Implement the ROS middleware interface using the DESERT protocol stack for underwater communications.";

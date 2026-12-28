@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ example-interfaces rclpy std-msgs ];
+  passthru.rosExecDepends = [ example-interfaces rclpy std-msgs ];
 
   meta = {
     description = "Python nodes which were previously in the ros2/examples repository but are now just used for demo purposes.";

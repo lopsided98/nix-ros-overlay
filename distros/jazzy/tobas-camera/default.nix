@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-camera-msgs tobas-camera-ros-interface tobas-image-processing ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-camera-msgs tobas-camera-ros-interface tobas-image-processing ];
 
   meta = {
     description = "Aggregation package for Tobas camera drivers, interfaces, messages, and image processing.";

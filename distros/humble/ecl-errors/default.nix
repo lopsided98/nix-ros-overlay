@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ecl-build ];
   propagatedBuildInputs = [ ecl-config ecl-license ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ ecl-config ecl-license ];
 
   meta = {
     description = "This library provides lean and mean error mechanisms.

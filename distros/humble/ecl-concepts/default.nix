@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ecl-config ecl-license ecl-type-traits ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ ecl-config ecl-license ecl-type-traits ];
 
   meta = {
     description = "Introduces a compile time concept checking mechanism that can be used

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros compressed-image-transport cras-lint point-cloud-interfaces std-msgs tf2 zstd-point-cloud-transport ];
   propagatedBuildInputs = [ backward-ros boost builtin-interfaces eigen filters fmt geometry-msgs image-transport point-cloud-transport rcl rclcpp rclcpp-components rcutils rmw sensor-msgs tf2 tf2-eigen tf2-geometry-msgs tl-expected-nixpkgs urdf ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ];
+  passthru.rosExecDepends = [ backward-ros builtin-interfaces filters geometry-msgs image-transport point-cloud-transport rcl rclcpp rclcpp-components rcutils rmw sensor-msgs tf2 tf2-eigen tf2-geometry-msgs urdf ];
 
   meta = {
     description = "A Czech-army knife for ROS code written in C++.";

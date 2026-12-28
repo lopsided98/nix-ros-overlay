@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ pmb2-gazebo ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pmb2-gazebo ];
 
   meta = {
     description = "PMB2-specific simulation components. These include plugins

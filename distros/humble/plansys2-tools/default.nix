@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-index-cpp ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ plansys2-msgs plansys2-pddl-parser plansys2-problem-expert pluginlib qt-gui-cpp rclcpp rclcpp-lifecycle rqt-gui rqt-gui-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ plansys2-msgs plansys2-pddl-parser plansys2-problem-expert pluginlib qt-gui-cpp rclcpp rclcpp-lifecycle rqt-gui rqt-gui-cpp ];
 
   meta = {
     description = "A set of tools for monitoring ROS2 Planning System";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake pkg-config ];
   propagatedBuildInputs = [ libssh tobas-string-tools ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ tobas-string-tools ];
 
   meta = {
     description = "Utilities for creating and managing SSH authentication keys.";

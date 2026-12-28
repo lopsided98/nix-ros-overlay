@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ launch launch-pal launch-ros mujoco-ros2-control omni-base-description pal-pro-gripper-description pal-urdf-utils play-motion2-msgs tiago-pro-bringup tiago-pro-description tiago-pro-head-description tiago-pro-laser-sensors tiago-pro-moveit-config ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ launch launch-pal launch-ros mujoco-ros2-control omni-base-description pal-pro-gripper-description pal-urdf-utils play-motion2-msgs tiago-pro-bringup tiago-pro-description tiago-pro-head-description tiago-pro-laser-sensors tiago-pro-moveit-config ];
 
   meta = {
     description = "The tiago_pro_mujoco package";

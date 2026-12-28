@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ gtest lanelet2-io lanelet2-maps lanelet2-projection ];
   propagatedBuildInputs = [ lanelet2-core lanelet2-traffic-rules mrt-cmake-modules ];
   nativeBuildInputs = [ ament-cmake-core mrt-cmake-modules ];
+  passthru.rosExecDepends = [ lanelet2-core lanelet2-traffic-rules ];
 
   meta = {
     description = "Library to match objects to lanelets";

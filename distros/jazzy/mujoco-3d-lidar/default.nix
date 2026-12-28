@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ mujoco-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ mujoco-vendor ];
 
   meta = {
     description = "Plugin for mujoco to use raycasters to simulate lidar";

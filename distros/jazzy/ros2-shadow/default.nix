@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 python3Packages.pytest ];
   propagatedBuildInputs = [ diagnostic-msgs geometry-msgs nav-msgs python3Packages.numpy python3Packages.pyyaml rclpy rosidl-runtime-py trajectory-msgs ];
+  passthru.rosExecDepends = [ diagnostic-msgs geometry-msgs nav-msgs rclpy rosidl-runtime-py trajectory-msgs ];
 
   meta = {
     description = "Run a candidate node beside a production node on live inputs, compare their outputs, and report behavioural divergence without letting the candidate reach hardware.";

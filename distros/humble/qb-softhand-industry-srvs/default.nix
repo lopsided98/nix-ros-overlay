@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ qb-softhand-industry-msgs rosidl-default-runtime std-srvs ];
+  propagatedBuildInputs = [ qb-softhand-industry-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ qb-softhand-industry-msgs rosidl-default-runtime std-srvs ];
 
   meta = {
     description = "This package contains the ROS services for qbrobotics® SoftHand Industry.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ cx-plugin cx-utils pluginlib protobuf protobuf-comm python3Packages.jinja2 rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cx-plugin cx-utils pluginlib protobuf-comm rclcpp ];
 
   meta = {
     description = "CX plugin to send and receive protobuf messages";

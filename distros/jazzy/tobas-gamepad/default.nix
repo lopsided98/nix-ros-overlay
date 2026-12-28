@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-gamepad-core tobas-gamepad-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-gamepad-core tobas-gamepad-ros ];
 
   meta = {
     description = "Aggregation package for gamepad input and ROS 2 integration.";

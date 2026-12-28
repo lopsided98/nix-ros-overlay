@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ];
   propagatedBuildInputs = [ libphidget22 ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ libphidget22 ];
 
   meta = {
     description = "A C++ Wrapper for the Phidgets C API";

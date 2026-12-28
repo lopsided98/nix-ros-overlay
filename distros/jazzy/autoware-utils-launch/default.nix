@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ launch launch-ros python3Packages.pyyaml ];
+  propagatedBuildInputs = [ python3Packages.pyyaml ];
+  passthru.rosExecDepends = [ launch launch-ros ];
 
   meta = {
     description = "The autoware_utils_launch package";

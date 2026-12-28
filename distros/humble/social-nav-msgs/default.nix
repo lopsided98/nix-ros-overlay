@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ geometry-msgs nav-2d-msgs rosidl-default-runtime std-msgs ];
+  propagatedBuildInputs = [ geometry-msgs nav-2d-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs nav-2d-msgs rosidl-default-runtime std-msgs ];
 
   meta = {
     description = "ROS interfaces for social navigation";

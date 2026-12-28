@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ffmpeg rclcpp rclcpp-components rcutils sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros ];
+  passthru.rosExecDepends = [ rclcpp rclcpp-components rcutils sensor-msgs ];
 
   meta = {
     description = "B-Roll utility library for interacting with video stream data in the context of rosbag2";

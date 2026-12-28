@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ecl-build ];
   propagatedBuildInputs = [ ecl-config ecl-errors ecl-license ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ ecl-config ecl-errors ecl-license ];
 
   meta = {
     description = "Template based exceptions - these are simple and practical

@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ python3Packages.pytest ];
-  propagatedBuildInputs = [ launch launch-ros python3Packages.numpy python3Packages.opencv4 python3Packages.pyqt5 rclpy sensor-msgs ];
+  propagatedBuildInputs = [ python3Packages.numpy python3Packages.opencv4 python3Packages.pyqt5 ];
+  passthru.rosExecDepends = [ launch launch-ros rclpy sensor-msgs ];
 
   meta = {
     description = "Qt viewer that runs transformer-based monocular depth estimation on image topics stored in ROS 2 bags.";

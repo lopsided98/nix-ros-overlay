@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-drone-core ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-drone-core ];
 
   meta = {
     description = "Aircraft analysis tools for trim, stability derivatives, dynamics, and actuator mixing.";

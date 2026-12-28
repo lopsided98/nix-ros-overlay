@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ nav2-bringup nav2-simple-commander slam-toolbox ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ nav2-bringup nav2-simple-commander slam-toolbox ];
 
   meta = {
     description = "Turtlebot4 Navigation";

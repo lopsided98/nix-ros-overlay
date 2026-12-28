@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tiago-dual-bringup tiago-dual-controller-configuration tiago-dual-description ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tiago-dual-bringup tiago-dual-controller-configuration tiago-dual-description ];
 
   meta = {
     description = "Description and controller configuration of TIAGo";

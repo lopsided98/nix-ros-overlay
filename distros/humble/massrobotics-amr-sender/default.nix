@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 common-interfaces python3Packages.jsonschema python3Packages.mock python3Packages.pytest python3Packages.pytest-mock python3Packages.pyyaml ];
-  propagatedBuildInputs = [ python3Packages.pykdl python3Packages.websockets rclpy tf2-kdl ];
+  propagatedBuildInputs = [ python3Packages.pykdl python3Packages.websockets ];
+  passthru.rosExecDepends = [ rclpy tf2-kdl ];
 
   meta = {
     description = "MassRobotics AMR Interop Sender";

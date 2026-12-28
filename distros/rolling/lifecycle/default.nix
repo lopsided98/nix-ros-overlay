@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-ros-core ];
   checkInputs = [ ament-lint-auto ament-lint-common launch-testing-ros ros-testing ];
-  propagatedBuildInputs = [ example-interfaces launch launch-ros lifecycle-msgs rclcpp rclcpp-lifecycle ];
+  propagatedBuildInputs = [ example-interfaces lifecycle-msgs rclcpp rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ example-interfaces launch launch-ros lifecycle-msgs rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "Package containing demos for lifecycle implementation";

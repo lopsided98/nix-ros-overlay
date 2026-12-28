@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ pcl pcl-conversions pcl-ros rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pcl-conversions pcl-ros rclcpp sensor-msgs ];
 
   meta = {
     description = "Subscribe to a PointCloud2 topic, reconstruct a mesh, and save to OBJ/PLY using PCL.";

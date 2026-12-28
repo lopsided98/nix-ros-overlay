@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ hardware-interface pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface pluginlib rclcpp ];
 
   meta = {
     description = "ROS2 control mock hardware for KUKA robots";

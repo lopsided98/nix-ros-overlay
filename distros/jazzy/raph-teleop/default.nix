@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-black ament-cmake-copyright ament-cmake-flake8 ament-cmake-lint-cmake ament-cmake-mypy ament-cmake-xmllint ament-lint-auto ];
-  propagatedBuildInputs = [ ackermann-msgs generate-parameter-library joy-linux raph-interfaces rclpy sensor-msgs std-srvs ];
+  propagatedBuildInputs = [ generate-parameter-library ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ ackermann-msgs generate-parameter-library joy-linux raph-interfaces rclpy sensor-msgs std-srvs ];
 
   meta = {
     description = "Scripts and launch files for Raph Rover teleoperation";

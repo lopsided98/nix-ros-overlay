@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ];
-  propagatedBuildInputs = [ controller-manager hardware-interface joint-state-broadcaster joint-trajectory-controller launch launch-ros pluginlib rclcpp ros2launch schunk-svh-description schunk-svh-library xacro ];
+  propagatedBuildInputs = [ hardware-interface pluginlib rclcpp schunk-svh-library ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-manager hardware-interface joint-state-broadcaster joint-trajectory-controller launch launch-ros pluginlib rclcpp ros2launch schunk-svh-description schunk-svh-library xacro ];
 
   meta = {
     description = "ROS2-control system interface for the Schunk SVH";

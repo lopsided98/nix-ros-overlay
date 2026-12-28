@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-urdf tobas-xml-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-urdf tobas-xml-tools ];
 
   meta = {
     description = "Parser, data model, and exporter for Tobas UADF airframe descriptions.";

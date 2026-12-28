@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-dparam-common tobas-dparam-msgs tobas-path-tools tobas-ros2-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-dparam-common tobas-dparam-msgs tobas-path-tools tobas-ros2-tools ];
 
   meta = {
     description = "Client library for reading and updating distributed Tobas dynamic parameters.";

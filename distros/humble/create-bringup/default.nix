@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ create-description create-driver joy joy-teleop launch-xml ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ create-description create-driver joy joy-teleop launch-xml ];
 
   meta = {
     description = "Launch and configuration files for common accessories when working with Create/Roomba platforms.";

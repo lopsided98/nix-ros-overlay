@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake eigen nav2-common ];
   checkInputs = [ ament-cmake-google-benchmark ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common launch launch-testing nav2-lifecycle-manager nav2-map-server ];
-  propagatedBuildInputs = [ angles backward-ros geometry-msgs laser-geometry map-msgs message-filters nav-msgs nav2-msgs nav2-ros-common nav2-util nav2-voxel-grid pluginlib point-cloud-transport point-cloud-transport-plugins rclcpp rclcpp-lifecycle sensor-msgs std-msgs std-srvs tf2 tf2-geometry-msgs tf2-ros tf2-sensor-msgs visualization-msgs ];
+  propagatedBuildInputs = [ angles backward-ros geometry-msgs laser-geometry map-msgs message-filters nav-msgs nav2-msgs nav2-ros-common nav2-util nav2-voxel-grid pluginlib point-cloud-transport rclcpp rclcpp-lifecycle sensor-msgs std-msgs std-srvs tf2 tf2-geometry-msgs tf2-ros tf2-sensor-msgs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros geometry-msgs laser-geometry map-msgs message-filters nav-msgs nav2-msgs nav2-ros-common nav2-util nav2-voxel-grid pluginlib point-cloud-transport point-cloud-transport-plugins rclcpp rclcpp-lifecycle sensor-msgs std-msgs std-srvs tf2 tf2-geometry-msgs tf2-ros tf2-sensor-msgs visualization-msgs ];
 
   meta = {
     description = "This package provides an implementation of a 2D costmap that takes in sensor

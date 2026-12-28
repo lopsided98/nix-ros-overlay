@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-code-style tobas-examples-cpp tobas-examples-py ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-code-style tobas-examples-cpp tobas-examples-py ];
 
   meta = {
     description = "Aggregation package for Tobas example applications.";

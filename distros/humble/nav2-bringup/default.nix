@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common launch launch-testing ];
-  propagatedBuildInputs = [ launch-ros nav2-common navigation2 slam-toolbox ];
+  propagatedBuildInputs = [ launch-ros nav2-common navigation2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch-ros nav2-common navigation2 slam-toolbox ];
 
   meta = {
     description = "Bringup scripts and configurations for the Nav2 stack";

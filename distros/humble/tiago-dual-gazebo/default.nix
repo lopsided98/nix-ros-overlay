@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common launch-testing-ament-cmake play-motion2-msgs rclcpp sensor-msgs ];
-  propagatedBuildInputs = [ _unresolved_gz-sensors6 gazebo-plugins gazebo-ros gazebo-ros2-control gz-ros2-control launch launch-pal launch-ros pal-gazebo-plugins pal-gazebo-worlds pal-maps pal-urdf-utils play-motion2-msgs ros-gz-bridge tiago-dual-2dnav tiago-dual-bringup tiago-dual-description tiago-dual-laser-sensors tiago-dual-moveit-config tiago-dual-rgbd-sensors tiago-gazebo ];
+  propagatedBuildInputs = [ _unresolved_gz-sensors6 ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ gazebo-plugins gazebo-ros gazebo-ros2-control gz-ros2-control launch launch-pal launch-ros pal-gazebo-plugins pal-gazebo-worlds pal-maps pal-urdf-utils play-motion2-msgs ros-gz-bridge tiago-dual-2dnav tiago-dual-bringup tiago-dual-description tiago-dual-laser-sensors tiago-dual-moveit-config tiago-dual-rgbd-sensors tiago-gazebo ];
 
   meta = {
     description = "The tiago_dual_gazebo package";

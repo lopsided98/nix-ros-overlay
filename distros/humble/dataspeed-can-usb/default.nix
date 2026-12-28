@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ can-msgs lusb rclcpp rclcpp-components std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ can-msgs lusb rclcpp rclcpp-components std-msgs ];
 
   meta = {
     description = "Driver to interface with the Dataspeed Inc. USB CAN Tool";

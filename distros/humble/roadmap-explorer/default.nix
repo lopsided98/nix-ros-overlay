@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common launch-testing launch-testing-ament-cmake ];
   propagatedBuildInputs = [ action-msgs ament-cmake boost geometry-msgs nav2-behavior-tree nav2-costmap-2d nav2-map-server nav2-msgs nav2-navfn-planner nav2-theta-star-planner nav2-util nlohmann_json pcl-ros pluginlib rclcpp rclcpp-action roadmap-explorer-msgs rosidl-default-generators sensor-msgs tf2 tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ action-msgs ament-cmake geometry-msgs nav2-behavior-tree nav2-costmap-2d nav2-map-server nav2-msgs nav2-navfn-planner nav2-theta-star-planner nav2-util pcl-ros pluginlib rclcpp rclcpp-action roadmap-explorer-msgs rosidl-default-generators sensor-msgs tf2 tf2-ros visualization-msgs ];
 
   meta = {
     description = "The roadmap explorer package";

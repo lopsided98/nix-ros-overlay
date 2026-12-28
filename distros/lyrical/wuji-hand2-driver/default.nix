@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common python3Packages.pytest ];
   propagatedBuildInputs = [ nlohmann_json rclcpp sensor-msgs std-msgs std-srvs wuji-msgs wuji-sdk-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp sensor-msgs std-msgs std-srvs wuji-msgs wuji-sdk-vendor ];
 
   meta = {
     description = "ROS 2 driver for Wuji Hand 2.";

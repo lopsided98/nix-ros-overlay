@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ qt-gui rqt-gui ];
+  passthru.rosExecDepends = [ qt-gui rqt-gui ];
 
   meta = {
     description = "rqt_gui_py enables GUI plugins to use the Python client library for ROS.";

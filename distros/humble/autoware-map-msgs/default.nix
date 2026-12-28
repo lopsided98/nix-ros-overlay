@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto rosidl-default-generators ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ geographic-msgs geometry-msgs rosidl-default-runtime sensor-msgs std-msgs ];
+  propagatedBuildInputs = [ geographic-msgs geometry-msgs sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake-auto rosidl-default-generators ];
+  passthru.rosExecDepends = [ geographic-msgs geometry-msgs rosidl-default-runtime sensor-msgs std-msgs ];
 
   meta = {
     description = "Autoware map messages package.";

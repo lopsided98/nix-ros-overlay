@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-google-benchmark ament-cmake-gtest ament-lint-auto ament-lint-common launch-testing std-msgs ];
   propagatedBuildInputs = [ ament-index-cpp class-loader composition-interfaces rclcpp ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ ament-index-cpp class-loader composition-interfaces rclcpp ];
 
   meta = {
     description = "Package containing tools for dynamically loadable components";

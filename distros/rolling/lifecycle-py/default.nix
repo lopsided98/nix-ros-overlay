@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-mypy ament-pep257 ament-xmllint launch-testing-ros ros-testing ];
-  propagatedBuildInputs = [ example-interfaces launch launch-ros lifecycle lifecycle-msgs rclpy ];
+  passthru.rosExecDepends = [ example-interfaces launch launch-ros lifecycle lifecycle-msgs rclpy ];
 
   meta = {
     description = "Package containing demos for rclpy lifecycle implementation";

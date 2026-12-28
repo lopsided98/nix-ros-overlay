@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ pal-pro-gripper-controller-configuration pal-pro-gripper-description ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pal-pro-gripper-controller-configuration pal-pro-gripper-description ];
 
   meta = {
     description = "The pal_pro_gripper package";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-eigen-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-eigen-tools ];
 
   meta = {
     description = "Quadratic-programming interfaces and active-set, interior-point, and qpOASES-based solvers.";

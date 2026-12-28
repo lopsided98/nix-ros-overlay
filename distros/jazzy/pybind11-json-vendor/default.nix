@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ament-cmake-vendor-package ];
   propagatedBuildInputs = [ nlohmann_json pybind11-vendor ];
   nativeBuildInputs = [ ament-cmake ament-cmake-vendor-package ];
+  passthru.rosExecDepends = [ pybind11-vendor ];
 
   meta = {
     description = "A vendor package for pybind11_json for Modern C++";

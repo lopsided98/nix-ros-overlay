@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-index-python launch launch-ros launch-testing launch-testing-ament-cmake rclpy ];
   propagatedBuildInputs = [ boost rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ros-environment ];
+  passthru.rosExecDepends = [ rclcpp std-msgs ];
 
   meta = {
     description = "rosping is the tool to send ICMP ECHO_REQUEST to network hosts where roscore is running, and send back to you as rostopic message. <br/>

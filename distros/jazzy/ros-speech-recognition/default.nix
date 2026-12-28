@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python ros-environment ];
-  propagatedBuildInputs = [ action-msgs ament-index-python audio-capture audio-common-msgs flac jsk-data jsk-ros1-ros2-compat python3Packages.numpy rclpy sound-play sound-play-msgs sound-theme-freedesktop speech-recognition-msgs std-msgs std-srvs ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
+  propagatedBuildInputs = [ flac jsk-data python3Packages.numpy sound-theme-freedesktop speech-recognition-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
+  passthru.rosExecDepends = [ action-msgs ament-index-python audio-capture audio-common-msgs jsk-data jsk-ros1-ros2-compat rclpy sound-play sound-play-msgs speech-recognition-msgs std-msgs std-srvs ];
 
   meta = {
     description = "ROS wrapper for Python SpeechRecognition library";

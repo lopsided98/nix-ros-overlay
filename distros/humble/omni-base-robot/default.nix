@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ omni-base-bringup omni-base-controller-configuration omni-base-description ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ omni-base-bringup omni-base-controller-configuration omni-base-description ];
 
   meta = {
     description = "The omni_base_robot package";

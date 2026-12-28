@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ slam-toolbox ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ slam-toolbox ];
 
   meta = {
     description = "The andino_slam package";

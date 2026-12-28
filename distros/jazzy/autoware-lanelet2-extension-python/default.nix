@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros python3Packages.pytest ];
   propagatedBuildInputs = [ autoware-lanelet2-extension boost geometry-msgs lanelet2-core lanelet2-io lanelet2-projection lanelet2-python lanelet2-routing lanelet2-traffic-rules lanelet2-validation rclcpp ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake python-cmake-module ];
+  passthru.rosExecDepends = [ autoware-lanelet2-extension geometry-msgs lanelet2-core lanelet2-io lanelet2-projection lanelet2-python lanelet2-routing lanelet2-traffic-rules lanelet2-validation rclcpp ];
 
   meta = {
     description = "The autoware_lanelet2_extension_python package contains Python bindings for lanelet2_extension package";

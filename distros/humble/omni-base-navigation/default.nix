@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ omni-base-2dnav omni-base-laser-sensors ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ omni-base-2dnav omni-base-laser-sensors ];
 
   meta = {
     description = "The omni_base Navigatgion metapackage";

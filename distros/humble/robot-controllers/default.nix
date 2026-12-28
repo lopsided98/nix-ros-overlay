@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-cpplint ament-cmake-gtest ];
   propagatedBuildInputs = [ angles control-msgs geometry-msgs kdl-parser nav-msgs orocos-kdl pluginlib rclcpp rclcpp-action robot-controllers-interface sensor-msgs std-msgs tf2-geometry-msgs tf2-ros trajectory-msgs urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ angles control-msgs geometry-msgs kdl-parser nav-msgs pluginlib rclcpp rclcpp-action robot-controllers-interface sensor-msgs std-msgs tf2-geometry-msgs tf2-ros trajectory-msgs urdf ];
 
   meta = {
     description = "Some basic robot controllers for use with robot_controllers_interface.";

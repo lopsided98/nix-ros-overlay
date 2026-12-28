@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ boost eigen ompl ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ompl ];
 
   meta = {
     description = "Maps of Dynamics Package";

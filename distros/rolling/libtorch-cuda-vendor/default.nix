@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-xmllint ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_cuda-toolkit libtorch-vendor ];
   nativeBuildInputs = [ ament-cmake ament-cmake-vendor-package ];
+  passthru.rosExecDepends = [ libtorch-vendor ];
 
   meta = {
     description = "CUDA LibTorch 2.14.0 distribution for C++ Torch conversions.";

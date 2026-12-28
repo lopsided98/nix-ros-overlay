@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ rosidl-default-runtime std-msgs std-srvs ];
+  propagatedBuildInputs = [ std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ rosidl-default-runtime std-msgs std-srvs ];
 
   meta = {
     description = "This package contains the device-independent custom ROS messages for qbrobotics® devices.";

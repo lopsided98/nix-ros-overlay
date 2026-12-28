@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ hardware-interface joint-limits rcf-hardware-interface rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface joint-limits rcf-hardware-interface rclcpp ];
 
   meta = {
     description = "Joint limit enforcement for position, velocity and effort commands that takes the active control mode into account.";

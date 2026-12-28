@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-auto autoware-cmake ];
   propagatedBuildInputs = [ autoware-node rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-node rclcpp rclcpp-components ];
 
   meta = {
     description = "Test package for Autoware Node.";

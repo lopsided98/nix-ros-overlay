@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-common ];
-  propagatedBuildInputs = [ builtin-interfaces rosidl-default-runtime std-srvs ];
+  propagatedBuildInputs = [ builtin-interfaces std-srvs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ builtin-interfaces rosidl-default-runtime std-srvs ];
 
   meta = {
     description = "gazebo_video_monitor_interfaces defines interfaces for the gazebo_video_monitor_plugins package.";

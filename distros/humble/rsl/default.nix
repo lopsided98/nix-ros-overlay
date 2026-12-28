@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros clang git range-v3 ];
   propagatedBuildInputs = [ eigen fmt rclcpp tcb-span tl-expected-nixpkgs ];
   nativeBuildInputs = [ doxygen ];
+  passthru.rosExecDepends = [ rclcpp tcb-span ];
 
   meta = {
     description = "ROS Support Library";

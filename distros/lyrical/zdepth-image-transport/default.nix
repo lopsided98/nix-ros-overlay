@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
-  propagatedBuildInputs = [ image-transport pluginlib rclcpp rosidl-default-runtime sensor-msgs std-msgs zdepth ];
+  propagatedBuildInputs = [ image-transport pluginlib rclcpp sensor-msgs std-msgs zdepth ];
   nativeBuildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ image-transport pluginlib rclcpp rosidl-default-runtime sensor-msgs std-msgs zdepth ];
 
   meta = {
     description = "The zdepth_image_transport package";

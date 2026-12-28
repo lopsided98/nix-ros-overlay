@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake dataspeed-can-msg-filters ];
   checkInputs = [ ament-cmake-gtest ];
-  propagatedBuildInputs = [ can-msgs dataspeed-can-usb dataspeed-dbw-common dataspeed-ulc-can dbw-ford-description dbw-ford-msgs geometry-msgs rclcpp rclcpp-components sensor-msgs std-msgs ];
+  propagatedBuildInputs = [ can-msgs dataspeed-dbw-common dbw-ford-msgs geometry-msgs rclcpp rclcpp-components sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ can-msgs dataspeed-can-usb dataspeed-dbw-common dataspeed-ulc-can dbw-ford-description dbw-ford-msgs geometry-msgs rclcpp rclcpp-components sensor-msgs std-msgs ];
 
   meta = {
     description = "Drive-by-wire interface to the Dataspeed Inc. Ford DBW kit";

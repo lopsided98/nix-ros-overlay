@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest python3Packages.pytest-timeout rclpy rmw-test-fixture-implementation tf2-geometry-msgs ];
-  propagatedBuildInputs = [ builtin-interfaces geometry-msgs python3Packages.pykdl tf2-ros-py ];
+  propagatedBuildInputs = [ python3Packages.pykdl ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs tf2-ros-py ];
 
   meta = {
     description = "PyKDL bindings for tf2";

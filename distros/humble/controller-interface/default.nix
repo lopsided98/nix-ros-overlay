@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock geometry-msgs sensor-msgs ];
   propagatedBuildInputs = [ hardware-interface rclcpp-lifecycle sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ];
+  passthru.rosExecDepends = [ hardware-interface rclcpp-lifecycle sensor-msgs ];
 
   meta = {
     description = "Description of controller_interface";

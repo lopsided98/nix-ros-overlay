@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ dynamixel-sdk ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ dynamixel-sdk ];
 
   meta = {
     description = "This package is composed of 'dynamixel_item', 'dynamixel_tool', 'dynamixel_driver' and 'dynamixel_workbench' class.

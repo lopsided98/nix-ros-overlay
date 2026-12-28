@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common diagnostic-msgs micro-ros-diagnostic-msgs osrf-testing-tools-cpp ros-environment ];
   propagatedBuildInputs = [ diagnostic-msgs micro-ros-diagnostic-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ diagnostic-msgs micro-ros-diagnostic-msgs rclcpp ];
 
   meta = {
     description = "Translates micro-ROS diagnostic messages to vanilla ROS 2 diagnostic messages.";

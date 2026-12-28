@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ cartographer-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cartographer-ros ];
 
   meta = {
     description = "ROS 2 launch scripts for cartographer";

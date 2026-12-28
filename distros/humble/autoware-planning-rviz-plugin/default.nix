@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ autoware-internal-planning-msgs autoware-lanelet2-extension autoware-map-msgs autoware-planning-msgs autoware-utils autoware-vehicle-info-utils boost qt5.qtbase rclcpp rviz-2d-overlay-msgs rviz-2d-overlay-plugins rviz-common rviz-default-plugins rviz-rendering tf2-geometry-msgs tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-internal-planning-msgs autoware-lanelet2-extension autoware-map-msgs autoware-planning-msgs autoware-utils autoware-vehicle-info-utils rclcpp rviz-2d-overlay-msgs rviz-2d-overlay-plugins rviz-common rviz-default-plugins rviz-rendering tf2-geometry-msgs tf2-ros visualization-msgs ];
 
   meta = {
     description = "The autoware_planning_rviz_plugin package";

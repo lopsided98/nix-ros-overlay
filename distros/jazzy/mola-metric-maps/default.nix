@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common mola-test-datasets python3Packages.pytest ];
   propagatedBuildInputs = [ cli11 mola-common mp2p-icp mrpt-maps mrpt-viz nanoflann-vendor onetbb python3Packages.numpy ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gtest cmake ];
+  passthru.rosExecDepends = [ mola-common mp2p-icp mrpt-maps mrpt-viz nanoflann-vendor ];
 
   meta = {
     description = "Advanced metric map classes, using the generic `mrpt::maps::CMetricMap` interface, for use in other MOLA odometry and SLAM modules.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ chomp-motion-planner moveit-common moveit-core pluginlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ chomp-motion-planner moveit-common moveit-core pluginlib ];
 
   meta = {
     description = "MoveIt planning request adapter utilizing chomp for solution optimization";

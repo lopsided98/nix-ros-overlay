@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ generate-parameter-library moveit-configs-utils moveit-core moveit-resources-panda-moveit-config moveit-ros-planning-interface moveit-task-constructor-capabilities moveit-task-constructor-core py-binding-tools ];
+  propagatedBuildInputs = [ generate-parameter-library moveit-core moveit-ros-planning-interface moveit-task-constructor-core ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ generate-parameter-library moveit-configs-utils moveit-core moveit-resources-panda-moveit-config moveit-ros-planning-interface moveit-task-constructor-capabilities moveit-task-constructor-core py-binding-tools ];
 
   meta = {
     description = "demo tasks illustrating various capabilities of MTC.";
