@@ -1491,16 +1491,6 @@ in with lib; {
     sha256 = "1255n51y1bjry97n4w60mgz6b9h14flfrxb01ihjf6pwvvfns8ag";
   };
 
-  sick-safevisionary-base = rosSuper.sick-safevisionary-base.overrideAttrs ({
-    postPatch ? "", ...
-  }: {
-    postPatch = postPatch + ''
-      substituteInPlace CMakeLists.txt --replace-fail \
-        "cmake_minimum_required(VERSION 3.0.2)" \
-        "cmake_minimum_required(VERSION 3.5)"
-    '';
-  });
-
   slam-toolbox = rosSuper.slam-toolbox.overrideAttrs ({
     postPatch ? "", patches ? [], meta ? {}, ...
   }: {
