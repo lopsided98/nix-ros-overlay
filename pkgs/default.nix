@@ -89,6 +89,19 @@ self: super: with self.lib; {
     (pyFinal: pyPrev: {
       bloom = pyFinal.callPackage ./bloom { };
 
+      # Dependency of vcs2l. setuptools-rust runs unprefixed strip, which cross
+      # toolchains don't provide.
+      # TODO: Remove when fixed in nixpkgs.
+      breezy = pyPrev.breezy.overrideAttrs ({
+        preBuild ? "", ...
+      }: self.lib.optionalAttrs (self.stdenv.buildPlatform != self.stdenv.hostPlatform) {
+        preBuild = preBuild + ''
+          mkdir -p "$TMPDIR/strip-bin"
+          ln -s "$(command -v "$STRIP")" "$TMPDIR/strip-bin/strip"
+          export PATH="$TMPDIR/strip-bin:$PATH"
+        '';
+      });
+
       catkin-tools = pyFinal.callPackage ./catkin-tools { };
 
       cargo-ament-build = pyFinal.callPackage ./cargo-ament-build { };

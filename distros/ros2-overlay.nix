@@ -417,6 +417,14 @@ with rosSelf.lib; {
     tango-icon-theme = null;
   });
 
+  # The build runs uncrustify to check its version and, if that fails, downloads
+  # the sources. The host platform's binary can't run when cross-compiling.
+  uncrustify-vendor = rosSuper.uncrustify-vendor.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: self.lib.optionalAttrs (self.stdenv.buildPlatform != self.stdenv.hostPlatform) {
+    cmakeFlags = cmakeFlags ++ [ "-DUNCRUSTIFY=${self.buildPackages.uncrustify}/bin/uncrustify" ];
+  });
+
   # The build gets stuck in an infinite loop with absolute CMAKE_INSTALL_LIBDIR:
   # https://github.com/lagadic/visp/blob/9f1997ad17688c2d104cf2b29b57382c5d0af960/cmake/VISPGenerateConfig.cmake#L46
   # Also has the standard bad assumptions that CMAKE_INSTALL_*DIR is relative.
