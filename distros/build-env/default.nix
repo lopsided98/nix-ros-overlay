@@ -43,30 +43,29 @@ lib.extendMkDerivation {
     }@args:
     with lib;
     let
-      propagatePackages =
-        packages:
-        let
-          validPackages = filter (d: d != null) packages;
-          partitionedPackages = partition (
-            d: (d.rosPackage or false) || (hasAttr "pythonModule" d)
-          ) validPackages;
-          rosPackages = partitionedPackages.right;
-          otherPackages = partitionedPackages.wrong;
-          rosPropagatedPackages = unique (concatLists (catAttrs "propagatedBuildInputs" rosPackages));
-          recurse = propagatePackages rosPropagatedPackages;
-        in
-        if length validPackages == 0 then
-          {
-            rosPackages = [ ];
-            otherPackages = [ ];
-          }
-        else
-          {
-            rosPackages = unique (rosPackages ++ recurse.rosPackages);
-            otherPackages = unique (otherPackages ++ recurse.otherPackages);
-          };
-
-      propagatedPaths = propagatePackages paths;
+      isEnvPackage = drv: (drv.rosPackage or false) || (hasAttr "pythonModule" drv);
+      # genericClosure visits each key only once, so cycles are not a problem.
+      # Python can occur both with and without pythonModule, but with the same
+      # outPath. Keep both, because one goes to the environment and the other is
+      # propagated.
+      toItems =
+        drvs:
+        map (drv: {
+          key = "${boolToString (isEnvPackage drv)} ${drv.outPath}";
+          inherit drv;
+        }) (filter (drv: drv != null) drvs);
+      # Superflore records ROS <exec_depend>s in passthru.rosExecDepends, without
+      # propagating them.
+      runDepends = drv: (drv.propagatedBuildInputs or [ ]) ++ (drv.rosExecDepends or [ ]);
+      closure = map (item: item.drv) (
+        builtins.genericClosure {
+          startSet = toItems paths;
+          operator = { drv, ... }: optionals (isEnvPackage drv) (toItems (runDepends drv));
+        }
+      );
+      partitionedClosure = partition isEnvPackage closure;
+      envPackages = partitionedClosure.right;
+      otherPackages = partitionedClosure.wrong;
 
       xfix = if finalAttrs.underlay then "suffix" else "prefix";
 
@@ -79,14 +78,14 @@ lib.extendMkDerivation {
       # added with buildEnv. This file adds all specified ROS packages and their
       # ROS dependencies to the environment, while propagating other packages like
       # nix-shell -p does.
-      paths = propagatedPaths.rosPackages;
+      paths = envPackages;
 
       derivationArgs = {
         # Read back via finalAttrs, so that overrideAttrs can change them.
         inherit underlay wrapPrograms;
 
         nativeBuildInputs = optional finalAttrs.wrapPrograms makeWrapper;
-        propagatedBuildInputs = propagatedPaths.otherPackages;
+        propagatedBuildInputs = otherPackages;
 
         # Disable redundant fixup operations.
         # The fixupPhase is needed for shell hooks and input propagation, but other

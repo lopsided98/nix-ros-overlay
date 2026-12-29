@@ -20,6 +20,15 @@ let
     propagatedBuildInputs = old.propagatedBuildInputs ++ [ pkgs.zlib ];
   });
 
+  # ROS packages with <exec_depend>s that are not propagated.
+  withExecDepends = pname: rosExecDepends: hello-ros.overrideAttrs (old: {
+    inherit pname;
+    passthru = old.passthru // { inherit rosExecDepends; };
+  });
+  exec-ros = withExecDepends "exec-ros" [ world-ros ];
+  cycle-a-ros = withExecDepends "cycle-a-ros" [ cycle-b-ros ];
+  cycle-b-ros = withExecDepends "cycle-b-ros" [ cycle-a-ros ];
+
   names = map (p: p.pname or p.name);
   sortedNames = ps: lib.naturalSort (names ps);
 
@@ -39,6 +48,14 @@ in
   testPathsIncludePropagatedRosPackages = {
     expr = sortedNames env.paths;
     expected = [ "hello-ros" "world-ros" ];
+  };
+  testPathsIncludeRosExecDepends = {
+    expr = sortedNames (buildEnv { paths = [ exec-ros ]; }).paths;
+    expected = [ "exec-ros" "hello-ros" "world-ros" ];
+  };
+  testPathsWithCyclicRosExecDepends = {
+    expr = sortedNames (buildEnv { paths = [ cycle-a-ros ]; }).paths;
+    expected = [ "cycle-a-ros" "cycle-b-ros" ];
   };
   testPathsHaveNoDuplicates = {
     expr = sortedNames (buildEnv { paths = [ world-ros hello-ros world-ros ]; }).paths;
