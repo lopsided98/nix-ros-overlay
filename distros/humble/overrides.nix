@@ -1371,6 +1371,12 @@ in with lib; {
     ];
   });
 
+  rmf-traffic-ros2 = rosSuper.rmf-traffic-ros2.overrideAttrs ({
+    nativeBuildInputs ? [], ...
+  }: {
+    nativeBuildInputs = nativeBuildInputs ++ [ self.pkg-config ];
+  });
+
   robotiq-grippers-sdk-vendor = lib.patchAmentVendorGit rosSuper.robotiq-grippers-sdk-vendor {};
 
   robotont-driver = rosSuper.robotont-driver.overrideAttrs ({
