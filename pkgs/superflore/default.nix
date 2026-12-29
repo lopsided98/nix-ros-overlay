@@ -10,10 +10,10 @@ buildPythonPackage rec {
   src = fetchFromGitHub {
     owner = "wentasah";
     repo = "superflore";
-    # ref = "refs/heads/nixos";
-    rev = "2eaa0af326622f31011cd03f99eafc21acf584ac";
-    hash = "sha256-aU9vyO/GTisNIMjmu7ENnftH+HH/CLf7lQvDQR4Vtzs=";
-    # date = "2026-12-27T13:10:26+01:00";
+    # ref = "refs/heads/nixos-no-propagate-exec-depends";
+    rev = "efca0533af122b624c76eb9438e8de75d8506706";
+    hash = "sha256-rRgaWVolPyEa5ucjmk6NCX9LmYhyhxrJkJZGyCtKNW0=";
+    # date = "2026-12-28T23:35:20+01:00";
   };
 
   pyproject = true;

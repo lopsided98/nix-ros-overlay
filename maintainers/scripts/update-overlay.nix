@@ -97,10 +97,11 @@ writeShellApplication {
       echo "No superflore parameters specified, using defaults."
       if [[ ''${GITHUB_ACTION:-} ]]; then
         set -- --dry-run --output-repository-path . --all \
-               --tar-archive-dir ~/.ros/tar --upstream-branch develop
+               --tar-archive-dir ~/.ros/tar --upstream-branch develop \
+               --no-propagate-exec-depends
       else
         set -- --dry-run --output-repository-path . --all \
-               --tar-archive-dir .tar --no-branch
+               --tar-archive-dir .tar --no-branch --no-propagate-exec-depends
       fi
     fi
     set -x
