@@ -270,6 +270,12 @@ in with lib; {
     '';
   });
 
+  camera-ros = rosSuper.camera-ros.overrideAttrs ({
+    nativeBuildInputs ? [], ...
+  }: {
+    nativeBuildInputs = nativeBuildInputs ++ [ self.pkg-config ];
+  });
+
   canopen-core = rosSuper.canopen-core.overrideAttrs ({
     postPatch ? "", ...
   }: {
