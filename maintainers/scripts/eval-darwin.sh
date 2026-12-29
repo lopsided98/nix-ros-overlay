@@ -13,11 +13,16 @@ for distro in $(find distros -mindepth 1 -maxdepth 1 -type d -not -name '*-*' -p
         [[ $distro = lyrical ]] && continue
         [[ $distro = rolling ]] && continue
     fi
-    (
-        set -x
-        nix-instantiate -A rosPackages."${distro}".ros-base --argstr system "$system"
-        nix-instantiate -A rosPackages."${distro}".desktop --argstr system "$system"
-    )
+    # Use buildEnv, because exec_depends are not propagated. Evaluating just the
+    # metapackages would not evaluate them.
+    for pkg in ros-base desktop; do
+        (
+            set -x
+            # shellcheck disable=SC2016
+            nix-instantiate --argstr system "$system" --argstr distro "$distro" --argstr pkg "$pkg" \
+                -E '{ system, distro, pkg }: let ros = (import ./. { inherit system; }).rosPackages.${distro}; in ros.buildEnv { paths = [ ros.${pkg} ]; }'
+        )
+    done
 done
 
 # Local Variables:
