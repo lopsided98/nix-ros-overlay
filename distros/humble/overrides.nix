@@ -1491,6 +1491,23 @@ in with lib; {
     sha256 = "1255n51y1bjry97n4w60mgz6b9h14flfrxb01ihjf6pwvvfns8ag";
   };
 
+  sick-safetyscanners-base = rosSuper.sick-safetyscanners-base.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    # Fix build with recent Boost
+    # https://github.com/SICKAG/sick_safetyscanners_base/pull/52
+    patches = patches ++ map ({ rev, hash }: self.fetchpatch2 {
+      url = "https://github.com/SICKAG/sick_safetyscanners_base/commit/${rev}.patch?full_index=1";
+      inherit hash;
+      excludes = [ ".gitlab-ci.yml" "CHANGELOG.rst" "README.md" ];
+    }) [
+      { rev = "16d3ee05e2ab4472e5d3d13312edcb9fa40134ea"; hash = "sha256-06dtW8h65QSYY7qvVixh3RjucxEMU7B3Q4wZN8t9Sho="; }
+      { rev = "f440d23b127c4f90222fa1e9f1de2950789d1c58"; hash = "sha256-20QbkT4zsHmHabUChMpb/eNvMIfImFolQaT6Rz3QhAY="; }
+      { rev = "281b3055f3b6e780c4cf8d57794129f5368a9c2d"; hash = "sha256-cBAfbPMtkjB5RD1INdoG2NHap8v+vuw0wpd5ERwecww="; }
+      { rev = "11a5f95bb539b1ac85d77fad65dfbe893d6d2187"; hash = "sha256-AYVGeh0mkjcDTp7jeiD+Umuz1z0aLSNcEWQRAj7/LNc="; }
+    ];
+  });
+
   slam-toolbox = rosSuper.slam-toolbox.overrideAttrs ({
     postPatch ? "", patches ? [], meta ? {}, ...
   }: {
