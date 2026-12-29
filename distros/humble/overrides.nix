@@ -1508,6 +1508,19 @@ in with lib; {
     ];
   });
 
+  sick-safetyscanners2 = rosSuper.sick-safetyscanners2.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Replace deprecated from_string with make_address_v4
+      # https://github.com/SICKAG/sick_safetyscanners2/pull/81
+      (self.fetchpatch2 {
+        url = "https://github.com/SICKAG/sick_safetyscanners2/commit/c627fd48934f3ede3c60433631b62597d8fd89d7.patch?full_index=1";
+        hash = "sha256-La1e4b36NAgBvnAaBObHc/roznzgLISFuMKJgTbbN+o=";
+      })
+    ];
+  });
+
   slam-toolbox = rosSuper.slam-toolbox.overrideAttrs ({
     postPatch ? "", patches ? [], meta ? {}, ...
   }: {
