@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ std-srvs tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ std-srvs tobas-node ];
 
   meta = {
     description = "Shared ROS 2 base classes for Tobas sensor driver nodes.";

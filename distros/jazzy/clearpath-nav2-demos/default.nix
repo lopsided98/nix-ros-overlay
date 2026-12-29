@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ clearpath-config nav2-bringup nav2-lifecycle-manager nav2-map-server rclcpp-components slam-toolbox ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ clearpath-config nav2-bringup nav2-lifecycle-manager nav2-map-server rclcpp-components slam-toolbox ];
 
   meta = {
     description = "Nav2 demos for Clearpath robots";

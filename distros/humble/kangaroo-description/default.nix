@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto rcl-interfaces rclcpp ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common launch-testing-ament-cmake urdf-test ];
-  propagatedBuildInputs = [ kangaroo-controller-configuration launch launch-pal launch-param-builder launch-ros pal-sea-arm-description pal-urdf-utils xacro ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ kangaroo-controller-configuration launch launch-pal launch-param-builder launch-ros pal-sea-arm-description pal-urdf-utils xacro ];
 
   meta = {
     description = "The kangaroo_description package";

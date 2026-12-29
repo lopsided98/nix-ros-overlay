@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ orocos-kdl-vendor pybind11-vendor python3Packages.pykdl ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ orocos-kdl-vendor pybind11-vendor ];
 
   meta = {
     description = "Wrapper around PyKDL, providing nothing but a dependency on PyKDL on some systems.

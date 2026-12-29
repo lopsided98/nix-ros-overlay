@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-aggregator launch-pal pal-maps ros2launch ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-aggregator launch-pal pal-maps ros2launch ];
 
   meta = {
     description = "PMB2-specific launch files needed to run

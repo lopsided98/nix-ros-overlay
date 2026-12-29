@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mola-common mrpt-maps mrpt-poses ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-common mrpt-maps mrpt-poses ];
 
   meta = {
     description = "C++ library for searchable pose lists";

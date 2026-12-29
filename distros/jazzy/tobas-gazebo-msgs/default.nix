@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ geometry-msgs rosidl-default-runtime ];
+  propagatedBuildInputs = [ geometry-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs rosidl-default-runtime ];
 
   meta = {
     description = "ROS 2 message and service definitions for Tobas Gazebo integration.";

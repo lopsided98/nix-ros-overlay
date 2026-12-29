@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-flake8 ament-pep257 python3Packages.mock python3Packages.pytest ];
-  propagatedBuildInputs = [ python-qt-binding qt-dotgraph rclpy rqt-graph rqt-gui rqt-gui-py tf2-msgs tf2-ros tf2-ros-py ];
+  passthru.rosExecDepends = [ python-qt-binding qt-dotgraph rclpy rqt-graph rqt-gui rqt-gui-py tf2-msgs tf2-ros tf2-ros-py ];
 
   meta = {
     description = "rqt_tf_tree provides a GUI plugin for visualizing the ROS TF frame tree.";

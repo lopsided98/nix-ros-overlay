@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ agnocast-components agnocast-sample-interfaces agnocastlib rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ agnocast-components agnocast-sample-interfaces agnocastlib rclcpp rclcpp-components ];
 
   meta = {
     description = "A sample application for Agnocast.";

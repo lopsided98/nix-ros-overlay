@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ rsl rviz-common rviz-default-plugins tf2-eigen tobas-visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rsl rviz-common rviz-default-plugins tf2-eigen tobas-visualization-msgs ];
 
   meta = {
     description = "RViz display plugins for visualizing Tobas vehicles, models, trajectories, and sensor data.";

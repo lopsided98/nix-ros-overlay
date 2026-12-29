@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-dynamixel tobas-real-common tobas-real-msgs tobas-real-ros tobas-sbus-driver ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-dynamixel tobas-real-common tobas-real-msgs tobas-real-ros tobas-sbus-driver ];
 
   meta = {
     description = "Aggregation package for Tobas real-hardware runtime interfaces.";

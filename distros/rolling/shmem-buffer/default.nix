@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rcutils rmw rosidl-buffer shmem-buffer-backend-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rcutils rmw rosidl-buffer shmem-buffer-backend-msgs ];
 
   meta = {
     description = "Shared-memory rosidl::Buffer storage, and same-host

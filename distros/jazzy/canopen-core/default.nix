@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ];
   propagatedBuildInputs = [ boost canopen-interfaces lely-core-libraries lifecycle-msgs rclcpp rclcpp-components rclcpp-lifecycle yaml-cpp-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ canopen-interfaces lely-core-libraries lifecycle-msgs rclcpp rclcpp-components rclcpp-lifecycle yaml-cpp-vendor ];
 
   meta = {
     description = "Core ros2_canopen functionalities such as DeviceContainer and master";

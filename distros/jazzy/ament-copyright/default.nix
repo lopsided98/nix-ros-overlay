@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-lint python3Packages.importlib-metadata ];
+  propagatedBuildInputs = [ python3Packages.importlib-metadata ];
+  passthru.rosExecDepends = [ ament-lint ];
 
   meta = {
     description = "The ability to check source files for copyright and license

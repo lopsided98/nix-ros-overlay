@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-eigen-tools tobas-std-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-eigen-tools tobas-std-tools ];
 
   meta = {
     description = "Digital signal-processing filters and online statistical estimators for Tobas.";

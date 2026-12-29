@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-copyright ament-cmake-lint-cmake ament-cmake-xmllint ];
   propagatedBuildInputs = [ assimp ffmpeg gdal gz-cmake-vendor gz-math-vendor gz-utils-vendor spdlog-vendor tinyxml-2 util-linux ];
   nativeBuildInputs = [ ament-cmake-core ament-cmake-test ament-cmake-vendor-package cmake pkg-config ];
+  passthru.rosExecDepends = [ gz-cmake-vendor gz-math-vendor gz-utils-vendor spdlog-vendor ];
 
   meta = {
     description = "Vendor package for: gz-common 7.4.0

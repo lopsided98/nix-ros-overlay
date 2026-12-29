@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-catch2 ament-cmake-uncrustify ];
   propagatedBuildInputs = [ rmf-traffic rmf-utils ];
   nativeBuildInputs = [ cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ rmf-traffic ];
 
   meta = {
     description = "Package for modelling battery life of robots";

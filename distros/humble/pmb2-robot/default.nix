@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ pmb2-bringup pmb2-controller-configuration pmb2-description ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pmb2-bringup pmb2-controller-configuration pmb2-description ];
 
   meta = {
     description = "PMB2 robot description and launch files";

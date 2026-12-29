@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ urdf xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ urdf xacro ];
 
   meta = {
     description = "3D models of the TurtleBot3 for simulation and visualization";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ diagnostic-msgs diagnostic-updater rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ diagnostic-msgs diagnostic-updater rclcpp sensor-msgs ];
 
   meta = {
     description = "ROS2 driver for a generic Linux joystick.

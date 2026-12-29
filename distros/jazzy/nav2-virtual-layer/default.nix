@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ ament-index-cpp geometry-msgs nav2-costmap-2d pluginlib rclcpp rosidl-default-runtime std-msgs std-srvs tf2-geometry-msgs tf2-ros visualization-msgs ];
+  propagatedBuildInputs = [ ament-index-cpp geometry-msgs nav2-costmap-2d pluginlib rclcpp std-msgs std-srvs tf2-geometry-msgs tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ ament-index-cpp geometry-msgs nav2-costmap-2d pluginlib rclcpp rosidl-default-runtime std-msgs std-srvs tf2-geometry-msgs tf2-ros visualization-msgs ];
 
   meta = {
     description = "Virtual restriction layer for Nav2 costmap";

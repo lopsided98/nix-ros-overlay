@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-core ament-cmake-python ];
   checkInputs = [ ament-cmake-pytest cras-lint ];
-  propagatedBuildInputs = [ rclpy ];
   nativeBuildInputs = [ ament-cmake-core ament-cmake-python ];
+  passthru.rosExecDepends = [ rclpy ];
 
   meta = {
     description = "A Czech-army knife for ROS code written in Python.";

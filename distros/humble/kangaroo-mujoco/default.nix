@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-cmake-pytest ];
-  propagatedBuildInputs = [ kangaroo-bringup kangaroo-controller-configuration kangaroo-description launch launch-pal launch-ros mujoco-ros2-control rclpy std-msgs ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ kangaroo-bringup kangaroo-controller-configuration kangaroo-description launch launch-pal launch-ros mujoco-ros2-control rclpy std-msgs ];
 
   meta = {
     description = "Kangaroo MuJoCo simulation package";

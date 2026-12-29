@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common gbenchmark ];
   propagatedBuildInputs = [ ament-cmake-ros ceres-solver eigen fuse-core fuse-graphs fuse-variables geometry-msgs gtest-vendor pluginlib rclcpp suitesparse ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake-ros fuse-core fuse-graphs fuse-variables geometry-msgs gtest-vendor pluginlib rclcpp ];
 
   meta = {
     description = "The fuse_constraints package provides a set of commonly used constraint types, such as direct measurements on \\

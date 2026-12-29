@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mrpt-common mrpt-data mrpt-graphslam mrpt-gui mrpt-imgui mrpt-imgui-vendor mrpt-libapps-cli mrpt-libapps-gui mrpt-nav ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common mrpt-data mrpt-graphslam mrpt-gui mrpt-imgui mrpt-imgui-vendor mrpt-libapps-cli mrpt-libapps-gui mrpt-nav ];
 
   meta = {
     description = "C++ examples demonstrating MRPT functionality";

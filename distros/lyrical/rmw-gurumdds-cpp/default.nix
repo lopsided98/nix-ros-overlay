@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_gurumdds-3.2 fastcdr gurumdds-cmake-module rcpputils rcutils rmw rmw-dds-common rmw-fastrtps-shared-cpp rosidl-buffer-backend-registry rosidl-dynamic-typesupport rosidl-dynamic-typesupport-fastrtps rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-fastrtps-c rosidl-typesupport-fastrtps-cpp rosidl-typesupport-introspection-c rosidl-typesupport-introspection-cpp tracetools ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core rosidl-cmake ];
+  passthru.rosExecDepends = [ rcpputils rcutils rmw rmw-fastrtps-shared-cpp rosidl-buffer-backend-registry rosidl-dynamic-typesupport rosidl-dynamic-typesupport-fastrtps tracetools ];
 
   meta = {
     description = "Implement the ROS middleware interface using GurumNetworks GurumDDS static code generation in C++.";

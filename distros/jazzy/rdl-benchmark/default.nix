@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-cppcheck ament-cmake-gtest ament-cmake-lint-cmake ament-cmake-xmllint ament-lint ];
   propagatedBuildInputs = [ boost rdl-dynamics rdl-urdfreader ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rdl-dynamics rdl-urdfreader ];
 
   meta = {
     description = "The rdl_benchmark package";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_libopen3d-dev eigen rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ rclcpp sensor-msgs ];
 
   meta = {
     description = "Provides conversion functions to and from Open3D datatypes";

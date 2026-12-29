@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ irobot-create-gazebo-bringup irobot-create-gazebo-plugins ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ irobot-create-gazebo-bringup irobot-create-gazebo-plugins ];
 
   meta = {
     description = "Metapackage for the iRobot(R) Create(R) 3 robot Gazebo simulator<a href=\"http://gazebosim.org/\">Gazebo</a> simulation stack.";

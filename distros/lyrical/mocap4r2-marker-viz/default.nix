@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ launch launch-ros launch-yaml mocap4r2-interfaces rclcpp rclcpp-components rviz2 visualization-msgs ];
+  propagatedBuildInputs = [ mocap4r2-interfaces rclcpp rclcpp-components visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch launch-ros launch-yaml mocap4r2-interfaces rclcpp rclcpp-components rviz2 visualization-msgs ];
 
   meta = {
     description = "RViz visualization of MOCAP4ROS2 markers, rigid bodies and skeletons";

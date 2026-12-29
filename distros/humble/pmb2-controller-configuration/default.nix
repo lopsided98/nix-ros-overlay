@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ controller-manager diff-drive-controller joint-state-broadcaster launch launch-pal ros2controlcli ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ controller-manager diff-drive-controller joint-state-broadcaster launch launch-pal ros2controlcli ];
 
   meta = {
     description = "Launch files and scripts needed to configure

@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ clearpath-control clearpath-description clearpath-generator-common ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ clearpath-control clearpath-description clearpath-generator-common ];
 
   meta = {
     description = "Clearpath Common Metapackage";

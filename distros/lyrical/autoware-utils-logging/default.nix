@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ logging-demo rclcpp ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ logging-demo rclcpp ];
 
   meta = {
     description = "The autoware_utils_logging package";

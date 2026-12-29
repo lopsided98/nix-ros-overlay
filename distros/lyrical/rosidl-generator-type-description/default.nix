@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-python ament-cmake-ros-core ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-cmake-core ament-index-python python3 rosidl-cli rosidl-parser ];
+  propagatedBuildInputs = [ ament-cmake-core python3 ];
   nativeBuildInputs = [ ament-cmake-core ament-cmake-python ament-cmake-ros-core python3 ];
+  passthru.rosExecDepends = [ ament-index-python rosidl-cli rosidl-parser ];
 
   meta = {
     description = "Generate hashes and descriptions of ROS 2 interface types, per REP-2011.";

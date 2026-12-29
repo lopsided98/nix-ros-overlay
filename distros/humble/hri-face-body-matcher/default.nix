@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-lint-auto ament-lint-common hri-msgs lifecycle-msgs rcl-interfaces rclpy rosgraph-msgs ];
   propagatedBuildInputs = [ blas diagnostic-msgs diagnostic-updater dlib hri hri-msgs liblapack lifecycle-msgs opencv opencv.cxxdev rclcpp rclcpp-lifecycle sqlite ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ diagnostic-msgs diagnostic-updater hri hri-msgs lifecycle-msgs rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "The hri_face_body_matcher package";

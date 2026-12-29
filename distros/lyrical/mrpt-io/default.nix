@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake python3 python3Packages.pybind11 ];
   propagatedBuildInputs = [ mrpt-common mrpt-serialization mrpt-system zlib zstd ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common mrpt-serialization mrpt-system ];
 
   meta = {
     description = "The MRPT C++ library mrpt_io";

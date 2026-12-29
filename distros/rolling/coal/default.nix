@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake doxygen git python3Packages.lxml ];
   propagatedBuildInputs = [ assimp boost eigen eigenpy octomap python3 python3Packages.numpy ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ eigenpy ];
 
   meta = {
     description = "An extension of the Flexible Collision Library.";

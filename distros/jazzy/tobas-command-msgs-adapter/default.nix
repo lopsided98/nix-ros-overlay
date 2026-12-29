@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-command-msgs tobas-kdl-msgs-adapter ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-command-msgs tobas-kdl-msgs-adapter ];
 
   meta = {
     description = "ROS 2 type adapters for Tobas flight-command message types.";

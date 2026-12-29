@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ std-srvs tobas-drone-msgs-adapter tobas-msgs-adapter tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ std-srvs tobas-drone-msgs-adapter tobas-msgs-adapter tobas-node ];
 
   meta = {
     description = "ROS 2 node that converts rotor thrust commands into actuator setpoints.";

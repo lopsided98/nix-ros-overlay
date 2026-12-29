@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp resource-retriever resource-retriever-interfaces ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ rclcpp resource-retriever resource-retriever-interfaces ];
 
   meta = {
     description = "A resource retriever plugin that relies on talking to a service (specified by resource_retriever_interfaces) for retrieving resources like meshes.";

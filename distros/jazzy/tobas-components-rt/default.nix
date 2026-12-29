@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ rclcpp rclcpp-components tobas-linux ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rclcpp-components tobas-linux ];
 
   meta = {
     description = "Real-time-oriented ROS 2 component managers, executors, and timer-coalescing containers.";

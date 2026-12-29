@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rqt-robot-monitor rviz2 turtlebot4-description ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rqt-robot-monitor rviz2 turtlebot4-description ];
 
   meta = {
     description = "Visualization launchers and helpers for Turtlebot4";

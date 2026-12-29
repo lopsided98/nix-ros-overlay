@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ pal-hey5-controller-configuration pal-hey5-description ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ pal-hey5-controller-configuration pal-hey5-description ];
 
   meta = {
     description = "The pal_hey5 package";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ as2-core as2-motion-reference-handlers as2-msgs eigen gbenchmark geometry-msgs pluginlib rclcpp yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ as2-core as2-motion-reference-handlers as2-msgs geometry-msgs pluginlib rclcpp ];
 
   meta = {
     description = "AS2 Controller Package";

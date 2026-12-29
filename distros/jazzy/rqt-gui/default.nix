@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python python-qt-binding python3Packages.catkin-pkg qt-gui rclpy ];
+  propagatedBuildInputs = [ python3Packages.catkin-pkg qt-gui ];
+  passthru.rosExecDepends = [ ament-index-python python-qt-binding qt-gui rclpy ];
 
   meta = {
     description = "rqt_gui provides the main to start an instance of the ROS integrated graphical user interface provided by qt_gui.";

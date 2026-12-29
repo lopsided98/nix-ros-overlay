@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ py-trees py-trees-ros py-trees-ros-interfaces python3Packages.transforms3d rcl-interfaces rclpy rosgraph-msgs scenario-execution visualization-msgs xacro ];
+  propagatedBuildInputs = [ python3Packages.transforms3d scenario-execution ];
+  passthru.rosExecDepends = [ py-trees py-trees-ros py-trees-ros-interfaces rcl-interfaces rclpy rosgraph-msgs scenario-execution visualization-msgs xacro ];
 
   meta = {
     description = "Scenario Execution for ROS";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ cv-bridge eigen ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cv-bridge ];
 
   meta = {
     description = "The ARUCO Library has been developed by the Ava group of the Univeristy of Cordoba(Spain).

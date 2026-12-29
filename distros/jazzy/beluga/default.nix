@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ clang gbenchmark gtest ];
   propagatedBuildInputs = [ ceres-solver eigen fmt hdf5 nanoflann onetbb range-v3 sophus ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ sophus ];
 
   meta = {
     description = "A generic MCL library for ROS2.";

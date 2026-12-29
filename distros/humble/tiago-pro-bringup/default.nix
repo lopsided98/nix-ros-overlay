@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-aggregator joy joy-teleop pal-pro-gripper-wrapper play-motion2 play-motion2-cli tiago-pro-controller-configuration tiago-pro-head-bringup twist-mux ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-aggregator joy joy-teleop pal-pro-gripper-wrapper play-motion2 play-motion2-cli tiago-pro-controller-configuration tiago-pro-head-bringup twist-mux ];
 
   meta = {
     description = "Launch files to upload the TIAGo pro robot description and start the controllers";

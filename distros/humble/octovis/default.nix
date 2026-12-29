@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ libsForQt5.libqglviewer octomap qt5.qtbase ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ octomap ];
 
   meta = {
     description = "octovis is visualization tool for the OctoMap library based on Qt and libQGLViewer. See

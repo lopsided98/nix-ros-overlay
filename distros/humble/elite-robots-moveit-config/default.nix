@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
-  propagatedBuildInputs = [ ament-index-python elite-robots-description geometry-msgs launch launch-ros moveit-kinematics moveit-planners-ompl moveit-ros-move-group moveit-ros-planning-interface moveit-ros-visualization moveit-servo moveit-simple-controller-manager python3Packages.pyyaml rclcpp rviz2 tf2 tf2-geometry-msgs urdf warehouse-ros-sqlite xacro ];
+  propagatedBuildInputs = [ geometry-msgs moveit-ros-planning-interface python3Packages.pyyaml rclcpp tf2 tf2-geometry-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ ament-index-python elite-robots-description geometry-msgs launch launch-ros moveit-kinematics moveit-planners-ompl moveit-ros-move-group moveit-ros-planning-interface moveit-ros-visualization moveit-servo moveit-simple-controller-manager rclcpp rviz2 tf2 tf2-geometry-msgs urdf warehouse-ros-sqlite xacro ];
 
   meta = {
     description = "An example package with MoveIt2 configurations for ELITE CS robots.";

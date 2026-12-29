@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python python-qt-binding ];
+  passthru.rosExecDepends = [ ament-index-python python-qt-binding ];
 
   meta = {
     description = "qt_gui_py_common provides common functionality for GUI plugins written in Python.";

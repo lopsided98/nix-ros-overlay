@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ irobot-create-msgs launch-ros rplidar-ros slam-toolbox ];
+  propagatedBuildInputs = [ irobot-create-msgs launch-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ irobot-create-msgs launch-ros rplidar-ros slam-toolbox ];
 
   meta = {
     description = "Example for using an RPLIDAR A1 with a Create 3";

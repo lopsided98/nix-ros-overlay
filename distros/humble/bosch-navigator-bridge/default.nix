@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ geometry-msgs launch-xml nav-msgs poco rclcpp tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs launch-xml nav-msgs rclcpp tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "ROS interface to Rexroth ROKIT Navigator";

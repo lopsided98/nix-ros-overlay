@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-lint-auto ];
   propagatedBuildInputs = [ ament-index-python python3Packages.pyyaml ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ ament-index-python ];
 
   meta = {
     description = "Xacro (XML Macros)

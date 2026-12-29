@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ autoware-cmake ];
   propagatedBuildInputs = [ nebula-continental-common nebula-core-common nebula-core-hw-interfaces nebula-msgs ];
   nativeBuildInputs = [ autoware-cmake ];
+  passthru.rosExecDepends = [ nebula-continental-common nebula-core-common nebula-core-hw-interfaces nebula-msgs ];
 
   meta = {
     description = "Nebula HW Interfaces Continental";

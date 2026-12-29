@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ cx-bringup ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cx-bringup ];
 
   meta = {
     description = "Files used in the agent tutorials";

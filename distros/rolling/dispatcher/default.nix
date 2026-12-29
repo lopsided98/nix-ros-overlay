@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ builtin-interfaces qt5.qtbase rclcpp sensor-msgs std-msgs std-srvs tmux yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ builtin-interfaces rclcpp sensor-msgs std-msgs std-srvs ];
 
   meta = {
     description = "Qt-based ROS 2 application for launching and monitoring

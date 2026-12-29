@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common apex-test-tools ];
   propagatedBuildInputs = [ foonathan-memory-vendor ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto ];
+  passthru.rosExecDepends = [ foonathan-memory-vendor ];
 
   meta = {
     description = "Containers";

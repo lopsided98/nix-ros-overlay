@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common geometry-msgs launch-testing-ament-cmake ros2run sensor-msgs std-msgs ];
-  propagatedBuildInputs = [ builtin-interfaces gazebo-dev gazebo-msgs geometry-msgs launch-ros python3Packages.lxml rcl rclcpp rclpy rmw sensor-msgs std-srvs tinyxml-vendor ];
+  propagatedBuildInputs = [ builtin-interfaces gazebo-dev gazebo-msgs geometry-msgs python3Packages.lxml rcl rclcpp rclpy rmw sensor-msgs std-srvs tinyxml-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ builtin-interfaces gazebo-dev gazebo-msgs launch-ros rcl rclcpp rclpy rmw std-srvs tinyxml-vendor ];
 
   meta = {
     description = "Utilities to interface with <a href=\"http://classic.gazebosim.org\">Gazebo</a> through ROS.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ];
   propagatedBuildInputs = [ boost canopen-core canopen-interfaces diagnostic-updater lely-core-libraries rclcpp rclcpp-components rclcpp-lifecycle std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ canopen-core canopen-interfaces diagnostic-updater lely-core-libraries rclcpp rclcpp-components rclcpp-lifecycle std-msgs std-srvs ];
 
   meta = {
     description = "Library containing abstract CANopen driver class for ros2_canopen";

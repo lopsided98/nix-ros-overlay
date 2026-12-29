@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_ignition-gazebo6 ament-index-python gflags ignition.math6 rclcpp ros2pkg std-msgs ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ ament-index-python rclcpp ros2pkg std-msgs ];
 
   meta = {
     description = "Tools for using Gazebo Sim simulation with ROS.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock hardware-interface ros2-control-test-assets ];
   propagatedBuildInputs = [ hardware-interface pal-statistics-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface pal-statistics-msgs rclcpp ];
 
   meta = {
     description = "ros2_control hardware component using pal_statistics messages from controller_manager introspection";

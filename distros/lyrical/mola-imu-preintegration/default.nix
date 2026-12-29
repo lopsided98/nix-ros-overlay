@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake eigen ];
   propagatedBuildInputs = [ mola-common mrpt-containers mrpt-obs mrpt-poses ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-common mrpt-containers mrpt-obs mrpt-poses ];
 
   meta = {
     description = "Integrator of IMU angular velocity readings";

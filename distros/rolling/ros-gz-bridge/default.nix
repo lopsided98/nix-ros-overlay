@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common launch-testing launch-testing-ament-cmake ];
   propagatedBuildInputs = [ actuator-msgs builtin-interfaces geometry-msgs gps-msgs gz-msgs-vendor gz-transport-vendor launch launch-ros marine-acoustic-msgs nav-msgs rcl-interfaces rclcpp rclcpp-components ros-gz-interfaces rosgraph-msgs rosidl-pycommon sensor-msgs std-msgs tf2-msgs trajectory-msgs vision-msgs yaml-cpp-vendor ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ actuator-msgs builtin-interfaces geometry-msgs gps-msgs gz-msgs-vendor gz-transport-vendor launch launch-ros marine-acoustic-msgs nav-msgs rcl-interfaces rclcpp rclcpp-components ros-gz-interfaces rosgraph-msgs rosidl-pycommon sensor-msgs std-msgs tf2-msgs trajectory-msgs vision-msgs yaml-cpp-vendor ];
 
   meta = {
     description = "Bridge communication between ROS and Gazebo Transport";

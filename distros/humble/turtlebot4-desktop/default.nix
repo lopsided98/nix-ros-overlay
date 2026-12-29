@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ turtlebot4-viz ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ turtlebot4-viz ];
 
   meta = {
     description = "Turtlebot4 Desktop Metapackage";

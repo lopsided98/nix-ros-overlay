@@ -17,6 +17,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake as2-core as2-msgs rclcpp std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake as2-core as2-msgs rclcpp std-msgs std-srvs ];
 
   meta = {
     description = "Aerostack2 Behavior Class";

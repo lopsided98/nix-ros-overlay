@@ -16,7 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ rosidl-default-generators ];
   checkInputs = [ ament-cmake-gtest ament-cmake-lint-cmake ament-cmake-xmllint ament-copyright ament-lint-auto ament-pep257 ];
-  propagatedBuildInputs = [ ament-cmake builtin-interfaces geometry-msgs libiio rclcpp rosidl-default-runtime sensor-msgs std-msgs ];
+  propagatedBuildInputs = [ ament-cmake builtin-interfaces geometry-msgs libiio rclcpp sensor-msgs std-msgs ];
+  passthru.rosExecDepends = [ ament-cmake builtin-interfaces geometry-msgs rclcpp rosidl-default-runtime sensor-msgs std-msgs ];
 
   meta = {
     description = "Publisher for ADI IMUs";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ros-testing ];
   propagatedBuildInputs = [ nebula-continental nebula-hesai nebula-robosense nebula-velodyne ];
   nativeBuildInputs = [ ament-cmake ros-testing ];
+  passthru.rosExecDepends = [ nebula-continental nebula-hesai nebula-robosense nebula-velodyne ];
 
   meta = {
     description = "Nebula: multi-vendor LiDAR and radar driver";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ignition.msgs8 ignition.transport11 image-transport rclcpp ros-gz-bridge sensor-msgs ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ image-transport rclcpp ros-gz-bridge sensor-msgs ];
 
   meta = {
     description = "Image utilities for Gazebo simulation with ROS.";

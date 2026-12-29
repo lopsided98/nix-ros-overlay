@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ python3Packages.pytest ];
-  propagatedBuildInputs = [ python3Packages.paramiko python3Packages.scp rclpy tobas-ssh-msgs ];
+  propagatedBuildInputs = [ python3Packages.paramiko python3Packages.scp ];
+  passthru.rosExecDepends = [ rclpy tobas-ssh-msgs ];
 
   meta = {
     description = "ROS 2 server that exposes remote command execution and file transfer over SSH.";

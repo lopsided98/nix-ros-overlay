@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ launch launch-ros launch-yaml mocap4r2-gz-plugin mocap4r2-marker-viz mocap4r2-motion-tools mocap4r2-optitrack-driver mocap4r2-robot-gt ros-gz-bridge ros-gz-sim rviz2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch launch-ros launch-yaml mocap4r2-gz-plugin mocap4r2-marker-viz mocap4r2-motion-tools mocap4r2-optitrack-driver mocap4r2-robot-gt ros-gz-bridge ros-gz-sim rviz2 ];
 
   meta = {
     description = "Gazebo demos of MOCAP4ROS2: robot ground truth and human motion in a simulated mocap room, streamed as MOCAP4ROS2 or as OptiTrack Motive";

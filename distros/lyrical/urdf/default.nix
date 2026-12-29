@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-google-benchmark ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ pluginlib rcutils tinyxml-2 urdf-parser-plugin urdfdom urdfdom-headers ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ pluginlib rcutils urdf-parser-plugin urdfdom urdfdom-headers ];
 
   meta = {
     description = "This package contains a C++ parser for the Unified Robot Description

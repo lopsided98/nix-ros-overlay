@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ iceoryx-hoofs iceoryx-posh openssl ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ iceoryx-hoofs iceoryx-posh ];
 
   meta = {
     description = "Eclipse Cyclone DDS is a very performant and robust open-source DDS implementation. Cyclone DDS is developed completely in the open as an Eclipse IoT project.";

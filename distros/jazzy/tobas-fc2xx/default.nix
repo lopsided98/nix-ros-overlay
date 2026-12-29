@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-fc2xx-core tobas-fc2xx-ros tobas-fc2xx-test ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-fc2xx-core tobas-fc2xx-ros tobas-fc2xx-test ];
 
   meta = {
     description = "Aggregation package for Tobas FC2xx flight-controller hardware support.";

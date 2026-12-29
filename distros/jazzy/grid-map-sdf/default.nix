@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ grid-map-core pcl ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ grid-map-core ];
 
   meta = {
     description = "Generates signed distance fields from grid maps.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp-components rcss3d-agent ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp-components rcss3d-agent ];
 
   meta = {
     description = "Basic rcss3d agent node that uses rcss3d_agent_msgs";

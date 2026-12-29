@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros launch-testing-ament-cmake python3Packages.numpy rcl-interfaces rclpy ];
   propagatedBuildInputs = [ cv-bridge depthai-ros-msgs image-transport message-filters opencv opencv.cxxdev rclcpp rclcpp-components sensor-msgs vision-msgs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ cv-bridge depthai-ros-msgs image-transport message-filters rclcpp rclcpp-components sensor-msgs vision-msgs visualization-msgs ];
 
   meta = {
     description = "Depthai filters package";

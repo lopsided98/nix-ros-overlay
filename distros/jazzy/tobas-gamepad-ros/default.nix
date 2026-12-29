@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-constants tobas-gamepad-core tobas-msgs-adapter tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-constants tobas-gamepad-core tobas-msgs-adapter tobas-node ];
 
   meta = {
     description = "ROS nodes for tobas_gamepad_core";

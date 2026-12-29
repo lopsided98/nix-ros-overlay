@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ament-cmake-python python3 python3Packages.nanobind python3Packages.typing-extensions ];
   propagatedBuildInputs = [ roboplan-common ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ roboplan-common ];
 
   meta = {
     description = "Robot descriptions for RoboPlan testing and examples.";

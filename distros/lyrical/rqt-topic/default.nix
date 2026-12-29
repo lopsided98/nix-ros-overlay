@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-xmllint python3Packages.pytest ];
   propagatedBuildInputs = [ python-qt-binding python3Packages.pydantic rclpy ros2topic rqt-gui rqt-gui-py rqt-py-common ];
+  passthru.rosExecDepends = [ python-qt-binding rclpy ros2topic rqt-gui rqt-gui-py rqt-py-common ];
 
   meta = {
     description = "rqt_topic provides a GUI plugin for displaying debug information about ROS topics including publishers, subscribers, publishing rate, and ROS Messages.";

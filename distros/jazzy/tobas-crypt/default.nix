@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake pkg-config ];
   propagatedBuildInputs = [ tobas-linux ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ tobas-linux ];
 
   meta = {
     description = "Cryptographic hashing and password-verification utilities for Tobas applications.";

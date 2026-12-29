@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ python3Packages.construct splsm-8 ];
+  propagatedBuildInputs = [ python3Packages.construct ];
+  passthru.rosExecDepends = [ splsm-8 ];
 
   meta = {
     description = "Converts Standard Platform League Standard Message V8 between ROS msg and UDP raw bytes";

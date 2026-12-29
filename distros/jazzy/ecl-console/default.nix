@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ];
   propagatedBuildInputs = [ ecl-build ecl-config ecl-license ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ ecl-build ecl-config ecl-license ];
 
   meta = {
     description = "Color codes for ansii consoles.";

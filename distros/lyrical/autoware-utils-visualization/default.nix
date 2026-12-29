@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ rclcpp visualization-msgs ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ rclcpp visualization-msgs ];
 
   meta = {
     description = "The autoware_utils_visualization package";

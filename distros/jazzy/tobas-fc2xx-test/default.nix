@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-fc2xx-core tobas-ic-drivers tobas-sbus-driver ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-fc2xx-core tobas-ic-drivers tobas-sbus-driver ];
 
   meta = {
     description = "Hardware and integration tests for FC2xx flight controllers.";

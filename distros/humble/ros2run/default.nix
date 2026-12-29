@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest python3Packages.pytest-timeout ];
-  propagatedBuildInputs = [ ros2cli ros2pkg ];
+  propagatedBuildInputs = [ ros2cli ];
+  passthru.rosExecDepends = [ ros2cli ros2pkg ];
 
   meta = {
     description = "The run command for ROS 2 command line tools.";

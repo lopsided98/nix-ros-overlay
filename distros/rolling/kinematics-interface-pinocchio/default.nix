@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ros2-control-test-assets ];
   propagatedBuildInputs = [ eigen eigen3-cmake-module kinematics-interface pinocchio pluginlib realtime-tools ];
   nativeBuildInputs = [ ament-cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ eigen3-cmake-module kinematics-interface pinocchio pluginlib realtime-tools ];
 
   meta = {
     description = "Pinocchio-based implementation of ros2_control kinematics interface";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ouxt-common ];
   propagatedBuildInputs = [ boost geometry-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp ];
 
   meta = {
     description = "Utility library for boost geometry";

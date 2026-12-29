@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ rclcpp std-msgs ];
 
   meta = {
     description = "Package containing example of how to implement a multithreaded executor";

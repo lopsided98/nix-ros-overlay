@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ glfw3 mola-kernel mrpt-gui mrpt-imgui mrpt-maps mrpt-obs mrpt-opengl mrpt-viz ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-kernel mrpt-gui mrpt-imgui mrpt-maps mrpt-obs mrpt-opengl mrpt-viz ];
 
   meta = {
     description = "Dear ImGui (docking branch) GUI backend for MOLA";

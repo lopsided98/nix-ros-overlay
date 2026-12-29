@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake assimp cmake cv-bridge ffmpeg freeglut freenect glfw3 libGL libGLU libjpeg libpcap libusb1 libxrandr libxxf86vm octomap opencv opencv.cxxdev openni2 pkg-config python3Packages.pip python3Packages.pybind11 rclcpp ros-environment rosbag2-storage tinyxml-2 udev wxwidgets_3_2 zlib ];
   propagatedBuildInputs = [ mrpt-libapps mrpt-libgui mrpt-libnav mrpt-libslam ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-libapps mrpt-libgui mrpt-libnav mrpt-libslam ];
 
   meta = {
     description = "Python wrapper for Mobile Robot Programming Toolkit (MRPT) libraries";

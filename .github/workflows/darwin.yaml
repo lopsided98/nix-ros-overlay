@@ -31,6 +31,8 @@ jobs:
       with:
         name: ros-darwin
         authToken: "${{ secrets.CACHIX_AUTH_TOKEN_ROS_DARWIN }}"
-    - run: nix-build -A rosPackages.${{ matrix.distro }}.ros-base
-    - run: nix-build -A rosPackages.${{ matrix.distro }}.rviz2
+    # Use buildEnv, because exec_depends are not propagated. Building just the
+    # package (especially a metapackage) would not build them.
+    - run: nix-build -E 'with (import ./. {}).rosPackages.${{ matrix.distro }}; buildEnv { paths = [ ros-base ]; }'
+    - run: nix-build -E 'with (import ./. {}).rosPackages.${{ matrix.distro }}; buildEnv { paths = [ rviz2 ]; }'
       if: matrix.distro != 'humble'  # rviz2 is broken for humble on darwin

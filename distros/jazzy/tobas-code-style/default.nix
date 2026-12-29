@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-cpp-code-style-example ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-cpp-code-style-example ];
 
   meta = {
     description = "Reference package demonstrating the Tobas C++ and CMake coding style.";

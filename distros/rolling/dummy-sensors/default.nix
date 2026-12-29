@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ rclcpp sensor-msgs ];
 
   meta = {
     description = "dummy sensor nodes";

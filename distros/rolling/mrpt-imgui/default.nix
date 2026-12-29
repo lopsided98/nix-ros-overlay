@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mrpt-imgui-vendor mrpt-opengl ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-imgui-vendor mrpt-opengl ];
 
   meta = {
     description = "The MRPT C++ library mrpt_imgui: a Dear ImGui application framework (app shell with docking panels, 3D scene views, timeline, plots, image views, log console and file dialogs)";

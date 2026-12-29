@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-eigen-tools tobas-math tobas-quadprog tobas-std-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-eigen-tools tobas-math tobas-quadprog tobas-std-tools ];
 
   meta = {
     description = "Extended KDL algorithms and data types for robot kinematics, dynamics, control, and trajectories.";

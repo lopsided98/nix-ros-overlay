@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ autoware-cmake ros-environment ];
   propagatedBuildInputs = [ boost continental-msgs diagnostic-msgs nebula-continental-common nebula-core-common nebula-msgs ];
   nativeBuildInputs = [ autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ continental-msgs diagnostic-msgs nebula-continental-common nebula-core-common nebula-msgs ];
 
   meta = {
     description = "Nebula Continental Decoders Library";

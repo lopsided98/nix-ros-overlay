@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ iceoryx-hoofs iceoryx-posh ncurses ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ iceoryx-hoofs iceoryx-posh ];
 
   meta = {
     description = "Eclipse iceoryx inter-process-communication (IPC) middleware introspection client";

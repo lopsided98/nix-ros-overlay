@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ python3Packages.pytest ];
-  propagatedBuildInputs = [ control-msgs controller-manager controller-manager-msgs lifecycle-msgs python3Packages.graphviz rcl-interfaces rclpy ros2cli ros2node ros2topic rosidl-runtime-py ];
+  propagatedBuildInputs = [ control-msgs controller-manager controller-manager-msgs python3Packages.graphviz rcl-interfaces rclpy ros2cli ros2node ];
+  passthru.rosExecDepends = [ control-msgs controller-manager controller-manager-msgs lifecycle-msgs rcl-interfaces rclpy ros2cli ros2node ros2topic rosidl-runtime-py ];
 
   meta = {
     description = "The ROS 2 command line tools for ros2_control.";

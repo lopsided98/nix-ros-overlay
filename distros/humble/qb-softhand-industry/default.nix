@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ qb-softhand-industry-description qb-softhand-industry-driver qb-softhand-industry-ros2-control ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ qb-softhand-industry-description qb-softhand-industry-driver qb-softhand-industry-ros2-control ];
 
   meta = {
     description = "This package contains the ROS interface for qbrobotics® SoftHand INdustry device.";

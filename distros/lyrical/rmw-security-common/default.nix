@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rcutils rmw ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rcutils rmw ];
 
   meta = {
     description = "Define a common rmw secutiry utils";

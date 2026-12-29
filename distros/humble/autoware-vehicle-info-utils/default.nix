@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-index-cpp ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ autoware-utils-geometry autoware-utils-rclcpp rclcpp ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-utils-geometry autoware-utils-rclcpp rclcpp ];
 
   meta = {
     description = "The autoware_vehicle_info_utils package";

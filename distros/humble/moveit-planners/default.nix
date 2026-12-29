@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ moveit-planners-chomp moveit-planners-ompl pilz-industrial-motion-planner ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ moveit-planners-chomp moveit-planners-ompl pilz-industrial-motion-planner ];
 
   meta = {
     description = "Meta package that installs all available planners for MoveIt";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ irobot-create-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ irobot-create-msgs rclcpp ];
 
   meta = {
     description = "TurtleBot 4 C++ Tutorials";

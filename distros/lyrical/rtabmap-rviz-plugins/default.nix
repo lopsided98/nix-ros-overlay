@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros qt5.qtbase ros-environment ];
   propagatedBuildInputs = [ pcl-conversions pluginlib rclcpp rtabmap-conversions rtabmap-msgs rviz-common rviz-default-plugins rviz-rendering sensor-msgs std-msgs tf2 ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ pcl-conversions pluginlib rclcpp rtabmap-conversions rtabmap-msgs rviz-common rviz-default-plugins rviz-rendering sensor-msgs std-msgs tf2 ];
 
   meta = {
     description = "RTAB-Map's rviz plugins.";

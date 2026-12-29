@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common rmf-utils ];
   propagatedBuildInputs = [ eigen geometry-msgs nav-msgs opencv opencv.cxxdev rclcpp rclcpp-components rmf-building-map-msgs rmf-visualization-msgs ];
   nativeBuildInputs = [ ament-cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs rclcpp rclcpp-components rmf-building-map-msgs rmf-visualization-msgs ];
 
   meta = {
     description = "A package to visualize the floorplans for levels in a building";

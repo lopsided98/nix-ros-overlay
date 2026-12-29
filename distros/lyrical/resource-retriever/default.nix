@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common python3Packages.pytest ];
   propagatedBuildInputs = [ ament-index-cpp ament-index-python curl ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ ament-index-cpp ament-index-python ];
 
   meta = {
     description = "This package retrieves data from url-format files such as http://,

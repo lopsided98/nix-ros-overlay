@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake pkg-config ];
   checkInputs = [ ament-cmake-gtest ];
-  propagatedBuildInputs = [ builtin-interfaces cppzmq fss-time-interfaces launch launch-ros python3Packages.pyqt5 rclcpp rclpy rosgraph-msgs std-msgs std-srvs ];
+  propagatedBuildInputs = [ builtin-interfaces cppzmq fss-time-interfaces python3Packages.pyqt5 rclcpp rosgraph-msgs std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ builtin-interfaces fss-time-interfaces launch launch-ros rclcpp rclpy rosgraph-msgs std-msgs std-srvs ];
 
   meta = {
     description = "ZeroMQ based conservative lock-step simulation time for FastSwarmSim.";

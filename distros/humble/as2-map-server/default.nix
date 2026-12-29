@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ as2-core as2-msgs depthimage-to-laserscan geometry-msgs nav-msgs pluginlib pointcloud-to-laserscan rclcpp sensor-msgs std-msgs tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ as2-core as2-msgs depthimage-to-laserscan geometry-msgs nav-msgs pluginlib pointcloud-to-laserscan rclcpp sensor-msgs std-msgs tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "Aerostack2 map server node for mapping the environment";

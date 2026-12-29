@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ launch-ros launch-testing-ros python3Packages.pytest ];
   propagatedBuildInputs = [ rclpy sensor-msgs std-msgs trajectory-msgs ];
+  passthru.rosExecDepends = [ rclpy sensor-msgs std-msgs trajectory-msgs ];
 
   meta = {
     description = "Demo nodes for showing and testing functionalities of the ros2_control framework.";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-ros ];
   propagatedBuildInputs = [ rclcpp ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ rclcpp ];
 
   meta = {
     description = "VmbC interface package";

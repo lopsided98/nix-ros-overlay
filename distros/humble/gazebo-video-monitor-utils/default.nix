@@ -14,7 +14,7 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ gazebo-msgs rclpy std-srvs ];
+  passthru.rosExecDepends = [ gazebo-msgs rclpy std-srvs ];
 
   meta = {
     description = "Contains utility scripts that are meant to interact with the gazebo video monitor plugins.";

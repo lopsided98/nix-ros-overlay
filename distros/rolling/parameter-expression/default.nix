@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-gmock ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ muparser rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto ];
+  passthru.rosExecDepends = [ rclcpp std-msgs ];
 
   meta = {
     description = "Using mathematical expression in ROS 2 parameter";

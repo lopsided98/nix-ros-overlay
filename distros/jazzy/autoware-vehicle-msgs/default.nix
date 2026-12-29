@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto rosidl-default-generators ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ autoware-planning-msgs builtin-interfaces rosidl-default-runtime std-msgs ];
+  propagatedBuildInputs = [ autoware-planning-msgs builtin-interfaces std-msgs ];
   nativeBuildInputs = [ ament-cmake-auto rosidl-default-generators ];
+  passthru.rosExecDepends = [ autoware-planning-msgs builtin-interfaces rosidl-default-runtime std-msgs ];
 
   meta = {
     description = "Interfaces between core Autoware vehicle components";

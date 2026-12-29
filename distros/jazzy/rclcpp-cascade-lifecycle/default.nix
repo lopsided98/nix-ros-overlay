@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ cascade-lifecycle-msgs lifecycle-msgs rclcpp rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cascade-lifecycle-msgs lifecycle-msgs rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "Provides a mechanism to make trees of lifecycle nodes to propagate state changes";

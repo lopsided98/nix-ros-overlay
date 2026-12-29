@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python python3 python3Packages.pybind11 ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python python3-torch-vendor rclpy rosidl-buffer-py tensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ ament-index-python python3-torch-vendor rclpy rosidl-buffer-py tensor-msgs ];
 
   meta = {
     description = "Runtime-pluggable conversions between torch.Tensor and tensor messages.";

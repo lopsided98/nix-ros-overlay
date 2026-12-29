@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ hardware-interface pluginlib rclcpp rclcpp-lifecycle std-msgs std-srvs yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface pluginlib rclcpp rclcpp-lifecycle std-msgs std-srvs ];
 
   meta = {
     description = "ROS2 Control Hardware Interface for SOARM-100 low-cost 5DoF robotic manipulator.";

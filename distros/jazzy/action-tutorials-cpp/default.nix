@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ action-tutorials-interfaces rclcpp rclcpp-action rclcpp-components ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ action-tutorials-interfaces rclcpp rclcpp-action rclcpp-components ];
 
   meta = {
     description = "C++ action tutorial cpp code";

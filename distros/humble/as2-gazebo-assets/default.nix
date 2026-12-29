@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common python3Packages.pytest ];
   propagatedBuildInputs = [ as2-core geometry-msgs python3Packages.jinja2 python3Packages.pydantic rclcpp ros-gz-bridge ros-gz-interfaces ros-gz-sim sensor-msgs tf2-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ament-cmake-pytest ament-cmake-python ];
+  passthru.rosExecDepends = [ as2-core geometry-msgs rclcpp ros-gz-bridge ros-gz-interfaces ros-gz-sim sensor-msgs tf2-msgs tf2-ros ];
 
   meta = {
     description = "Ignition Gazebo resources";

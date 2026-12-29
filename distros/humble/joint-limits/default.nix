@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest launch-ros launch-testing-ament-cmake ];
   propagatedBuildInputs = [ rclcpp rclcpp-lifecycle urdf ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ];
+  passthru.rosExecDepends = [ rclcpp rclcpp-lifecycle urdf ];
 
   meta = {
     description = "Interfaces for handling of joint limits for controllers or hardware.";

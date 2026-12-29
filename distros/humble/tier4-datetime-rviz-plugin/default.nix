@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ pluginlib qt5.qtbase rclcpp rviz-common ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ pluginlib rclcpp rviz-common ];
 
   meta = {
     description = "The tier4_datetime_rviz_plugin package";

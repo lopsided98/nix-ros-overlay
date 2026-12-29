@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common example-interfaces osrf-testing-tools-cpp rclcpp std-msgs ];
   propagatedBuildInputs = [ builtin-interfaces rcl rcl-interfaces rclc rcutils rosidl-runtime-c ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ builtin-interfaces rcl rcl-interfaces rclc rcutils rosidl-runtime-c ];
 
   meta = {
     description = "Parameter server implementation for micro-ROS nodes";

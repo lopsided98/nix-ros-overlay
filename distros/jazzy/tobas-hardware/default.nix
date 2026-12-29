@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-fc1xx tobas-fc2xx tobas-hardware-common ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-fc1xx tobas-fc2xx tobas-hardware-common ];
 
   meta = {
     description = "Aggregation package for Tobas flight-controller hardware drivers.";

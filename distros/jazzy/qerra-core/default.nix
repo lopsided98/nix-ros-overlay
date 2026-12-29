@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ python3Packages.pytest ];
-  propagatedBuildInputs = [ geometry-msgs launch launch-ros nav-msgs rclpy sensor-msgs std-msgs ];
+  passthru.rosExecDepends = [ geometry-msgs launch launch-ros nav-msgs rclpy sensor-msgs std-msgs ];
 
   meta = {
     description = "QERRA-v2 Classical: Supervisory Gate (Layer 1A) and Human-State Reflex (Layer 1B) ROS 2 safety wrapper";

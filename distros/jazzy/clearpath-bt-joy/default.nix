@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ bluez diagnostic-msgs diagnostic-updater python3Packages.dbus-python python3Packages.pygobject3 rclpy std-msgs ];
+  propagatedBuildInputs = [ bluez python3Packages.dbus-python python3Packages.pygobject3 ];
+  passthru.rosExecDepends = [ diagnostic-msgs diagnostic-updater rclpy std-msgs ];
 
   meta = {
     description = "Clearpath bluetooth joy controller signal quality monitoring node";

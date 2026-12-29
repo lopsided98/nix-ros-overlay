@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ joint-state-publisher-gui launch-ros launch-xml robot-state-publisher ros2launch rviz2 urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ joint-state-publisher-gui launch-ros launch-xml robot-state-publisher ros2launch rviz2 urdf ];
 
   meta = {
     description = "Unitree G1 robot description (URDF and meshes)";

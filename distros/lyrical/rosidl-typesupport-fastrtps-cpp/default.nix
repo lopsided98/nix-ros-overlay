@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common osrf-testing-tools-cpp performance-test-fixture rcutils ];
-  propagatedBuildInputs = [ ament-cmake-ros-core ament-index-python fastcdr python3 rmw rosidl-buffer-backend rosidl-cli rosidl-generator-c rosidl-generator-cpp rosidl-pycommon rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-interface ];
+  propagatedBuildInputs = [ ament-cmake-ros-core fastcdr python3 rmw rosidl-buffer-backend rosidl-generator-c rosidl-generator-cpp rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-interface ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ament-cmake-ros-core python3 rosidl-generator-c rosidl-generator-cpp ];
+  passthru.rosExecDepends = [ ament-index-python fastcdr rmw rosidl-buffer-backend rosidl-cli rosidl-pycommon rosidl-runtime-c ];
 
   meta = {
     description = "Generate the C++ interfaces for eProsima FastRTPS.";

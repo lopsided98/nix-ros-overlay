@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ cv-bridge rclcpp sensor-msgs std-msgs zbar ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cv-bridge rclcpp sensor-msgs std-msgs ];
 
   meta = {
     description = "Lightweight ROS wrapper for Zbar barcode/qrcode reader library (http://zbar.sourceforge

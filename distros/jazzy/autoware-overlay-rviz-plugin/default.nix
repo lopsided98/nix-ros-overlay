@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ ament-index-cpp autoware-internal-planning-msgs autoware-perception-msgs autoware-vehicle-msgs boost rviz-2d-overlay-msgs rviz-2d-overlay-plugins rviz-common rviz-ogre-vendor rviz-rendering ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-cpp autoware-internal-planning-msgs autoware-perception-msgs autoware-vehicle-msgs rviz-2d-overlay-msgs rviz-2d-overlay-plugins rviz-common rviz-ogre-vendor rviz-rendering ];
 
   meta = {
     description = "RViz2 plugin for 2D overlays in the 3D view for Autoware.";

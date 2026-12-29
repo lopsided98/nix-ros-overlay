@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake eigen flatbuffers libpng libtins libzip openssl zstd ];
   propagatedBuildInputs = [ curl mola-kernel mola-yaml mrpt-maps mrpt-obs ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-kernel mola-yaml mrpt-maps mrpt-obs ];
 
   meta = {
     description = "MOLA input module for Ouster LiDAR sensors using the native Ouster C++ SDK.

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python python3 ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ builtin-interfaces geometry-msgs rclpy rpyutils tf2 ];
+  propagatedBuildInputs = [ builtin-interfaces geometry-msgs tf2 ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs rclpy rpyutils tf2 ];
 
   meta = {
     description = "Python bindings for the tf2 library";

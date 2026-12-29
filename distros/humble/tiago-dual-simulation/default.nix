@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tiago-dual-gazebo ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tiago-dual-gazebo ];
 
   meta = {
     description = "The tiago_dual_simulation package";

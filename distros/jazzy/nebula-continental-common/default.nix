@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ autoware-cmake ros-environment ];
   propagatedBuildInputs = [ boost nebula-core-common ];
   nativeBuildInputs = [ autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ nebula-core-common ];
 
   meta = {
     description = "Nebula Common Continental Libraries and headers";

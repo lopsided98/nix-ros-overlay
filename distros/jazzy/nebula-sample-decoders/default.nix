@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ autoware-cmake ros-environment ];
   propagatedBuildInputs = [ nebula-core-common nebula-core-decoders nebula-sample-common ];
   nativeBuildInputs = [ autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ nebula-core-common nebula-core-decoders nebula-sample-common ];
 
   meta = {
     description = "Nebula Sample Decoders Library";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python curl ros-environment ];
   checkInputs = [ ament-cmake-pytest example-interfaces std-msgs std-srvs ];
-  propagatedBuildInputs = [ rclcpp rclpy rosbag2-py rosbag2-storage-sqlite3 rosidl-runtime-py tf2-ros tf2-ros-py ];
+  propagatedBuildInputs = [ rclcpp rclpy tf2-ros tf2-ros-py ];
   nativeBuildInputs = [ ament-cmake ros-environment ];
+  passthru.rosExecDepends = [ rclcpp rclpy rosbag2-py rosbag2-storage-sqlite3 rosidl-runtime-py tf2-ros tf2-ros-py ];
 
   meta = {
     description = "Shared ROS1(roscpp/rospy)/ROS2(rclcpp/rclpy) compatibility helpers used across jsk_common's ROS2-ported packages, so that individual packages don't each maintain their own copy.";

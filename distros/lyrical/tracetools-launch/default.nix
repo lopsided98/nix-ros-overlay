@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-mypy ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ launch launch-ros tracetools-trace ];
+  passthru.rosExecDepends = [ launch launch-ros tracetools-trace ];
 
   meta = {
     description = "Launch integration for tracing.";

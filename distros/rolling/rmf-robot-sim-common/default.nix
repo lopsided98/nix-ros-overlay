@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake eigen3-cmake-module ];
   propagatedBuildInputs = [ eigen geometry-msgs rclcpp rmf-building-map-msgs rmf-fleet-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp rmf-building-map-msgs rmf-fleet-msgs tf2-ros ];
 
   meta = {
     description = "Common utility functions for Gazebo-classic and Gazebo RMF plugins";

@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ geometry-msgs irobot-create-msgs rclpy ];
+  passthru.rosExecDepends = [ geometry-msgs irobot-create-msgs rclpy ];
 
   meta = {
     description = "Python examples for interacting with the iRobot(R) Create(R) 3 Educational Robot";

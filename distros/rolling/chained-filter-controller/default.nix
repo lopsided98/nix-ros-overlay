@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock controller-manager hardware-interface-testing ros2-control-test-assets ];
   propagatedBuildInputs = [ controller-interface filters hardware-interface pluginlib rclcpp rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-interface filters hardware-interface pluginlib rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "ros2_controller for configuring filter chains";

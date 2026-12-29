@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ geometry-msgs launch launch-ros launch-yaml mocap4r2-interfaces nav-msgs rclcpp rclcpp-components tf2 tf2-geometry-msgs tf2-ros ];
+  propagatedBuildInputs = [ geometry-msgs mocap4r2-interfaces nav-msgs rclcpp rclcpp-components tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs launch launch-ros launch-yaml mocap4r2-interfaces nav-msgs rclcpp rclcpp-components tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "Robot ground truth from MOCAP4ROS2 rigid bodies, as a TF tree parallel to the robot's own";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ diagnostic-msgs laser-filters rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs ];
+  propagatedBuildInputs = [ diagnostic-msgs rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ diagnostic-msgs laser-filters rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs ];
 
   meta = {
     description = "This package published a laser scan message out of a Sick S300 laser scanner.";

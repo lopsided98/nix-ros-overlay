@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ pal-urdf-utils xacro ];
+  propagatedBuildInputs = [ xacro ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ pal-urdf-utils xacro ];
 
   meta = {
     description = "The pal_pro_gripper_description package";

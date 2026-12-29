@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ diagnostic-msgs diagnostic-updater geometry-msgs nav-msgs rcl-interfaces rclcpp rclcpp-lifecycle rosidl-default-runtime sensor-msgs std-msgs tf2 tf2-ros visualization-msgs ];
+  propagatedBuildInputs = [ diagnostic-msgs diagnostic-updater geometry-msgs nav-msgs rcl-interfaces rclcpp rclcpp-lifecycle sensor-msgs std-msgs tf2 tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ diagnostic-msgs diagnostic-updater geometry-msgs nav-msgs rcl-interfaces rclcpp rclcpp-lifecycle rosidl-default-runtime sensor-msgs std-msgs tf2 tf2-ros visualization-msgs ];
 
   meta = {
     description = "ROS 1 and 2 driver for SICK scanner";

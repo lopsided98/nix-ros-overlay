@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-constants tobas-msgs-adapter tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-constants tobas-msgs-adapter tobas-node ];
 
   meta = {
     description = "Test nodes that publish simulated battery, GNSS, and RC input data.";

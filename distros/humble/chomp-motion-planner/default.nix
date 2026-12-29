@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ moveit-common moveit-core rclcpp trajectory-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ moveit-common moveit-core rclcpp trajectory-msgs ];
 
   meta = {
     description = "chomp_motion_planner";

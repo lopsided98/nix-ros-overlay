@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ dataspeed-dbw-common dbw-polaris-can dbw-polaris-msgs joy rclcpp rclcpp-components sensor-msgs std-msgs ];
+  propagatedBuildInputs = [ dataspeed-dbw-common dbw-polaris-msgs rclcpp rclcpp-components sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ dataspeed-dbw-common dbw-polaris-can dbw-polaris-msgs joy rclcpp rclcpp-components sensor-msgs std-msgs ];
 
   meta = {
     description = "Demonstration of drive-by-wire with joystick";

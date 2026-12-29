@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ naoqi-libqi ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ naoqi-libqi ];
 
   meta = {
     description = "Aldebaran's libqicore: a layer on top of libqi";

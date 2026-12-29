@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ angles proj rclcpp rcpputils rviz-common rviz-default-plugins sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ angles rclcpp rcpputils rviz-common rviz-default-plugins sensor-msgs ];
 
   meta = {
     description = "Display satellite map tiles in RViz";

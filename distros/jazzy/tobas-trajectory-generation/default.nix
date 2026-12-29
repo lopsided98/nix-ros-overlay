@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-math ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-math ];
 
   meta = {
     description = "Online and offline trajectory generators with velocity, acceleration, and jerk constraints.";

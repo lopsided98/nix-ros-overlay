@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ pluginlib point-cloud-interfaces point-cloud-transport rclcpp zlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pluginlib point-cloud-interfaces point-cloud-transport rclcpp ];
 
   meta = {
     description = "zlib_point_cloud_transport provides a plugin to point_cloud_transport for sending point clouds

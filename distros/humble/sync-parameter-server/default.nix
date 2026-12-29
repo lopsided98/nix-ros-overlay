@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rcl-interfaces rclcpp ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ rcl-interfaces rclcpp ];
 
   meta = {
     description = "TODO: Package description";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-clang-format ament-clang-tidy ament-cmake-copyright ament-cmake-gmock ament-cmake-lint-cmake ament-lint-auto ament-lint-common robotiq-test-support ];
   propagatedBuildInputs = [ hardware-interface lifecycle-msgs pluginlib rclcpp rclcpp-lifecycle robotiq-grippers-sdk-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface lifecycle-msgs pluginlib rclcpp rclcpp-lifecycle robotiq-grippers-sdk-vendor ];
 
   meta = {
     description = "ROS2 driver package for the Robotiq gripper.";

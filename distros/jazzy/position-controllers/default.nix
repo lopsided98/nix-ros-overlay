@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock controller-manager hardware-interface hardware-interface-testing ros2-control-test-assets ];
   propagatedBuildInputs = [ backward-ros controller-interface forward-command-controller pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros controller-interface forward-command-controller pluginlib rclcpp ];
 
   meta = {
     description = "Generic position controller for forwarding position commands.";

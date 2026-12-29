@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mrpt-path-planning-apps mrpt-path-planning-core ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-path-planning-apps mrpt-path-planning-core ];
 
   meta = {
     description = "Metapackage for mrpt_path_planning: depends on mrpt_path_planning_core (headless path-planning library) and mrpt_path_planning_apps (CLI/GUI applications).";

@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ create-bringup create-description create-driver create-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ create-bringup create-description create-driver create-msgs ];
 
   meta = {
     description = "ROS driver for iRobot's Create 1 and 2, based on the libcreate C++ library";

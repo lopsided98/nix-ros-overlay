@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common geometry-msgs launch launch-pytest rclcpp ];
   propagatedBuildInputs = [ boost ceres-solver eigen fuse-msgs glog pluginlib rcl-interfaces rclcpp rclcpp-components ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ fuse-msgs pluginlib rcl-interfaces rclcpp rclcpp-components ];
 
   meta = {
     description = "The fuse_core package provides the base class interfaces for the various fuse components. Concrete implementations of these

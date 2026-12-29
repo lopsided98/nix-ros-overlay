@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ image-geometry opencv opencv.cxxdev rclcpp rclcpp-components sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ image-geometry rclcpp rclcpp-components sensor-msgs ];
 
   meta = {
     description = "depthimage_to_laserscan";

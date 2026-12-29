@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ];
   propagatedBuildInputs = [ boost diagnostic-msgs diagnostic-updater nebula-core-common rclcpp rosbag2-storage sensor-msgs ];
   nativeBuildInputs = [ autoware-cmake ros-environment ros-testing ];
+  passthru.rosExecDepends = [ diagnostic-msgs diagnostic-updater nebula-core-common rclcpp rosbag2-storage sensor-msgs ];
 
   meta = {
     description = "Nebula ROS Base Libraries";

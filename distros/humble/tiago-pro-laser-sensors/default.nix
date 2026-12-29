@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ omni-base-laser-sensors ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ omni-base-laser-sensors ];
 
   meta = {
     description = "tiago_pro-specific laser sensors launch and config files.";

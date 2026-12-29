@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-lint-cmake ament-cmake-pep257 ament-cmake-uncrustify ament-cmake-xmllint ament-lint-auto mola-metric-maps mola-test-datasets ];
   propagatedBuildInputs = [ cli11 gtsam mola-common mola-georeferencing mola-gtsam-factors mola-pose-list mola-relocalization mola-yaml mp2p-icp mrpt-maps mrpt-poses mrpt-viz onetbb ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gtest cmake ];
+  passthru.rosExecDepends = [ gtsam mola-common mola-georeferencing mola-gtsam-factors mola-pose-list mola-relocalization mola-yaml mp2p-icp mrpt-maps mrpt-poses mrpt-viz ];
 
   meta = {
     description = "Simplemap loop-closure postprocessing library and CLI tool";

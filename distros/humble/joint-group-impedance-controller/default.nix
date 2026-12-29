@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ forward-command-controller generate-parameter-library kuka-drivers-core pluginlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ forward-command-controller generate-parameter-library kuka-drivers-core pluginlib ];
 
   meta = {
     description = "Controller for modifying impedance (stiffness and damping) interfaces of a joint group";

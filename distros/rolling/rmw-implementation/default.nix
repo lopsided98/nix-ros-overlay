@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common performance-test-fixture ];
   propagatedBuildInputs = [ ament-cmake-ros-core ament-index-cpp rcpputils rcutils rmw-implementation-cmake ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros-core rmw-implementation-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp rcpputils rcutils ];
 
   meta = {
     description = "Proxy implementation of the ROS 2 Middleware Interface.";

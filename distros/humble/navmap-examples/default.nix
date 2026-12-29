@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ eigen launch-ros nav-msgs navmap-core navmap-ros navmap-ros-interfaces navmap-rviz-plugin nlohmann_json rclcpp rviz2 ];
+  propagatedBuildInputs = [ eigen nav-msgs navmap-core navmap-ros navmap-ros-interfaces nlohmann_json rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch-ros nav-msgs navmap-core navmap-ros navmap-ros-interfaces navmap-rviz-plugin rclcpp rviz2 ];
 
   meta = {
     description = "Examples related to navmap_core y navmap_ros.";

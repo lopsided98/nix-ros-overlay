@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ as2-motion-reference-handlers as2-python-api rclpy ];
+  passthru.rosExecDepends = [ as2-motion-reference-handlers as2-python-api rclpy ];
 
   meta = {
     description = "Keyboard Teleoperation";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ asio io-context rclcpp rclcpp-components rclcpp-lifecycle std-msgs ];
   nativeBuildInputs = [ ament-cmake-auto asio-cmake-module ];
+  passthru.rosExecDepends = [ io-context rclcpp rclcpp-components rclcpp-lifecycle std-msgs ];
 
   meta = {
     description = "A template class and associated utilities which encapsulate basic reading from serial ports";

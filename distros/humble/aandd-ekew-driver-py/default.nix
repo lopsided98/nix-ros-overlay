@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ action-msgs python3Packages.pyserial rclpy weight-scale-interfaces ];
+  passthru.rosExecDepends = [ action-msgs rclpy weight-scale-interfaces ];
 
   meta = {
     description = "aandd ek/ew series driver python package";

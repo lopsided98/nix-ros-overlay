@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ gazebo-dev gazebo-msgs gazebo-plugins gazebo-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-dev gazebo-msgs gazebo-plugins gazebo-ros ];
 
   meta = {
     description = "Interface for using ROS with the <a href=\"http://classic.gazebosim.org/\">Gazebo</a> simulator.";

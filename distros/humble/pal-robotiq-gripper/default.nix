@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto rclcpp ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ pal-robotiq-controller-configuration pal-robotiq-description ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ pal-robotiq-controller-configuration pal-robotiq-description ];
 
   meta = {
     description = "Robotiq Gripper Definition Packages";

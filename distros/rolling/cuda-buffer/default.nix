@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_cuda-toolkit cuda-buffer-backend-msgs rcutils rmw rosidl-buffer ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cuda-buffer-backend-msgs rcutils rmw rosidl-buffer ];
 
   meta = {
     description = "CUDA-backed rosidl::Buffer storage and synchronization utilities,

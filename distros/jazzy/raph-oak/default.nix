@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-clang-tidy ament-cmake-copyright ament-cmake-gtest ament-cmake-lint-cmake ament-cmake-xmllint ament-lint-auto ];
   propagatedBuildInputs = [ depthai-v3 generate-parameter-library opencv opencv.cxxdev rclcpp rclcpp-components sensor-msgs std-srvs vision-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ depthai-v3 generate-parameter-library rclcpp rclcpp-components sensor-msgs std-srvs vision-msgs ];
 
   meta = {
     description = "Oak camera pipeline for Raph Rover";

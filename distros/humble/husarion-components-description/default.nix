@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pytest ament-index-python python3Packages.pyyaml ];
   propagatedBuildInputs = [ depthai-descriptions kortex-description realsense2-description robotiq-description ur-description urdf xacro zed-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ depthai-descriptions kortex-description realsense2-description robotiq-description ur-description urdf xacro zed-msgs ];
 
   meta = {
     description = "URDF descriptions of components offered with Husarion robots";

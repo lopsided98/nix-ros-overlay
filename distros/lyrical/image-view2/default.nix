@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
   checkInputs = [ launch-ros launch-testing launch-testing-ament-cmake python3Packages.numpy python3Packages.scipy ];
-  propagatedBuildInputs = [ ament-index-python boost cv-bridge geometry-msgs image-geometry image-transport jsk-ros1-ros2-compat message-filters pcl pcl-conversions python3Packages.opencv4 rclcpp rclpy ros2launch rosidl-default-runtime sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros ];
+  propagatedBuildInputs = [ boost cv-bridge geometry-msgs image-geometry image-transport jsk-ros1-ros2-compat message-filters pcl pcl-conversions python3Packages.opencv4 rclcpp sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ ament-index-python cv-bridge geometry-msgs image-geometry image-transport jsk-ros1-ros2-compat message-filters pcl-conversions rclcpp rclpy ros2launch rosidl-default-runtime sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "A simple viewer for ROS image topics with draw-on features";

@@ -17,6 +17,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake as2-core as2-msgs eigen geometry-msgs mavros mavros-extras mavros-msgs nav-msgs rclcpp sensor-msgs std-msgs std-srvs tf2-geometry-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake as2-core as2-msgs geometry-msgs mavros mavros-extras mavros-msgs nav-msgs rclcpp sensor-msgs std-msgs std-srvs tf2-geometry-msgs ];
 
   meta = {
     description = "Package to communicate Mavlink based drones with Aerostack2 framework";

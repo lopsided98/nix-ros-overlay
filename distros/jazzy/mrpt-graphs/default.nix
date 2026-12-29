@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ python3Packages.numpy ];
   propagatedBuildInputs = [ mrpt-common mrpt-io mrpt-poses mrpt-viz ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common mrpt-io mrpt-poses mrpt-viz ];
 
   meta = {
     description = "The MRPT C++ library mrpt_graphs";

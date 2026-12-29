@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common mimick-vendor osrf-testing-tools-cpp performance-test-fixture ];
   propagatedBuildInputs = [ libyaml libyaml-vendor rcutils rmw ];
   nativeBuildInputs = [ ament-cmake-gen-version-h ament-cmake-ros ];
+  passthru.rosExecDepends = [ libyaml-vendor rcutils rmw ];
 
   meta = {
     description = "Parse a YAML parameter file and populate the C data structure.";

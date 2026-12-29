@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ fmi-adapter launch launch-ros ];
+  propagatedBuildInputs = [ fmi-adapter ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ fmi-adapter launch launch-ros ];
 
   meta = {
     description = "Provides small examples for use of the fmi_adapter package";

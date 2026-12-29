@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common rclcpp-lifecycle ];
   propagatedBuildInputs = [ lifecycle-msgs plansys2-core rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ lifecycle-msgs plansys2-core rclcpp ];
 
   meta = {
     description = "A controller/manager for the lifecycle nodes of the ROS2 Planning System";

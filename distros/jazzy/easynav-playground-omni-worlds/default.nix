@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-copyright ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ controller-manager easynav-playground-omni-description eigen forward-command-controller geometry-msgs gz-sim-vendor joint-state-broadcaster launch launch-ros launch-yaml nav-msgs python3 rclcpp rclpy robot-state-publisher ros-gz-bridge ros-gz-sim rviz2 sensor-msgs std-msgs tf2 tf2-geometry-msgs tf2-ros xacro ];
+  propagatedBuildInputs = [ eigen geometry-msgs nav-msgs python3 rclcpp sensor-msgs std-msgs tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-manager easynav-playground-omni-description forward-command-controller geometry-msgs gz-sim-vendor joint-state-broadcaster launch launch-ros launch-yaml nav-msgs rclcpp rclpy robot-state-publisher ros-gz-bridge ros-gz-sim rviz2 sensor-msgs std-msgs tf2 tf2-geometry-msgs tf2-ros xacro ];
 
   meta = {
     description = "Gazebo (Harmonic or newer) simulation of omnidirectional robots for the EasyNav playgrounds: two mazes and their maps, the kinematics node, and the launcher that spawns the chosen robot with its controllers and the ROS-Gazebo bridge.";

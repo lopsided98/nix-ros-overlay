@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ as2-core as2-msgs eigen geometry-msgs libusb1 nav-msgs rclcpp rclpy sensor-msgs std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ as2-core as2-msgs geometry-msgs nav-msgs rclcpp rclpy sensor-msgs std-msgs std-srvs ];
 
   meta = {
     description = "Package to communicate Crazyflie drones with Aerostack2 framework";

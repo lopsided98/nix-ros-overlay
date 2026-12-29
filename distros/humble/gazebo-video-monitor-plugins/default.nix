@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake yaml-cpp-vendor ];
   propagatedBuildInputs = [ gazebo-dev gazebo-ros gazebo-video-monitor-interfaces opencv opencv.cxxdev rclcpp std-srvs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-dev gazebo-ros gazebo-video-monitor-interfaces rclcpp std-srvs ];
 
   meta = {
     description = "gazebo_video_monitor_plugins is a package that lets the user record videos of a <a href=\"http://gazebosim.org/\">Gazebo</a> simulation. It provides a multicamera sensor that can be used for creating different types of videos with multiple views from inside the gazebo world. There is a number of plugins already available in the package, but more can be developed by the user, with minimal effort, to fit arbitrary use cases.";

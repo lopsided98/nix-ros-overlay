@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ cv-bridge eigen geometry-msgs image-transport multisensor-calibration-interface opencv opencv.cxxdev pcl pcl-conversions qt5.qtbase rclcpp rclcpp-components rviz-common sensor-msgs small-gicp-vendor std-msgs tf2 tf2-ros tinyxml-2 urdf visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cv-bridge geometry-msgs image-transport multisensor-calibration-interface pcl-conversions rclcpp rclcpp-components rviz-common sensor-msgs small-gicp-vendor std-msgs tf2 tf2-ros urdf visualization-msgs ];
 
   meta = {
     description = "Collection of methods and applications to calibrate multi-sensor-systems, e.g.

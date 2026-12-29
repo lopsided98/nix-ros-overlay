@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ controller-manager forward-command-controller joint-state-broadcaster joint-state-publisher-gui joint-trajectory-controller robot-state-publisher ros2-controllers-test-nodes ros2controlcli ros2launch rviz2 xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-manager forward-command-controller joint-state-broadcaster joint-state-publisher-gui joint-trajectory-controller robot-state-publisher ros2-controllers-test-nodes ros2controlcli ros2launch rviz2 xacro ];
 
   meta = {
     description = "This package contains a device-independent bringup utilities for qbrobotics® devices.";

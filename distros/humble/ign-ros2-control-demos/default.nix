@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-cpp gz-ros2-control-demos launch launch-ros ];
+  propagatedBuildInputs = [ ament-index-cpp gz-ros2-control-demos ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp gz-ros2-control-demos launch launch-ros ];
 
   meta = {
     description = "Shim package for gz_ros2_control_demos";

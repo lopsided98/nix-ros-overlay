@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mola-kernel mrpt-obs ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-kernel mrpt-obs ];
 
   meta = {
     description = "Offline RawDataSource from MRPT rawlog datasets";

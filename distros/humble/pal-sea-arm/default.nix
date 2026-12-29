@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ pal-sea-arm-bringup pal-sea-arm-controller-configuration pal-sea-arm-description ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pal-sea-arm-bringup pal-sea-arm-controller-configuration pal-sea-arm-description ];
 
   meta = {
     description = "The pal_sea_arm package";

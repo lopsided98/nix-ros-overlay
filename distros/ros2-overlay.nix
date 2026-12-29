@@ -328,19 +328,20 @@ with rosSelf.lib; {
     fetchgitArgs.hash = "sha256-eY8lRsonPfDRTMCPhInT9rQ6lSaJPsXpkh428OKpTnA=";
   };
 
-  rmw-implementation = rosSuper.rmw-implementation.overrideAttrs ({
-    propagatedBuildInputs ? [], buildInputs ? [], ...
+  # rmw-cyclonedds-cpp fails to build on MacOS. It must be dropped with override
+  # rather than by filtering buildInputs in overrideAttrs, because
+  # buildRosPackage adds also its runtime dependencies there and some of them
+  # (acl) are not available on Darwin.
+  rmw-implementation = (rosSuper.rmw-implementation.override (optionalAttrs self.stdenv.hostPlatform.isDarwin {
+    rmw-cyclonedds-cpp = null;
+  })).overrideAttrs ({
+    propagatedBuildInputs ? [], ...
   }: {
     # The default implementation must be available to all dependent packages
     # at build time.
     propagatedBuildInputs = with rosSelf; [
       rmw-fastrtps-cpp
     ] ++ propagatedBuildInputs;
-    # rmw-cyclonedds-cpp fails to build on MacOS.
-    buildInputs = if self.stdenv.hostPlatform.isDarwin then
-      builtins.filter (p: p.pname != "ros-${p.rosDistro}-rmw-cyclonedds-cpp") buildInputs
-    else
-      buildInputs;
   });
 
   ros-gz-sim = rosSuper.ros-gz-sim.overrideAttrs ({
@@ -415,6 +416,14 @@ with rosSelf.lib; {
   # qt-gui and every rqt plugin fail to evaluate.
   tango-icons-vendor = rosSuper.tango-icons-vendor.override (optionalAttrs self.stdenv.hostPlatform.isDarwin {
     tango-icon-theme = null;
+  });
+
+  # The build runs uncrustify to check its version and, if that fails, downloads
+  # the sources. The host platform's binary can't run when cross-compiling.
+  uncrustify-vendor = rosSuper.uncrustify-vendor.overrideAttrs ({
+    cmakeFlags ? [], ...
+  }: self.lib.optionalAttrs (self.stdenv.buildPlatform != self.stdenv.hostPlatform) {
+    cmakeFlags = cmakeFlags ++ [ "-DUNCRUSTIFY=${self.buildPackages.uncrustify}/bin/uncrustify" ];
   });
 
   # The build gets stuck in an infinite loop with absolute CMAKE_INSTALL_LIBDIR:

@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ andino-gz-classic nav2-bringup ros2launch rviz2 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ andino-gz-classic nav2-bringup ros2launch rviz2 ];
 
   meta = {
     description = "Package for apps created with andino";

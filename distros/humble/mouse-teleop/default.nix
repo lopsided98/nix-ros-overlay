@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint ];
-  propagatedBuildInputs = [ geometry-msgs python3Packages.numpy python3Packages.tkinter rclpy ];
+  propagatedBuildInputs = [ python3Packages.numpy python3Packages.tkinter ];
+  passthru.rosExecDepends = [ geometry-msgs rclpy ];
 
   meta = {
     description = "A mouse teleop tool for holonomic mobile robots.";

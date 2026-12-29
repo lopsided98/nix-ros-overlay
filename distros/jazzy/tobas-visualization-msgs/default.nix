@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ rosidl-default-runtime sensor-msgs std-msgs ];
+  propagatedBuildInputs = [ sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidl-default-runtime sensor-msgs std-msgs ];
 
   meta = {
     description = "ROS 2 message definitions for Tobas GUI and visualization data.";

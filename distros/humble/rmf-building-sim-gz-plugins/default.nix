@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ _unresolved_ignition-fortress menge-vendor qt5.qtbase qt5.qtdeclarative rclcpp rmf-building-sim-common rmf-fleet-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ menge-vendor rclcpp rmf-building-sim-common rmf-fleet-msgs ];
 
   meta = {
     description = "Gazebo plugins for building infrastructure simulation";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock gtest roboplan-example-models ];
   propagatedBuildInputs = [ cereal proxsuite roboplan-common roboplan-core ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ proxsuite roboplan-common roboplan-core ];
 
   meta = {
     description = "OInK - Optimal Inverse Kinematics solver for RoboPlan.";

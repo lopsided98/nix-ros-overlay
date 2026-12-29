@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-python ament-cmake-ros python3 python3Packages.pybind11 ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ image-transport rclcpp rpyutils sensor-msgs ];
+  propagatedBuildInputs = [ image-transport rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-python ament-cmake-ros ];
+  passthru.rosExecDepends = [ image-transport rclcpp rpyutils sensor-msgs ];
 
   meta = {
     description = "Python API for image_transport";

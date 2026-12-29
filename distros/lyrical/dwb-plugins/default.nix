@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common nav2-costmap-2d rclcpp-lifecycle ];
   propagatedBuildInputs = [ backward-ros dwb-core dwb-msgs geometry-msgs nav-2d-msgs nav-2d-utils nav2-ros-common nav2-util pluginlib rcl-interfaces rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros dwb-core dwb-msgs geometry-msgs nav-2d-msgs nav-2d-utils nav2-ros-common nav2-util pluginlib rcl-interfaces rclcpp ];
 
   meta = {
     description = "Standard implementations of the GoalChecker

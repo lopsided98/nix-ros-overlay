@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ example-interfaces rclcpp rosbag2-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ example-interfaces rclcpp rosbag2-cpp ];
 
   meta = {
     description = "rosbag2 C++ API tutorials and examples";

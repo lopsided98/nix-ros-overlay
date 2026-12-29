@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake eigen python3 python3Packages.pybind11 ];
   propagatedBuildInputs = [ glfw3 libjpeg_turbo mrpt-common mrpt-config mrpt-io mrpt-math ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common mrpt-config mrpt-io mrpt-math ];
 
   meta = {
     description = "The MRPT C++ library mrpt_img";

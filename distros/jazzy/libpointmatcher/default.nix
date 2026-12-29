@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ boost eigen libnabo yaml-cpp ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ libnabo ];
 
   meta = {
     description = "libpointmatcher is a modular ICP library, useful for robotics and computer vision.";

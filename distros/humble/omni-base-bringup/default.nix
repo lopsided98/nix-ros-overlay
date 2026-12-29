@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-aggregator joy joy-teleop launch-pal omni-base-controller-configuration omni-base-description robot-state-publisher twist-mux ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-aggregator joy joy-teleop launch-pal omni-base-controller-configuration omni-base-description robot-state-publisher twist-mux ];
 
   meta = {
     description = "The omni_base_bringup package";

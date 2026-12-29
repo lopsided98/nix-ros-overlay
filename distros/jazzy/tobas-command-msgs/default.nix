@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ rosidl-default-runtime tobas-kdl-msgs ];
+  propagatedBuildInputs = [ tobas-kdl-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidl-default-runtime tobas-kdl-msgs ];
 
   meta = {
     description = "RC command messages.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ octomap octomap-msgs qt5.qtbase rclcpp rviz-common rviz-default-plugins rviz-rendering ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ octomap-msgs rclcpp rviz-common rviz-default-plugins rviz-rendering ];
 
   meta = {
     description = "A set of plugins for displaying occupancy information decoded from binary octomap messages.";

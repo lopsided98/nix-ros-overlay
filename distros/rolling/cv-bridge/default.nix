@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-ros python-cmake-module python3Packages.nanobind ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-cmake-ros-core ament-index-python opencv opencv.cxxdev python3Packages.numpy python3Packages.opencv4 rclcpp sensor-msgs ];
+  propagatedBuildInputs = [ ament-cmake-ros-core opencv opencv.cxxdev python3Packages.numpy python3Packages.opencv4 rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ament-cmake-ros-core python-cmake-module ];
+  passthru.rosExecDepends = [ ament-index-python rclcpp sensor-msgs ];
 
   meta = {
     description = "This contains CvBridge, which converts between ROS 2 Image messages and OpenCV images.";

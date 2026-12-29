@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ python3Packages.setuptools ];
   checkInputs = [ python3Packages.pytest ];
   propagatedBuildInputs = [ geometry-msgs py-trees py-trees-ros-interfaces rcl-interfaces rclpy ros2topic sensor-msgs std-msgs std-srvs tf2-ros-py unique-identifier-msgs ];
+  passthru.rosExecDepends = [ geometry-msgs py-trees py-trees-ros-interfaces rcl-interfaces rclpy ros2topic sensor-msgs std-msgs std-srvs tf2-ros-py unique-identifier-msgs ];
 
   meta = {
     description = "ROS 2 extensions and behaviours for py_trees.";

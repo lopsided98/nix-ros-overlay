@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python ros-environment rosidl-default-generators ];
-  propagatedBuildInputs = [ audio-capture audio-common-msgs jsk-ros1-ros2-compat python3Packages.pydub python3Packages.soundfile rclpy rosidl-default-runtime std-msgs ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment rosidl-default-generators ];
+  propagatedBuildInputs = [ python3Packages.pydub python3Packages.soundfile std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment rosidl-default-generators ];
+  passthru.rosExecDepends = [ audio-capture audio-common-msgs jsk-ros1-ros2-compat rclpy rosidl-default-runtime std-msgs ];
 
   meta = {
     description = "The emotion_analyzer package";

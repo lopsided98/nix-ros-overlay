@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-xmllint ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ _unresolved_cuda-toolkit python3 python3-torch-vendor ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ python3-torch-vendor ];
 
   meta = {
     description = "Vendor package for the CUDA Python Torch distribution.";

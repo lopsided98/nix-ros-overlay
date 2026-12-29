@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros2-control-cmake ];
   checkInputs = [ ament-cmake-gmock control-msgs controller-manager hardware-interface-testing kinematics-interface-kdl ros2-control-test-assets ];
-  propagatedBuildInputs = [ backward-ros controller-interface generate-parameter-library geometry-msgs hardware-interface joint-trajectory-controller kinematics-interface kinematics-interface-kdl pluginlib rclcpp rclcpp-lifecycle realtime-tools trajectory-msgs urdf ];
+  propagatedBuildInputs = [ backward-ros controller-interface generate-parameter-library geometry-msgs hardware-interface joint-trajectory-controller kinematics-interface pluginlib rclcpp rclcpp-lifecycle realtime-tools trajectory-msgs urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros controller-interface generate-parameter-library geometry-msgs hardware-interface joint-trajectory-controller kinematics-interface kinematics-interface-kdl pluginlib rclcpp rclcpp-lifecycle realtime-tools trajectory-msgs urdf ];
 
   meta = {
     description = "Cartesian trajectory generator: interpolates end-effector poses (SLERP + cubic spline)

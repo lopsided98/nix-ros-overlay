@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common mimick-vendor performance-test-fixture test-msgs ];
   propagatedBuildInputs = [ action-msgs rcl rcl-action rclcpp rcpputils rosidl-runtime-c ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ action-msgs rcl rcl-action rclcpp rcpputils ];
 
   meta = {
     description = "Adds action APIs for C++.";

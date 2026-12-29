@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest cras-lint ];
   propagatedBuildInputs = [ angles cras-cpp-common geographiclib geometry-msgs rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ];
+  passthru.rosExecDepends = [ angles cras-cpp-common geometry-msgs rclcpp sensor-msgs ];
 
   meta = {
     description = "World Magnetic Model ROS API.";

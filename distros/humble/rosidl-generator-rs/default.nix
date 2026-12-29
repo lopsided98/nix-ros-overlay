@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common rosidl-cmake rosidl-generator-c ];
-  propagatedBuildInputs = [ ament-cmake ros-environment rosidl-cmake rosidl-generator-c rosidl-parser rosidl-typesupport-c rosidl-typesupport-interface ];
+  propagatedBuildInputs = [ ament-cmake ros-environment rosidl-cmake rosidl-generator-c rosidl-typesupport-c rosidl-typesupport-interface ];
   nativeBuildInputs = [ ament-cmake ros-environment rosidl-cmake rosidl-typesupport-c rosidl-typesupport-interface ];
+  passthru.rosExecDepends = [ rosidl-generator-c rosidl-parser ];
 
   meta = {
     description = "Generate the ROS interfaces in Rust.";

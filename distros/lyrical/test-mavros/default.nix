@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python mavros mavros-msgs rclpy std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ ament-index-python mavros mavros-msgs rclpy std-msgs ];
 
   meta = {
     description = "Tests of MAVROS against a real autopilot running as a simulation (SITL)";

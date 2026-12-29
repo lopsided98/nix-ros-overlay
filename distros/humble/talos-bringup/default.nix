@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-aggregator joy-linux joy-teleop play-motion2 play-motion2-cli talos-controller-configuration talos-description twist-mux ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-aggregator joy-linux joy-teleop play-motion2 play-motion2-cli talos-controller-configuration talos-description twist-mux ];
 
   meta = {
     description = "The talos_bringup package";

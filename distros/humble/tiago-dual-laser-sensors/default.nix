@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ omni-base-laser-sensors pmb2-laser-sensors ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ omni-base-laser-sensors pmb2-laser-sensors ];
 
   meta = {
     description = "Launch files and scripts needed to bring up the ROS nodes of a TIAGo robot.";

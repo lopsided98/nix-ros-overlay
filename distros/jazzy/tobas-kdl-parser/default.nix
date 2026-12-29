@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-kdl-conversions tobas-urdf ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-kdl-conversions tobas-urdf ];
 
   meta = {
     description = "Parser that builds KDL robot models from URDF descriptions.";

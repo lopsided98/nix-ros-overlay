@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake pkg-config ];
   checkInputs = [ ament-cmake-clang-format ];
-  propagatedBuildInputs = [ _unresolved_libserial-dev controller-manager gflags hardware-interface joint-state-broadcaster pluginlib rclcpp rclcpp-lifecycle ];
+  propagatedBuildInputs = [ _unresolved_libserial-dev gflags hardware-interface pluginlib rclcpp rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ controller-manager hardware-interface joint-state-broadcaster pluginlib rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "The andino_base package";

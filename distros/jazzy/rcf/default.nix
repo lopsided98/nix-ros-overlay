@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ rcf-common rcf-fake-driver rcf-hardware-interface rcf-joint-limits-interface rcf-standard-driver-interface rcf-standard-hardware rcf-transmission-interface ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rcf-common rcf-fake-driver rcf-hardware-interface rcf-joint-limits-interface rcf-standard-driver-interface rcf-standard-hardware rcf-transmission-interface ];
 
   meta = {
     description = "Metapackage for the complete RCF control framework: common utilities, hardware/joint-limit/transmission interfaces, the standard servo hardware interface and its fake driver plugin.";

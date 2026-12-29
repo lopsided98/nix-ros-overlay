@@ -19,6 +19,6 @@ buildRosPackage {
 
   meta = {
     description = "The package provides the basic hardware interface to the SICK safeVisionary sensor";
-    license = with lib.licenses; [ asl20 zlib "Unlicense" ];
+    license = with lib.licenses; [ asl20 zlib unlicense ];
   };
 }

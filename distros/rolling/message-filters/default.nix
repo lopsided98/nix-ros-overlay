@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-python ament-cmake-ros ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common rclcpp-lifecycle sensor-msgs ];
-  propagatedBuildInputs = [ ament-cmake-ros-core builtin-interfaces rclcpp rclpy std-msgs ];
+  propagatedBuildInputs = [ ament-cmake-ros-core rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake-python ament-cmake-ros ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ builtin-interfaces rclcpp rclpy std-msgs ];
 
   meta = {
     description = "A set of ROS 2 message filters which take in messages and may output those messages at a later time, based on the conditions that filter needs met.";

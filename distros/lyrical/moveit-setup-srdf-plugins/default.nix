@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest moveit-resources-fanuc-description ];
   propagatedBuildInputs = [ moveit-setup-framework pluginlib ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ moveit-setup-framework pluginlib ];
 
   meta = {
     description = "SRDF-based plugins for MoveIt Setup Assistant";

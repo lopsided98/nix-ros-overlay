@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ eigen rclcpp sensor-msgs std-msgs yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp sensor-msgs std-msgs ];
 
   meta = {
     description = "ROS2 package for computing and applying IMU calibration parameters";

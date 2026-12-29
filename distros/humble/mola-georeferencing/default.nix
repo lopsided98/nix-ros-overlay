@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ cli11 gtsam mola-common mola-gtsam-factors mola-yaml mp2p-icp mrpt-maps mrpt-poses ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ gtsam mola-common mola-gtsam-factors mola-yaml mp2p-icp mrpt-maps mrpt-poses ];
 
   meta = {
     description = "C++ library for georeferencing key-frame maps (simplemaps) and related CLI tools";

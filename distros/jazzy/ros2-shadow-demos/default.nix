@@ -14,7 +14,8 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ geometry-msgs nav-msgs nav2-bringup nav2-lifecycle-manager nav2-map-server nav2-msgs nav2-planner rclpy ros2-shadow tf2-ros visualization-msgs ];
+  propagatedBuildInputs = [ geometry-msgs nav-msgs nav2-msgs rclpy ros2-shadow visualization-msgs ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs nav2-bringup nav2-lifecycle-manager nav2-map-server nav2-msgs nav2-planner rclpy ros2-shadow tf2-ros visualization-msgs ];
 
   meta = {
     description = "Runnable demonstrations of ros2_shadow, including two Nav2 planners compared live on one map.";

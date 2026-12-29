@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ talos-bringup talos-controller-configuration talos-description talos-description-calibration ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ talos-bringup talos-controller-configuration talos-description talos-description-calibration ];
 
   meta = {
     description = "Description and launch files for the TOR robot";

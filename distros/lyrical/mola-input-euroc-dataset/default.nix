@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake eigen ];
   propagatedBuildInputs = [ mola-common mola-kernel mrpt-math mrpt-obs ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-common mola-kernel mrpt-math mrpt-obs ];
 
   meta = {
     description = "Offline RawDataSource from EUROC SLAM datasets";

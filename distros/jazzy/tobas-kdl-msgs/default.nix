@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ rosidl-default-runtime std-msgs tobas-eigen-msgs ];
+  propagatedBuildInputs = [ std-msgs tobas-eigen-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidl-default-runtime std-msgs tobas-eigen-msgs ];
 
   meta = {
     description = "ROS 2 message definitions for KDL geometry, motion, inertia, joints, segments, and trees.";

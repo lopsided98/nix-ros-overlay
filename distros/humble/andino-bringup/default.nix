@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ andino-control andino-description joy-linux laser-filters rosbag2-storage-mcap rplidar-ros teleop-twist-joy v4l2-camera xterm ];
+  propagatedBuildInputs = [ xterm ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ andino-control andino-description joy-linux laser-filters rosbag2-storage-mcap rplidar-ros teleop-twist-joy v4l2-camera ];
 
   meta = {
     description = "Contains launch files to bring up andinobot robot.";

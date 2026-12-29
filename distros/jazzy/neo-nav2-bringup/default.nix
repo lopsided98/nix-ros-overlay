@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ nav2-common navigation2 slam-toolbox ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ nav2-common navigation2 slam-toolbox ];
 
   meta = {
     description = "ROS-2 navigation bringup packages for neobotix robots";

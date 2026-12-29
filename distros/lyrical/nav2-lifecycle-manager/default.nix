@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-cmake-ros ament-lint-auto ament-lint-common rclcpp-lifecycle ];
   propagatedBuildInputs = [ backward-ros bondcpp diagnostic-updater lifecycle-msgs nav2-msgs nav2-ros-common nav2-util rclcpp rclcpp-components std-srvs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros bondcpp diagnostic-updater lifecycle-msgs nav2-msgs nav2-ros-common nav2-util rclcpp rclcpp-components std-srvs ];
 
   meta = {
     description = "A controller/manager for the lifecycle nodes of the Navigation 2 system";

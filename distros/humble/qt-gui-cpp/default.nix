@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake pkg-config python-qt-binding qt5.qtbase ];
   checkInputs = [ ament-cmake-pytest ];
-  propagatedBuildInputs = [ pluginlib qt-gui rcpputils tinyxml2-vendor ];
+  propagatedBuildInputs = [ pluginlib rcpputils tinyxml2-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pluginlib qt-gui rcpputils tinyxml2-vendor ];
 
   meta = {
     description = "qt_gui_cpp provides the foundation for C++-bindings for qt_gui and creates bindings for every generator available.

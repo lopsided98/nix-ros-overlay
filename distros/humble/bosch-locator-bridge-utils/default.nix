@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ geometry-msgs nav-msgs nav2-common nav2-util pcl-conversions rclcpp std-srvs tf2-ros ];
+  propagatedBuildInputs = [ geometry-msgs nav-msgs nav2-util pcl-conversions rclcpp std-srvs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs nav2-common nav2-util pcl-conversions rclcpp std-srvs tf2-ros ];
 
   meta = {
     description = "Utilities to use bosch_locator_bridge with Nav2";

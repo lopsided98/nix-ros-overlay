@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ example-interfaces rclpy rosbag2-compression rosbag2-py rosidl-runtime-py std-msgs ];
+  propagatedBuildInputs = [ example-interfaces rclpy rosbag2-compression rosbag2-py std-msgs ];
+  passthru.rosExecDepends = [ example-interfaces rclpy rosbag2-compression rosbag2-py rosidl-runtime-py std-msgs ];
 
   meta = {
     description = "Python bag writing tutorial";

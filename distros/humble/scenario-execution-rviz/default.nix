@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake std-srvs ];
   propagatedBuildInputs = [ geometry-msgs nav-msgs py-trees-ros-interfaces qt5.qtbase rclcpp rviz-common scenario-execution-interfaces ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs py-trees-ros-interfaces rclcpp rviz-common scenario-execution-interfaces ];
 
   meta = {
     description = "The scenario_execution_rviz package";

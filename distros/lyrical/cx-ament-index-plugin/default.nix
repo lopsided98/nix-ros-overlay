@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ ament-index-cpp clips-vendor cx-plugin cx-utils pluginlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp clips-vendor cx-plugin cx-utils pluginlib ];
 
   meta = {
     description = "CLIPS plugin for accessing ament_index via ament_index_cpp";

@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ action-msgs as2-motion-reference-handlers as2-msgs geographic-msgs geometry-msgs nav-msgs python3Packages.pydantic python3Packages.pymap3d rclpy sensor-msgs std-srvs ];
+  passthru.rosExecDepends = [ action-msgs as2-motion-reference-handlers as2-msgs geographic-msgs geometry-msgs nav-msgs rclpy sensor-msgs std-srvs ];
 
   meta = {
     description = "AeroStack2 drone interface tool in python";

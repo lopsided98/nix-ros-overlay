@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ builtin-interfaces rosidl-core-runtime ];
   nativeBuildInputs = [ ament-cmake rosidl-core-generators ];
+  passthru.rosExecDepends = [ builtin-interfaces rosidl-core-runtime ];
 
   meta = {
     description = "Messages definitions common among all ROS services";

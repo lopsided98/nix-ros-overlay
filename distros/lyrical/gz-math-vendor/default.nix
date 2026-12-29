@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-copyright ament-cmake-lint-cmake ament-cmake-xmllint python3Packages.pytest ];
   propagatedBuildInputs = [ eigen gz-cmake-vendor gz-utils-vendor ];
   nativeBuildInputs = [ ament-cmake-core ament-cmake-test ament-cmake-vendor-package cmake ];
+  passthru.rosExecDepends = [ gz-cmake-vendor gz-utils-vendor ];
 
   meta = {
     description = "Vendor package for: gz-math 9.3.0

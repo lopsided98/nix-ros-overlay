@@ -14,7 +14,8 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ _unresolved_dynamixel_hardware_interface gz-ros2-control open-manipulator-description rclpy robot-state-publisher ros-gz-bridge ros-gz-image ros-gz-sim ros2-control ros2-controllers rviz2 xacro ];
+  propagatedBuildInputs = [ _unresolved_dynamixel_hardware_interface rclpy ros-gz-bridge ros-gz-image ros-gz-sim ];
+  passthru.rosExecDepends = [ gz-ros2-control open-manipulator-description rclpy robot-state-publisher ros-gz-bridge ros-gz-image ros-gz-sim ros2-control ros2-controllers rviz2 xacro ];
 
   meta = {
     description = "OpenMANIPULATOR bringup ROS 2 package.";

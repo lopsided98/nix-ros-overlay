@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-linux tobas-ros2-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-linux tobas-ros2-tools ];
 
   meta = {
     description = "C++ interface for invoking colcon builds and processing build events.";

@@ -15,6 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   propagatedBuildInputs = [ cv-bridge rclpy sensor-msgs std-msgs ];
+  passthru.rosExecDepends = [ cv-bridge rclpy sensor-msgs std-msgs ];
 
   meta = {
     description = "ROS 2 packages for camera calibration and image processing in TurtleBot AutoRace";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common libsForQt5.qwt qt5.qtbase ];
   propagatedBuildInputs = [ ceres-solver fuse-core pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ fuse-core pluginlib rclcpp ];
 
   meta = {
     description = "The fuse_loss package provides a set of commonly used loss functions, such as the basic ones provided by Ceres.";

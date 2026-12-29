@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ sensor-msgs tobas-constants tobas-msgs-adapter tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ sensor-msgs tobas-constants tobas-msgs-adapter tobas-node ];
 
   meta = {
     description = "ROS 2 node that bridges Tobas joint states to standard joint-state interfaces.";

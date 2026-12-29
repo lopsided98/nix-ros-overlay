@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gmock ament-cmake-gtest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-cpp eigen elite-cs-series-sdk launch launch-ros rclcpp yaml-cpp ];
+  propagatedBuildInputs = [ ament-index-cpp eigen elite-cs-series-sdk rclcpp yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp elite-cs-series-sdk launch launch-ros rclcpp ];
 
   meta = {
     description = "Package for extracting the factory calibration from a CS robot and change it such that it can be used by elite_robots_description to gain a correct URDF";

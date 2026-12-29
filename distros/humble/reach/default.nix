@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ gtest ];
   propagatedBuildInputs = [ boost boost-plugin-loader eigen llvmPackages.openmp pcl ros-industrial-cmake-boilerplate yaml-cpp ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ boost-plugin-loader ros-industrial-cmake-boilerplate ];
 
   meta = {
     description = "The reach package";

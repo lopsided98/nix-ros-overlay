@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ];
   propagatedBuildInputs = [ beluga beluga-ros bondcpp message-filters rclcpp rclcpp-components rclcpp-lifecycle sophus std-srvs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ beluga beluga-ros bondcpp message-filters rclcpp rclcpp-components rclcpp-lifecycle sophus std-srvs tf2-ros ];
 
   meta = {
     description = "An AMCL node implementation for ROS2 using Beluga.";

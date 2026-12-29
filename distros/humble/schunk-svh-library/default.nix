@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "cmake";
   buildInputs = [ boost cmake ];
-  propagatedBuildInputs = [ ament-cmake ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ ament-cmake ];
 
   meta = {
     description = "Standalone C++ library for accessing the Schunk five finger hand.";

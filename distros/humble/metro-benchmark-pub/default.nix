@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ];
   propagatedBuildInputs = [ metro-benchmark-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ metro-benchmark-msgs rclcpp ];
 
   meta = {
     description = "Utilities for publishing / processing metro_benchmark_msgs";

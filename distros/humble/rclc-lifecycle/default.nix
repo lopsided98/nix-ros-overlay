@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common osrf-testing-tools-cpp ];
   propagatedBuildInputs = [ lifecycle-msgs rcl-lifecycle rclc std-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ lifecycle-msgs rcl-lifecycle rclc std-msgs ];
 
   meta = {
     description = "rclc lifecycle convenience methods.";

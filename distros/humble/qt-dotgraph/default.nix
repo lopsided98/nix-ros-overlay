@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common python3Packages.pygraphviz ];
-  propagatedBuildInputs = [ python-qt-binding python3Packages.pydot ];
+  propagatedBuildInputs = [ python3Packages.pydot ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ python-qt-binding ];
 
   meta = {
     description = "qt_dotgraph provides helpers to work with dot graphs.";

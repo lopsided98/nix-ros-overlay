@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ joint-state-publisher-gui rviz2 xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ joint-state-publisher-gui rviz2 xacro ];
 
   meta = {
     description = "franka_description contains URDF files and meshes of Franka robots";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ mrpt-io ];
   propagatedBuildInputs = [ mrpt-common mrpt-random mrpt-serialization mrpt-system nanoflann-vendor ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common mrpt-random mrpt-serialization mrpt-system nanoflann-vendor ];
 
   meta = {
     description = "The MRPT C++ library mrpt_math";

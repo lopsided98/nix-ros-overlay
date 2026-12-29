@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ husarion-ugv-msgs nlohmann_json rclcpp ros2-medkit-fault-reporter ros2-medkit-gateway ros2-medkit-msgs sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ros2-medkit-cmake ];
+  passthru.rosExecDepends = [ husarion-ugv-msgs rclcpp ros2-medkit-fault-reporter ros2-medkit-gateway ros2-medkit-msgs sensor-msgs std-msgs ];
 
   meta = {
     description = "Gateway plugin for ros2_medkit that shows a Husarion UGV (Panther, Lynx) as SOVD components with data and faults";

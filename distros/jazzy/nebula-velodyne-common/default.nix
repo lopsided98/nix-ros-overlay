@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ];
   propagatedBuildInputs = [ nebula-core-common yaml-cpp ];
   nativeBuildInputs = [ autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ nebula-core-common ];
 
   meta = {
     description = "Nebula Common Velodyne Libraries and headers";

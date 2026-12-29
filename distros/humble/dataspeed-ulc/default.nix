@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ dataspeed-ulc-can dataspeed-ulc-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ dataspeed-ulc-can dataspeed-ulc-msgs ];
 
   meta = {
     description = "CAN interface to the Universal Lat/Lon Controller (ULC) firmware";

@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-flake8 ament-xmllint ];
-  propagatedBuildInputs = [ rqt-gui rqt-gui-py rqt-msg rqt-py-common ];
+  passthru.rosExecDepends = [ rqt-gui rqt-gui-py rqt-msg rqt-py-common ];
 
   meta = {
     description = "rqt_action provides a feature to introspect all available ROS action types.";

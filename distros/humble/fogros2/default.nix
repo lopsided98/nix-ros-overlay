@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ python3Packages.boto3 python3Packages.paramiko python3Packages.scp rmw-cyclonedds-cpp ros2cli wireguard-tools ];
+  passthru.rosExecDepends = [ rmw-cyclonedds-cpp ros2cli ];
 
   meta = {
     description = "A ROS 2 extension for the cloud deployment of computational graphs in a cloud-provider

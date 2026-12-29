@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python launch launch-param-builder launch-ros srdfdom ];
+  passthru.rosExecDepends = [ ament-index-python launch launch-param-builder launch-ros srdfdom ];
 
   meta = {
     description = "Python library for loading moveit config parameters in launch files";

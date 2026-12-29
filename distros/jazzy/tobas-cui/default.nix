@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-keyboard tobas-keyboard-teleop ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-keyboard tobas-keyboard-teleop ];
 
   meta = {
     description = "Aggregation package for Tobas command-line and keyboard user interfaces.";

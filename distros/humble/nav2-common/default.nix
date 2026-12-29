@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake-python ];
   propagatedBuildInputs = [ ament-cmake-core launch launch-ros osrf-pycommon python3Packages.pyyaml rclpy ];
   nativeBuildInputs = [ ament-cmake-core ];
+  passthru.rosExecDepends = [ launch launch-ros osrf-pycommon rclpy ];
 
   meta = {
     description = "Common support functionality used throughout the navigation 2 stack";

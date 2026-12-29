@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock lifecycle-msgs rclcpp-lifecycle test-msgs ];
   propagatedBuildInputs = [ ament-cmake boost fmt libcap rclcpp rclcpp-action ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rclcpp-action ];
 
   meta = {
     description = "Contains a set of tools that can be used from a hard

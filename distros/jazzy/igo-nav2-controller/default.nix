@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ action-msgs ament-cmake-gtest ament-index-python lifecycle-msgs nav2-controller nav2-msgs python3 python3Packages.pyyaml rclpy tf2-ros-py ];
   propagatedBuildInputs = [ geometry-msgs nav-msgs nav2-core nav2-costmap-2d pluginlib rcl-interfaces rclcpp rclcpp-lifecycle std-msgs tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs nav-msgs nav2-core nav2-costmap-2d pluginlib rcl-interfaces rclcpp rclcpp-lifecycle std-msgs tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "CPU information-geometric Ackermann local controller plugin for Nav2 Jazzy.";

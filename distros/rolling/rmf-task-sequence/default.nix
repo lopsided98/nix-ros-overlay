@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-catch2 ament-cmake-uncrustify ];
   propagatedBuildInputs = [ nlohmann-json-schema-validator-vendor nlohmann_json rmf-api-msgs rmf-task rmf-traffic ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ nlohmann-json-schema-validator-vendor rmf-api-msgs rmf-task rmf-traffic ];
 
   meta = {
     description = "Implementation of phase-sequence tasks for the Robotics Middleware Framework";

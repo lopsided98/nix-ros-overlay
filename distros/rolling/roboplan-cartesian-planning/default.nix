@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest roboplan-example-models ];
   propagatedBuildInputs = [ roboplan-common roboplan-core roboplan-oink roboplan-toppra ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ roboplan-common roboplan-core roboplan-oink roboplan-toppra ];
 
   meta = {
     description = "Cartesian path planner for RoboPlan.";

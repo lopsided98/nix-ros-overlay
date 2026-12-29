@@ -14,7 +14,8 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ graphviz python3Packages.pyyaml rclpy tf2-msgs tf2-py tf2-ros-py ];
+  propagatedBuildInputs = [ graphviz python3Packages.pyyaml ];
+  passthru.rosExecDepends = [ rclpy tf2-msgs tf2-py tf2-ros-py ];
 
   meta = {
     description = "tf2_tools";

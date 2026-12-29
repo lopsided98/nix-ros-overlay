@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-string-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-string-tools ];
 
   meta = {
     description = "Library for reading, editing, and exporting wpa_supplicant network configuration.";

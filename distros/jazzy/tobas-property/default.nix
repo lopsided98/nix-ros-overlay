@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-property-client tobas-property-common tobas-property-msgs tobas-property-server tobas-property-tree ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-property-client tobas-property-common tobas-property-msgs tobas-property-server tobas-property-tree ];
 
   meta = {
     description = "Aggregation package for the Tobas distributed property service.";

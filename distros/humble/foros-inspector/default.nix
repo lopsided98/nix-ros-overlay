@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-common ];
   propagatedBuildInputs = [ foros-msgs ncurses rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ foros-msgs rclcpp ];
 
   meta = {
     description = "Fail over ROS inspector";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ cxxopts tobas-std-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-std-tools ];
 
   meta = {
     description = "Linux utilities for devices, processes, files, real-time scheduling, memory locking, and subprocesses.";

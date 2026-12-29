@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-catch2 ament-cmake-uncrustify ];
   propagatedBuildInputs = [ eigen rmf-battery rmf-utils ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ rmf-battery rmf-utils ];
 
   meta = {
     description = "Package for managing tasks in the Robotics Middleware Framework";

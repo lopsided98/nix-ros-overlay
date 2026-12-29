@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common performance-test-fixture rcutils rosidl-default-generators rosidl-default-runtime std-msgs ];
   propagatedBuildInputs = [ builtin-interfaces rcl rcpputils rmw statistics-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ builtin-interfaces rcl rcpputils rmw statistics-msgs ];
 
   meta = {
     description = "Lightweight aggregation utilities to collect statistics and measure message metrics.";

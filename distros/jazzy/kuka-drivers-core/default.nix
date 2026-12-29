@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake rosidl-default-generators ];
   propagatedBuildInputs = [ controller-manager lifecycle-msgs rclcpp rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ controller-manager lifecycle-msgs rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "Package containing ROS2 core functions for KUKA robots";

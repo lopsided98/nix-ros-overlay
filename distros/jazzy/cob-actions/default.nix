@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-common ];
-  propagatedBuildInputs = [ action-msgs actionlib-msgs builtin-interfaces geometry-msgs rosidl-default-runtime ];
+  propagatedBuildInputs = [ action-msgs actionlib-msgs builtin-interfaces geometry-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ action-msgs actionlib-msgs builtin-interfaces geometry-msgs rosidl-default-runtime ];
 
   meta = {
     description = "This Package contains Care-O-bot specific action definitions.";

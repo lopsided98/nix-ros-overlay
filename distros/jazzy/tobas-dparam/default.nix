@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-dparam-client tobas-dparam-common tobas-dparam-msgs tobas-dparam-server ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-dparam-client tobas-dparam-common tobas-dparam-msgs tobas-dparam-server ];
 
   meta = {
     description = "Aggregation package for Tobas distributed dynamic parameter services.";

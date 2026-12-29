@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common osrf-testing-tools-cpp rmw-implementation-cmake test-msgs ];
   propagatedBuildInputs = [ action-msgs ament-cmake-ros-core rcl rcutils rmw rosidl-runtime-c ];
   nativeBuildInputs = [ ament-cmake-gen-version-h ament-cmake-ros ament-cmake-ros-core ];
+  passthru.rosExecDepends = [ action-msgs rcl rcutils rmw rosidl-runtime-c ];
 
   meta = {
     description = "Package containing a C-based ROS action implementation";

@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ _unresolved_ignition-gazebo6 andino-description andino-slam nav2-bringup nav2-common ros-gz-bridge ros-gz-sim ros2launch rviz2 xacro ];
+  propagatedBuildInputs = [ _unresolved_ignition-gazebo6 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ andino-description andino-slam nav2-bringup nav2-common ros-gz-bridge ros-gz-sim ros2launch rviz2 xacro ];
 
   meta = {
     description = "Launch Gazebo simulation with andino robot.";

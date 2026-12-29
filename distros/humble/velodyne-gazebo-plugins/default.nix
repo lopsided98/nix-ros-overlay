@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ gazebo-dev gazebo-msgs gazebo-ros rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-dev gazebo-msgs gazebo-ros rclcpp sensor-msgs ];
 
   meta = {
     description = "Gazebo plugin to provide simulated data from Velodyne laser scanners.";

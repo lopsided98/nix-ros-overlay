@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python ros-environment ];
-  propagatedBuildInputs = [ action-msgs angles audio-common-msgs flac geometry-msgs jsk-ros1-ros2-compat python3Packages.numpy python3Packages.pyaudio rclpy sound-play-msgs speech-recognition-msgs std-msgs tf-transformations tf2-ros ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
+  propagatedBuildInputs = [ flac python3Packages.numpy python3Packages.pyaudio ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
+  passthru.rosExecDepends = [ action-msgs angles audio-common-msgs geometry-msgs jsk-ros1-ros2-compat rclpy sound-play-msgs speech-recognition-msgs std-msgs tf-transformations tf2-ros ];
 
   meta = {
     description = "The respeaker_ros package";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake git ];
   propagatedBuildInputs = [ liblz4-vendor zstd-vendor ];
   nativeBuildInputs = [ ament-cmake git ];
+  passthru.rosExecDepends = [ liblz4-vendor zstd-vendor ];
 
   meta = {
     description = "mcap vendor package";

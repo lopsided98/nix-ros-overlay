@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ eigen moveit-core pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ moveit-core pluginlib rclcpp ];
 
   meta = {
     description = "MoveIt 2 planning response adapter that retimes a planned path (TOPP-RA) so one

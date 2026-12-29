@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros2-medkit-cmake ];
   checkInputs = [ ament-cmake-clang-format ament-cmake-clang-tidy ament-cmake-gtest ament-lint-auto ament-lint-common launch-testing-ament-cmake launch-testing-ros ros2-medkit-fault-manager ];
-  propagatedBuildInputs = [ ament-index-python launch launch-ros rcl-interfaces rclcpp ros2-medkit-fault-reporter ros2-medkit-msgs ];
+  propagatedBuildInputs = [ rcl-interfaces rclcpp ros2-medkit-fault-reporter ros2-medkit-msgs ];
   nativeBuildInputs = [ ament-cmake ros2-medkit-cmake ];
+  passthru.rosExecDepends = [ ament-index-python launch launch-ros rcl-interfaces rclcpp ros2-medkit-fault-reporter ros2-medkit-msgs ];
 
   meta = {
     description = "Bridge node promoting ROS2 /rosout log entries to FaultManager faults";

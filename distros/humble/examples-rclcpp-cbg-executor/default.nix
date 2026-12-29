@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp std-msgs ];
 
   meta = {
     description = "Example for multiple Executor instances in one process, using the callback-group-level interface of the Executor class.";

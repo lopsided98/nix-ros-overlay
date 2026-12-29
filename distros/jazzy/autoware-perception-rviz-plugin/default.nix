@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake autoware-cmake boost ];
   checkInputs = [ ament-lint-auto autoware-lint-common ];
-  propagatedBuildInputs = [ autoware-lanelet2-extension autoware-map-msgs autoware-perception-msgs pluginlib qt5.qtbase rviz-common rviz-default-plugins rviz2 tf2-geometry-msgs tf2-ros visualization-msgs ];
+  propagatedBuildInputs = [ autoware-lanelet2-extension autoware-map-msgs autoware-perception-msgs pluginlib qt5.qtbase rviz-common rviz-default-plugins tf2-geometry-msgs tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-lanelet2-extension autoware-map-msgs autoware-perception-msgs pluginlib rviz-common rviz-default-plugins rviz2 tf2-geometry-msgs tf2-ros visualization-msgs ];
 
   meta = {
     description = "Contains plugins to visualize object detection outputs";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ cv-bridge python-qt-binding qt5.qtbase sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-pytest ament-cmake-python ];
+  passthru.rosExecDepends = [ cv-bridge python-qt-binding sensor-msgs ];
 
   meta = {
     description = "A package that converts a ros image msg to a qimage object";

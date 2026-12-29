@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment ];
-  propagatedBuildInputs = [ jsk-interactive-marker jsk-rqt-plugins jsk-rviz-plugins ];
   nativeBuildInputs = [ ament-cmake ros-environment ];
+  passthru.rosExecDepends = [ jsk-interactive-marker jsk-rqt-plugins jsk-rviz-plugins ];
 
   meta = {
     description = "<p>Metapackage that contains visualization package for jsk-ros-pkg</p>";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rqt-image-overlay-layer vision-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ rqt-image-overlay-layer vision-msgs ];
 
   meta = {
     description = "Collection of RQt Image Overlay Plugins for Vision Msgs";

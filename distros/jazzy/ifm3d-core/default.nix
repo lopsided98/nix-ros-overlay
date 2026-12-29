@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ boost cmake ];
   propagatedBuildInputs = [ curl cv-bridge glog pcl xmlrpc_c ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ cv-bridge ];
 
   meta = {
     description = "Library and Utilities for working with ifm pmd-based 3D ToF Cameras";

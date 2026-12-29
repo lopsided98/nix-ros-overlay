@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ qb-device-bringup qb-device-driver qb-device-msgs qb-device-ros2-control ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ qb-device-bringup qb-device-driver qb-device-msgs qb-device-ros2-control ];
 
   meta = {
     description = "This package contains a device-independent ROS interface for qbrobotics® devices.";

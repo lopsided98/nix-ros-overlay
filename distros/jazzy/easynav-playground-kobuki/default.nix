@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python easynav-costmap-localizer easynav-costmap-maps-manager easynav-costmap-planner easynav-diagnostic-recovery easynav-interfaces easynav-mhamcl-localizer easynav-mpc-controller easynav-mppi-controller easynav-playground-kobuki-worlds easynav-regulated-pp-controller easynav-routes-maps-manager easynav-serest-controller easynav-simple-controller easynav-simple-localizer easynav-simple-maps-manager easynav-simple-planner easynav-simple-recovery easynav-system launch launch-ros launch-yaml python3Packages.pyyaml ros2topic rviz2 ];
+  propagatedBuildInputs = [ python3Packages.pyyaml ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-python easynav-costmap-localizer easynav-costmap-maps-manager easynav-costmap-planner easynav-diagnostic-recovery easynav-interfaces easynav-mhamcl-localizer easynav-mpc-controller easynav-mppi-controller easynav-playground-kobuki-worlds easynav-regulated-pp-controller easynav-routes-maps-manager easynav-serest-controller easynav-simple-controller easynav-simple-localizer easynav-simple-maps-manager easynav-simple-planner easynav-simple-recovery easynav-system launch launch-ros launch-yaml ros2topic rviz2 ];
 
   meta = {
     description = "Easy Navigation playground with a Kobuki: EasyNav configurations and launchers for the Kobuki simulation (costmap with RPP, MPPI, MPC, SeReST, MH-AMCL, routes and safety mode; Simple; mapping; multirobot).";

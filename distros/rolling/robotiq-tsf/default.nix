@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-index-python ament-lint-auto ament-lint-common python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-cpp eigen geometry-msgs launch launch-ros python3Packages.numpy rclcpp rclpy robotiq-description robotiq-tactile-sdk-vendor rosidl-default-generators rosidl-default-runtime rviz2 sensor-msgs std-msgs tf2-ros visualization-msgs ];
+  propagatedBuildInputs = [ ament-index-cpp eigen python3Packages.numpy rclcpp robotiq-tactile-sdk-vendor rosidl-default-generators sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp geometry-msgs launch launch-ros rclcpp rclpy robotiq-description robotiq-tactile-sdk-vendor rosidl-default-runtime rviz2 sensor-msgs std-msgs tf2-ros visualization-msgs ];
 
   meta = {
     description = "ROS 2 tactile sensing package for the Robotiq TSF-85 (Humble, Jazzy, Lyrical).";

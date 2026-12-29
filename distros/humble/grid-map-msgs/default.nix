@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake grid-map-cmake-helpers ];
   propagatedBuildInputs = [ geometry-msgs rclcpp rosidl-default-generators std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp rosidl-default-generators std-msgs ];
 
   meta = {
     description = "Definition of the multi-layered grid map message type.";

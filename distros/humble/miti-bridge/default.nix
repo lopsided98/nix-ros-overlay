@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake libmiti ];
   checkInputs = [ ament-cmake-gtest sensor-msgs std-msgs std-srvs tf2-msgs ];
-  propagatedBuildInputs = [ ament-index-cpp launch-ros rclcpp rcpputils rmw ros2launch rosgraph-msgs rosidl-typesupport-introspection-cpp ];
+  propagatedBuildInputs = [ ament-index-cpp rclcpp rcpputils rmw rosgraph-msgs rosidl-typesupport-introspection-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp launch-ros rclcpp rcpputils rmw ros2launch rosgraph-msgs rosidl-typesupport-introspection-cpp ];
 
   meta = {
     description = "Serves a ROS 2 robot's topics, services, parameters and meshes to MITI over the MITI protocol, on libmiti.";

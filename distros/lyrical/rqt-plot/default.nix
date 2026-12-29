@@ -16,7 +16,8 @@ buildRosPackage {
   buildType = "ament_python";
   buildInputs = [ qt5or6.qtbase ];
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest test-msgs ];
-  propagatedBuildInputs = [ ament-index-python python-qt-binding python3Packages.matplotlib python3Packages.numpy qt-gui-py-common rclpy rosidl-parser rosidl-runtime-py rqt-gui rqt-gui-py rqt-py-common std-msgs ];
+  propagatedBuildInputs = [ python3Packages.matplotlib python3Packages.numpy ];
+  passthru.rosExecDepends = [ ament-index-python python-qt-binding qt-gui-py-common rclpy rosidl-parser rosidl-runtime-py rqt-gui rqt-gui-py rqt-py-common std-msgs ];
 
   meta = {
     description = "rqt_plot provides a GUI plugin visualizing numeric values in a 2D plot using different plotting backends.";

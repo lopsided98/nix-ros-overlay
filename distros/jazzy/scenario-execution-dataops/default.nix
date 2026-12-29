@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ libyaml scenario-execution ];
+  passthru.rosExecDepends = [ scenario-execution ];
 
   meta = {
     description = "Scenario Execution library for data operations";

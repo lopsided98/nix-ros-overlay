@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ eigen fcl kdl-parser rclcpp sensor-msgs std-msgs urdf visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ kdl-parser rclcpp sensor-msgs std-msgs urdf visualization-msgs ];
 
   meta = {
     description = "This package implements a self-collision detection system for the follower robot during

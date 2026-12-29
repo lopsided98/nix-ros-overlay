@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ qc-buffer-backend-msgs rcutils rmw rosidl-buffer ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ qc-buffer-backend-msgs rcutils rmw rosidl-buffer ];
 
   meta = {
     description = "ION/dma-buf backed rosidl::Buffer storage for Qualcomm platforms,

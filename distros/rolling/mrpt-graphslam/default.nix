@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ python3Packages.numpy ];
   propagatedBuildInputs = [ mrpt-gui mrpt-slam ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-gui mrpt-slam ];
 
   meta = {
     description = "The MRPT C++ library mrpt_graphslam";

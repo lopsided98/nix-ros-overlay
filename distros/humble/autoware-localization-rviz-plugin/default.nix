@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ autoware-internal-debug-msgs autoware-vehicle-info-utils geometry-msgs qt5.qtbase rclcpp rviz-common rviz-default-plugins tf2-ros ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-internal-debug-msgs autoware-vehicle-info-utils geometry-msgs rclcpp rviz-common rviz-default-plugins tf2-ros ];
 
   meta = {
     description = "The autoware_localization_rviz_plugin package";

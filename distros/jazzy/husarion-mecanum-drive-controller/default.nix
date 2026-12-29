@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake generate-parameter-library ];
   propagatedBuildInputs = [ control-toolbox controller-interface geometry-msgs hardware-interface nav-msgs pluginlib rclcpp rclcpp-lifecycle rcpputils realtime-tools tf2 tf2-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ control-toolbox controller-interface geometry-msgs hardware-interface nav-msgs pluginlib rclcpp rclcpp-lifecycle rcpputils realtime-tools tf2 tf2-msgs ];
 
   meta = {
     description = "Controller for a mecanum drive mobile base.";

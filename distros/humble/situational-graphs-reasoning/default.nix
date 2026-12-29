@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ _unresolved_python3-pytorch-pip _unresolved_python3-torch-geometric-pip python3Packages.colorama python3Packages.matplotlib python3Packages.networkx python3Packages.numpy python3Packages.protobuf python3Packages.seaborn python3Packages.shapely situational-graphs-datasets situational-graphs-msgs situational-graphs-reasoning-msgs situational-graphs-wrapper ];
+  passthru.rosExecDepends = [ situational-graphs-datasets situational-graphs-msgs situational-graphs-reasoning-msgs situational-graphs-wrapper ];
 
   meta = {
     description = "Graph reasoning for extracting semantic concepts using GNNs";

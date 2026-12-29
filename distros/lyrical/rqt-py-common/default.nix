@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto ament-lint-common rosidl-default-generators rosidl-default-runtime ];
-  propagatedBuildInputs = [ python-qt-binding qt-gui qt5or6.qtbase rclpy ];
+  propagatedBuildInputs = [ qt5or6.qtbase rclpy ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ python-qt-binding qt-gui rclpy ];
 
   meta = {
     description = "rqt_py_common provides common functionality for rqt plugins written in Python.

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-ros2-tools tobas-ssh-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-ros2-tools tobas-ssh-msgs ];
 
   meta = {
     description = "C++ ROS 2 client for remote command execution and file transfer over SSH.";

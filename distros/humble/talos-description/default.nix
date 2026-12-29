@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common launch-testing-ament-cmake urdf-test ];
-  propagatedBuildInputs = [ launch launch-pal launch-param-builder launch-ros pal-urdf-utils talos-controller-configuration talos-description-calibration talos-description-inertial xacro ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ launch launch-pal launch-param-builder launch-ros pal-urdf-utils talos-controller-configuration talos-description-calibration talos-description-inertial xacro ];
 
   meta = {
     description = "The talos_description package";

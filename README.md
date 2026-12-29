@@ -219,7 +219,7 @@ command line. For example, the following command updates just the
 `jazzy` distro:
 
 ```
-nix run .#update-overlay -- --dry-run --output-repository-path . --tar-archive-dir .tar --no-branch --ros-distro jazzy
+nix run .#update-overlay -- --dry-run --output-repository-path . --tar-archive-dir .tar --no-branch --no-propagate-exec-depends --ros-distro jazzy
 ```
 
 You can also regenerate the overlay from a custom version of the

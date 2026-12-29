@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ xorg.xorgserver ];
   propagatedBuildInputs = [ eigen glfw3 libGL libGLU libxrandr libxxf86vm mrpt-opengl qt5.qtbase wxwidgets_3_2 ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-opengl ];
 
   meta = {
     description = "The MRPT C++ library mrpt_gui";

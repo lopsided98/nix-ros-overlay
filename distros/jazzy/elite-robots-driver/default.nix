@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common launch-testing-ament-cmake ];
-  propagatedBuildInputs = [ backward-ros builtin-interfaces control-msgs controller-manager controller-manager-msgs elite-cs-series-sdk elite-robots-dashboard-msgs elite-robots-description elite-robots-msgs force-torque-sensor-broadcaster geometry-msgs hardware-interface joint-state-broadcaster joint-state-publisher joint-trajectory-controller launch launch-ros moveit-msgs pal-statistics pluginlib position-controllers rclcpp rclcpp-action rclcpp-components rclcpp-lifecycle rclpy realtime-tools robot-state-publisher ros2-control ros2-controllers ros2-controllers-test-nodes rviz2 sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros trajectory-msgs urdf velocity-controllers xacro ];
+  propagatedBuildInputs = [ backward-ros control-msgs controller-manager controller-manager-msgs elite-cs-series-sdk elite-robots-dashboard-msgs elite-robots-description elite-robots-msgs geometry-msgs hardware-interface launch launch-ros moveit-msgs pal-statistics pluginlib rclcpp rclcpp-action rclcpp-components rclcpp-lifecycle rclpy realtime-tools ros2-control ros2-controllers sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros trajectory-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros builtin-interfaces control-msgs controller-manager controller-manager-msgs elite-cs-series-sdk elite-robots-dashboard-msgs elite-robots-description elite-robots-msgs force-torque-sensor-broadcaster geometry-msgs hardware-interface joint-state-broadcaster joint-state-publisher joint-trajectory-controller launch launch-ros moveit-msgs pal-statistics pluginlib position-controllers rclcpp rclcpp-action rclcpp-components rclcpp-lifecycle rclpy realtime-tools robot-state-publisher ros2-control ros2-controllers ros2-controllers-test-nodes rviz2 sensor-msgs std-msgs std-srvs tf2-geometry-msgs tf2-ros trajectory-msgs urdf velocity-controllers xacro ];
 
   meta = {
     description = "Elite CS series robot ros2 driver";

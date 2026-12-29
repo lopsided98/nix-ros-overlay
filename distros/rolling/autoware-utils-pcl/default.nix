@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ autoware-utils-tf pcl-conversions pcl-ros ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-utils-tf pcl-conversions pcl-ros ];
 
   meta = {
     description = "The autoware_utils_pcl package";

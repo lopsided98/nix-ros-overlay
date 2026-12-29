@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ boost tobas-path-tools tobas-property-common tobas-property-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-path-tools tobas-property-common tobas-property-msgs ];
 
   meta = {
     description = "Hierarchical property storage and lookup library.";

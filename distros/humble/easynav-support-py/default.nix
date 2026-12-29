@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-cmake-pytest ament-copyright ament-flake8 ament-pep257 ament-xmllint python3Packages.pytest ];
-  propagatedBuildInputs = [ easynav-interfaces geometry-msgs nav-msgs rclpy ];
+  passthru.rosExecDepends = [ easynav-interfaces geometry-msgs nav-msgs rclpy ];
 
   meta = {
     description = "Support utilities for EasyNav in Python: GoalManagerClient and tests.";

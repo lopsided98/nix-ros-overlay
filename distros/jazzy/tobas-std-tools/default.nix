@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake eigen ];
   propagatedBuildInputs = [ tobas-algorithm tobas-math tobas-time-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-algorithm tobas-math tobas-time-tools ];
 
   meta = {
     description = "Library containing basic functionality comparable to extensions of the standard library.";

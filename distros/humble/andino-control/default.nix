@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-clang-format ];
-  propagatedBuildInputs = [ andino-base andino-description controller-manager diff-drive-controller joint-state-broadcaster ros2controlcli ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ andino-base andino-description controller-manager diff-drive-controller joint-state-broadcaster ros2controlcli ];
 
   meta = {
     description = "The andino_control package";

@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-pytest ament-cmake-ros ament-lint-auto ament-lint-common launch-ros launch-testing launch-testing-ament-cmake python3Packages.pytest rclpy rmw-fastrtps-cpp ];
-  propagatedBuildInputs = [ cuda-buffer-py python3-torch-cuda-vendor torch-conversions-py ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ cuda-buffer-py python3-torch-cuda-vendor torch-conversions-py ];
 
   meta = {
     description = "CUDA conversion plugin for Python Torch tensor messages.";

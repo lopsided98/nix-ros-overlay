@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ grid-map-core octomap ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ grid-map-core octomap ];
 
   meta = {
     description = "Conversions between grid maps and OctoMap types.";

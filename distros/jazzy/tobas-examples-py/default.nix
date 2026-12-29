@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ python3Packages.pytest ];
-  propagatedBuildInputs = [ rclpy tobas-msgs ];
+  passthru.rosExecDepends = [ rclpy tobas-msgs ];
 
   meta = {
     description = "Package containing example user scripts.";

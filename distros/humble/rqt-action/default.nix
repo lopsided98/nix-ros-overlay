@@ -14,7 +14,7 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ python-qt-binding rclpy rqt-gui rqt-gui-py rqt-msg rqt-py-common ];
+  passthru.rosExecDepends = [ python-qt-binding rclpy rqt-gui rqt-gui-py rqt-msg rqt-py-common ];
 
   meta = {
     description = "rqt_action provides a feature to introspect all available ROS

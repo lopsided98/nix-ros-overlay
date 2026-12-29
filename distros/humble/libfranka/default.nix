@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake eigen ];
   propagatedBuildInputs = [ fmt pinocchio poco tinyxml-2 ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ pinocchio ];
 
   meta = {
     description = "libfranka is a C++ library for Franka Robotics research robots";

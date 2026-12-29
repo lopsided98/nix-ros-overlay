@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ boost console-bridge linuxHeaders pluginlib ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ pluginlib ];
 
   meta = {
     description = "Clearpath's CAN interface description with helpers for filtering and driver implementation. Further a socketcan implementation based on boost::asio is included.";

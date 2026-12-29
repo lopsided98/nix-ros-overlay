@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ouxt-lint-common ];
   propagatedBuildInputs = [ rclcpp rviz2 std-msgs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rviz2 std-msgs visualization-msgs ];
 
   meta = {
     description = "The color_names package";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ecl-concepts ecl-license ecl-mpl ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ ecl-concepts ecl-license ecl-mpl ];
 
   meta = {
     description = "Includes various supporting tools and utilities for c++ programming.";

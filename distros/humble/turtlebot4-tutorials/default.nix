@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ turtlebot4-cpp-tutorials turtlebot4-python-tutorials ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ turtlebot4-cpp-tutorials turtlebot4-python-tutorials ];
 
   meta = {
     description = "Turtlebot4 Tutorials Metapackage";

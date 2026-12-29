@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ launch-testing-ament-cmake robot-state-publisher ros2launch ];
   propagatedBuildInputs = [ boost gazebo-dev gazebo-ros geometry-msgs nav-msgs rclcpp sensor-msgs tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-dev gazebo-ros geometry-msgs nav-msgs rclcpp sensor-msgs tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "Planar move of objects in gazebo";

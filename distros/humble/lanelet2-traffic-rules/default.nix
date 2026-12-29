@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ gtest ];
   propagatedBuildInputs = [ lanelet2-core mrt-cmake-modules ];
   nativeBuildInputs = [ ament-cmake-core mrt-cmake-modules ];
+  passthru.rosExecDepends = [ lanelet2-core ];
 
   meta = {
     description = "Package for interpreting traffic rules in a lanelet map";

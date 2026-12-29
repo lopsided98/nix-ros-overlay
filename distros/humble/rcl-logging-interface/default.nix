@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common rcpputils ];
   propagatedBuildInputs = [ rcutils ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ rcutils ];
 
   meta = {
     description = "Interface that rcl_logging backends needs to implement.";

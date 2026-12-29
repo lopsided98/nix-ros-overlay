@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ eidos-msgs eigen geometry-msgs gtsam nav-msgs pcl pcl-conversions pluginlib rclcpp rclcpp-lifecycle sensor-msgs small-gicp-vendor sqlite tf2 tf2-geometry-msgs tf2-ros visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ eidos-msgs geometry-msgs gtsam nav-msgs pcl-conversions pluginlib rclcpp rclcpp-lifecycle sensor-msgs small-gicp-vendor tf2 tf2-geometry-msgs tf2-ros visualization-msgs ];
 
   meta = {
     description = "Plugin-based LiDAR-Inertial-GNSS SLAM system (v2 architecture)";

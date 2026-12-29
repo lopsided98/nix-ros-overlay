@@ -17,6 +17,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common sdformat-test-files ];
   propagatedBuildInputs = [ ament-cmake-ros pluginlib rcutils sdformat-vendor tinyxml-2 urdf urdf-parser-plugin urdfdom-headers ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ sdformat-vendor urdf urdf-parser-plugin ];
 
   meta = {
     description = "URDF plugin to parse SDFormat XML into URDF C++ DOM objects.";

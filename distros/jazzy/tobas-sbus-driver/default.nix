@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ boost tobas-linux tobas-msgs tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-linux tobas-msgs tobas-node ];
 
   meta = {
     description = "SBUS protocol driver library and ROS 2 receiver node.";

@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ controller-manager joint-state-broadcaster ros2controlcli topic-tools ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ controller-manager joint-state-broadcaster ros2controlcli topic-tools ];
 
   meta = {
     description = "The omni_base_controller_configuration package";

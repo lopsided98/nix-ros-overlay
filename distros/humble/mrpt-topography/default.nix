@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ python3Packages.numpy ];
   propagatedBuildInputs = [ mrpt-common mrpt-math ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-common mrpt-math ];
 
   meta = {
     description = "The MRPT C++ library mrpt_topography";

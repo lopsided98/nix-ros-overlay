@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mola-common mola-kernel mola-yaml mrpt-core mrpt-maps mrpt-obs mrpt-system ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-common mola-kernel mola-yaml mrpt-core mrpt-maps mrpt-obs mrpt-system ];
 
   meta = {
     description = "Offline RawDataSource from LiDAR datasets stored as `.bin` files in the Kitti binary format";

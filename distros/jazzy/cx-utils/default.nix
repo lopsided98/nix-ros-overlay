@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ clips-vendor fmt rclcpp spdlog ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ clips-vendor rclcpp ];
 
   meta = {
     description = "Utilities for the ROS2 CLIPS-Executive";

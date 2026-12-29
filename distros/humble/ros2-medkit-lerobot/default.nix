@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros2-medkit-cmake ];
   checkInputs = [ ament-cmake-clang-format ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ ament-index-python launch nlohmann_json python3Packages.pyyaml rclcpp ros2-medkit-gateway std-msgs ];
+  propagatedBuildInputs = [ nlohmann_json python3Packages.pyyaml rclcpp ros2-medkit-gateway std-msgs ];
   nativeBuildInputs = [ ament-cmake ros2-medkit-cmake ];
+  passthru.rosExecDepends = [ ament-index-python launch rclcpp ros2-medkit-gateway std-msgs ];
 
   meta = {
     description = "Gateway plugin that puts each LeRobot watched by lerobot-medkit in the entity tree, as an external component with its policy and monitor apps.";

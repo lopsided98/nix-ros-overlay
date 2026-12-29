@@ -14,7 +14,7 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ rqt-gui rqt-gui-py rqt-py-common ];
+  passthru.rosExecDepends = [ rqt-gui rqt-gui-py rqt-py-common ];
 
   meta = {
     description = "rqt_service_caller provides a GUI plugin for calling arbitrary services.";

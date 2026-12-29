@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python tf2-geometry-msgs ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common tf2-py tf2-ros-py ];
-  propagatedBuildInputs = [ eigen eigen3-cmake-module geometry-msgs python3Packages.numpy rclcpp rclpy sensor-msgs sensor-msgs-py tf2 ];
+  propagatedBuildInputs = [ eigen eigen3-cmake-module geometry-msgs python3Packages.numpy rclcpp sensor-msgs tf2 ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python eigen3-cmake-module ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp rclpy sensor-msgs sensor-msgs-py tf2 ];
 
   meta = {
     description = "Converts a sensor_msgs/LaserScan into a sensor_msgs/PointCloud2, accounting for the skew of moving robots or tilting laser scanners.";

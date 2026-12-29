@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-copyright ament-flake8 ament-lint-auto ament-lint-common ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ rclpy ];
   nativeBuildInputs = [ ament-cmake-python ];
+  passthru.rosExecDepends = [ rclpy ];
 
   meta = {
     description = "Grasp controller to close with a determined error on position only

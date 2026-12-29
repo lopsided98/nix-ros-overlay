@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-test ament-lint-auto ament-lint-common example-interfaces ];
-  propagatedBuildInputs = [ colcon-rclgd geometry-msgs rclcpp rclcpp-action rclgd-cli ros-babel-fish ros2launch rosgraph-msgs std-msgs tf2-msgs tf2-ros ];
+  propagatedBuildInputs = [ geometry-msgs rclcpp rclcpp-action ros-babel-fish rosgraph-msgs std-msgs tf2-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ colcon-rclgd geometry-msgs rclcpp rclcpp-action rclgd-cli ros-babel-fish ros2launch rosgraph-msgs std-msgs tf2-msgs tf2-ros ];
 
   meta = {
     description = "GODOT implementation of rclcpp";

@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-gtest ament-cmake-xmllint cmake eigen ros-environment ];
   checkInputs = [ ament-lint-auto ament-lint-cmake launch-testing-ament-cmake launch-testing-ros mola-launcher mola-metric-maps mola-test-datasets mrpt-obs nav-msgs rclpy ros2bag rosbag2-interfaces rosbag2-py rosbag2-storage-mcap sensor-msgs ];
-  propagatedBuildInputs = [ cli11 mola-bridge-ros2 mola-common mola-imu-preintegration mola-input-kitti-dataset mola-input-kitti360-dataset mola-input-mulran-dataset mola-input-paris-luco-dataset mola-input-rawlog mola-input-rosbag1 mola-input-rosbag2 mola-kernel mola-launcher mola-metric-maps mola-pose-list mola-relocalization mola-state-estimation-simple mola-state-estimation-smoother mola-viz mola-viz-imgui mola-yaml mp2p-icp mrpt-maps onetbb ];
+  propagatedBuildInputs = [ cli11 mola-common mola-imu-preintegration mola-input-kitti-dataset mola-input-kitti360-dataset mola-input-mulran-dataset mola-input-paris-luco-dataset mola-input-rawlog mola-input-rosbag1 mola-input-rosbag2 mola-kernel mola-pose-list mola-relocalization mola-state-estimation-simple mola-state-estimation-smoother mola-yaml mp2p-icp mrpt-maps onetbb ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gtest cmake ];
+  passthru.rosExecDepends = [ mola-bridge-ros2 mola-common mola-imu-preintegration mola-input-kitti-dataset mola-input-kitti360-dataset mola-input-mulran-dataset mola-input-paris-luco-dataset mola-input-rawlog mola-input-rosbag1 mola-input-rosbag2 mola-kernel mola-launcher mola-metric-maps mola-pose-list mola-relocalization mola-state-estimation-simple mola-state-estimation-smoother mola-viz mola-viz-imgui mola-yaml mp2p-icp mrpt-maps ];
 
   meta = {
     description = "LIDAR odometry system based on MOLA and MRPT components";

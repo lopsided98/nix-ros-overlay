@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ console-bridge console-bridge-vendor tinyxml-2 urdfdom-headers ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ console-bridge-vendor urdfdom-headers ];
 
   meta = {
     description = "A library to access URDFs using the DOM model.";

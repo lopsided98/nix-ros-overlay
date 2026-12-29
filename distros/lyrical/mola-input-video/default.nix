@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ mola-kernel mrpt-hwdrivers mrpt-obs ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-kernel mrpt-hwdrivers mrpt-obs ];
 
   meta = {
     description = "RawDataSource from live or offline video sources";

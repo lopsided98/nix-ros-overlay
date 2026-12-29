@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ament-cmake-gen-version-h ];
   propagatedBuildInputs = [ eigen geometry-msgs hardware-interface joint-limits rclcpp yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ];
+  passthru.rosExecDepends = [ geometry-msgs hardware-interface joint-limits rclcpp ];
 
   meta = {
     description = "Utility library for the RCF control framework: math and orientation helpers, Eigen type aliases, low-pass/ramp/Kalman filters, shared-memory double buffer and YAML transmission parser.";

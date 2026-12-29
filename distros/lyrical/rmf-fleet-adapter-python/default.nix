@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_cmake";
   checkInputs = [ ament-cmake-pytest ];
   propagatedBuildInputs = [ pybind11-json-vendor pybind11-vendor rclpy rmf-fleet-adapter ];
+  passthru.rosExecDepends = [ pybind11-json-vendor pybind11-vendor rclpy rmf-fleet-adapter ];
 
   meta = {
     description = "Python bindings for the rmf_fleet_adapter";

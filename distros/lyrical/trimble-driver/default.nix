@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest launch-testing ];
   propagatedBuildInputs = [ boost diagnostic-msgs geographiclib geometry-msgs libpcap nav-msgs rclcpp rclcpp-components sensor-msgs std-msgs std-srvs tf2 tf2-geometry-msgs tf2-ros trimble-gsof-msgs trimble-interfaces ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ diagnostic-msgs geometry-msgs nav-msgs rclcpp rclcpp-components sensor-msgs std-msgs std-srvs tf2 tf2-geometry-msgs tf2-ros trimble-gsof-msgs trimble-interfaces ];
 
   meta = {
     description = "Connect Trimble products publishing GSOF data to ROS.";

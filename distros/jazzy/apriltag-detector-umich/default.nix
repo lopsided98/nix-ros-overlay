@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ apriltag apriltag-detector apriltag-msgs opencv opencv.cxxdev pluginlib rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto ament-cmake-ros ros-environment ];
+  passthru.rosExecDepends = [ apriltag apriltag-detector apriltag-msgs pluginlib rclcpp sensor-msgs ];
 
   meta = {
     description = "ROS package for apriltag detection with the UMich detector";

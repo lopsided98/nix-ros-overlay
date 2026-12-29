@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ can-msgs diagnostic-msgs rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ can-msgs diagnostic-msgs rclcpp ];
 
   meta = {
     description = "RobStride private-CAN protocol, topic transport, motor lifecycle, and feedback library.";

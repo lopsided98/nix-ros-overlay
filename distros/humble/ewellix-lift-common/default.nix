@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ewellix-description ewellix-interfaces ewellix-moveit-config ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ewellix-description ewellix-interfaces ewellix-moveit-config ];
 
   meta = {
     description = "Metapackage for common Ewellix lift packages";

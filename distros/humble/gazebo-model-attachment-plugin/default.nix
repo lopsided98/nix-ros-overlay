@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python rosidl-default-generators ];
   checkInputs = [ launch-testing-ament-cmake ros2launch ];
-  propagatedBuildInputs = [ gazebo-dev gazebo-model-attachment-plugin-msgs gazebo-msgs gazebo-ros rclcpp rclpy rosidl-default-runtime std-msgs ];
+  propagatedBuildInputs = [ gazebo-dev gazebo-model-attachment-plugin-msgs gazebo-msgs gazebo-ros rclcpp std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ gazebo-dev gazebo-model-attachment-plugin-msgs gazebo-msgs gazebo-ros rclcpp rclpy rosidl-default-runtime std-msgs ];
 
   meta = {
     description = "Model Attachment Plugin";

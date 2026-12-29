@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ builtin-interfaces control-msgs controller-manager elite-robots-description elite-robots-moveit-config ign-ros2-control joint-state-broadcaster joint-state-publisher joint-trajectory-controller launch launch-ros position-controllers python3Packages.pyyaml rclpy robot-state-publisher ros-gz-bridge ros-gz-sim rosgraph-msgs rviz2 sensor-msgs trajectory-msgs urdf velocity-controllers xacro ];
+  propagatedBuildInputs = [ python3Packages.pyyaml ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ builtin-interfaces control-msgs controller-manager elite-robots-description elite-robots-moveit-config ign-ros2-control joint-state-broadcaster joint-state-publisher joint-trajectory-controller launch launch-ros position-controllers rclpy robot-state-publisher ros-gz-bridge ros-gz-sim rosgraph-msgs rviz2 sensor-msgs trajectory-msgs urdf velocity-controllers xacro ];
 
   meta = {
     description = "Example and configuration files for Gazebo simulation of Elite Robots robot manipulators.";

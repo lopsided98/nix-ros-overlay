@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ gtest lanelet2-maps ];
   propagatedBuildInputs = [ lanelet2-core lanelet2-io lanelet2-projection lanelet2-routing lanelet2-traffic-rules mrt-cmake-modules ];
   nativeBuildInputs = [ ament-cmake-core mrt-cmake-modules ];
+  passthru.rosExecDepends = [ lanelet2-core lanelet2-io lanelet2-projection lanelet2-routing lanelet2-traffic-rules ];
 
   meta = {
     description = "Package for sanitizing lanelet maps";

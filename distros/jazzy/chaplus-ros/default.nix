@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ros-environment ];
-  propagatedBuildInputs = [ ament-index-python jsk-ros1-ros2-compat python3Packages.requests rclpy std-msgs ];
+  buildInputs = [ ament-cmake jsk-ros1-ros2-compat ros-environment ];
+  propagatedBuildInputs = [ python3Packages.requests ];
   nativeBuildInputs = [ ament-cmake jsk-ros1-ros2-compat ros-environment ];
+  passthru.rosExecDepends = [ ament-index-python jsk-ros1-ros2-compat rclpy std-msgs ];
 
   meta = {
     description = "The ROS package for chaplus service";

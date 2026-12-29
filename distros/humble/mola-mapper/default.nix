@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-gtest ament-cmake-xmllint cmake ros-environment ];
   checkInputs = [ ament-lint-auto ament-lint-cmake mola-test-datasets rosbag2-storage-mcap ];
-  propagatedBuildInputs = [ gtsam mola-common mola-georeferencing mola-gtsam-factors mola-input-rosbag1 mola-input-rosbag2 mola-kernel mola-launcher mola-lidar-odometry mola-sm-loop-closure mola-state-estimation-smoother mola-viz mola-yaml mp2p-icp mrpt-maps mrpt-poses ];
+  propagatedBuildInputs = [ gtsam mola-common mola-georeferencing mola-gtsam-factors mola-kernel mola-sm-loop-closure mola-yaml mp2p-icp mrpt-maps mrpt-poses ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gtest cmake ];
+  passthru.rosExecDepends = [ gtsam mola-common mola-georeferencing mola-gtsam-factors mola-input-rosbag1 mola-input-rosbag2 mola-kernel mola-launcher mola-lidar-odometry mola-sm-loop-closure mola-state-estimation-smoother mola-viz mola-yaml mp2p-icp mrpt-maps mrpt-poses ];
 
   meta = {
     description = "Central SLAM package: online fusion of LIO/VIO/IMU/GNSS/wheels with loop closure and geo-referencing, based on MOLA and MRPT components";

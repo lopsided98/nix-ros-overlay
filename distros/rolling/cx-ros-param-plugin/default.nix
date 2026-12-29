@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ cx-plugin cx-utils pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ cx-plugin cx-utils pluginlib rclcpp ];
 
   meta = {
     description = "CLIPS plugin to retrieve ROS params from own or other nodes";

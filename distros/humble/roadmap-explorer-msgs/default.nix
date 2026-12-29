@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ros-environment ];
   propagatedBuildInputs = [ geometry-msgs rclcpp rosidl-default-generators ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp rosidl-default-generators ];
 
   meta = {
     description = "A package that has the ROS 2 interfaces for running roadmap-explorer";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-mission-items tobas-mission-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-mission-items tobas-mission-msgs ];
 
   meta = {
     description = "ROS 2 type adapters for Tobas mission and mission-item types.";

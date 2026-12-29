@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ qc-buffer qc-buffer-backend rclcpp rclcpp-components rosidl-runtime-cpp sensor-msgs ];
+  propagatedBuildInputs = [ qc-buffer rclcpp rclcpp-components rosidl-runtime-cpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ qc-buffer qc-buffer-backend rclcpp rclcpp-components rosidl-runtime-cpp sensor-msgs ];
 
   meta = {
     description = "Minimal publisher/subscriber tutorial for qc_buffer_backend

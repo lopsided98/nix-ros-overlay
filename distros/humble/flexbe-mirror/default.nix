@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ flexbe-core flexbe-msgs rclpy ];
+  passthru.rosExecDepends = [ flexbe-core flexbe-msgs rclpy ];
 
   meta = {
     description = "flexbe_mirror implements functionality to remotely mirror an executed behavior.";

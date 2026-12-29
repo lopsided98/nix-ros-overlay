@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ _unresolved_ignition-gazebo6 image-transport-plugins robot-state-publisher ros-gz-bridge ros-gz-image ros-gz-sim rqt-image-view rqt-plot rqt-topic rviz2 sdformat-urdf xacro ];
+  propagatedBuildInputs = [ _unresolved_ignition-gazebo6 ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ image-transport-plugins robot-state-publisher ros-gz-bridge ros-gz-image ros-gz-sim rqt-image-view rqt-plot rqt-topic rviz2 sdformat-urdf xacro ];
 
   meta = {
     description = "Demos using Gazebo Sim simulation with ROS.";

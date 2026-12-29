@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ ament-index-cpp tobas-ros2-tools tobas-string-tools urdf urdfdom ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp tobas-ros2-tools tobas-string-tools urdf urdfdom ];
 
   meta = {
     description = "URDF parsing, export, and model utility library for Tobas.";

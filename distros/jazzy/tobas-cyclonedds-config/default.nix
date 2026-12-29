@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-string-tools tobas-xml-tools ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-string-tools tobas-xml-tools ];
 
   meta = {
     description = "Library for reading, editing, and exporting Cyclone DDS configuration.";

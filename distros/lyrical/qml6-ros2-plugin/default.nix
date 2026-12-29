@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto example-interfaces qt6.qtdeclarative rclcpp-action ros-babel-fish-test-msgs std-msgs std-srvs ];
   propagatedBuildInputs = [ ament-index-cpp image-transport qt6.qtbase qt6.qtdeclarative qt6.qtmultimedia rcl rcl-action rclcpp rmw ros-babel-fish tf2-ros yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp image-transport rcl rcl-action rclcpp rmw ros-babel-fish tf2-ros ];
 
   meta = {
     description = "A QML plugin for ROS.

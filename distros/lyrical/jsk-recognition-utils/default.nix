@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ boost eigen geometry-msgs image-geometry jsk-recognition-msgs jsoncpp opencv opencv.cxxdev pcl pcl-conversions pcl-msgs python3Packages.scikit-image python3Packages.shapely rclcpp sensor-msgs std-msgs visualization-msgs yaml-cpp ];
   nativeBuildInputs = [ ament-cmake python3Packages.setuptools ];
+  passthru.rosExecDepends = [ geometry-msgs image-geometry jsk-recognition-msgs pcl-conversions pcl-msgs rclcpp sensor-msgs std-msgs visualization-msgs ];
 
   meta = {
     description = "C++ library about sensor model, geometrical modeling and perception.";

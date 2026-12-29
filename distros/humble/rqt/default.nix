@@ -14,7 +14,7 @@ buildRosPackage {
   };
 
   buildType = "ament_python";
-  propagatedBuildInputs = [ rqt-gui rqt-gui-cpp rqt-gui-py rqt-py-common ];
+  passthru.rosExecDepends = [ rqt-gui rqt-gui-cpp rqt-gui-py rqt-py-common ];
 
   meta = {
     description = "rqt is a Qt-based framework for GUI development for ROS. It consists of three parts/metapackages<br/>

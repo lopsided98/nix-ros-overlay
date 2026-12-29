@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python geometry-msgs joint-state-publisher launch launch-ros rclpy robot-state-publisher rosbridge-server std-msgs tf2-ros-py turtlebot3-manipulation-description xacro ];
+  passthru.rosExecDepends = [ ament-index-python geometry-msgs joint-state-publisher launch launch-ros rclpy robot-state-publisher rosbridge-server std-msgs tf2-ros-py turtlebot3-manipulation-description xacro ];
 
   meta = {
     description = "Browser-based, RViz-like 3D viewer for authoring TF frames interactively. Renders the robot

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ urdf-tutorial ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ urdf-tutorial ];
 
   meta = {
     description = "robot description files including urdf, meshes and launch files for the bcr arm";

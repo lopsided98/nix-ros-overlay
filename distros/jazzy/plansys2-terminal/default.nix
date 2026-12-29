@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-cmake-ros ament-index-cpp ament-lint-auto ament-lint-common plansys2-core plansys2-kairos-plan-solver ];
   propagatedBuildInputs = [ plansys2-domain-expert plansys2-executor plansys2-msgs plansys2-pddl-parser plansys2-planner plansys2-problem-expert rclcpp readline ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ plansys2-domain-expert plansys2-executor plansys2-msgs plansys2-pddl-parser plansys2-planner plansys2-problem-expert rclcpp ];
 
   meta = {
     description = "A terminal tool for monitor and manage the ROS2 Planning System";

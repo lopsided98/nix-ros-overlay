@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake eigen ];
   propagatedBuildInputs = [ mola-common mola-kernel mrpt-maps mrpt-math mrpt-poses ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mola-common mola-kernel mrpt-maps mrpt-math mrpt-poses ];
 
   meta = {
     description = "Offline RawDataSource from MulRan datasets";

@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-actuator-test tobas-bootmedia-config tobas-colcon-cpp tobas-control-system tobas-crypt tobas-cyclonedds-config tobas-flight-log-gui tobas-gamepad tobas-gazebo tobas-gcs tobas-git tobas-gui-common tobas-parameter-tuning tobas-qt-tools tobas-qwt-wrapper tobas-rviz-plugin tobas-rviz-wrapper tobas-sensor-calibration tobas-setup-assistant tobas-simulation-gui tobas-ssh tobas-tile-proxy tobas-uadf tobas-udev tobas-urdf-builder tobas-urdf-builder-plugin tobas-visualization-msgs tobas-wpa-supplicant ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-actuator-test tobas-bootmedia-config tobas-colcon-cpp tobas-control-system tobas-crypt tobas-cyclonedds-config tobas-flight-log-gui tobas-gamepad tobas-gazebo tobas-gcs tobas-git tobas-gui-common tobas-parameter-tuning tobas-qt-tools tobas-qwt-wrapper tobas-rviz-plugin tobas-rviz-wrapper tobas-sensor-calibration tobas-setup-assistant tobas-simulation-gui tobas-ssh tobas-tile-proxy tobas-uadf tobas-udev tobas-urdf-builder tobas-urdf-builder-plugin tobas-visualization-msgs tobas-wpa-supplicant ];
 
   meta = {
     description = "Aggregation package for Tobas desktop, ground-control, visualization, and simulation tools.";

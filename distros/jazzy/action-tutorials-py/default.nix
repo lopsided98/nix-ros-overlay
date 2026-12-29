@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ action-tutorials-interfaces rclpy ];
+  propagatedBuildInputs = [ action-tutorials-interfaces ];
+  passthru.rosExecDepends = [ action-tutorials-interfaces rclpy ];
 
   meta = {
     description = "Python action tutorial code";

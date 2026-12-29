@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ cmake ];
   propagatedBuildInputs = [ cli11 mrpt-hwdrivers mrpt-slam mrpt-topography ];
   nativeBuildInputs = [ cmake ];
+  passthru.rosExecDepends = [ mrpt-hwdrivers mrpt-slam mrpt-topography ];
 
   meta = {
     description = "The MRPT C++ library mrpt_libapps_cli";

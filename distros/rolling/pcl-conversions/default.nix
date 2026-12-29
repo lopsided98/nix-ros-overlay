@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ eigen message-filters pcl pcl-msgs rclcpp sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ message-filters pcl-msgs rclcpp sensor-msgs std-msgs ];
 
   meta = {
     description = "Provides conversions from PCL data types and ROS message types";

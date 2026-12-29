@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ];
   propagatedBuildInputs = [ nebula-core-common ];
   nativeBuildInputs = [ autoware-cmake ];
+  passthru.rosExecDepends = [ nebula-core-common ];
 
   meta = {
     description = "Nebula HW Interfaces Base";

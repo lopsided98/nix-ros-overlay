@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python libjpeg libwebp ros-environment ];
   checkInputs = [ ament-cmake-pytest ];
-  propagatedBuildInputs = [ audio-common-msgs cv-bridge ffmpeg jsk-ros1-ros2-compat jsk-topic-tools python3Packages.numpy python3Packages.pyyaml python3Packages.scipy python3Packages.setuptools python3Packages.termcolor python3Packages.tqdm sensor-msgs ];
+  propagatedBuildInputs = [ ffmpeg jsk-ros1-ros2-compat python3Packages.numpy python3Packages.pyyaml python3Packages.scipy python3Packages.setuptools python3Packages.termcolor python3Packages.tqdm ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ros-environment ];
+  passthru.rosExecDepends = [ audio-common-msgs cv-bridge jsk-ros1-ros2-compat jsk-topic-tools sensor-msgs ];
 
   meta = {
     description = "The rosbag tools";

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ moveit-ros-planning-interface rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ moveit-ros-planning-interface rclcpp ];
 
   meta = {
     description = "This package provides an example for utilizing the MoveIt API with the OpenMANIPULATOR,

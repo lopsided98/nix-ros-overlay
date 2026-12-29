@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ];
   propagatedBuildInputs = [ pcl pcl-conversions pluginlib sensor-msgs yasmin ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pcl-conversions pluginlib sensor-msgs yasmin ];
 
   meta = {
     description = "PCL-based reusable YASMIN states for PointCloud2 conversion, file I/O, and filtering.";

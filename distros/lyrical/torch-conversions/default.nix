@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ libtorch-vendor pluginlib rclcpp rclcpp-components rosidl-runtime-cpp tensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ libtorch-vendor pluginlib rclcpp rclcpp-components rosidl-runtime-cpp tensor-msgs ];
 
   meta = {
     description = "Runtime-pluggable conversions between at::Tensor and tensor messages.";

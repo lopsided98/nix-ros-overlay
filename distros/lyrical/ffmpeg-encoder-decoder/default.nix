@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-gtest ament-lint-auto ament-lint-common ffmpeg-image-transport-msgs ];
   propagatedBuildInputs = [ cv-bridge ffmpeg opencv opencv.cxxdev rclcpp sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-ros pkg-config ros-environment ];
+  passthru.rosExecDepends = [ cv-bridge rclcpp sensor-msgs std-msgs ];
 
   meta = {
     description = "ROS2 convenience wrapper around ffmpeg for encoding/decoding";

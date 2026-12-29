@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-ros ];
-  propagatedBuildInputs = [ launch phidgets-api rclcpp rclcpp-components sensor-msgs std-msgs std-srvs ];
+  propagatedBuildInputs = [ phidgets-api rclcpp rclcpp-components sensor-msgs std-msgs std-srvs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ launch phidgets-api rclcpp rclcpp-components sensor-msgs std-msgs std-srvs ];
 
   meta = {
     description = "Driver for the Phidgets Spatial 3/3/3 devices";

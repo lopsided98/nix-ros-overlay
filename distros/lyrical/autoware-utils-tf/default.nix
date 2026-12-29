@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ autoware-utils-geometry geometry-msgs rclcpp tf2-ros ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ autoware-utils-geometry geometry-msgs rclcpp tf2-ros ];
 
   meta = {
     description = "The autoware_utils_tf package";

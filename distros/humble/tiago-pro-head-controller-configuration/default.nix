@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ joint-state-broadcaster joint-trajectory-controller launch launch-pal ros2controlcli ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ joint-state-broadcaster joint-trajectory-controller launch launch-pal ros2controlcli ];
 
   meta = {
     description = "The tiago_pro_head_controller_configuration package";

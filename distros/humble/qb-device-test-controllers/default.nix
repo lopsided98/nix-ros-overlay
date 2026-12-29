@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ python3Packages.pytest ];
   propagatedBuildInputs = [ rclpy std-msgs trajectory-msgs ];
+  passthru.rosExecDepends = [ rclpy std-msgs trajectory-msgs ];
 
   meta = {
     description = "Demo nodes for showing and testing qb devices through waypoints.";

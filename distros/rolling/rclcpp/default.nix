@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-google-benchmark ament-cmake-gtest ament-lint-auto ament-lint-common mimick-vendor performance-test-fixture rmw rmw-implementation-cmake rosidl-default-generators std-msgs test-msgs ];
   propagatedBuildInputs = [ ament-index-cpp builtin-interfaces rcl rcl-interfaces rcl-logging-interface rcl-yaml-param-parser rcpputils rcutils rmw rosgraph-msgs rosidl-dynamic-typesupport rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-cpp tracetools ];
   nativeBuildInputs = [ ament-cmake-gen-version-h ament-cmake-ros python3 python3Packages.empy ];
+  passthru.rosExecDepends = [ rcl rcl-logging-interface rcl-yaml-param-parser rcpputils rcutils rmw rosidl-dynamic-typesupport tracetools ];
 
   meta = {
     description = "The ROS client library in C++.";

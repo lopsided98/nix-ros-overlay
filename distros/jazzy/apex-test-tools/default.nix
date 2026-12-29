@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-pclint ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ ament-cmake-gtest osrf-testing-tools-cpp ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto ];
+  passthru.rosExecDepends = [ ament-cmake-gtest osrf-testing-tools-cpp ];
 
   meta = {
     description = "The package Apex.OS Test Tools contains test helpers";

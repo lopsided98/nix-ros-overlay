@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ agnocast-cie-config-msgs rclcpp yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ agnocast-cie-config-msgs rclcpp ];
 
   meta = {
     description = "A dedicated node that configures the scheduling attributes of each thread in callback_isolated_executor.";

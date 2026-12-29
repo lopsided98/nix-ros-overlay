@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ gz-sim-vendor ros-gz ];
+  propagatedBuildInputs = [ gz-sim-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gz-sim-vendor ros-gz ];
 
   meta = {
     description = "Gazebo worlds, models, resources, and launch files for Tobas simulations.";

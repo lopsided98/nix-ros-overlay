@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ gz-common-vendor gz-msgs-vendor gz-plugin-vendor gz-sim-vendor gz-transport-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gz-common-vendor gz-msgs-vendor gz-plugin-vendor gz-sim-vendor gz-transport-vendor ];
 
   meta = {
     description = "Gazebo Sim battery plugin implementing an Equivalent-Circuit Model (ESC,

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ qb-softhand-industry-srvs rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ qb-softhand-industry-srvs rclcpp ];
 
   meta = {
     description = "This package contains communication interface for qbrobotics® SoftHand Industry.";

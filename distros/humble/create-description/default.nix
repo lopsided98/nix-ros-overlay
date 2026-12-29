@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ launch-xml robot-state-publisher urdf xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ launch-xml robot-state-publisher urdf xacro ];
 
   meta = {
     description = "Robot URDF descriptions for create_robot";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ clips-vendor cx-utils pluginlib rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ clips-vendor cx-utils pluginlib rclcpp-lifecycle ];
 
   meta = {
     description = "Base class for CLIPS plugins";

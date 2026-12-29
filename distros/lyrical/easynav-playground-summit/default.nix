@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ easynav-bonxai-maps-manager easynav-diagnostic-recovery easynav-fusion-localizer easynav-mpc-controller easynav-mppi-controller easynav-navmap-localizer easynav-navmap-maps-manager easynav-navmap-planner easynav-playground-summit-worlds easynav-regulated-pp-controller easynav-serest-controller easynav-simple-controller easynav-system launch launch-ros launch-yaml navmap-rviz-plugin rviz2 sensor-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ easynav-bonxai-maps-manager easynav-diagnostic-recovery easynav-fusion-localizer easynav-mpc-controller easynav-mppi-controller easynav-navmap-localizer easynav-navmap-maps-manager easynav-navmap-planner easynav-playground-summit-worlds easynav-regulated-pp-controller easynav-serest-controller easynav-simple-controller easynav-system launch launch-ros launch-yaml navmap-rviz-plugin rviz2 sensor-msgs tf2-ros ];
 
   meta = {
     description = "Easy Navigation playground with a Summit XL: EasyNav configurations and launchers for the Summit XL simulation (NavMap and Bonxai with RPP, MPPI and MPC; GPS fusion; warehouse logistics).";

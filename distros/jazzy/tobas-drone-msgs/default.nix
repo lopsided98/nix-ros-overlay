@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
-  propagatedBuildInputs = [ rosidl-default-runtime tobas-kdl-msgs tobas-std-msgs ];
+  propagatedBuildInputs = [ tobas-kdl-msgs tobas-std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidl-default-runtime tobas-kdl-msgs tobas-std-msgs ];
 
   meta = {
     description = "ROS messages for `tobas::Drone`.";

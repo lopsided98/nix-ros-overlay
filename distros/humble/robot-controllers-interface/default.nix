@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-cpplint ];
   propagatedBuildInputs = [ pluginlib rclcpp rclcpp-action robot-controllers-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ pluginlib rclcpp rclcpp-action robot-controllers-msgs tf2-ros ];
 
   meta = {
     description = "Generic framework for robot controls.";

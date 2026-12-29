@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ fmt hardware-interface pluginlib rclcpp transmission-interface yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ hardware-interface pluginlib rclcpp transmission-interface ];
 
   meta = {
     description = "Pluginlib transmission implementation that loads simple transmission parameters from the robot description.";

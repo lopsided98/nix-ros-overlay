@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock pluginlib ros2-control-test-assets ];
   propagatedBuildInputs = [ backward-ros eigen rclcpp rclcpp-lifecycle ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros rclcpp rclcpp-lifecycle ];
 
   meta = {
     description = "Kinematics interface for ROS 2 control";

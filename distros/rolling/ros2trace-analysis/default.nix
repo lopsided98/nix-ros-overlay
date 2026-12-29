@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-mypy ament-pep257 ament-xmllint python3Packages.pytest ];
   propagatedBuildInputs = [ ros2cli tracetools-analysis ];
+  passthru.rosExecDepends = [ ros2cli tracetools-analysis ];
 
   meta = {
     description = "The trace-analysis command for ROS 2 command line tools.";

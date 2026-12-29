@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-python ];
   checkInputs = [ ament-cmake-pytest ament-index-python ament-lint-auto ament-lint-common python3Packages.numpy python3Packages.pytest python3Packages.pyyaml python3Packages.scipy xacro ];
-  propagatedBuildInputs = [ joint-state-broadcaster joint-state-publisher-gui launch launch-ros parallel-gripper-controller robot-state-publisher robotiq-controllers ros2-control rviz2 urdf xacro ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ joint-state-broadcaster joint-state-publisher-gui launch launch-ros parallel-gripper-controller robot-state-publisher robotiq-controllers ros2-control rviz2 urdf xacro ];
 
   meta = {
     description = "URDF and xacro description package for the Robotiq gripper.";

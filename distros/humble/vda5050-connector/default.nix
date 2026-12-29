@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-cmake-copyright ament-cmake-cppcheck ament-cmake-cpplint ament-cmake-flake8 ament-cmake-gtest ament-cmake-pep257 ament-cmake-pytest ament-cmake-uncrustify ament-copyright ament-flake8 ament-pep257 python3Packages.pytest python3Packages.pytest-mock ];
   propagatedBuildInputs = [ geometry-msgs pluginlib python3Packages.paho-mqtt rclcpp rclcpp-action rclpy rosidl-runtime-py tf2 vda5050-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ament-cmake-ros rosidl-default-generators ];
+  passthru.rosExecDepends = [ geometry-msgs pluginlib rclcpp rclcpp-action rclpy rosidl-runtime-py tf2 vda5050-msgs ];
 
   meta = {
     description = "ROS2 to VDA5050 / VDA5050 to ROS2 connector";

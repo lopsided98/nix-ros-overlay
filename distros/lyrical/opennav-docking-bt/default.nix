@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-ros ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ backward-ros behaviortree-cpp geometry-msgs nav2-behavior-tree nav2-msgs nav2-ros-common rclcpp rclcpp-action ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ backward-ros behaviortree-cpp geometry-msgs nav2-behavior-tree nav2-msgs nav2-ros-common rclcpp rclcpp-action ];
 
   meta = {
     description = "A set of BT nodes and XMLs for docking";

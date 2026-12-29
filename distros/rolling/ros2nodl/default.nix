@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ builtin-interfaces python3Packages.pytest rcl-interfaces std-msgs ];
   propagatedBuildInputs = [ ament-index-python nodl-conformance nodl-observe nodl-schema rclpy ros2cli rosgraph-msgs rosidl-runtime-py ];
+  passthru.rosExecDepends = [ ament-index-python nodl-conformance nodl-observe nodl-schema rclpy ros2cli rosgraph-msgs rosidl-runtime-py ];
 
   meta = {
     description = "ros2cli command entrypoint for NoDL.";

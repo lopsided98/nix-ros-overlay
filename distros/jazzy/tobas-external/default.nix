@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ tobas-inja-vendor tobas-rapidcsv-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-inja-vendor tobas-rapidcsv-vendor ];
 
   meta = {
     description = "Aggregation package for third-party libraries vendored by Tobas.";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp rcutils sensor-msgs statistics-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rclcpp rcutils sensor-msgs statistics-msgs ];
 
   meta = {
     description = "C++ demo application for topic statistics feature.";

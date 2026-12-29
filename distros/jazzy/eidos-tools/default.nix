@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ eidos eigen gtsam pcl small-gicp-vendor sqlite ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ eidos gtsam small-gicp-vendor ];
 
   meta = {
     description = "CLI tool for inspecting and exporting eidos .map files";

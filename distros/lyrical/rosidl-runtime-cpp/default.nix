@@ -17,6 +17,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common performance-test-fixture ];
   propagatedBuildInputs = [ ament-cmake rosidl-buffer rosidl-runtime-c ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rosidl-buffer rosidl-runtime-c ];
 
   meta = {
     description = "Provides definitions and templated functions for getting and working with rosidl typesupport types in C++.";

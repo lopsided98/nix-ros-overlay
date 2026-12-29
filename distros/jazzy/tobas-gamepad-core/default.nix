@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake pkg-config ];
   propagatedBuildInputs = [ libevdev magic-enum tobas-constants tobas-math ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ magic-enum tobas-constants tobas-math ];
 
   meta = {
     description = "tobas gamepad input package";

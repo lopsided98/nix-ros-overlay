@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-dsp tobas-msgs-adapter tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-dsp tobas-msgs-adapter tobas-node ];
 
   meta = {
     description = "ROS 2 node that filters IMU vibration and publishes vibration metrics.";

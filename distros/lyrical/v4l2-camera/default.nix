@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-clang-format ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ camera-info-manager cv-bridge image-transport rclcpp rclcpp-components sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-ros ];
+  passthru.rosExecDepends = [ camera-info-manager cv-bridge image-transport rclcpp rclcpp-components sensor-msgs ];
 
   meta = {
     description = "A ROS 2 camera driver using Video4Linux2";

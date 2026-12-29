@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
-  propagatedBuildInputs = [ builtin-interfaces geometry-msgs jsk-footstep-msgs pcl-msgs rosidl-default-runtime sensor-msgs std-msgs ];
+  propagatedBuildInputs = [ builtin-interfaces geometry-msgs jsk-footstep-msgs pcl-msgs sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ builtin-interfaces geometry-msgs jsk-footstep-msgs pcl-msgs rosidl-default-runtime sensor-msgs std-msgs ];
 
   meta = {
     description = "ROS messages for jsk_pcl_ros and jsk_perception.";

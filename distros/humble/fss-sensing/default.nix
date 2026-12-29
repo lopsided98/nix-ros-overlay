@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ ament-index-cpp fss-time geometry-msgs glew glfw3 launch launch-ros nav-msgs opencv opencv.cxxdev pcl pcl-conversions rclcpp sensor-msgs yaml-cpp ];
+  propagatedBuildInputs = [ ament-index-cpp fss-time geometry-msgs glew glfw3 nav-msgs opencv opencv.cxxdev pcl pcl-conversions rclcpp sensor-msgs yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp fss-time geometry-msgs launch launch-ros nav-msgs pcl-conversions rclcpp sensor-msgs ];
 
   meta = {
     description = "ROS 2 sensing wrappers for FastSwarmSim.";

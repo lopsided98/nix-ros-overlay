@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ dynamixel-sdk dynamixel-sdk-custom-interfaces rclcpp rclpy ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python ];
+  passthru.rosExecDepends = [ dynamixel-sdk dynamixel-sdk-custom-interfaces rclcpp rclpy ];
 
   meta = {
     description = "ROS 2 examples using ROBOTIS DYNAMIXEL SDK";

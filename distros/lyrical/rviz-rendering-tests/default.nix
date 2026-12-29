@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-cmake-gtest ament-index-cpp ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ resource-retriever rviz-rendering ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ resource-retriever rviz-rendering ];
 
   meta = {
     description = "Example plugin for RViz - documents and tests RViz plugin development";

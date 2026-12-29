@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rmf-building-map-msgs rmf-fleet-adapter rmf-reservation-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ rmf-building-map-msgs rmf-fleet-adapter rmf-reservation-msgs ];
 
   meta = {
     description = "Node that handles current state of parking spots.";

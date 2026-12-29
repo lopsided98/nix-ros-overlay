@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-pytest ];
-  propagatedBuildInputs = [ ament-index-python depthai-ros-msgs geometry-msgs launch launch-ros python3Packages.pyyaml rclpy robot-state-publisher rviz2 sensor-msgs visualization-msgs xacro ];
+  propagatedBuildInputs = [ python3Packages.pyyaml ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-index-python depthai-ros-msgs geometry-msgs launch launch-ros rclpy robot-state-publisher rviz2 sensor-msgs visualization-msgs xacro ];
 
   meta = {
     description = "The depthai_descriptions package";

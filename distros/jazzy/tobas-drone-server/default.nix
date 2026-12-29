@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-drone-msgs-adapter tobas-msgs tobas-node ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-drone-msgs-adapter tobas-msgs tobas-node ];
 
   meta = {
     description = "ROS 2 node that serves the configured Tobas vehicle model.";

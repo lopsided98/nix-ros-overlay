@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake boost nlohmann_json openssl zlib ];
   checkInputs = [ ament-cmake-gtest example-interfaces launch rclcpp-lifecycle std-msgs test-msgs ];
-  propagatedBuildInputs = [ action-msgs ament-index-cpp diagnostic-msgs geometry-msgs lifecycle-msgs mcp-cpp-sdk nav-msgs rcl rcl-action rcl-interfaces rclcpp rclcpp-action rcpputils rmw ros2bag ros2launch ros2run rosbag2-interfaces rosbag2-storage-default-plugins rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-cpp rosidl-typesupport-introspection-cpp sensor-msgs tf2 tf2-ros ];
+  propagatedBuildInputs = [ action-msgs ament-index-cpp diagnostic-msgs geometry-msgs lifecycle-msgs mcp-cpp-sdk nav-msgs rcl rcl-action rcl-interfaces rclcpp rclcpp-action rcpputils rmw rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-cpp rosidl-typesupport-introspection-cpp sensor-msgs tf2 tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ action-msgs ament-index-cpp diagnostic-msgs geometry-msgs lifecycle-msgs mcp-cpp-sdk nav-msgs rcl rcl-action rcl-interfaces rclcpp rclcpp-action rcpputils rmw ros2bag ros2launch ros2run rosbag2-interfaces rosbag2-storage-default-plugins rosidl-runtime-c rosidl-runtime-cpp rosidl-typesupport-cpp rosidl-typesupport-introspection-cpp sensor-msgs tf2 tf2-ros ];
 
   meta = {
     description = "An MCP server for ROS 2: it lets AI agents inspect a running ROS 2 system and act on it,

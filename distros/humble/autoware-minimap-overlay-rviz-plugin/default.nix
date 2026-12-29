@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto autoware-lint-common ];
   propagatedBuildInputs = [ ament-index-cpp autoware-adapi-v1-msgs autoware-geography-utils autoware-lanelet2-extension autoware-map-msgs geometry-msgs lanelet2-core lanelet2-io pluginlib qt5.qtsvg rclcpp rviz-2d-overlay-msgs rviz-2d-overlay-plugins rviz-common rviz-ogre-vendor rviz-rendering ];
   nativeBuildInputs = [ ament-cmake-auto autoware-cmake ];
+  passthru.rosExecDepends = [ ament-index-cpp autoware-adapi-v1-msgs autoware-geography-utils autoware-lanelet2-extension autoware-map-msgs geometry-msgs lanelet2-core lanelet2-io pluginlib rclcpp rviz-2d-overlay-msgs rviz-2d-overlay-plugins rviz-common rviz-ogre-vendor rviz-rendering ];
 
   meta = {
     description = "RViz overlay that shows a map around the vehicle, with the goal pose and the route to it.";

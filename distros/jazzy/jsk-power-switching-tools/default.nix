@@ -14,9 +14,10 @@ buildRosPackage {
   };
 
   buildType = "ament_cmake";
-  buildInputs = [ ament-cmake ament-cmake-python ros-environment ];
-  propagatedBuildInputs = [ jsk-ros1-ros2-compat python3Packages.pyserial rclpy std-srvs uhubctl ];
+  buildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
+  propagatedBuildInputs = [ python3Packages.pyserial uhubctl ];
   nativeBuildInputs = [ ament-cmake ament-cmake-python jsk-ros1-ros2-compat ros-environment ];
+  passthru.rosExecDepends = [ jsk-ros1-ros2-compat rclpy std-srvs ];
 
   meta = {
     description = "ROS tools for power switching tools";

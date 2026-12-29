@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-python autoware-cmake ros-environment ];
   checkInputs = [ ament-cmake-pytest ament-lint-auto nebula-hesai python3Packages.pytest rosbag2-py rosbag2-storage-default-plugins ];
-  propagatedBuildInputs = [ ament-index-python nebula-core-common nebula-core-ros nebula-hesai-common nebula-hesai-decoders nebula-msgs pandar-msgs pybind11-vendor python3 python3Packages.numpy python3Packages.pyyaml rclcpp rclpy sensor-msgs ];
+  propagatedBuildInputs = [ nebula-core-common nebula-core-ros nebula-hesai-common nebula-hesai-decoders nebula-msgs pandar-msgs pybind11-vendor python3 python3Packages.numpy python3Packages.pyyaml rclcpp sensor-msgs ];
   nativeBuildInputs = [ ament-cmake-python autoware-cmake ros-environment ];
+  passthru.rosExecDepends = [ ament-index-python nebula-core-common nebula-core-ros nebula-hesai-common nebula-hesai-decoders nebula-msgs pandar-msgs pybind11-vendor rclcpp rclpy sensor-msgs ];
 
   meta = {
     description = "Python bindings for decoding recorded sensor data with Nebula, without a ROS 2 node";

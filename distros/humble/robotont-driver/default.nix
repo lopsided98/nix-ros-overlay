@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ament-cmake-auto asio-cmake-module ];
   propagatedBuildInputs = [ asio geometry-msgs io-context nav-msgs pluginlib rclcpp rclcpp-components rclcpp-lifecycle serial-driver std-msgs tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ament-cmake-auto asio-cmake-module ];
+  passthru.rosExecDepends = [ geometry-msgs io-context nav-msgs pluginlib rclcpp rclcpp-components rclcpp-lifecycle serial-driver std-msgs tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "Hardware driver for the Robotont robot";

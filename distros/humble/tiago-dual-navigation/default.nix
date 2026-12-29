@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake-auto ];
-  propagatedBuildInputs = [ tiago-dual-2dnav tiago-dual-laser-sensors tiago-dual-rgbd-sensors ];
   nativeBuildInputs = [ ament-cmake-auto ];
+  passthru.rosExecDepends = [ tiago-dual-2dnav tiago-dual-laser-sensors tiago-dual-rgbd-sensors ];
 
   meta = {
     description = "TIAGo navigation metapackage";

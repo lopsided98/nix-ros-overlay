@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ image-transport zlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ image-transport ];
 
   meta = {
     description = "zstd_image_transport provides a plugin to image_transport for transparently sending images

@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ eigen inverse-dynamics-solver pluginlib ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ inverse-dynamics-solver pluginlib ];
 
   meta = {
     description = "A C++ library implementing the inverse dynamics solver for the Franka Emika Panda (FER) real robot.";

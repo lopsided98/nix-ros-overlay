@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-cppcheck ament-cmake-gtest ament-cmake-ros ament-lint-auto ament-lint-common launch-ros launch-testing launch-testing-ament-cmake python3Packages.pytest rmw-fastrtps-cpp ];
   propagatedBuildInputs = [ libtorch-vendor pluginlib torch-conversions ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ libtorch-vendor pluginlib torch-conversions ];
 
   meta = {
     description = "CPU plugin for the Torch conversion registry.";

@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-cmake-pytest ament-copyright ament-flake8 ament-pep257 ament-xmllint builtin-interfaces nav-msgs python3Packages.pytest ];
-  propagatedBuildInputs = [ ament-index-python diagnostic-msgs easynav-interfaces easynav-support-py geometry-msgs python3Packages.platformdirs python3Packages.rich python3Packages.typing-extensions rcl-interfaces rclpy ros2cli rosidl-runtime-py std-msgs ];
+  propagatedBuildInputs = [ diagnostic-msgs geometry-msgs python3Packages.platformdirs python3Packages.rich python3Packages.typing-extensions rcl-interfaces rclpy rosidl-runtime-py ];
+  passthru.rosExecDepends = [ ament-index-python diagnostic-msgs easynav-interfaces easynav-support-py geometry-msgs rcl-interfaces rclpy ros2cli rosidl-runtime-py std-msgs ];
 
   meta = {
     description = "ROS 2 Navigation tools: TUI + ros2cli commands for EasyNav.";

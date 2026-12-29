@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ament-cmake-gtest ament-lint-common ];
   propagatedBuildInputs = [ foros-msgs leveldb rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ foros-msgs rclcpp ];
 
   meta = {
     description = "Fail Over ROS framework";

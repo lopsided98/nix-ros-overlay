@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ros2-control-test-assets ];
   propagatedBuildInputs = [ angles control-msgs hardware-interface rclcpp realtime-tools sensor-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ angles control-msgs hardware-interface rclcpp realtime-tools sensor-msgs ];
 
   meta = {
     description = "ros2_control hardware interface for JointCommand topic based control";

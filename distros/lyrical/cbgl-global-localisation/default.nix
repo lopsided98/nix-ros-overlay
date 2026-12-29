@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common launch launch-ros launch-testing launch-testing-ament-cmake python3Packages.pytest rclpy tf2-msgs ];
   propagatedBuildInputs = [ fsm-localisation geometry-msgs nav-msgs pkg-config rclcpp sensor-msgs std-srvs tf2 tf2-ros yaml-cpp ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ fsm-localisation geometry-msgs nav-msgs rclcpp sensor-msgs std-srvs tf2 tf2-ros ];
 
   meta = {
     description = "Global localisation of a 2D lidar sensor in a 2D occupancy grid, under global uncertainty in position and orientation, from a single scan.";

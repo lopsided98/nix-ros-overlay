@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-cmake-pytest launch-testing-ament-cmake launch-testing-ros urdfdom xacro ];
-  propagatedBuildInputs = [ forward-command-controller gz-ros2-control joint-state-broadcaster joint-state-publisher joint-trajectory-controller launch launch-ros ros-gz-bridge ros-gz-sim rviz2 ur-controllers ur-description ur-moveit-config urdf xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ forward-command-controller gz-ros2-control joint-state-broadcaster joint-state-publisher joint-trajectory-controller launch launch-ros ros-gz-bridge ros-gz-sim rviz2 ur-controllers ur-description ur-moveit-config urdf xacro ];
 
   meta = {
     description = "Example and configuration files for Gazebo simulation of UR manipulators.";

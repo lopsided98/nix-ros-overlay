@@ -15,7 +15,8 @@ buildRosPackage {
 
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
-  propagatedBuildInputs = [ plansys2-msgs python3Packages.platformdirs python3Packages.pygments python3Packages.rich python3Packages.typing-extensions rclpy ros2cli ];
+  propagatedBuildInputs = [ plansys2-msgs python3Packages.platformdirs python3Packages.pygments python3Packages.rich python3Packages.typing-extensions rclpy ];
+  passthru.rosExecDepends = [ plansys2-msgs rclpy ros2cli ];
 
   meta = {
     description = "PlanSys2 TUI (Textual) and ros2cli tools.";

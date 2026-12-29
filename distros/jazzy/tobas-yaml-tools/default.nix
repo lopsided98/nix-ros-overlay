@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ tobas-math tobas-std-tools yaml-cpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ tobas-math tobas-std-tools ];
 
   meta = {
     description = "YAML parsing, formatting, and conversion utilities.";

@@ -15,6 +15,7 @@ buildRosPackage {
 
   buildType = "ament_python";
   propagatedBuildInputs = [ control-msgs rclpy sensor-msgs std-msgs trajectory-msgs ];
+  passthru.rosExecDepends = [ control-msgs rclpy sensor-msgs std-msgs trajectory-msgs ];
 
   meta = {
     description = "OpenManipulator teleoperation package";

@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ gazebo-ros-pkgs joint-state-publisher launch-testing-ament-cmake robot-state-publisher ros2launch urdf xacro ];
   propagatedBuildInputs = [ gazebo-dev gazebo-ros rclcpp sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ gazebo-dev gazebo-ros rclcpp sensor-msgs std-msgs ];
 
   meta = {
     description = "Set gazebo robot joint positions";

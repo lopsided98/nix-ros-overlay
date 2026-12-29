@@ -270,6 +270,12 @@ in with lib; {
     '';
   });
 
+  camera-ros = rosSuper.camera-ros.overrideAttrs ({
+    nativeBuildInputs ? [], ...
+  }: {
+    nativeBuildInputs = nativeBuildInputs ++ [ self.pkg-config ];
+  });
+
   canopen-core = rosSuper.canopen-core.overrideAttrs ({
     postPatch ? "", ...
   }: {
@@ -1126,6 +1132,26 @@ in with lib; {
     cmakeFlags = cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=20" ];
   });
 
+  nlohmann-json-schema-validator-vendor = (lib.patchExternalProjectGit rosSuper.nlohmann-json-schema-validator-vendor {
+    url = "https://github.com/pboettch/json-schema-validator.git";
+    rev = "5ef4f903af055550e06955973a193e17efded896";
+    revVariable = "nlohmann_json_schema_validator_version";
+    fetchgitArgs.hash = "sha256-b02OFUx0BxUA6HN6IaacSg1t3RP4o7NND7X0U635W8U=";
+  }).overrideAttrs ({
+    postPatch ? "", ...
+  }: {
+    # The second sed fixes build with recent nlohmann_json. It's equivalent to
+    # https://github.com/pboettch/json-schema-validator/pull/276, which doesn't
+    # apply to this version.
+    postPatch = postPatch + ''
+      substituteInPlace CMakeLists.txt --replace-fail \
+        "CMAKE_ARGS" \
+        "COMMAND sed -i \"s|cmake_minimum_required(VERSION 3.2)|cmake_minimum_required(VERSION 3.10)|\" CMakeLists.txt
+         COMMAND sed -i \"s|for (auto &schema_type : attr.value())|for (std::string schema_type : attr.value())|\" src/json-validator.cpp
+         CMAKE_ARGS"
+    '';
+  });
+
   novatel-oem7-driver = (patchExternalProjectGit rosSuper.novatel-oem7-driver {
     url = "https://github.com/novatel/novatel_edie";
     rev = "d02ccc2dfe531d642c1e2ca8a8c0f8205c856f23";
@@ -1365,6 +1391,12 @@ in with lib; {
     ];
   });
 
+  rmf-traffic-ros2 = rosSuper.rmf-traffic-ros2.overrideAttrs ({
+    nativeBuildInputs ? [], ...
+  }: {
+    nativeBuildInputs = nativeBuildInputs ++ [ self.pkg-config ];
+  });
+
   robotiq-grippers-sdk-vendor = lib.patchAmentVendorGit rosSuper.robotiq-grippers-sdk-vendor {};
 
   robotont-driver = rosSuper.robotont-driver.overrideAttrs ({
@@ -1459,14 +1491,34 @@ in with lib; {
     sha256 = "1255n51y1bjry97n4w60mgz6b9h14flfrxb01ihjf6pwvvfns8ag";
   };
 
-  sick-safevisionary-base = rosSuper.sick-safevisionary-base.overrideAttrs ({
-    postPatch ? "", ...
+  sick-safetyscanners-base = rosSuper.sick-safetyscanners-base.overrideAttrs ({
+    patches ? [], ...
   }: {
-    postPatch = postPatch + ''
-      substituteInPlace CMakeLists.txt --replace-fail \
-        "cmake_minimum_required(VERSION 3.0.2)" \
-        "cmake_minimum_required(VERSION 3.5)"
-    '';
+    # Fix build with recent Boost
+    # https://github.com/SICKAG/sick_safetyscanners_base/pull/52
+    patches = patches ++ map ({ rev, hash }: self.fetchpatch2 {
+      url = "https://github.com/SICKAG/sick_safetyscanners_base/commit/${rev}.patch?full_index=1";
+      inherit hash;
+      excludes = [ ".gitlab-ci.yml" "CHANGELOG.rst" "README.md" ];
+    }) [
+      { rev = "16d3ee05e2ab4472e5d3d13312edcb9fa40134ea"; hash = "sha256-06dtW8h65QSYY7qvVixh3RjucxEMU7B3Q4wZN8t9Sho="; }
+      { rev = "f440d23b127c4f90222fa1e9f1de2950789d1c58"; hash = "sha256-20QbkT4zsHmHabUChMpb/eNvMIfImFolQaT6Rz3QhAY="; }
+      { rev = "281b3055f3b6e780c4cf8d57794129f5368a9c2d"; hash = "sha256-cBAfbPMtkjB5RD1INdoG2NHap8v+vuw0wpd5ERwecww="; }
+      { rev = "11a5f95bb539b1ac85d77fad65dfbe893d6d2187"; hash = "sha256-AYVGeh0mkjcDTp7jeiD+Umuz1z0aLSNcEWQRAj7/LNc="; }
+    ];
+  });
+
+  sick-safetyscanners2 = rosSuper.sick-safetyscanners2.overrideAttrs ({
+    patches ? [], ...
+  }: {
+    patches = patches ++ [
+      # Replace deprecated from_string with make_address_v4
+      # https://github.com/SICKAG/sick_safetyscanners2/pull/81
+      (self.fetchpatch2 {
+        url = "https://github.com/SICKAG/sick_safetyscanners2/commit/c627fd48934f3ede3c60433631b62597d8fd89d7.patch?full_index=1";
+        hash = "sha256-La1e4b36NAgBvnAaBObHc/roznzgLISFuMKJgTbbN+o=";
+      })
+    ];
   });
 
   slam-toolbox = rosSuper.slam-toolbox.overrideAttrs ({

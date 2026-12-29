@@ -15,8 +15,9 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
-  propagatedBuildInputs = [ builtin-interfaces cv-bridge geometry-msgs image-transport launch-ros nav-msgs pcl-conversions pcl-msgs rclcpp rclcpp-components rclcpp-lifecycle ros2launch rosidl-default-runtime sensor-msgs std-msgs vision-msgs yaml-cpp-vendor ];
+  propagatedBuildInputs = [ builtin-interfaces cv-bridge geometry-msgs image-transport nav-msgs pcl-conversions pcl-msgs rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs std-msgs vision-msgs yaml-cpp-vendor ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ builtin-interfaces cv-bridge geometry-msgs image-transport launch-ros nav-msgs pcl-conversions pcl-msgs rclcpp rclcpp-components rclcpp-lifecycle ros2launch rosidl-default-runtime sensor-msgs std-msgs vision-msgs yaml-cpp-vendor ];
 
   meta = {
     description = "Inuitive image publisher";

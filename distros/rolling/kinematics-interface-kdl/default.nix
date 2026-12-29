@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-cmake-gmock ];
   propagatedBuildInputs = [ backward-ros eigen kdl-parser kinematics-interface pluginlib realtime-tools tf2-eigen-kdl ];
   nativeBuildInputs = [ ament-cmake eigen3-cmake-module ];
+  passthru.rosExecDepends = [ backward-ros kdl-parser kinematics-interface pluginlib realtime-tools tf2-eigen-kdl ];
 
   meta = {
     description = "KDL implementation of ros2_control kinematics interface";

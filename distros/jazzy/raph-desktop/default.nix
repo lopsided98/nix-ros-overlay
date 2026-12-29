@@ -15,8 +15,8 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
-  propagatedBuildInputs = [ raph raph-viz ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ raph raph-viz ];
 
   meta = {
     description = "Packages for Raph Rover for desktop";

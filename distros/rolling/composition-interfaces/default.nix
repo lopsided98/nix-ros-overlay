@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake rosidl-default-generators ];
   checkInputs = [ ament-lint-common ];
-  propagatedBuildInputs = [ rcl-interfaces rosidl-default-runtime ];
+  propagatedBuildInputs = [ rcl-interfaces ];
   nativeBuildInputs = [ ament-cmake rosidl-default-generators ];
+  passthru.rosExecDepends = [ rcl-interfaces rosidl-default-runtime ];
 
   meta = {
     description = "A package containing message and service definitions for managing composable nodes in a container process.";

@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-pep257 python3Packages.pytest ];
   propagatedBuildInputs = [ fogros2 ];
+  passthru.rosExecDepends = [ fogros2 ];
 
   meta = {
     description = "Examples using FogROS2";

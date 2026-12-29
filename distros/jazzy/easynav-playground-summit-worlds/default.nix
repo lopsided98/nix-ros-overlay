@@ -16,8 +16,8 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
   checkInputs = [ ament-lint-auto ament-lint-common ];
-  propagatedBuildInputs = [ controller-manager diff-drive-controller easynav-playground-summit-description gz-ros2-control gz-sim-vendor joint-state-broadcaster launch launch-ros launch-yaml navmap-tools robot-state-publisher ros-gz-bridge ros-gz-sim twist-stamper xacro ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ controller-manager diff-drive-controller easynav-playground-summit-description gz-ros2-control gz-sim-vendor joint-state-broadcaster launch launch-ros launch-yaml navmap-tools robot-state-publisher ros-gz-bridge ros-gz-sim twist-stamper xacro ];
 
   meta = {
     description = "Gazebo (Harmonic or newer) simulation of a Summit XL for the EasyNav playgrounds: the URJC excavation and a small warehouse, their maps, and the launchers that spawn the Summit XL with its controllers and the ROS-Gazebo bridge.";

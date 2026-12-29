@@ -18,6 +18,7 @@ buildRosPackage {
   checkInputs = [ ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ chomp-motion-planner moveit-common moveit-core pluginlib rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ chomp-motion-planner moveit-common moveit-core pluginlib rclcpp ];
 
   meta = {
     description = "The interface for using CHOMP within MoveIt";

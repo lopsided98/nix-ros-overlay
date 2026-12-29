@@ -16,8 +16,9 @@ buildRosPackage {
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake pkg-config ros-environment ];
   checkInputs = [ ament-cmake-gtest ament-cmake-pytest ament-lint-auto ament-lint-common builtin-interfaces composition-interfaces launch-testing launch-testing-ament-cmake lifecycle-msgs rclpy ros2component ];
-  propagatedBuildInputs = [ ament-index-python gps-msgs gps-tools gpsd launch launch-ros python3Packages.pyyaml rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs ];
+  propagatedBuildInputs = [ gps-msgs gpsd python3Packages.pyyaml rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs ];
   nativeBuildInputs = [ ament-cmake pkg-config ];
+  passthru.rosExecDepends = [ ament-index-python gps-msgs gps-tools launch launch-ros rclcpp rclcpp-components rclcpp-lifecycle sensor-msgs ];
 
   meta = {
     description = "Connects to a GPSd server and broadcasts GPS fixes

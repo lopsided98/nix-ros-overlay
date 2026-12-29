@@ -16,6 +16,7 @@ buildRosPackage {
   buildType = "ament_python";
   checkInputs = [ ament-copyright ament-flake8 ament-mypy ament-pep257 python3Packages.pytest python3Packages.pytest-mock ];
   propagatedBuildInputs = [ caret-analyze caret-msgs python3Packages.tabulate ros2cli tracetools-trace ];
+  passthru.rosExecDepends = [ caret-analyze caret-msgs ros2cli tracetools-trace ];
 
   meta = {
     description = "ROS 2 CLI package for caret";

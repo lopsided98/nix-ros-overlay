@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake cargo git ];
   propagatedBuildInputs = [ geometry-msgs rclcpp tf2 tf2-geometry-msgs tf2-ros ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ geometry-msgs rclcpp tf2 tf2-geometry-msgs tf2-ros ];
 
   meta = {
     description = "ROS2 node for the Enpose 6-DoF optical marker tracking system.

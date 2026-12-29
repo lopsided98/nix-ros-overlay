@@ -17,6 +17,7 @@ buildRosPackage {
   buildInputs = [ ament-cmake ];
   propagatedBuildInputs = [ ament-cmake-ros gtest-vendor ];
   nativeBuildInputs = [ ament-cmake ];
+  passthru.rosExecDepends = [ ament-cmake-ros gtest-vendor ];
 
   meta = {
     description = "The fuse_doc package provides documentation and examples for the fuse package.";
