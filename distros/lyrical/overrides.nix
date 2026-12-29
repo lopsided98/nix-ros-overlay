@@ -1019,11 +1019,21 @@ in {
   });
 
   webots-ros2-driver = rosSuper.webots-ros2-driver.overrideAttrs ({
-    postPatch ? "", ...
+    patches ? [], postPatch ? "", ...
   }: {
+    patches = patches ++ [
+      # Fix ROS 2 Lyrical builds
+      # https://github.com/cyberbotics/webots_ros2/pull/1057
+      (self.fetchpatch2 {
+        url = "https://github.com/cyberbotics/webots_ros2/commit/f442d2f7c05aa6c158f4d7f39590f05ffb82935a.patch?full_index=1";
+        hash = "sha256-svIoO429j/n5tO7jxHC2ExFQvyhOjmxCYJOmabCdxlc=";
+        relative = "webots_ros2_driver";
+        excludes = [ "package.xml" ];
+      })
+    ];
     postPatch = postPatch + ''
-      substituteInPlace CMakeLists.txt\
-        --replace-fail 'find_package(Python 3.12 EXACT' 'find_package(Python 3.12'
+      substituteInPlace CMakeLists.txt \
+        --replace-fail 'find_package(Python 3.14 EXACT' 'find_package(Python 3.14'
     '';
   });
 
