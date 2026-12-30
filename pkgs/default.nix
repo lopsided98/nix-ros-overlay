@@ -190,6 +190,13 @@ self: super: with self.lib; {
           tag = "v${version}";
           hash = "sha256-6Gv8R0nlSSz0IL8kD6uPU9MeheGTF1OpdzU7BoApRtk=";
         };
+        # reproducible-wheel.patch from nixpkgs follows the current setuptools
+        # and doesn't apply to this version. Create the version.py it produces.
+        # The postPatch from nixpkgs replaces @version@.
+        patches = [];
+        prePatch = ''
+          echo "__version__ = '@version@'" > setuptools/version.py
+        '';
         # Fix pythonMetadataCheckPhase error
         postPatch = postPatch + ''
           substituteInPlace setup.cfg \
