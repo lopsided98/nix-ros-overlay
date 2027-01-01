@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-common, cli11, cmake, eigen, mola-common, mola-test-datasets, mp2p-icp, mrpt-maps, mrpt-viz, nanoflann-vendor, onetbb, python3, python3Packages, ros-environment }:
 buildRosPackage {
   pname = "ros-lyrical-mola-metric-maps";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_metric_maps/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "8fb2db0336b279da80421fcf0153c20f37188a12d96a7266e324ad6afef38744";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_metric_maps/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "6592e4b39bf4339589132957fa79718e73f37b258b403b5a1f5273ec42c2198f";
   };
 
   buildType = "ament_cmake";

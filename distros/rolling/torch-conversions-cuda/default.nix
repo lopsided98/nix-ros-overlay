@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, _unresolved_cuda-toolkit, ament-cmake, ament-cmake-cppcheck, ament-cmake-gtest, ament-cmake-ros, ament-lint-auto, ament-lint-common, cuda-buffer, cuda-buffer-backend, launch-ros, launch-testing, launch-testing-ament-cmake, libtorch-cuda-vendor, pluginlib, python3Packages, rmw-fastrtps-cpp, torch-conversions, torch-conversions-cpu }:

@@ -1,20 +1,21 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, rclcpp }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, rclcpp }:
 buildRosPackage {
   pname = "ros-lyrical-swri-console-util";
-  version = "3.12.0-r1";
+  version = "4.0.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/marti_common-release/archive/release/lyrical/swri_console_util/3.12.0-1.tar.gz";
-    name = "3.12.0-1.tar.gz";
-    sha256 = "ef84c082b0de9306165f063c8596150a41607c50e8583e0daeb87e7139096df1";
+    url = "https://github.com/ros2-gbp/marti_common-release/archive/release/lyrical/swri_console_util/4.0.0-1.tar.gz";
+    name = "4.0.0-1.tar.gz";
+    sha256 = "c7737ab417ed15cc6f54fa00b50584dd95cebf99fb083391c851dd68d6fc1431";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
+  checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   propagatedBuildInputs = [ rclcpp ];
   nativeBuildInputs = [ ament-cmake ];
 

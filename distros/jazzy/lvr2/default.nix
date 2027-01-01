@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, boost, cmake, eigen, embree, flann, freeglut, gsl, hdf5, libtiff, libxi, libxmu, lz4, ocl-icd, onetbb, opencv, yaml-cpp }:

@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, action-msgs, geometry-msgs, launch, launch-ros, py-trees, py-trees-ros, py-trees-ros-interfaces, python3Packages, qt5, rcl-interfaces, rclpy, ros2launch, ros2param, ros2run, ros2service, ros2topic, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-py-trees-ros-tutorials";
-  version = "2.6.0-r1";
+  version = "2.6.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/py_trees_ros_tutorials-release/archive/release/jazzy/py_trees_ros_tutorials/2.6.0-1.tar.gz";
-    name = "2.6.0-1.tar.gz";
-    sha256 = "0ca2dc8e1aae2b952773d4c4a40e302fa7d04d230e6605c9750cc2eaaaae2f27";
+    url = "https://github.com/ros2-gbp/py_trees_ros_tutorials-release/archive/release/jazzy/py_trees_ros_tutorials/2.6.1-1.tar.gz";
+    name = "2.6.1-1.tar.gz";
+    sha256 = "82fbcdc22c3f6dbb346b2cf52b4f0bcdfd69b03c7a15c5262a1a22b036e7211a";
   };
 
   buildType = "ament_python";

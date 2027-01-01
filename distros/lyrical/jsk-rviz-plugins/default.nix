@@ -1,8 +1,8 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-index-cpp, ament-index-python, boost, cv-bridge, diagnostic-msgs, eigen, geometry-msgs, image-publisher, image-transport, jsk-footstep-msgs, jsk-gui-msgs, jsk-hark-msgs, jsk-recognition-msgs, jsk-recognition-utils, jsk-ros1-ros2-compat, launch, launch-ros, launch-testing, launch-testing-ament-cmake, libGL, libGLU, opencv, pluginlib, python3Packages, qt5, rclcpp, resource-retriever, ros-environment, rosidl-default-generators, rosidl-default-runtime, rviz-common, rviz-default-plugins, rviz-ogre-vendor, rviz-rendering, rviz2, sensor-msgs, std-msgs, std-srvs, visualization-msgs, xorg }:
+{ lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-index-cpp, ament-index-python, boost, cv-bridge, diagnostic-msgs, eigen, geometry-msgs, image-publisher, image-transport, jsk-footstep-msgs, jsk-gui-msgs, jsk-hark-msgs, jsk-recognition-msgs, jsk-recognition-utils, jsk-ros1-ros2-compat, launch, launch-ros, launch-testing, launch-testing-ament-cmake, libGL, libGLU, opencv, pluginlib, python3Packages, qt5, rclcpp, resource-retriever, ros-environment, rosidl-default-generators, rosidl-default-runtime, rviz-common, rviz-default-plugins, rviz-ogre-vendor, rviz-rendering, rviz2, sensor-msgs, std-msgs, std-srvs, visualization-msgs, xorg-server }:
 buildRosPackage {
   pname = "ros-lyrical-jsk-rviz-plugins";
   version = "3.0.2-r1";
@@ -15,7 +15,7 @@ buildRosPackage {
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake boost eigen ros-environment rosidl-default-generators ];
-  checkInputs = [ launch-testing launch-testing-ament-cmake libGL libGLU python3Packages.pytest xorg.xorgserver ];
+  checkInputs = [ launch-testing launch-testing-ament-cmake libGL libGLU python3Packages.pytest xorg-server ];
   propagatedBuildInputs = [ action-msgs ament-index-cpp ament-index-python cv-bridge diagnostic-msgs geometry-msgs image-publisher image-transport jsk-footstep-msgs jsk-gui-msgs jsk-hark-msgs jsk-recognition-msgs jsk-recognition-utils jsk-ros1-ros2-compat launch launch-ros opencv opencv.cxxdev pluginlib python3Packages.numpy python3Packages.scipy qt5.qtbase rclcpp resource-retriever rosidl-default-runtime rviz-common rviz-default-plugins rviz-ogre-vendor rviz-rendering rviz2 sensor-msgs std-msgs std-srvs visualization-msgs ];
   nativeBuildInputs = [ ament-cmake ros-environment rosidl-default-generators ];
 

@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gmock, fmt, hardware-interface, pluginlib, rclcpp, ros2-control-cmake, ros2-control-test-assets }:
 buildRosPackage {
   pname = "ros-jazzy-transmission-interface";
-  version = "4.50.0-r1";
+  version = "4.51.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/jazzy/transmission_interface/4.50.0-1.tar.gz";
-    name = "4.50.0-1.tar.gz";
-    sha256 = "ba93a0852362b1ee09d8df46accc8a94f6a2b2d62df36d98a010eeb7073c1e30";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/jazzy/transmission_interface/4.51.0-1.tar.gz";
+    name = "4.51.0-1.tar.gz";
+    sha256 = "9c22a26623b66a6e0d82a7dfe41f1f80df5d8c6ef4b34f43c061bb76d980d2c9";
   };
 
   buildType = "ament_cmake";

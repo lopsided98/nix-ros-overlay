@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-kernel, mrpt-maps, mrpt-math }:
 buildRosPackage {
   pname = "ros-jazzy-mola-input-kitti-dataset";
-  version = "3.1.1-r1";
+  version = "3.2.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_academic_datasets-release/archive/release/jazzy/mola_input_kitti_dataset/3.1.1-1.tar.gz";
-    name = "3.1.1-1.tar.gz";
-    sha256 = "8d82f0baa7f7081e4a815905948539fc6800ba5f8f0fb4a58c0e1da73a7895f2";
+    url = "https://github.com/ros2-gbp/mola_academic_datasets-release/archive/release/jazzy/mola_input_kitti_dataset/3.2.1-1.tar.gz";
+    name = "3.2.1-1.tar.gz";
+    sha256 = "827c729cde354e8b9b699aff572255c801abdd079c7e9f87f42a320f2d3e101b";
   };
 
   buildType = "cmake";

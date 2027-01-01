@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, control-msgs, controller-manager, elite-robots-description, elite-robots-moveit-config, ign-ros2-control, joint-state-broadcaster, joint-state-publisher, joint-trajectory-controller, launch, launch-ros, position-controllers, python3Packages, rclpy, robot-state-publisher, ros-gz-bridge, ros-gz-sim, rosgraph-msgs, rviz2, sensor-msgs, trajectory-msgs, urdf, velocity-controllers, xacro }:

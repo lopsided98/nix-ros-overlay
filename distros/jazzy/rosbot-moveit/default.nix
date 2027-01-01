@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, control-msgs, geometry-msgs, moveit-configs-utils, moveit-core, moveit-kinematics, moveit-msgs, moveit-planners, moveit-ros-move-group, moveit-ros-planning, moveit-ros-planning-interface, moveit-ros-visualization, moveit-servo, moveit-setup-assistant, moveit-simple-controller-manager, rclcpp, rclcpp-action, rosbot-description, rosbot-joy, rviz-common, rviz-default-plugins, rviz2, sensor-msgs, trajectory-msgs }:

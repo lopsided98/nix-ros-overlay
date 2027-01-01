@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, cmake, gtsam, mola-common, mola-georeferencing, mola-gtsam-factors, mola-input-rosbag1, mola-input-rosbag2, mola-kernel, mola-launcher, mola-lidar-odometry, mola-sm-loop-closure, mola-state-estimation-smoother, mola-test-datasets, mola-viz, mola-yaml, mp2p-icp, mrpt-maps, mrpt-poses, ros-environment, rosbag2-storage-mcap }:
 buildRosPackage {
   pname = "ros-rolling-mola-mapper";
-  version = "0.3.0-r1";
+  version = "0.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_mapper-release/archive/release/rolling/mola_mapper/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "f5723cf7687f848bdd188c08e786b821999a8d81724ad9a16faf6d07a32c5378";
+    url = "https://github.com/ros2-gbp/mola_mapper-release/archive/release/rolling/mola_mapper/0.4.0-1.tar.gz";
+    name = "0.4.0-1.tar.gz";
+    sha256 = "fa6c6a2b454218ad1015300167b1b66249e14383754875e0da78eec32e131397";
   };
 
   buildType = "ament_cmake";

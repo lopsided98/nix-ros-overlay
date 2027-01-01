@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, eidos-msgs, eigen, geometry-msgs, gtsam, nav-msgs, pcl, pcl-conversions, pluginlib, rclcpp, rclcpp-lifecycle, sensor-msgs, small-gicp-vendor, sqlite, tf2, tf2-geometry-msgs, tf2-ros, visualization-msgs }:

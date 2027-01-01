@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-python, ament-index-python, elite-robots-description, geometry-msgs, launch, launch-ros, moveit-kinematics, moveit-planners-ompl, moveit-ros-move-group, moveit-ros-planning-interface, moveit-ros-visualization, moveit-servo, moveit-simple-controller-manager, python3Packages, rclcpp, rviz2, tf2, tf2-geometry-msgs, urdf, warehouse-ros-sqlite, xacro }:

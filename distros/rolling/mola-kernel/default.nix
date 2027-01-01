@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-yaml, mrpt-maps, mrpt-obs, mrpt-topography }:
 buildRosPackage {
   pname = "ros-rolling-mola-kernel";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_kernel/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "aad84284bcb8ecda7bd01667929dcf67ea300a429d15fbfbba9c826448077e98";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/rolling/mola_kernel/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "f525686b3c8e6e6e3cd15340475eeaf630b4186701ec9ccc9064fb3b994bb7e7";
   };
 
   buildType = "cmake";

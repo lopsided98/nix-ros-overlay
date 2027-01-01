@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-auto, ament-cmake-clang-format, ament-cmake-copyright, ament-cmake-cppcheck, ament-cmake-cpplint, ament-cmake-flake8, ament-cmake-lint-cmake, ament-cmake-ros, ament-cmake-xmllint, camera-info-manager, event-camera-msgs, image-transport, libcaer-vendor, rclcpp, rclcpp-components, ros-environment, sensor-msgs, std-srvs }:
 buildRosPackage {
   pname = "ros-jazzy-libcaer-driver";
-  version = "1.5.7-r1";
+  version = "1.5.9-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/libcaer_driver-release/archive/release/jazzy/libcaer_driver/1.5.7-1.tar.gz";
-    name = "1.5.7-1.tar.gz";
-    sha256 = "d22a0738259fb2baa28d48b0c7de79e8eb9980d3ee9dbe1b8b4dda1710a8f304";
+    url = "https://github.com/ros2-gbp/libcaer_driver-release/archive/release/jazzy/libcaer_driver/1.5.9-1.tar.gz";
+    name = "1.5.9-1.tar.gz";
+    sha256 = "b5c477aea6d46f9526c43d2c6685ff9c5dcb36509adf0f847709488594757cb3";
   };
 
   buildType = "ament_cmake";

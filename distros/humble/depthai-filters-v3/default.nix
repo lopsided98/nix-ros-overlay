@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-ros, cv-bridge, depthai-ros-msgs-v3, image-transport, launch-testing-ament-cmake, message-filters, opencv, python3Packages, rcl-interfaces, rclcpp, rclcpp-components, rclpy, sensor-msgs, vision-msgs, visualization-msgs }:

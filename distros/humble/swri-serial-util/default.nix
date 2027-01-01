@@ -1,24 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common }:
 buildRosPackage {
   pname = "ros-humble-swri-serial-util";
-  version = "3.12.0-r1";
+  version = "4.0.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/marti_common-release/archive/release/humble/swri_serial_util/3.12.0-1.tar.gz";
-    name = "3.12.0-1.tar.gz";
-    sha256 = "348d8223f5762f6d3899cfd10f9a47fac988585c10a99bb756cb707bd7a3fe88";
+    url = "https://github.com/ros2-gbp/marti_common-release/archive/release/humble/swri_serial_util/4.0.0-1.tar.gz";
+    name = "4.0.0-1.tar.gz";
+    sha256 = "d72989361f83252d15ccb1eab8c0e6217edc713946dcdaba7e7c7d3946d0feb5";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
+  checkInputs = [ ament-cmake-gtest ament-lint-auto ament-lint-common ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {
-    description = "Contains nodes and utilities for serial communication in ROS.";
+    description = "C++ utilities for serial communication.";
     license = with lib.licenses; [ bsdOriginal ];
   };
 }

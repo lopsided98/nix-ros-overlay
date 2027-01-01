@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, builtin-interfaces, catch2, eigen, geometry-msgs, nanoflann, opencv, rclcpp, rclcpp-components, rko-lio, robin-map, rosbag2-storage, sensor-msgs, sophus, spdlog, std-msgs, tf2, tf2-ros, visualization-msgs, yaml-cpp }:

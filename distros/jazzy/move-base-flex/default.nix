@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, mbf-abstract-core, mbf-abstract-nav, mbf-msgs, mbf-simple-nav, mbf-utility }:
 buildRosPackage {
   pname = "ros-jazzy-move-base-flex";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/move_base_flex/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "888fe328e8fbca9b9bf2cf4a030563f2ed17935f704d7ee5fed94bede49dc928";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/move_base_flex/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "8ea703c76ee6951663f83db57c2e8376c143a656680ef92dc4332cc5865ebb0f";
   };
 
   buildType = "ament_cmake";

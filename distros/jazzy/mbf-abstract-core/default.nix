@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, geometry-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-mbf-abstract-core";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/mbf_abstract_core/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "b6c0853741497c19e9db46f64366a2c0ff7715315fbf08383705ef11cfa4297d";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/mbf_abstract_core/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "87363010246ecc3c4b93b52f55439db63524732363fec99f81e7c11e08a0d200";
   };
 
   buildType = "ament_cmake";

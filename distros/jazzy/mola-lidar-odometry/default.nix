@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-xmllint, ament-lint-auto, ament-lint-cmake, cli11, cmake, eigen, launch-testing-ament-cmake, launch-testing-ros, mola-bridge-ros2, mola-common, mola-imu-preintegration, mola-input-kitti-dataset, mola-input-kitti360-dataset, mola-input-mulran-dataset, mola-input-paris-luco-dataset, mola-input-rawlog, mola-input-rosbag1, mola-input-rosbag2, mola-kernel, mola-launcher, mola-metric-maps, mola-pose-list, mola-relocalization, mola-state-estimation-simple, mola-state-estimation-smoother, mola-test-datasets, mola-viz, mola-viz-imgui, mola-yaml, mp2p-icp, mrpt-maps, mrpt-obs, nav-msgs, onetbb, rclpy, ros-environment, ros2bag, rosbag2-interfaces, rosbag2-py, rosbag2-storage-mcap, sensor-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-lidar-odometry";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_lidar_odometry-release/archive/release/jazzy/mola_lidar_odometry/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "866d4fd3283931c57425d165d8dc3351a8912eea10d8ea08cfdb86e453602f6a";
+    url = "https://github.com/ros2-gbp/mola_lidar_odometry-release/archive/release/jazzy/mola_lidar_odometry/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "e5d1a14e8ddd97ff1e87228775e6687f275db61d9e0ccaa18686fb11d8456144";
   };
 
   buildType = "ament_cmake";

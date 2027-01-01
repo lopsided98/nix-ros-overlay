@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake-gtest, ament-cmake-ros, boost, diagnostic-msgs, geographiclib, geometry-msgs, launch-testing, libpcap, nav-msgs, rclcpp, rclcpp-components, sensor-msgs, std-msgs, std-srvs, tf2, tf2-geometry-msgs, tf2-ros, trimble-gsof-msgs, trimble-interfaces }:

@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, control-msgs, hardware-interface, lifecycle-msgs, pluginlib, rclcpp-lifecycle, ros2-control-test-assets }:
 buildRosPackage {
   pname = "ros-humble-hardware-interface-testing";
-  version = "2.54.4-r1";
+  version = "2.55.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/hardware_interface_testing/2.54.4-1.tar.gz";
-    name = "2.54.4-1.tar.gz";
-    sha256 = "ff726f9d524f83ffe66569ef612bda4ad4b2088fc53c13428e3139d749f4ea79";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/hardware_interface_testing/2.55.0-1.tar.gz";
+    name = "2.55.0-1.tar.gz";
+    sha256 = "8abbbd32e4fd216ac0b206def8684f20b9e509f60b02dfa21b08cc3fd685f703";
   };
 
   buildType = "ament_cmake";

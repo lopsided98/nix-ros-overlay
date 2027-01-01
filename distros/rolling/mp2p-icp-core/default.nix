@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cli11, cmake, eigen, mola-common, mola-imu-preintegration, mola-test-datasets, mrpt-containers, mrpt-maps, mrpt-obs, mrpt-poses, mrpt-rtti, mrpt-serialization, mrpt-system, mrpt-tfest, mrpt-topography, onetbb, python3, python3Packages, ros-environment, zlib }:
 buildRosPackage {
   pname = "ros-rolling-mp2p-icp-core";
-  version = "3.4.0-r1";
+  version = "3.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/rolling/mp2p_icp_core/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "5c16f80395d47f42f3c0f49c04ab166d47606ba46c78e4144c8111ee88bd5c1b";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/rolling/mp2p_icp_core/3.5.0-1.tar.gz";
+    name = "3.5.0-1.tar.gz";
+    sha256 = "2458415f68a0af3fd4b61921ad4faa2e5a97b7e4a51aeeecaee97cf58695dc1a";
   };
 
   buildType = "cmake";

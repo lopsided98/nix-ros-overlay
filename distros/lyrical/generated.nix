@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 self: super: {
@@ -404,6 +404,8 @@ self: super: {
 
  chomp-motion-planner = self.callPackage ./chomp-motion-planner {};
 
+ chord-localisation = self.callPackage ./chord-localisation {};
+
  class-loader = self.callPackage ./class-loader {};
 
  classic-bags = self.callPackage ./classic-bags {};
@@ -449,6 +451,8 @@ self: super: {
  controller-manager = self.callPackage ./controller-manager {};
 
  controller-manager-msgs = self.callPackage ./controller-manager-msgs {};
+
+ controller-manager-testing = self.callPackage ./controller-manager-testing {};
 
  costmap-queue = self.callPackage ./costmap-queue {};
 
@@ -1467,6 +1471,16 @@ self: super: {
  magnetometer-pipeline = self.callPackage ./magnetometer-pipeline {};
 
  map-msgs = self.callPackage ./map-msgs {};
+
+ mapoi = self.callPackage ./mapoi {};
+
+ mapoi-interfaces = self.callPackage ./mapoi-interfaces {};
+
+ mapoi-rviz-plugins = self.callPackage ./mapoi-rviz-plugins {};
+
+ mapoi-server = self.callPackage ./mapoi-server {};
+
+ mapoi-webui = self.callPackage ./mapoi-webui {};
 
  mapviz = self.callPackage ./mapviz {};
 
@@ -2807,6 +2821,8 @@ self: super: {
  ros2-medkit-graph-provider = self.callPackage ./ros2-medkit-graph-provider {};
 
  ros2-medkit-integration-tests = self.callPackage ./ros2-medkit-integration-tests {};
+
+ ros2-medkit-lerobot = self.callPackage ./ros2-medkit-lerobot {};
 
  ros2-medkit-linux-introspection = self.callPackage ./ros2-medkit-linux-introspection {};
 

@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake-pytest, ament-cmake-python, ament-index-python, ament-lint-auto, autoware-cmake, nebula-core-common, nebula-core-ros, nebula-hesai, nebula-hesai-common, nebula-hesai-decoders, nebula-msgs, pandar-msgs, pybind11-vendor, python3, python3Packages, rclcpp, rclpy, ros-environment, rosbag2-py, rosbag2-storage-default-plugins, sensor-msgs }:

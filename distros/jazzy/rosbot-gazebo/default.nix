@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, gz-ros2-control, husarion-gz-worlds, launch, launch-ros, python3Packages, ros-gz-bridge, ros-gz-sim, rosbot-controller, rosbot-description, rosbot-joy, rosbot-localization, rosbot-utils, rviz2, tf-namespace-bridge }:

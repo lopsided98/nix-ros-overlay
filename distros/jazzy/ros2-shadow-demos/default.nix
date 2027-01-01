@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, geometry-msgs, nav-msgs, nav2-bringup, nav2-lifecycle-manager, nav2-map-server, nav2-msgs, nav2-planner, rclpy, ros2-shadow, tf2-ros, visualization-msgs }:

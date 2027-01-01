@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, lz4, pcl, zstd }:
 buildRosPackage {
   pname = "ros-rolling-cloudini-lib";
-  version = "1.5.0-r2";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/cloudini-release/archive/release/rolling/cloudini_lib/1.5.0-2.tar.gz";
-    name = "1.5.0-2.tar.gz";
-    sha256 = "6e7314e47d1385f4156a0c3e3ab38596173e2eabb13c7b19f298d4971ecbe80e";
+    url = "https://github.com/ros2-gbp/cloudini-release/archive/release/rolling/cloudini_lib/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "206cc817cb043265ef2beab9fb75e505edf2b119d22d362b89a137d2361ed608";
   };
 
   buildType = "ament_cmake";

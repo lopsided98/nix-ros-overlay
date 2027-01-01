@@ -1,25 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-data, mrpt-graphslam, mrpt-gui, mrpt-imgui, mrpt-imgui-vendor, mrpt-libapps-cli, mrpt-libapps-gui, mrpt-nav }:
+{ lib, buildRosPackage, fetchurl, cmake, mrpt-bayes, mrpt-common, mrpt-comms, mrpt-containers, mrpt-core, mrpt-data, mrpt-graphs, mrpt-graphslam, mrpt-gui, mrpt-hwdrivers, mrpt-imgui, mrpt-imgui-vendor, mrpt-io, mrpt-libapps-cli, mrpt-libapps-gui, mrpt-maps, mrpt-math, mrpt-nav, mrpt-obs, mrpt-opengl, mrpt-poses, mrpt-random, mrpt-rtti, mrpt-serialization, mrpt-slam, mrpt-system, mrpt-topography, mrpt-typemeta }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-examples-cpp";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_examples_cpp/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "9aa8abdeaf89aab371a0f24385919f0339e53a2961ef538c259fb14b13304ca9";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_examples_cpp/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "3391f64040988f5ed0eaee7e0f6b8e1b5f8baadabf2a4817d9a78f3d54327e95";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake ];
-  propagatedBuildInputs = [ mrpt-common mrpt-data mrpt-graphslam mrpt-gui mrpt-imgui mrpt-imgui-vendor mrpt-libapps-cli mrpt-libapps-gui mrpt-nav ];
+  propagatedBuildInputs = [ mrpt-bayes mrpt-common mrpt-comms mrpt-containers mrpt-core mrpt-data mrpt-graphs mrpt-graphslam mrpt-gui mrpt-hwdrivers mrpt-imgui mrpt-imgui-vendor mrpt-io mrpt-libapps-cli mrpt-libapps-gui mrpt-maps mrpt-math mrpt-nav mrpt-obs mrpt-opengl mrpt-poses mrpt-random mrpt-rtti mrpt-serialization mrpt-slam mrpt-system mrpt-topography mrpt-typemeta ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "C++ examples demonstrating MRPT functionality";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

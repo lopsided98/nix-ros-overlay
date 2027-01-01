@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mola-pose-list, mola-test-datasets, mp2p-icp, mrpt-maps, mrpt-obs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-relocalization";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_relocalization/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "10bfdff4afba18e2f3de316b346227c66c52a12452209d5566cd32013562d08e";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_relocalization/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "cd0073119062c5f9d30f2e538c531c66b0194a4a9c552464300114970299dcca";
   };
 
   buildType = "cmake";

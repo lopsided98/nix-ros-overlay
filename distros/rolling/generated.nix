@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 self: super: {
@@ -433,6 +433,8 @@ self: super: {
  controller-manager = self.callPackage ./controller-manager {};
 
  controller-manager-msgs = self.callPackage ./controller-manager-msgs {};
+
+ controller-manager-testing = self.callPackage ./controller-manager-testing {};
 
  cras-bag-tools = self.callPackage ./cras-bag-tools {};
 

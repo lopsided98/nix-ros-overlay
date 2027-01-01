@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, controller-manager, diff-drive-controller, easynav-playground-summit-description, gz-ros2-control, gz-sim-vendor, joint-state-broadcaster, launch, launch-ros, launch-yaml, navmap-tools, robot-state-publisher, ros-gz-bridge, ros-gz-sim, twist-stamper, xacro }:

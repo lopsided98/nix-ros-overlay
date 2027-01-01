@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-flake8, ament-cmake-gmock, ament-cmake-pytest, ament-cmake-python, ament-index-python, diagnostic-msgs, example-interfaces, greenwave-monitor, greenwave-monitor-interfaces, launch-ros, launch-testing, launch-testing-ament-cmake, lifecycle-msgs, python3Packages, rcl, rcl-interfaces, rclcpp, rclcpp-action, rclcpp-lifecycle, rmw, rmw-dds-common, ros2-medkit-action-status-bridge, ros2-medkit-cmake, ros2-medkit-diagnostic-bridge, ros2-medkit-fault-manager, ros2-medkit-fault-reporter, ros2-medkit-gateway, ros2-medkit-graph-provider, ros2-medkit-linux-introspection, ros2-medkit-log-bridge, ros2-medkit-msgs, ros2-medkit-param-beacon, ros2-medkit-topic-beacon, ros2cli, ros2param, rosidl-typesupport-cpp, sensor-msgs, std-msgs, std-srvs, test-msgs }:

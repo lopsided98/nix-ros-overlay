@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake }:
@@ -19,6 +19,6 @@ buildRosPackage {
 
   meta = {
     description = "The package provides the basic hardware interface to the SICK safeVisionary sensor";
-    license = with lib.licenses; [ asl20 zlib "Unlicense" ];
+    license = with lib.licenses; [ asl20 zlib unlicense ];
   };
 }

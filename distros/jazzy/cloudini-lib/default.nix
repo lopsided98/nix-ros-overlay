@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, lz4, pcl, zstd }:
 buildRosPackage {
   pname = "ros-jazzy-cloudini-lib";
-  version = "1.5.0-r1";
+  version = "1.6.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/facontidavide/cloudini-release/archive/release/jazzy/cloudini_lib/1.5.0-1.tar.gz";
-    name = "1.5.0-1.tar.gz";
-    sha256 = "6300d4cd2ea34b457649e910455f6e2ca9a6c64b3bab2b6d6fa669d5abdbb579";
+    url = "https://github.com/facontidavide/cloudini-release/archive/release/jazzy/cloudini_lib/1.6.0-1.tar.gz";
+    name = "1.6.0-1.tar.gz";
+    sha256 = "74caa9d0da34ad91819152db1acf23ccacc97ef8ce50430ac0379962643981f7";
   };
 
   buildType = "ament_cmake";

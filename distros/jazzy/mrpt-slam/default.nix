@@ -1,26 +1,26 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-maps, mrpt-topography, onetbb, python3, python3Packages }:
+{ lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-maps, mrpt-topography, onetbb, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-slam";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_slam/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "20b480347e0906144086de56d425bc2c672b402da773bba7f724d5630e28f907";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_slam/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "db45218878d8c3e89854de6b7966cd4f08c7303cb854175ee1b9e6caa4113d3d";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake eigen python3 python3Packages.pybind11 ];
   checkInputs = [ python3Packages.numpy ];
-  propagatedBuildInputs = [ mrpt-maps mrpt-topography onetbb ];
+  propagatedBuildInputs = [ mrpt-common mrpt-maps mrpt-topography onetbb ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "The MRPT C++ library mrpt_slam";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

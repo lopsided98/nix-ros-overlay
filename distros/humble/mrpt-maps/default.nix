@@ -1,25 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, eigen, lz4, mrpt-graphs, mrpt-obs, octomap, python3, python3Packages, zstd }:
+{ lib, buildRosPackage, fetchurl, cmake, eigen, lz4, mrpt-common, mrpt-graphs, mrpt-obs, octomap, python3, python3Packages, zstd }:
 buildRosPackage {
   pname = "ros-humble-mrpt-maps";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_maps/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "aae7038ca504c4d4ba13ddc5113a80e995718a10051224669dd4e0b74887540c";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_maps/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "d9bb3e0fa5473ded3c1ca3d643452868f89e5455869cb66fbfbb74e06017fc42";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake eigen python3 python3Packages.pybind11 ];
-  propagatedBuildInputs = [ lz4 mrpt-graphs mrpt-obs octomap zstd ];
+  propagatedBuildInputs = [ lz4 mrpt-common mrpt-graphs mrpt-obs octomap zstd ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "The MRPT C++ library mrpt_maps";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

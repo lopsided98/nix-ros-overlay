@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-lint-auto, ament-lint-common, eigen, geometry-msgs, nav-msgs, nav2-core, nav2-costmap-2d, nav2-util, pluginlib, prox-mpc-core, prox-mpc-msgs, prox-mpc-test-models, proxsuite, rclcpp, rclcpp-lifecycle, rcpputils, rcutils, tf2, tf2-ros, visualization-msgs }:

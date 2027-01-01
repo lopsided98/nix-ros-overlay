@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gmock, backward-ros, control-msgs, fmt, joint-limits, libstatistics-collector, lifecycle-msgs, pal-statistics, pluginlib, rclcpp, rclcpp-lifecycle, rcpputils, rcutils, realtime-tools, ros2-control-cmake, ros2-control-test-assets, sdformat-urdf, tinyxml-2, urdf }:
 buildRosPackage {
   pname = "ros-jazzy-hardware-interface";
-  version = "4.50.0-r1";
+  version = "4.51.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/jazzy/hardware_interface/4.50.0-1.tar.gz";
-    name = "4.50.0-1.tar.gz";
-    sha256 = "2e6170f50c0e596300e07e34b395e826720c9ccff33ed633bf883bfcbaf9f4ee";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/jazzy/hardware_interface/4.51.0-1.tar.gz";
+    name = "4.51.0-1.tar.gz";
+    sha256 = "b3519a3f3d1c18e2a914b7f89bd4ca9d9a36310edd31cfb6b046df1df90b4780";
   };
 
   buildType = "ament_cmake";

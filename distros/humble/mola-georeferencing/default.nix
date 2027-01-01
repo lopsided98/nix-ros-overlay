@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cli11, cmake, gtsam, mola-common, mola-gtsam-factors, mola-yaml, mp2p-icp, mrpt-maps, mrpt-poses }:
 buildRosPackage {
   pname = "ros-humble-mola-georeferencing";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_georeferencing/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "639e7ba5c797ef2d300917be2cb9ea71d0d3ffb51cfaf4bbae95ddf48ff139e4";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_georeferencing/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "eb9bd740be241ea48bde2c22985ba6c75f4c5217690724708d6f31b1f9698c8c";
   };
 
   buildType = "cmake";

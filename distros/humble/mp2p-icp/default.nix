@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, mp2p-icp-core, mp2p-icp-viz }:
 buildRosPackage {
   pname = "ros-humble-mp2p-icp";
-  version = "3.4.0-r1";
+  version = "3.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "18a7367db43cbe1985ff6e7c19b7b503096f93104169adc2c8f1acb1a4c3a143";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/humble/mp2p_icp/3.5.0-1.tar.gz";
+    name = "3.5.0-1.tar.gz";
+    sha256 = "ac939077d15d8194ee175d57c82d69e6c62f1642d5e92e03e0038b12f5ca73d0";
   };
 
   buildType = "cmake";

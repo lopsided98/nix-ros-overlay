@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-gtest, ament-index-cpp, boost, diagnostic-msgs, example-interfaces, geometry-msgs, launch, lifecycle-msgs, mcp-cpp-sdk, nav-msgs, nlohmann_json, openssl, rcl, rcl-action, rcl-interfaces, rclcpp, rclcpp-action, rclcpp-lifecycle, rcpputils, rmw, ros2bag, ros2launch, ros2run, rosbag2-interfaces, rosbag2-storage-default-plugins, rosidl-runtime-c, rosidl-runtime-cpp, rosidl-typesupport-cpp, rosidl-typesupport-introspection-cpp, sensor-msgs, std-msgs, test-msgs, tf2, tf2-ros, zlib }:

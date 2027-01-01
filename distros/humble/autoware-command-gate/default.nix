@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake-auto, ament-cmake-gtest, ament-cmake-ros, autoware-adapi-specs, autoware-adapi-v1-msgs, autoware-cmake, autoware-common-msgs, autoware-component-interface-specs, autoware-system-msgs, autoware-vehicle-msgs, builtin-interfaces, class-loader, rclcpp, rclcpp-components }:

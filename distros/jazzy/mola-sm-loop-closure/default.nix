@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-pep257, ament-cmake-uncrustify, ament-cmake-xmllint, ament-lint-auto, cli11, cmake, flann, gtsam, lz4, mola-common, mola-georeferencing, mola-gtsam-factors, mola-metric-maps, mola-pose-list, mola-relocalization, mola-test-datasets, mola-yaml, mp2p-icp, mrpt-maps, mrpt-poses, mrpt-viz, onetbb, ros-environment }:
 buildRosPackage {
   pname = "ros-jazzy-mola-sm-loop-closure";
-  version = "1.5.2-r1";
+  version = "1.5.3-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_sm_loop_closure-release/archive/release/jazzy/mola_sm_loop_closure/1.5.2-1.tar.gz";
-    name = "1.5.2-1.tar.gz";
-    sha256 = "74ff3d37bb6cd446022513ed919c2d249e3acfbd3b566a307b6043390bcf6ca3";
+    url = "https://github.com/ros2-gbp/mola_sm_loop_closure-release/archive/release/jazzy/mola_sm_loop_closure/1.5.3-1.tar.gz";
+    name = "1.5.3-1.tar.gz";
+    sha256 = "2482348856f0b3422b94b307e0ceb7f8e0b7d400d75318685dbff0c555ba78bd";
   };
 
   buildType = "ament_cmake";

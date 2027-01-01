@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, ament-cmake-gtest, ament-index-python, geometry-msgs, lifecycle-msgs, nav-msgs, nav2-controller, nav2-core, nav2-costmap-2d, nav2-msgs, pluginlib, python3, python3Packages, rcl-interfaces, rclcpp, rclcpp-lifecycle, rclpy, std-msgs, tf2, tf2-geometry-msgs, tf2-ros, tf2-ros-py }:

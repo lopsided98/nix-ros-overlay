@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake }:
 buildRosPackage {
   pname = "ros-humble-ros2-control-test-assets";
-  version = "2.54.4-r1";
+  version = "2.55.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/ros2_control_test_assets/2.54.4-1.tar.gz";
-    name = "2.54.4-1.tar.gz";
-    sha256 = "88f6d7c5d6f2e96ba7f71c78d8dd3890f8c0b56f0cdf11def76615b951d30491";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/ros2_control_test_assets/2.55.0-1.tar.gz";
+    name = "2.55.0-1.tar.gz";
+    sha256 = "406ab19eb479269fdc2a6b1cadb1932a7fecb1cc997bbd1b392c5ce7349832eb";
   };
 
   buildType = "ament_cmake";

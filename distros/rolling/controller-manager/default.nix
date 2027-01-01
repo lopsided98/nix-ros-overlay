@@ -1,22 +1,22 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gmock, ament-cmake-pytest, ament-cmake-python, backward-ros, controller-interface, controller-manager-msgs, diagnostic-msgs, diagnostic-updater, example-interfaces, fmt, generate-parameter-library, hardware-interface, hardware-interface-testing, launch, launch-ros, launch-testing, launch-testing-ament-cmake, launch-testing-ros, lifecycle-msgs, pluginlib, python3Packages, rcl, rcl-interfaces, rclcpp, rclcpp-lifecycle, rclpy, realtime-tools, robot-state-publisher, ros2-control-cmake, ros2-control-test-assets, ros2param, ros2pkg, sensor-msgs, std-msgs }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gmock, ament-cmake-pytest, ament-cmake-python, backward-ros, controller-interface, controller-manager-msgs, controller-manager-testing, diagnostic-msgs, diagnostic-updater, example-interfaces, fmt, generate-parameter-library, hardware-interface, hardware-interface-testing, launch, launch-ros, launch-testing, launch-testing-ament-cmake, lifecycle-msgs, pluginlib, python3Packages, rcl, rcl-interfaces, rclcpp, rclcpp-lifecycle, rclpy, realtime-tools, robot-state-publisher, ros2-control-cmake, ros2-control-test-assets, ros2param, ros2pkg, sensor-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-rolling-controller-manager";
-  version = "6.14.0-r1";
+  version = "6.15.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/rolling/controller_manager/6.14.0-1.tar.gz";
-    name = "6.14.0-1.tar.gz";
-    sha256 = "ece147b2f5d99e48cda0741b96bce69fe19673e2d712d0663ca402af55abcfc2";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/rolling/controller_manager/6.15.0-1.tar.gz";
+    name = "6.15.0-1.tar.gz";
+    sha256 = "3c2bd45d1a0387d2d3a2bc589408a418299c6d6eb1f8c025865753b288e6b863";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ament-cmake-gen-version-h ament-cmake-python ros2-control-cmake ];
   checkInputs = [ ament-cmake-gmock ament-cmake-pytest example-interfaces hardware-interface-testing launch-testing launch-testing-ament-cmake python3Packages.coverage robot-state-publisher ros2-control-test-assets ros2pkg ];
-  propagatedBuildInputs = [ backward-ros controller-interface controller-manager-msgs diagnostic-msgs diagnostic-updater fmt generate-parameter-library hardware-interface launch launch-ros launch-testing-ros lifecycle-msgs pluginlib python3Packages.filelock python3Packages.pyyaml rcl rcl-interfaces rclcpp rclcpp-lifecycle rclpy realtime-tools ros2param sensor-msgs std-msgs ];
+  propagatedBuildInputs = [ backward-ros controller-interface controller-manager-msgs controller-manager-testing diagnostic-msgs diagnostic-updater fmt generate-parameter-library hardware-interface launch launch-ros lifecycle-msgs pluginlib python3Packages.filelock python3Packages.pyyaml rcl rcl-interfaces rclcpp rclcpp-lifecycle rclpy realtime-tools ros2param sensor-msgs std-msgs ];
   nativeBuildInputs = [ ament-cmake ament-cmake-gen-version-h ament-cmake-python ];
 
   meta = {

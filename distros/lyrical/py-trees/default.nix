@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-py-trees";
-  version = "2.6.0-r1";
+  version = "2.6.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/py_trees-release/archive/release/lyrical/py_trees/2.6.0-1.tar.gz";
-    name = "2.6.0-1.tar.gz";
-    sha256 = "df12df78202020615f1e95cad8762962d17ad2b32855908c288368d30af5a2d8";
+    url = "https://github.com/ros2-gbp/py_trees-release/archive/release/lyrical/py_trees/2.6.1-1.tar.gz";
+    name = "2.6.1-1.tar.gz";
+    sha256 = "115339580a3ebbc44802a442615a16f292068116cc5808ee440d9dc56cf06ffa";
   };
 
   buildType = "ament_python";
