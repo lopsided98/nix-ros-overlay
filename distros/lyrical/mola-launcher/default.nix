@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-pep257, ament-cmake-xmllint, ament-lint-auto, cli11, cmake, mola-kernel, mrpt-core, onetbb, ros-environment }:
 buildRosPackage {
   pname = "ros-lyrical-mola-launcher";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_launcher/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "9cf8c09062a9716e73c623c11b53663894daeb9bd4bb1cd61574087c593b8ecf";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/lyrical/mola_launcher/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "c9dbedacc2e953f02804fc89b81f74b33c22a531698dd1c32ff7223573c08f67";
   };
 
   buildType = "ament_cmake";

@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, gtsam, mola-common, mrpt-poses }:
 buildRosPackage {
   pname = "ros-jazzy-mola-gtsam-factors";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/jazzy/mola_gtsam_factors/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "e0371ba4af95b8b4bbf9edcec5ec74bcac877dbb9db7468189dc7060c08f083d";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/jazzy/mola_gtsam_factors/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "bbd2af859a3c8ccfea1ca21c61d290b1ac1b3b84e447fa13ca62b2a1a5d25cd0";
   };
 
   buildType = "cmake";

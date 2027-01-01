@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, cli11, geometry-msgs, mrpt-libros-bridge, mrpt-maps, mrpt-obs, nav-msgs, rclcpp, rosbag2-cpp, rosbag2-storage, rosbag2-storage-default-plugins, rosbag2-storage-mcap, sensor-msgs, std-msgs, tf2, tf2-msgs }:
 buildRosPackage {
   pname = "ros-humble-rawlog2rosbag";
-  version = "4.3.1-r1";
+  version = "4.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/humble/rawlog2rosbag/4.3.1-1.tar.gz";
-    name = "4.3.1-1.tar.gz";
-    sha256 = "ba8333641b3889a8ee33a8a9ec9193f26147a5ec57955c47c0b699305995c7d6";
+    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/humble/rawlog2rosbag/4.4.0-1.tar.gz";
+    name = "4.4.0-1.tar.gz";
+    sha256 = "506031b24ac7a1883c34b5dd170ac5fe64e68f6be6a02ddd431f8c85ed83a162";
   };
 
   buildType = "ament_cmake";

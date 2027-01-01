@@ -1,25 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, mrpt-common, mrpt-graphslam, mrpt-imgui, mrpt-imgui-vendor, mrpt-kinematics, mrpt-libapps-cli, mrpt-libapps-gui, mrpt-nav }:
+{ lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, mrpt-common, mrpt-graphs, mrpt-graphslam, mrpt-gui, mrpt-hwdrivers, mrpt-img, mrpt-imgui, mrpt-imgui-vendor, mrpt-kinematics, mrpt-libapps-cli, mrpt-libapps-gui, mrpt-maps, mrpt-nav, mrpt-obs, mrpt-opengl, mrpt-slam, mrpt-tfest, mrpt-topography }:
 buildRosPackage {
   pname = "ros-humble-mrpt-apps-gui";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_apps_gui/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "8f02693f4e2315406d718faea4910459a21c0914360ed25672520f012d99ed5f";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_apps_gui/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "2dc979a8f16a3b6a74f6afd0cc18557eebf1bd63b347aa08f3b65466873a651b";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake eigen ];
-  propagatedBuildInputs = [ glfw3 mrpt-common mrpt-graphslam mrpt-imgui mrpt-imgui-vendor mrpt-kinematics mrpt-libapps-cli mrpt-libapps-gui mrpt-nav ];
+  propagatedBuildInputs = [ glfw3 mrpt-common mrpt-graphs mrpt-graphslam mrpt-gui mrpt-hwdrivers mrpt-img mrpt-imgui mrpt-imgui-vendor mrpt-kinematics mrpt-libapps-cli mrpt-libapps-gui mrpt-maps mrpt-nav mrpt-obs mrpt-opengl mrpt-slam mrpt-tfest mrpt-topography ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "MRPT graphical user interface applications";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

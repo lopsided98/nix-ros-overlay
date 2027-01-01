@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ros2-control-cmake }:
 buildRosPackage {
   pname = "ros-rolling-ros2-control-test-assets";
-  version = "6.14.0-r1";
+  version = "6.15.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/rolling/ros2_control_test_assets/6.14.0-1.tar.gz";
-    name = "6.14.0-1.tar.gz";
-    sha256 = "f3198bc95e2ad9eb3d2af83957b7c553eb7da2d85804b78a884b6f8e5d742e00";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/rolling/ros2_control_test_assets/6.15.0-1.tar.gz";
+    name = "6.15.0-1.tar.gz";
+    sha256 = "36272fea235d90af532722680205a89a1b8a4a16a74f69b5aeaffa8e8fd63f62";
   };
 
   buildType = "ament_cmake";

@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, eigen, mola-common, mola-kernel, mrpt-math, mrpt-obs }:
 buildRosPackage {
   pname = "ros-jazzy-mola-input-euroc-dataset";
-  version = "3.1.1-r1";
+  version = "3.2.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_academic_datasets-release/archive/release/jazzy/mola_input_euroc_dataset/3.1.1-1.tar.gz";
-    name = "3.1.1-1.tar.gz";
-    sha256 = "1a47c664ef55e0dab3b40de5e16f1abe94ff2ad0542f1f7edeec357413d92691";
+    url = "https://github.com/ros2-gbp/mola_academic_datasets-release/archive/release/jazzy/mola_input_euroc_dataset/3.2.1-1.tar.gz";
+    name = "3.2.1-1.tar.gz";
+    sha256 = "27ca94fb640134c1b5f9995f491e6302aa7e20d4d29a6618421723a41925879d";
   };
 
   buildType = "cmake";

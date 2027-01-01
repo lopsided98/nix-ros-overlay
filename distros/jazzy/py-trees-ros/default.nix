@@ -1,22 +1,22 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, geometry-msgs, py-trees, py-trees-ros-interfaces, python3Packages, rcl-interfaces, rclpy, ros2topic, sensor-msgs, std-msgs, std-srvs, tf2-ros-py, unique-identifier-msgs }:
+{ lib, buildRosPackage, fetchurl, action-msgs, diagnostic-msgs, geometry-msgs, py-trees, py-trees-ros-interfaces, python3Packages, rcl-interfaces, rclpy, ros2topic, sensor-msgs, std-msgs, std-srvs, tf2-ros-py, unique-identifier-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-py-trees-ros";
-  version = "2.6.0-r1";
+  version = "2.6.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/py_trees_ros-release/archive/release/jazzy/py_trees_ros/2.6.0-1.tar.gz";
-    name = "2.6.0-1.tar.gz";
-    sha256 = "313b6ca0c19e9f33edd45087269bee4a9edb3eb7a310968ae565a09ace154dec";
+    url = "https://github.com/ros2-gbp/py_trees_ros-release/archive/release/jazzy/py_trees_ros/2.6.1-1.tar.gz";
+    name = "2.6.1-1.tar.gz";
+    sha256 = "85aa3630cdc59059f6c4c0eca239dd0211cc65567ee29217e24286bdf547b82c";
   };
 
   buildType = "ament_python";
   buildInputs = [ python3Packages.setuptools ];
   checkInputs = [ python3Packages.pytest ];
-  propagatedBuildInputs = [ geometry-msgs py-trees py-trees-ros-interfaces rcl-interfaces rclpy ros2topic sensor-msgs std-msgs std-srvs tf2-ros-py unique-identifier-msgs ];
+  propagatedBuildInputs = [ action-msgs diagnostic-msgs geometry-msgs py-trees py-trees-ros-interfaces rcl-interfaces rclpy ros2topic sensor-msgs std-msgs std-srvs tf2-ros-py unique-identifier-msgs ];
 
   meta = {
     description = "ROS 2 extensions and behaviours for py_trees.";

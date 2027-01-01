@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, gtsam, mola-common, mrpt-poses }:
 buildRosPackage {
   pname = "ros-humble-mola-gtsam-factors";
-  version = "3.6.0-r1";
+  version = "3.7.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_gtsam_factors/3.6.0-1.tar.gz";
-    name = "3.6.0-1.tar.gz";
-    sha256 = "0b8ff501386aacac5e155528ef69c11588bf47c55fa42095c083329f31a60876";
+    url = "https://github.com/ros2-gbp/mola_state_estimation-release/archive/release/humble/mola_gtsam_factors/3.7.0-1.tar.gz";
+    name = "3.7.0-1.tar.gz";
+    sha256 = "bc56f89c8cb3debba2c2c90641515998969fbc17b3bc760869f441719f67733e";
   };
 
   buildType = "cmake";

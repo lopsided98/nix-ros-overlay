@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-index-cpp, fss-time, geometry-msgs, glew, glfw3, launch, launch-ros, nav-msgs, opencv, pcl, pcl-conversions, rclcpp, sensor-msgs, yaml-cpp }:

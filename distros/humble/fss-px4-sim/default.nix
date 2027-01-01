@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, fss-time, geographic-msgs, geometry-msgs, launch, launch-ros, mavros, mavros-msgs, nav-msgs, python3, rclcpp, rclcpp-components, rclpy, robot-state-publisher, rviz2, sensor-msgs, std-msgs, tf2, tf2-eigen, tf2-geometry-msgs, tf2-ros, visualization-msgs }:

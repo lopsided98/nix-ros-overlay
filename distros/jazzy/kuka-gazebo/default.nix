@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, controller-manager, gz-ros2-control, joint-state-broadcaster, joint-trajectory-controller, launch-testing, launch-testing-ament-cmake, rclcpp, robot-state-publisher, ros-gz-bridge, ros-gz-sim, ros2run, std-msgs, urdf, xacro }:

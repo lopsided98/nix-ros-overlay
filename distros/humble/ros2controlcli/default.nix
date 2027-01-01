@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, controller-manager, controller-manager-msgs, python3Packages, rcl-interfaces, rclpy, ros2cli, ros2node, ros2param, rosidl-runtime-py }:
 buildRosPackage {
   pname = "ros-humble-ros2controlcli";
-  version = "2.54.4-r1";
+  version = "2.55.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/ros2controlcli/2.54.4-1.tar.gz";
-    name = "2.54.4-1.tar.gz";
-    sha256 = "82c590ac02f51350afdf2b01ebc40e4e93233dfea8697d5779ee0165cb5460fe";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/ros2controlcli/2.55.0-1.tar.gz";
+    name = "2.55.0-1.tar.gz";
+    sha256 = "6b20f55faa4854aa38a7329b308d114ffaf68e3c7238d2a9dc015f9502097f96";
   };
 
   buildType = "ament_python";

@@ -1,25 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cli11, cmake, mrpt-hwdrivers, mrpt-slam, mrpt-topography }:
+{ lib, buildRosPackage, fetchurl, cli11, cmake, mrpt-common, mrpt-hwdrivers, mrpt-slam, mrpt-topography }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-libapps-cli";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_libapps_cli/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "55f9185a9e1c221bda9abb0da06391fe0baf55e56fc187369a1c0c71dea8dd1b";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_libapps_cli/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "1f5520d3f1d65cb49d30f05ea3b6aa8f7f4c57c76254e41eeb3bde664c2a2941";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake ];
-  propagatedBuildInputs = [ cli11 mrpt-hwdrivers mrpt-slam mrpt-topography ];
+  propagatedBuildInputs = [ cli11 mrpt-common mrpt-hwdrivers mrpt-slam mrpt-topography ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "The MRPT C++ library mrpt_libapps_cli";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

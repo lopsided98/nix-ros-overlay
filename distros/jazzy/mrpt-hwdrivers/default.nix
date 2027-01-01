@@ -1,25 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, ffmpeg, libdc1394, libpcap, libusb1, mrpt-comms, mrpt-maps, mrpt-viz, openni2, python3, python3Packages }:
+{ lib, buildRosPackage, fetchurl, cmake, ffmpeg, libdc1394, libpcap, libusb1, mrpt-common, mrpt-comms, mrpt-maps, mrpt-viz, openni2, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-hwdrivers";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_hwdrivers/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "0359b147d9090f2be5832e4caa6ccc63f3a9224c20c61804c3afc9499c823e5f";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_hwdrivers/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "93cb0d97e12990b316f1db6df45f396eec3a15cc2a8150641b40a8fd9bf35b78";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake python3 python3Packages.pybind11 ];
-  propagatedBuildInputs = [ ffmpeg libdc1394 libpcap libusb1 mrpt-comms mrpt-maps mrpt-viz openni2 ];
+  propagatedBuildInputs = [ ffmpeg libdc1394 libpcap libusb1 mrpt-common mrpt-comms mrpt-maps mrpt-viz openni2 ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "The MRPT C++ library mrpt_hwdrivers";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

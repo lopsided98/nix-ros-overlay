@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-cmake-cpplint, ament-cmake-google-benchmark, ament-cmake-gtest, ament-cmake-lint-cmake, ament-cmake-ros, ament-cmake-ros-core, ament-cmake-uncrustify, ament-cmake-xmllint, builtin-interfaces, geometry-msgs, rcutils, rosidl-runtime-cpp }:
 buildRosPackage {
   pname = "ros-rolling-tf2";
-  version = "0.48.0-r1";
+  version = "0.48.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2/0.48.0-1.tar.gz";
-    name = "0.48.0-1.tar.gz";
-    sha256 = "6f3f64487e24a4ac77a672f9e75c174ce7de811de0192ee1415bc47130ffb53e";
+    url = "https://github.com/ros2-gbp/geometry2-release/archive/release/rolling/tf2/0.48.1-1.tar.gz";
+    name = "0.48.1-1.tar.gz";
+    sha256 = "71df0e13c9ac85c00aa2f00b4fbbf2b9e8d775e6ae51b0c2144811baa5567f92";
   };
 
   buildType = "ament_cmake";

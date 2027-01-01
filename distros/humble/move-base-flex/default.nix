@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, mbf-abstract-core, mbf-abstract-nav, mbf-msgs, mbf-simple-nav, mbf-utility }:
 buildRosPackage {
   pname = "ros-humble-move-base-flex";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/humble/move_base_flex/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "0e1de7654973d68a0dd233a78b1f04ca76d7ca721273cae3cdaa13d778a13b92";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/humble/move_base_flex/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "172a4dc06c6842cd3169d513be095f8b095a6dc2a855fc8e35b5eb2e5443cc90";
   };
 
   buildType = "ament_cmake";

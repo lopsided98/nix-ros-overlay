@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-auto, ament-cmake-clang-format, ament-cmake-copyright, ament-cmake-cppcheck, ament-cmake-cpplint, ament-cmake-flake8, ament-cmake-lint-cmake, ament-cmake-ros, ament-cmake-xmllint, camera-info-manager, event-camera-msgs, image-transport, libcaer-vendor, rclcpp, rclcpp-components, ros-environment, sensor-msgs, std-srvs }:
 buildRosPackage {
   pname = "ros-rolling-libcaer-driver";
-  version = "1.5.7-r1";
+  version = "1.5.9-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/libcaer_driver-release/archive/release/rolling/libcaer_driver/1.5.7-1.tar.gz";
-    name = "1.5.7-1.tar.gz";
-    sha256 = "20b653610ae1d968f7d6829381f64cf6c6d93661bac86fe07cfc5d4dc1c22eaa";
+    url = "https://github.com/ros2-gbp/libcaer_driver-release/archive/release/rolling/libcaer_driver/1.5.9-1.tar.gz";
+    name = "1.5.9-1.tar.gz";
+    sha256 = "0ee0aa905b1b84ad7574c2e9732f5bf8595767f4ec6f0551bdfc2b68e2a9f527";
   };
 
   buildType = "ament_cmake";

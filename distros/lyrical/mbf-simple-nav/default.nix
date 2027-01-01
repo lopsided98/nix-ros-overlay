@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, geometry-msgs, mbf-abstract-core, mbf-abstract-nav, mbf-msgs, mbf-simple-core, mbf-test-utility, mbf-utility, nav-msgs, pluginlib, rclcpp, rclcpp-action, std-msgs, std-srvs, tf2, tf2-ros }:
 buildRosPackage {
   pname = "ros-lyrical-mbf-simple-nav";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/lyrical/mbf_simple_nav/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "13077ddd4c87a7046c48f2eddf96c0ed92137774542b6c21143b115223eb86c8";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/lyrical/mbf_simple_nav/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "1b363efc757d74a4f14c28ead02f716ec8ded61051ee056cb851b960a29a3bee";
   };
 
   buildType = "ament_cmake";

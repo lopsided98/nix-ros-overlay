@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, mola-bridge-ros2, mola-demos, mola-input-rawlog, mola-input-rosbag2, mola-input-video, mola-kernel, mola-launcher, mola-metric-maps, mola-pose-list, mola-relocalization, mola-traj-tools, mola-viz, mola-yaml }:
 buildRosPackage {
   pname = "ros-jazzy-mola";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "1707dde41464d28f6f0b6f5726542229d424926d3561c28d97ec5626664743bc";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "a1aca0341945ea20c5463b9ff984d456495abced81204e3985592474c9d8b0b3";
   };
 
   buildType = "cmake";

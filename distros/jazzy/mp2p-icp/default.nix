@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, mp2p-icp-core, mp2p-icp-viz }:
 buildRosPackage {
   pname = "ros-jazzy-mp2p-icp";
-  version = "3.4.0-r1";
+  version = "3.5.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/jazzy/mp2p_icp/3.4.0-1.tar.gz";
-    name = "3.4.0-1.tar.gz";
-    sha256 = "9aabd15b61284d6efa0f924b2e7cf04fa9a4becadd3d07935d55fc45d05f67ef";
+    url = "https://github.com/ros2-gbp/mp2p_icp-release/archive/release/jazzy/mp2p_icp/3.5.0-1.tar.gz";
+    name = "3.5.0-1.tar.gz";
+    sha256 = "57fd5e4e43db6702ca0888e8a42fb10a9292f61c24ce215d8e21e4e5ed1ba5bc";
   };
 
   buildType = "cmake";

@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, mbf-abstract-core, mbf-abstract-nav, mbf-msgs, mbf-simple-nav, mbf-utility }:
 buildRosPackage {
   pname = "ros-lyrical-move-base-flex";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/lyrical/move_base_flex/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "9c375d666530cdd1e53dd71284437779aa490063bb7128a4db75e38d54feb8d4";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/lyrical/move_base_flex/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "6a6d444a2cc0236f447c8759772422c7f935b72980b1e464959ee02ac31b15a2";
   };
 
   buildType = "ament_cmake";

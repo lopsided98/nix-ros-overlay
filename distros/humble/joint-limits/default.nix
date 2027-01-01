@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gtest, launch-ros, launch-testing-ament-cmake, rclcpp, rclcpp-lifecycle, urdf }:
 buildRosPackage {
   pname = "ros-humble-joint-limits";
-  version = "2.54.4-r1";
+  version = "2.55.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/joint_limits/2.54.4-1.tar.gz";
-    name = "2.54.4-1.tar.gz";
-    sha256 = "5cf2ef4f1a83da84c9d7b7591dd308fdfa5c49a8ba8bbb53fe48f4b969952bdf";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/humble/joint_limits/2.55.0-1.tar.gz";
+    name = "2.55.0-1.tar.gz";
+    sha256 = "e4b42e32faaa683d04f96b76d8ba2e975f0e612eff9a652194d7c4f5a535f4b2";
   };
 
   buildType = "ament_cmake";

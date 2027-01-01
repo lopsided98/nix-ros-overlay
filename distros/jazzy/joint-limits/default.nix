@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gen-version-h, ament-cmake-gmock, backward-ros, fmt, generate-parameter-library, launch-ros, launch-testing-ament-cmake, lifecycle-msgs, pluginlib, rcl-interfaces, rclcpp, rclcpp-lifecycle, realtime-tools, ros2-control-cmake, trajectory-msgs, urdf }:
 buildRosPackage {
   pname = "ros-jazzy-joint-limits";
-  version = "4.50.0-r1";
+  version = "4.51.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/jazzy/joint_limits/4.50.0-1.tar.gz";
-    name = "4.50.0-1.tar.gz";
-    sha256 = "818236963525ed536da5a29e51e381357f3d1f09846841fa7ffc8ad142200311";
+    url = "https://github.com/ros2-gbp/ros2_control-release/archive/release/jazzy/joint_limits/4.51.0-1.tar.gz";
+    name = "4.51.0-1.tar.gz";
+    sha256 = "c496fe49f0213e1174141017ad653e9b74f1f8064c0545c775616a04884af1e2";
   };
 
   buildType = "ament_cmake";

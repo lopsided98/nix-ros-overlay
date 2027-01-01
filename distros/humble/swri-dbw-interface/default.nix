@@ -1,25 +1,26 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, ament-cmake }:
+{ lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common }:
 buildRosPackage {
   pname = "ros-humble-swri-dbw-interface";
-  version = "3.12.0-r1";
+  version = "4.0.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/marti_common-release/archive/release/humble/swri_dbw_interface/3.12.0-1.tar.gz";
-    name = "3.12.0-1.tar.gz";
-    sha256 = "6d3bbc5743dff6216e17f85544f26806497cd66206749ab24fc96b6c39a4afd0";
+    url = "https://github.com/ros2-gbp/marti_common-release/archive/release/humble/swri_dbw_interface/4.0.0-1.tar.gz";
+    name = "4.0.0-1.tar.gz";
+    sha256 = "84e4032c77dc8bc0331355f0036bc7caf6825471d27aa80e1c79a5b2b73891f7";
   };
 
   buildType = "ament_cmake";
   buildInputs = [ ament-cmake ];
+  checkInputs = [ ament-lint-auto ament-lint-common ];
   nativeBuildInputs = [ ament-cmake ];
 
   meta = {
-    description = "This package provides documentation on common interface conventions for
-    drive-by-wire systems.";
+    description = "Documentation and shared state constants defining common interface
+    conventions for drive-by-wire systems.";
     license = with lib.licenses; [ bsdOriginal ];
   };
 }

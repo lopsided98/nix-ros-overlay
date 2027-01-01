@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, mrpt-common }:
 buildRosPackage {
   pname = "ros-jazzy-mrpt-typemeta";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_typemeta/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "31acedc28517f85cf5cd7881220022c84d17d36cde58f82c89fe2e7c18f0a3f7";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/jazzy/mrpt_typemeta/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "48ba71aad3d554ec1339b1a714d2f712363de26bc9782059cdbe33edd9df392c";
   };
 
   buildType = "cmake";
@@ -20,6 +20,6 @@ buildRosPackage {
 
   meta = {
     description = "The MRPT C++ library mrpt_typemeta";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

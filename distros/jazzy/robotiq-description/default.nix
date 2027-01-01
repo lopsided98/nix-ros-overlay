@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-cmake-python, ament-index-python, ament-lint-auto, ament-lint-common, joint-state-broadcaster, joint-state-publisher-gui, launch, launch-ros, parallel-gripper-controller, python3Packages, robot-state-publisher, robotiq-controllers, ros2-control, rviz2, urdf, xacro }:

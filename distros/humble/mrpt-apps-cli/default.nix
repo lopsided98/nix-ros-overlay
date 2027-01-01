@@ -1,25 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-libapps-cli }:
+{ lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-config, mrpt-hwdrivers, mrpt-io, mrpt-libapps-cli, mrpt-maps, mrpt-obs, mrpt-slam, mrpt-system }:
 buildRosPackage {
   pname = "ros-humble-mrpt-apps-cli";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_apps_cli/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "05de966f3dfd4be66a7ba64255b1833bc859ae93cea618d2e2f2dbeef9fbfe6d";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/humble/mrpt_apps_cli/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "bf8492d69877a2cceab3f5dd8cc4cbb7d08cb3a5e9d5d459c3d0ad68c5f4087c";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake ];
-  propagatedBuildInputs = [ mrpt-common mrpt-libapps-cli ];
+  propagatedBuildInputs = [ mrpt-common mrpt-config mrpt-hwdrivers mrpt-io mrpt-libapps-cli mrpt-maps mrpt-obs mrpt-slam mrpt-system ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "MRPT command line applications";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-index-python, depthai-ros-msgs-v3, geometry-msgs, launch, launch-ros, python3Packages, rclpy, robot-state-publisher, rviz2, sensor-msgs, visualization-msgs, xacro }:

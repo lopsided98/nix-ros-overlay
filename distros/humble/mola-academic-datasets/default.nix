@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, kitti-metrics-eval, mola-input-euroc-dataset, mola-input-kitti-dataset, mola-input-kitti360-dataset, mola-input-mulran-dataset, mola-input-paris-luco-dataset }:
 buildRosPackage {
   pname = "ros-humble-mola-academic-datasets";
-  version = "3.1.1-r1";
+  version = "3.2.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola_academic_datasets-release/archive/release/humble/mola_academic_datasets/3.1.1-1.tar.gz";
-    name = "3.1.1-1.tar.gz";
-    sha256 = "caa1e3ace30568cea7931f83a75a2fdd53ae9b91d181c2fce866e01b94cb7084";
+    url = "https://github.com/ros2-gbp/mola_academic_datasets-release/archive/release/humble/mola_academic_datasets/3.2.1-1.tar.gz";
+    name = "3.2.1-1.tar.gz";
+    sha256 = "e60f5d8a125613d576a2762c1b44593b53961aac74d33cab90428cf65c7d49f1";
   };
 
   buildType = "cmake";

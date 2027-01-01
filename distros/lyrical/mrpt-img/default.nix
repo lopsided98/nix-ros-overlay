@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, eigen, glfw3, libjpeg_turbo, mrpt-common, mrpt-config, mrpt-io, mrpt-math, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-lyrical-mrpt-img";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_img/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "2be51210a1c148afa73ce91c9299754ed6ccdf915db50a1c2cfb5cb5c3a3fa7d";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/lyrical/mrpt_img/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "74ea20dc69e67c48db1b509d5b901d28e77223aa3f35ee7948cdf81aa17a1b1b";
   };
 
   buildType = "cmake";
@@ -20,6 +20,6 @@ buildRosPackage {
 
   meta = {
     description = "The MRPT C++ library mrpt_img";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

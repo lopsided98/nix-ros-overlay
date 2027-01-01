@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-lint-cmake, ament-cmake-xmllint, ament-lint-auto, cli11, cmake, mrpt-containers, mrpt-libros-bridge, mrpt-maps, mrpt-msgs, nav-msgs, rosbag2-cpp, sensor-msgs, tf2-geometry-msgs, tf2-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-jazzy-rosbag2rawlog";
-  version = "4.3.1-r1";
+  version = "4.4.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/jazzy/rosbag2rawlog/4.3.1-1.tar.gz";
-    name = "4.3.1-1.tar.gz";
-    sha256 = "cf6ac7308028c443863e07f5d90c94108d78f144e1f0c7bc311d6a32f617392b";
+    url = "https://github.com/ros2-gbp/mrpt_ros_bridge-release/archive/release/jazzy/rosbag2rawlog/4.4.0-1.tar.gz";
+    name = "4.4.0-1.tar.gz";
+    sha256 = "6c80456867d37b3752b93cf36f7f6821541aa7891c5c011b3d90e59bcbe4351c";
   };
 
   buildType = "ament_cmake";

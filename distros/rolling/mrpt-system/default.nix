@@ -1,25 +1,25 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-containers, python3, python3Packages }:
+{ lib, buildRosPackage, fetchurl, cmake, mrpt-common, mrpt-containers, mrpt-core, mrpt-typemeta, python3, python3Packages }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-system";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_system/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "a26879930104ca12bd9148462250bf82d7d83a1e8b9dd104fab643ca6edd58d4";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_system/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "f1e35cf38f249a35c8c6d7bf19baa9bda0a3c367547cd6dcdd41358d310e6513";
   };
 
   buildType = "cmake";
   buildInputs = [ cmake python3 python3Packages.pybind11 ];
-  propagatedBuildInputs = [ mrpt-common mrpt-containers ];
+  propagatedBuildInputs = [ mrpt-common mrpt-containers mrpt-core mrpt-typemeta ];
   nativeBuildInputs = [ cmake ];
 
   meta = {
     description = "The MRPT C++ library mrpt_system";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

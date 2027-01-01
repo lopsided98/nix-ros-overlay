@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, action-msgs, ament-cmake, mrpt-msgs, nav-msgs, rosidl-default-generators, rosidl-default-runtime }:
 buildRosPackage {
   pname = "ros-jazzy-mola-msgs";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_msgs/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "c141f25ca3e34de0dab09c9279f06137adb836bdd95d1b691696f1d0bc9ce0d9";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_msgs/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "068959f547258e06d0f246387dae17201e1b6d6aa14703e556327ece11835499";
   };
 
   buildType = "ament_cmake";

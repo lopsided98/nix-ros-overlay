@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gmock, geometry-msgs, mbf-abstract-core, mbf-abstract-nav, mbf-msgs, mbf-simple-core, mbf-test-utility, mbf-utility, nav-msgs, pluginlib, rclcpp, rclcpp-action, std-msgs, std-srvs, tf2, tf2-ros }:
 buildRosPackage {
   pname = "ros-jazzy-mbf-simple-nav";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/mbf_simple_nav/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "8e9eac9100cb4079b6bd1adcd31e29a9d31eb2103aed887d3986bf5db9fd1ff5";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/mbf_simple_nav/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "8647f17ba2c31d5c35c67e43837c8c3208eb1969ed579e9013fa9160276810ab";
   };
 
   buildType = "ament_cmake";

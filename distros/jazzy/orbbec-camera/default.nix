@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-gtest, ament-index-cpp, ament-index-python, ament-lint-auto, ament-lint-common, backward-ros, builtin-interfaces, camera-info-manager, cv-bridge, diagnostic-msgs, diagnostic-updater, eigen, geometry-msgs, gflags, glog, image-publisher, image-transport, launch, launch-ros, libGL, libGLU, message-filters, nlohmann_json, opencv, openssl, orbbec-camera-msgs, pkg-config, pluginlib, python3Packages, rcl-interfaces, rclcpp, rclcpp-action, rclcpp-components, rclpy, rmw, sensor-msgs, statistics-msgs, std-msgs, std-srvs, tf2, tf2-msgs, tf2-ros, tf2-sensor-msgs, yaml-cpp }:

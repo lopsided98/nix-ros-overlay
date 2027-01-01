@@ -1,21 +1,21 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
-{ lib, buildRosPackage, fetchurl, py-trees-js, py-trees-ros-interfaces, python3Packages, qt5, rclpy, unique-identifier-msgs }:
+{ lib, buildRosPackage, fetchurl, py-trees-js, py-trees-ros-interfaces, python3Packages, qt5, rcl-interfaces, rclpy, unique-identifier-msgs }:
 buildRosPackage {
   pname = "ros-jazzy-py-trees-ros-viewer";
-  version = "0.3.0-r1";
+  version = "0.3.1-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/py_trees_ros_viewer-release/archive/release/jazzy/py_trees_ros_viewer/0.3.0-1.tar.gz";
-    name = "0.3.0-1.tar.gz";
-    sha256 = "58cfdb42571e1cec2c4f6635313d2913a46080c4646792159f105bd5681e1dc5";
+    url = "https://github.com/ros2-gbp/py_trees_ros_viewer-release/archive/release/jazzy/py_trees_ros_viewer/0.3.1-1.tar.gz";
+    name = "0.3.1-1.tar.gz";
+    sha256 = "2f26d297613b0a4eddf438228511fe692dfb00b04744f8d9a645169cecf08142";
   };
 
   buildType = "ament_python";
   buildInputs = [ python3Packages.setuptools qt5.qttools.dev ];
-  propagatedBuildInputs = [ py-trees-js py-trees-ros-interfaces python3Packages.pyqt5 python3Packages.pyqtwebengine rclpy unique-identifier-msgs ];
+  propagatedBuildInputs = [ py-trees-js py-trees-ros-interfaces python3Packages.pyqt5 python3Packages.pyqtwebengine rcl-interfaces rclpy unique-identifier-msgs ];
 
   meta = {
     description = "A Qt-JS application for visualisation of executing/log-replayed behaviour trees in a ROS2 ecosystem.";

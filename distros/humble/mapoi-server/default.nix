@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-auto, ament-cmake-gtest, ament-cmake-pytest, ament-index-cpp, ament-lint-auto, ament-lint-common, gazebo-msgs, geometry-msgs, launch-testing, launch-testing-ament-cmake, launch-testing-ros, mapoi-interfaces, nav2-msgs, rclcpp, rclcpp-action, std-msgs, std-srvs, tf2, tf2-geometry-msgs, tf2-ros, visualization-msgs, yaml-cpp-vendor }:

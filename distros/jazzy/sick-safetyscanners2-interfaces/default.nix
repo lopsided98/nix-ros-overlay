@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, rosidl-default-generators, rosidl-default-runtime, sensor-msgs }:
@@ -21,6 +21,6 @@ buildRosPackage {
 
   meta = {
     description = "Interfaces for the sick_safetyscanners ros2 driver";
-    license = with lib.licenses; [ "ALv2" ];
+    license = with lib.licenses; [ asl20 ];
   };
 }

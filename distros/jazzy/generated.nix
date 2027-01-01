@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 self: super: {
@@ -3313,6 +3313,12 @@ self: super: {
  rcf-hardware-interface = self.callPackage ./rcf-hardware-interface {};
 
  rcf-joint-limits-interface = self.callPackage ./rcf-joint-limits-interface {};
+
+ rcf-mujoco = self.callPackage ./rcf-mujoco {};
+
+ rcf-mujoco-demo = self.callPackage ./rcf-mujoco-demo {};
+
+ rcf-mujoco-hardware = self.callPackage ./rcf-mujoco-hardware {};
 
  rcf-standard-driver-interface = self.callPackage ./rcf-standard-driver-interface {};
 

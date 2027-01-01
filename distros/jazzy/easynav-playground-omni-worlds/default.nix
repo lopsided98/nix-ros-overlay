@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-copyright, ament-lint-auto, ament-lint-common, controller-manager, easynav-playground-omni-description, eigen, forward-command-controller, geometry-msgs, gz-sim-vendor, joint-state-broadcaster, launch, launch-ros, launch-yaml, nav-msgs, python3, rclcpp, rclpy, robot-state-publisher, ros-gz-bridge, ros-gz-sim, rviz2, sensor-msgs, std-msgs, tf2, tf2-geometry-msgs, tf2-ros, xacro }:

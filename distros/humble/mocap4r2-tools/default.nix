@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-copyright, ament-flake8, ament-pep257, ament-xmllint, diagnostic-msgs, lifecycle-msgs, mocap4r2-interfaces, mocap4r2-motion-tools, mocap4r2-sim-driver, python3Packages, rclpy, ros2bag, ros2cli, ros2param, rosbag2-storage-default-plugins }:

@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-pytest, ament-index-python, ament-lint-auto, ament-lint-common, launch, launch-ros, launch-testing, launch-testing-ament-cmake, launch-testing-ros, rclpy, robot-state-publisher, ros2launch, rviz2, sensor-msgs, tf2-msgs, wuji-glove-driver, wuji-hand2-1-description, wuji-hand2-2-description, wuji-hand2-driver, wuji-msgs, wuji-tools }:

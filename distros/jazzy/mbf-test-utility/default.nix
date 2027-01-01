@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-lint-auto, ament-lint-common, geometry-msgs, mbf-msgs, nav-msgs, rclcpp, tf2-geometry-msgs, tf2-ros }:
 buildRosPackage {
   pname = "ros-jazzy-mbf-test-utility";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/mbf_test_utility/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "388fc0221b9d01b22312a4e5a1d861ff5eaa0a4af1dc94564022bd47064c6a8c";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/jazzy/mbf_test_utility/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "668e7455eb554fe056cf0d83e8e8ff2247f3db5bc529283a87b8ef6ee9b1cfd6";
   };
 
   buildType = "ament_cmake";

@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, rosbot-controller, rosbot-description, rosbot-hardware-interfaces, rosbot-joy, rosbot-localization, rosbot-moveit, rosbot-utils }:

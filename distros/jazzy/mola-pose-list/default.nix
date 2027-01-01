@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, mola-common, mrpt-maps, mrpt-poses }:
 buildRosPackage {
   pname = "ros-jazzy-mola-pose-list";
-  version = "3.8.0-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_pose_list/3.8.0-1.tar.gz";
-    name = "3.8.0-1.tar.gz";
-    sha256 = "bc7a4914f33f61b0a99cf25c5242bd8ad27df8fad90d48e6b23ed810fdd1f1b4";
+    url = "https://github.com/ros2-gbp/mola-release/archive/release/jazzy/mola_pose_list/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "db904007c892c397f95bd30c23bb4902c35353333bde93d7dd72925680fc476c";
   };
 
   buildType = "cmake";

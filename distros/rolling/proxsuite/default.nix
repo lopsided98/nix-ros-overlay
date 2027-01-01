@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, catch2, cereal, cmake, doxygen, eigen, git, graphviz, jrl-cmakemodules, matio, python3, python3Packages, ros-environment, simde }:
 buildRosPackage {
   pname = "ros-rolling-proxsuite";
-  version = "0.8.3-r1";
+  version = "0.8.4-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/proxsuite-release/archive/release/rolling/proxsuite/0.8.3-1.tar.gz";
-    name = "0.8.3-1.tar.gz";
-    sha256 = "19df83c9148acbd87bd4881d2b13a63eac4bde89f275f2497af201cb3a0071e2";
+    url = "https://github.com/ros2-gbp/proxsuite-release/archive/release/rolling/proxsuite/0.8.4-1.tar.gz";
+    name = "0.8.4-1.tar.gz";
+    sha256 = "985f6f6f4251e6076965d78578f8de2652d93e97cfedf16b7cf54b848e9241dc";
   };
 
   buildType = "cmake";

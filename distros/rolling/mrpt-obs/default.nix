@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, cmake, eigen, mrpt-common, mrpt-tfest, mrpt-viz, python3, python3Packages, tinyxml-2 }:
 buildRosPackage {
   pname = "ros-rolling-mrpt-obs";
-  version = "3.8.1-r1";
+  version = "3.9.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_obs/3.8.1-1.tar.gz";
-    name = "3.8.1-1.tar.gz";
-    sha256 = "fdd549f3334cb172e3290f0a6248b0e8cd60529fc848fcfa0174ac63d44fe99f";
+    url = "https://github.com/ros2-gbp/mrpt3-release/archive/release/rolling/mrpt_obs/3.9.0-1.tar.gz";
+    name = "3.9.0-1.tar.gz";
+    sha256 = "9e7a07f410d6d0906ab33d488b16e42951c7dba86f3f8cdcc3f148bd2b58ac09";
   };
 
   buildType = "cmake";
@@ -20,6 +20,6 @@ buildRosPackage {
 
   meta = {
     description = "The MRPT C++ library mrpt_obs";
-    license = with lib.licenses; [ bsdOriginal ];
+    license = with lib.licenses; [ bsd3 ];
   };
 }

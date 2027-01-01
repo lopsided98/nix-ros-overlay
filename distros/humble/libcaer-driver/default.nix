@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-auto, ament-cmake-clang-format, ament-cmake-copyright, ament-cmake-cppcheck, ament-cmake-cpplint, ament-cmake-flake8, ament-cmake-lint-cmake, ament-cmake-ros, ament-cmake-xmllint, camera-info-manager, event-camera-msgs, image-transport, libcaer-vendor, rclcpp, rclcpp-components, ros-environment, sensor-msgs, std-srvs }:
 buildRosPackage {
   pname = "ros-humble-libcaer-driver";
-  version = "1.5.7-r1";
+  version = "1.5.9-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/libcaer_driver-release/archive/release/humble/libcaer_driver/1.5.7-1.tar.gz";
-    name = "1.5.7-1.tar.gz";
-    sha256 = "696097e4c84c352be5ab5aedfece853913e3ef5d9810e87d6949a5f01591b5dd";
+    url = "https://github.com/ros2-gbp/libcaer_driver-release/archive/release/humble/libcaer_driver/1.5.9-1.tar.gz";
+    name = "1.5.9-1.tar.gz";
+    sha256 = "3c42daba6e689a1cf3bca20fe8a676a3006a41d2c3301eb91345d9a6a20e6eb4";
   };
 
   buildType = "ament_cmake";

@@ -1,16 +1,16 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, geometry-msgs, std-msgs }:
 buildRosPackage {
   pname = "ros-lyrical-mbf-abstract-core";
-  version = "1.2.1-r1";
+  version = "1.3.0-r1";
 
   src = fetchurl {
-    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/lyrical/mbf_abstract_core/1.2.1-1.tar.gz";
-    name = "1.2.1-1.tar.gz";
-    sha256 = "1db1092b12f24f8d2f0a99089eefa4e7b06a19cdb5fc9224c6d978d3bd93a8a7";
+    url = "https://github.com/ros2-gbp/move_base_flex-release/archive/release/lyrical/mbf_abstract_core/1.3.0-1.tar.gz";
+    name = "1.3.0-1.tar.gz";
+    sha256 = "04b85305b3997c6bded51cc2406489ffc660d47566d2b96ecc70f523c97f2f56";
   };
 
   buildType = "ament_cmake";

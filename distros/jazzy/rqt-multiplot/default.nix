@@ -1,5 +1,5 @@
 
-# Copyright 2026 Open Source Robotics Foundation
+# Copyright 2027 Open Source Robotics Foundation
 # Distributed under the terms of the BSD license
 
 { lib, buildRosPackage, fetchurl, ament-cmake, ament-cmake-clang-format, ament-cmake-gtest, ament-index-cpp, boost, builtin-interfaces, clang, diagnostic-msgs, fastcdr, geometry-msgs, libsForQt5, pluginlib, qt-gui-cpp, qt5, rcl, rclcpp, rclpy, rmw-cyclonedds-cpp, rmw-fastrtps-cpp, rmw-zenoh-cpp, ros-babel-fish, rosbag2-cpp, rosbag2-storage, rosbag2-storage-default-plugins, rosbag2-storage-mcap, rosidl-runtime-c, rosidl-runtime-cpp, rosidl-typesupport-fastrtps-cpp, rosidl-typesupport-introspection-cpp, rqt-gui, rqt-gui-cpp, sensor-msgs, std-msgs, test-msgs, type-description-interfaces }:
